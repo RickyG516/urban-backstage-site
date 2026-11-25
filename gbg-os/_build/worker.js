@@ -1,6 +1,6 @@
 /* gbg-os-api: GBG Dubuque CRM backend.
  * D1 binding: DB (gbg-os). Email Service binding: EMAIL (sends from gbg.urbanbackstage.com).
- * Secrets: PIN_RICKY, PIN_DOUG, PIN_KEVIN, TOKEN_SECRET, FORM_TOKEN, RETELL_TOKEN,
+ * Secrets: PIN_RICKY, PIN_DOUG, PIN_KEVIN, PIN_PETRA, TOKEN_SECRET, FORM_TOKEN, RETELL_TOKEN,
  *   USER_EMAILS (JSON {ricky,doug,kevin} for the Monday email).
  * Cron: Mondays 13:00 UTC (7 AM Central) sends each owner their week.
  * No secrets live in this file. Browser sends x-gbg-user + x-gbg-key (HMAC of user).
@@ -8,6 +8,7 @@
 
 const ORIGINS = ['https://urbanbackstage.com', 'http://localhost:8765'];
 const USERS = ['ricky', 'doug', 'kevin'];
+const GUESTS = ['petra']; // full read + write, but deliberately NOT in USERS: that array drives the roles reveal, Monday digests and task ownership, which stay ricky/doug/kevin
 const OWNERS = ['ricky', 'doug', 'kevin', 'both']; // 'both' = all owners (label only, kept for old rows)
 const STAGES = ['lead', 'consult', 'estimate', 'booked', 'done', 'review', 'lost'];
 const LAUNCH = '2027-04-01';
@@ -39,7 +40,7 @@ function same(a, b) {
 async function authed(req, env) {
   const u = (req.headers.get('x-gbg-user') || '').toLowerCase();
   const k = req.headers.get('x-gbg-key') || '';
-  if (!USERS.includes(u)) return null;
+  if (!USERS.includes(u) && !GUESTS.includes(u)) return null;
   return same(k, await hmac(env.TOKEN_SECRET, u)) ? u : null;
 }
 const today = () => new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 10); // Central, close enough
@@ -205,7 +206,7 @@ export default {
       if (p === '/pin' && req.method === 'POST') {
         const b = await body(req);
         const u = String(b.user || '').toLowerCase();
-        const want = u === 'ricky' ? env.PIN_RICKY : u === 'doug' ? env.PIN_DOUG : u === 'kevin' ? env.PIN_KEVIN : null;
+        const want = u === 'ricky' ? env.PIN_RICKY : u === 'doug' ? env.PIN_DOUG : u === 'kevin' ? env.PIN_KEVIN : u === 'petra' ? env.PIN_PETRA : null;
         if (!want || !same(String(b.pin || ''), want)) {
           await new Promise(r => setTimeout(r, 1500));
           return json(req, { ok: false, error: 'wrong PIN' }, 401);
@@ -257,7 +258,7 @@ export default {
         const b = await body(req);
         if (!s(b.title)) return json(req, { ok: false, error: 'title required' }, 400);
         const r = await DB.prepare('INSERT INTO tasks (title,owner,due,area,notes,job_id,key_date,source,repeat) VALUES (?,?,?,?,?,?,?,?,?)')
-          .bind(s(b.title), OWNERS.includes(b.owner) ? b.owner : who, s(b.due), s(b.area), s(b.notes), b.job_id || null, b.key_date ? 1 : 0, 'Added by ' + who, REPEAT.includes(b.repeat) ? b.repeat : null).run();
+          .bind(s(b.title), OWNERS.includes(b.owner) ? b.owner : (OWNERS.includes(who) ? who : 'both'), s(b.due), s(b.area), s(b.notes), b.job_id || null, b.key_date ? 1 : 0, 'Added by ' + who, REPEAT.includes(b.repeat) ? b.repeat : null).run();
         await log(env, who, 'task_add', b.job_id ? 'job' : 'task', b.job_id || r.meta.last_row_id, b.title);
         return json(req, { ok: true, id: r.meta.last_row_id });
       }
