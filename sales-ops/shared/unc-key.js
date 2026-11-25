@@ -54,6 +54,7 @@
         '<select id="uncKeyRep" style="width:100%;padding:10px;margin-bottom:10px;' +
         'background:#0f0f0f;color:#f5f5f5;border:1px solid #444;border-radius:6px;font-size:14px">' +
           '<option value="ricky">Ricky</option><option value="tyler">Tyler</option>' +
+          '<option value="petra">Petra</option>' +
         '</select>' +
         // inputmode was "numeric" — that forces a digits-only keypad on mobile, which makes
         // an alphanumeric PIN impossible to type on a phone. "text" allows letters everywhere.
