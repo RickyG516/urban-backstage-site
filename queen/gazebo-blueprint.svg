@@ -2,7 +2,7 @@
 <rect width="1400" height="1020" fill="#0f0f0f"/>
 <rect x="20" y="20" width="1360" height="980" fill="none" stroke="#ffffff" stroke-width="2"/>
 <rect x="20" y="20" width="1360" height="60" fill="#1a1a1a" stroke="#ffffff" stroke-width="2"/>
-<text x="44" y="58" font-size="22" font-weight="700" fill="#ffffff">GLASS GAZEBO  |  14 x 12 FT  |  18 SALVAGED WINDOWS</text>
+<text x="44" y="58" font-size="22" font-weight="700" fill="#ffffff">GLASS GREENHOUSE  |  14 x 12 FT  |  18 SALVAGED WINDOWS</text>
 <text x="1356" y="58" font-size="16" font-weight="700" fill="#e36b1e" text-anchor="end">A-2</text>
 <text x="100" y="118" font-size="18" font-weight="700" fill="#e36b1e">SITE PLAN (TOP VIEW)</text>
 <text x="100" y="136" font-size="12" fill="#bdbdbd">1 ft = 12 px, approximate</text>
@@ -18,7 +18,7 @@
 <rect x="337" y="291" width="35.5" height="6" fill="#d2e4ec" fill-opacity="0.9"/><rect x="452" y="291" width="35.5" height="6" fill="#d2e4ec" fill-opacity="0.9"/>
 <rect x="344" y="147" width="28.5" height="6" fill="#d2e4ec" fill-opacity="0.9"/><rect x="452" y="147" width="28.5" height="6" fill="#d2e4ec" fill-opacity="0.9"/>
 <line x1="381" y1="294" x2="443" y2="294" stroke="#ffffff" stroke-width="6"/>
-<text x="412" y="198" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">GAZEBO</text>
+<text x="412" y="198" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">GREENHOUSE</text>
 <text x="412" y="216" font-size="12" fill="#ffffff" text-anchor="middle">DOUBLE DOORS</text>
 <text x="412" y="232" font-size="11" fill="#d2e4ec" text-anchor="middle">blue = glass</text>
 <rect x="328" y="294" width="168" height="24" fill="#bdbdbd" fill-opacity="0.45" stroke="#ffffff" stroke-width="1.5"/>
@@ -28,7 +28,7 @@
 <text x="412" y="400" font-size="11" fill="#bdbdbd" text-anchor="middle">12 x 12 ft</text>
 <g stroke="#ffffff" stroke-width="1.5" fill="#ffffff" font-size="12">
 <line x1="328" y1="478" x2="496" y2="478"/><line x1="328" y1="472" x2="328" y2="484"/><line x1="496" y1="472" x2="496" y2="484"/>
-<text x="412" y="494" text-anchor="middle" stroke="none">14 FT GAZEBO WIDTH</text>
+<text x="412" y="494" text-anchor="middle" stroke="none">14 FT GREENHOUSE WIDTH</text>
 <line x1="508" y1="150" x2="508" y2="294"/><line x1="502" y1="150" x2="514" y2="150"/><line x1="502" y1="294" x2="514" y2="294"/>
 <text x="520" y="222" stroke="none">12 FT</text>
 <line x1="72" y1="150" x2="72" y2="318"/><line x1="66" y1="150" x2="78" y2="150"/><line x1="66" y1="318" x2="78" y2="318"/>
@@ -173,10 +173,10 @@
 <text x="120" y="942" font-size="12" fill="#ffffff">Back: 2 high sashes, 6 1/2 ft solid decor wall, exhaust fan in the back gable.</text>
 <text x="120" y="960" font-size="12" fill="#ffffff">Placement vs fence open: master plan 3 ft, manual 3 in. Measure before the pad.</text>
 <rect x="820" y="840" width="520" height="132" fill="#1a1a1a" stroke="#ffffff" stroke-width="1.5"/>
-<text x="840" y="864" font-size="13" font-weight="700" fill="#e36b1e">PROJECT: GLASS GAZEBO PHOTOSHOOT RENTAL</text>
+<text x="840" y="864" font-size="13" font-weight="700" fill="#e36b1e">PROJECT: GLASS GREENHOUSE PHOTOSHOOT RENTAL</text>
 <text x="840" y="884" font-size="13" fill="#ffffff">Sheet A-2  |  14 x 12 ft  |  Drawn 2026-11-20</text>
 <text x="840" y="904" font-size="13" fill="#ffffff">Supersedes A-1 (2026-11-16, 8 sash concept)</text>
 <text x="840" y="924" font-size="13" fill="#ffffff">Status: parked until spring 2027 build window</text>
 <text x="840" y="944" font-size="13" fill="#ffffff">Drawn concept sheet, not an engineered plan</text>
-<text x="100" y="988" font-size="11" fill="#bdbdbd">FILING DESTINATION: GAZEBO RENTAL / DELIVERY &amp; OPS / Build Plans   |   SOURCE: CLAUDE OUTPUT - Ricky Garner</text>
+<text x="100" y="988" font-size="11" fill="#bdbdbd">FILING DESTINATION: GREENHOUSE RENTAL / DELIVERY &amp; OPS / Build Plans   |   SOURCE: CLAUDE OUTPUT - Ricky Garner</text>
 </svg>

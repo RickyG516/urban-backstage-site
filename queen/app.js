@@ -10,10 +10,10 @@
     { slug: 'home', code: 'home', name: 'Home' },
     { slug: 'flowers', code: 'FLWR', name: 'Flower Garden' },
     { slug: 'greens', code: 'MCRG', name: 'Microgreens' },
-    { slug: 'gazebo', code: 'GZBO', name: 'Gazebo' },
+    { slug: 'gazebo', code: 'GRNH', name: 'Greenhouse' },
     { slug: 'airbnb', code: 'ABNB', name: 'Airbnb' }
   ];
-  var CODE_NAME = { FLWR: 'Flowers', MCRG: 'Greens', GZBO: 'Gazebo', ABNB: 'Airbnb', SHRD: 'Shared' };
+  var CODE_NAME = { FLWR: 'Flowers', MCRG: 'Greens', GRNH: 'Greenhouse', ABNB: 'Airbnb', SHRD: 'Shared' };
   var VIEWS = [
     { slug: 'today', name: 'Today' },
     { slug: 'tasks', name: 'Tasks' },
@@ -23,7 +23,8 @@
     { slug: 'accounts', name: 'Accounts', only: ['greens', 'gazebo'] },
     { slug: 'projects', name: 'Projects' },
     { slug: 'calendar', name: 'Calendar' },
-    { slug: 'money', name: 'Money' }
+    { slug: 'money', name: 'Money' },
+    { slug: 'log', name: 'Log', only: ['home'] }
   ];
   var USERS = { ricky: 'Ricky', petra: 'Petra' };
 
@@ -174,6 +175,7 @@
     if (r.view === 'tasks') return viewTasks(v);
     if (r.view === 'projects') return viewProjects(v);
     if (r.view === 'money') return viewMoney(v);
+    if (r.view === 'log') return viewLog(v);
     return viewSoon(v, r.view);
   }
 
@@ -313,8 +315,8 @@
 
   /* ── Home hub: command center across all four ventures ── */
   var HUB_HEADLINE = 'p-down';   // the milestone the big number counts down to (Unit A opening, first revenue)
-  var V_COLOR = { FLWR: '#E08AA2', MCRG: '#5E7D52', GZBO: '#D99A1E', ABNB: '#1B6A8F', SHRD: '#8a8f94' };
-  var V_SLUG = { FLWR: 'flowers', MCRG: 'greens', GZBO: 'gazebo', ABNB: 'airbnb', SHRD: 'home' };
+  var V_COLOR = { FLWR: '#E08AA2', MCRG: '#5E7D52', GRNH: '#D99A1E', ABNB: '#1B6A8F', SHRD: '#8a8f94' };
+  var V_SLUG = { FLWR: 'flowers', MCRG: 'greens', GRNH: 'gazebo', ABNB: 'airbnb', SHRD: 'home' };
   var hubAt = 0, hubTimer = null;
   function hubAgo(iso) {
     var s = (Date.now() - Date.parse(iso)) / 1000;
@@ -421,7 +423,7 @@
 
       // venture tiles: the ring tracks the project you're actually on
       var cnt = {}; (d.by_venture || []).forEach(function (c) { cnt[c.venture] = c.open; });
-      var tiles = ['FLWR', 'MCRG', 'GZBO', 'ABNB'].map(function (code) {
+      var tiles = ['FLWR', 'MCRG', 'GRNH', 'ABNB'].map(function (code) {
         var nx = d.next_by_venture[code];
         var ps = P.filter(function (p) { return p.venture === code && p.status !== 'done'; });
         var focus = (nx && ps.filter(function (p) { return p.id === nx.project_id; })[0]) || ps.filter(function (p) { return p.status === 'active'; })[0] || ps[0];
@@ -462,12 +464,7 @@
 
       // live feed
       var feedHtml = d.feed.length ? d.feed.map(function (f) {
-        var who = f.who ? '<b>' + esc(cap(f.who)) + '</b> ' : '';
-        var txt = f.kind === 'done' ? who + 'closed ' + esc(f.text)
-          : f.kind === 'stage' ? who + 'moved <b>' + esc(f.text) + '</b> to ' + esc(f.note || 'the next stage')
-          : who + (f.kind === 'arrived' ? 'got ' : 'ordered ') + '<b>' + esc(f.text) + '</b>' +
-            (f.paid != null && f.budget != null && Math.abs(f.budget - f.paid) >= 1 ? ', ' + usd(f.budget - f.paid) + (f.budget > f.paid ? ' under' : ' over') + ' budget' : '');
-        return '<li><i class="hub-dot" style="background:' + (V_COLOR[f.venture] || '#8a8f94') + '"></i><div>' + txt + '</div><em>' + hubAgo(f.at) + '</em></li>';
+        return '<li><i class="hub-dot" style="background:' + (V_COLOR[f.venture] || '#8a8f94') + '"></i><div>' + actLine(f) + '</div><em>' + hubAgo(f.at) + '</em></li>';
       }).join('') : '<li class="empty">Nothing yet. Close a task and it shows up here.</li>';
 
       var keep = $('hadd') && silent ? { t: $('hadd').title.value, d: $('hadd').due.value } : null;
@@ -482,7 +479,7 @@
         '<div class="hub-grid"><div class="card hub-moves"><div class="hub-ph"><h3>Your next moves</h3><a href="#/home/tasks">All tasks (' + C.mine + ')</a></div>' + quick + movesHtml + '</div>' +
         '<div class="hub-stack"><div class="hub-vts">' + tiles + '</div>' + buy + working + '</div></div>' +
         '<div class="hub-grid2"><div class="card hub-panel"><div class="hub-ph"><h3>Coming up</h3><a href="#/home/projects">Projects</a></div><div class="hub-tgs">' + targets + '</div></div>' +
-        '<div class="card hub-panel"><div class="hub-ph"><h3>Live feed</h3></div><ul class="hub-feed">' + feedHtml + '</ul></div></div>' +
+        '<div class="card hub-panel"><div class="hub-ph"><h3>Live feed</h3><a href="#/home/log">Full log</a></div><ul class="hub-feed">' + feedHtml + '</ul></div></div>' +
         '<p class="hub-links"><a href="/tasks/">All businesses board: UNC, GBG and Petrushka\'s together</a></p>';
       if (keep) { $('hadd').title.value = keep.t; $('hadd').due.value = keep.d; }
       if (silent) window.scrollTo(0, y);
@@ -498,6 +495,38 @@
         api('/tasks', { method: 'POST', body: b }).then(function () { f.title.value = ''; toast(b.due ? 'Added' : 'Added. No date, so it lives in All tasks'); viewHub(v, true); }).catch(fail);
       };
     }).catch(function (e) { if (e.message !== 'locked' && !silent) app.innerHTML = '<p class="muted">Could not load the hub: ' + esc(e.message) + '</p>'; });
+  }
+
+  /* ── activity: one plain sentence per logged change ── */
+  var ACT_VERB = { done: 'closed', reopened: 'reopened', started: 'started', blocked: 'blocked', unblocked: 'unblocked', added: 'added', deleted: 'deleted',
+    ordered: 'ordered', arrived: 'got', skipped: 'skipped', 'back to buy': 'moved back to buy', paid: 'logged paid on' };
+  function actLine(f) {
+    var who = '<b>' + esc(f.who ? (USERS[f.who] || cap(f.who)) : 'Someone') + '</b> ';
+    if (f.kind === 'stage') return who + 'moved <b>' + esc(f.note) + '</b>' + (f.detail ? ': ' + esc(f.detail) : '');
+    return who + (ACT_VERB[f.kind] || esc(f.kind)) + ' <b>' + esc(f.note) + '</b>' + (f.detail ? ' (' + esc(f.detail) + ')' : '');
+  }
+
+  /* ── Log: who did what, newest first ── */
+  var logWho = 'all';
+  function viewLog(v) {
+    app.innerHTML = '<p class="muted">Loading the log…</p>';
+    api('/activity?limit=300').then(function (d) {
+      var rows = d.activity.filter(function (a) { return logWho === 'all' || a.who === logWho; });
+      var day = '', html = '';
+      rows.forEach(function (a) {
+        var x = new Date(a.at), k = x.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+        if (k !== day) { html += (day ? '</ul>' : '') + '<h3 class="log-day">' + k + '</h3><ul class="hub-feed log-list">'; day = k; }
+        html += '<li><i class="hub-dot" style="background:' + (V_COLOR[a.venture] || '#8a8f94') + '"></i><div>' + actLine(a) + '</div><em>' + x.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) + '</em></li>';
+      });
+      if (day) html += '</ul>';
+      var chip = function (k, n) { return '<button class="chip' + (logWho === k ? ' on' : '') + '" data-who="' + k + '">' + n + '</button>'; };
+      app.innerHTML = '<h1>Log: who did what</h1><p class="muted">Every task, stage, order and payment change, newest first. Bulk imports stay out.</p>' +
+        '<div class="log-chips">' + chip('all', 'Everyone') + Object.keys(USERS).map(function (u) { return chip(u, USERS[u]); }).join('') + '</div>' +
+        '<div class="card hub-panel">' + (html || '<div class="empty">Nothing logged yet.</div>') + '</div>';
+      Array.prototype.forEach.call(app.querySelectorAll('.log-chips .chip'), function (b) {
+        b.onclick = function () { logWho = b.getAttribute('data-who'); viewLog(v); };
+      });
+    }).catch(function (e) { if (e.message !== 'locked') app.innerHTML = '<p class="muted">Could not load the log: ' + esc(e.message) + '</p>'; });
   }
 
   /* ── Money: budget vs paid for every project ── */
@@ -541,7 +570,7 @@
         '<form class="card edit" id="newform" hidden>' +
         '<label>Name<input name="name" required maxlength="200"></label>' +
         '<div class="grid2"><label>Venture<select name="venture">' +
-        ['FLWR', 'MCRG', 'GZBO', 'ABNB', 'SHRD'].map(function (c) { return '<option value="' + c + '"' + (c === v.code ? ' selected' : '') + '>' + CODE_NAME[c] + '</option>'; }).join('') +
+        ['FLWR', 'MCRG', 'GRNH', 'ABNB', 'SHRD'].map(function (c) { return '<option value="' + c + '"' + (c === v.code ? ' selected' : '') + '>' + CODE_NAME[c] + '</option>'; }).join('') +
         '</select></label><label>Target date<input type="date" name="target"></label></div>' +
         '<button class="btn" type="submit">Create</button></form>' +
         (list.length ? list.map(function (p) {
@@ -662,8 +691,8 @@
       fill: STAGE_FILL, groups: [['t1', 'Tier 1: garage end'], ['t2', 'Tier 2: middle and pool'], ['gazebo', 'Tier 2: middle and pool'], ['t3', 'Tier 3: upper'], ['t4', 'Tier 4: front yard']] },
     greens: { title: 'Grow room setup', sub: 'Garage grow room layout, 30 x 27 ft. Rack 1 starts in the apartment', img: '/queen/greens-room.svg', box: [0, 0, 440, 500], crop: [32, 30, 376, 352], view: 'setup', home: 'greens', pad: 30, minW: 170, minH: 110, pinR: 8, font: 8, stroke: 1.2, pointR: 9,
       fill: [['#6f6a60', .5], ['#F2B5C4', .7], ['#F4B43C', .65], ['#1B6A8F', .45], ['#5E7D52', 0]], groups: [['garage', 'Grow room']] },
-    gazebo: { title: 'Glass Gazebo build', sub: 'Blueprint sheet A-2, 14 x 12 ft, 18 salvaged windows', img: '/queen/gazebo-blueprint.svg?v=a2', box: [0, 0, 1400, 1020], crop: [60, 92, 1300, 760], view: 'setup', home: 'gazebo', pad: 60, minW: 420, minH: 260, pinR: 16, font: 15, stroke: 2.5, pointR: 18,
-      fill: [['#9a958b', .6], ['#F4B43C', .6], ['#1B6A8F', .55], ['#5E7D52', 0]], groups: [['gazebo', 'Build steps'], ['t2', 'Around the gazebo']] },
+    gazebo: { title: 'Glass Greenhouse build', sub: 'Blueprint sheet A-2, 14 x 12 ft, 18 salvaged windows', img: '/queen/gazebo-blueprint.svg?v=a2', box: [0, 0, 1400, 1020], crop: [60, 92, 1300, 760], view: 'setup', home: 'gazebo', pad: 60, minW: 420, minH: 260, pinR: 16, font: 15, stroke: 2.5, pointR: 18,
+      fill: [['#9a958b', .6], ['#F4B43C', .6], ['#1B6A8F', .55], ['#5E7D52', 0]], groups: [['gazebo', 'Build steps'], ['t2', 'Around the greenhouse']] },
     airbnb: { title: 'Units setup', sub: 'Unit A efficiency on the bottom level, Unit B on the two floors above, laundry in the connecting stairs. Room sizes are placeholders until measured', img: '/queen/airbnb-units.svg?v=2', box: [0, 0, 940, 960], crop: [40, 70, 860, 820], view: 'setup', home: 'airbnb', pad: 40, minW: 300, minH: 200, pinR: 14, font: 12, stroke: 2, pointR: 14,
       fill: [['#9a958b', .45], ['#F2B5C4', .6], ['#F4B43C', .55], ['#1B6A8F', .45], ['#5E7D52', 0]], groups: [['down', 'Unit A: bottom level'], ['up', 'Unit B: floors 2 and 3'], ['yard', 'Shared yard']] }
   };
@@ -875,7 +904,7 @@
       list.forEach(function (c) { var t = c.tier || 'Other'; if (!tiers[t]) { tiers[t] = []; order.push(t); } tiers[t].push(c); });
       order.sort();
       var counts = ASTAT.map(function (s) { return list.filter(function (c) { return (c.status || 'Not contacted') === s; }).length; });
-      app.innerHTML = '<h1>Accounts</h1><p class="sub">' + (v.code === 'GZBO' ? 'Photographer and creator targets. Parked until spring 2027.' : 'Restaurant targets from Google, Nov 10. Fit is a judgment, not confirmed with the business.') + '</p>' +
+      app.innerHTML = '<h1>Accounts</h1><p class="sub">' + (v.code === 'GRNH' ? 'Photographer and creator targets. Parked until spring 2027.' : 'Restaurant targets from Google, Nov 10. Fit is a judgment, not confirmed with the business.') + '</p>' +
         '<div class="legend">' + ASTAT.map(function (s, i) { return '<span>' + s + ' <b>' + counts[i] + '</b></span>'; }).join('') + '</div>' +
         order.map(function (t) {
           return '<section><h2>' + esc(t.replace(/^\d+\s*/, '') + (t === '0 Warm' ? '' : ' fit')) + '</h2><div class="card">' + tiers[t].map(function (c) {

@@ -267,3 +267,10 @@ main:has(.hub-hero){max-width:1220px}
 .hub-grid>*,.hub-grid2>*,.hub-stack>*{min-width:0}
 .hub-add select{width:0;flex:1 1 120px}
 .hub-add input[type=date]{flex:0 1 132px;width:132px}
+
+/* log page */
+.log-chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.log-chips .chip{border:1px solid #d9d2c4;background:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
+.log-chips .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.log-day{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#8a949b;margin:18px 0 4px}
+.log-day:first-child{margin-top:0}
