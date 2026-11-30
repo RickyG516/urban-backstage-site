@@ -2754,7 +2754,9 @@
    "t1_drive": "2026-11-25",
    "t1_note": "built during outreach pause, not attached",
    "staged": "2026-11-27",
-   "variant": "B"
+   "variant": "B",
+   "sent": "2026-11-27",
+   "seen": "<=2026-11-30"
   }
  },
  "il-kaskaskia-outdoor-specialties-tuscola": {
@@ -2785,7 +2787,13 @@
    "t1_drive": "2026-11-26",
    "t1_note": "built during outreach pause, not attached",
    "staged": "2026-11-27",
-   "variant": "C"
+   "variant": "C",
+   "sent": "2026-11-27",
+   "replied": "2026-11-27",
+   "status": "warm",
+   "link_sent": true,
+   "manual_followup": true,
+   "reply_gist": "asked for previews; Ricky sent the link by hand 2026-11-27; owner asked about ownership and pricing 2026-11-29, Ricky handling the conversation by hand"
   }
  },
  "ia-world-wide-construction-reasnor": {
@@ -2832,17 +2840,23 @@
   "enrich_level": "BRONZE",
   "fb_dm": {
    "staged": "2026-11-27",
-   "variant": "A"
+   "variant": "A",
+   "sent": "2026-11-27",
+   "seen": "<=2026-11-30"
   }
  },
  "wi-badger-state-concrete-deforest": {
   "channel": "phone",
   "fb": "https://www.facebook.com/badgerstateconcrete",
-  "note": "in HubSpot (company 374734262993, created 2026-11-26 by the no-website-leads task; contact 608608755441 'Mason' created 2026-11-30, last name unknown; reviewers name the owners Mason and Luke) | SOURCE: tools/leads/list-2026-11-26 (Tier B, 5.0 from 19 Google reviews). NO WEBSITE: no Website button on the Google listing; the Facebook page lists phone and gmail only; a Google search of the phone in quotes returns only Yelp, directories and people-search pages (2026-11-30). | BUILT 2026-11-30 as a new spec mockup, GOLD (Claude in Chrome). IDENTITY: Google listing 'Badger State Concrete', 964 Clover Ln, DeForest WI 53532, (715) 305-6791; Facebook page badgerstateconcrete 'Badger State Concrete', same phone, based in Poynette WI (N3299 State Road 22), service area De Forest, Madison, Poynette, 244 followers. A SECOND PHONE (715) 383-3225 is printed on their logo and yard sign (seen in a listing photo); the mockup uses the listing/Facebook number. REAL: logo (Facebook profile picture, badger head on a flag circle, 816px); nine job photos from the Google listing's own viewer (all 41 tiles labelled for this listing and each looked at): stamped patio with diamond inlay (hero), two-car driveway, stamped patio and fire pit with their own badger yard sign, backyard sport court, patio under a pavilion, curved walkway and under-deck patio, pole-building floor, rebar grid prep, stamped side walkway. Rejected nothing for branding (no other company's name seen); left out interiors and duplicates. Reviews verbatim from Google: Tony Jarona, Jeremy Bergener, Reyer Mulder. Brand colours sampled from the logo (red lightened to #ee5257, navy dark from the flag blue). Generated asset: compose concrete/field/flow/offset tile (fingerprint unique in library). DO NOT SAY: cure times, years in business, licensing or insurance (not seen); any town beyond DeForest, Madison, Poynette.",
+  "note": "in HubSpot (company 374734262993, created 2026-11-26 by the no-website-leads task; contact 608608755441 'Mason' created 2026-11-30, last name unknown; reviewers name the owners Mason and Luke) | SOURCE: tools/leads/list-2026-11-26 (Tier B, 5.0 from 19 Google reviews). NO WEBSITE: no Website button on the Google listing; the Facebook page lists phone and gmail only; a Google search of the phone in quotes returns only Yelp, directories and people-search pages (2026-11-30). | BUILT 2026-11-30 as a new spec mockup, GOLD (Claude in Chrome). IDENTITY: Google listing 'Badger State Concrete', 964 Clover Ln, DeForest WI 53532, (715) 305-6791; Facebook page badgerstateconcrete 'Badger State Concrete', same phone, based in Poynette WI (N3299 State Road 22), service area De Forest, Madison, Poynette, 244 followers. A SECOND PHONE (715) 383-3225 is printed on their logo and yard sign (seen in a listing photo); the mockup uses the listing/Facebook number. REAL: logo (Facebook profile picture, badger head on a flag circle, 816px); nine job photos from the Google listing's own viewer (all 41 tiles labelled for this listing and each looked at): stamped patio with diamond inlay (hero), two-car driveway, stamped patio and fire pit with their own badger yard sign, backyard sport court, patio under a pavilion, curved walkway and under-deck patio, pole-building floor, rebar grid prep, stamped side walkway. Rejected nothing for branding (no other company's name seen); left out interiors and duplicates. Reviews verbatim from Google: Tony Jarona, Jeremy Bergener, Reyer Mulder. Brand colours sampled from the logo (red lightened to #ee5257, navy dark from the flag blue). Generated asset: compose concrete/field/flow/offset tile (fingerprint unique in library). DO NOT SAY: cure times, years in business, licensing or insurance (not seen); any town beyond DeForest, Madison, Poynette. | FB-DM 2026-11-30: T1 staged. Gates live: name, (715) 305-6791 and DeForest service area match on FB, Message button present, thread empty; badgerstateconcrete.com is a GoDaddy parked /lander page (not linked from FB, ownership unknown, not raised).",
   "photos": "real",
   "ready": true,
   "stage": "none",
-  "enrich_level": "GOLD"
+  "enrich_level": "GOLD",
+  "fb_dm": {
+   "staged": "2026-11-30",
+   "variant": "A"
+  }
  },
  "il-rc-lawns-poplar-grove": {
   "channel": "phone",
