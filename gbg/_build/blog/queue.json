@@ -87,11 +87,13 @@
       "service_page": "/junk-removal/",
       "target_keyword": "junk removal Dubuque",
       "angle": "Guests coming and no room to park. How to sort keep, donate and haul, what is easier to remove before snow, what junk haulers usually will not take, why quoting from photos helps. No prices.",
-      "status": "todo",
+      "status": "drafted",
       "months": [
         11,
         12
-      ]
+      ],
+      "draft": "2026-11-30-holiday-garage-basement-cleanout-dubuque.md",
+      "drafted_on": "2026-11-30"
     },
     {
       "slug": "permanent-lights-in-a-dubuque-winter",
