@@ -2834,5 +2834,32 @@
    "staged": "2026-11-27",
    "variant": "A"
   }
+ },
+ "wi-badger-state-concrete-deforest": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/badgerstateconcrete",
+  "note": "in HubSpot (company 374734262993, created 2026-11-26 by the no-website-leads task; contact 608608755441 'Mason' created 2026-11-30, last name unknown; reviewers name the owners Mason and Luke) | SOURCE: tools/leads/list-2026-11-26 (Tier B, 5.0 from 19 Google reviews). NO WEBSITE: no Website button on the Google listing; the Facebook page lists phone and gmail only; a Google search of the phone in quotes returns only Yelp, directories and people-search pages (2026-11-30). | BUILT 2026-11-30 as a new spec mockup, GOLD (Claude in Chrome). IDENTITY: Google listing 'Badger State Concrete', 964 Clover Ln, DeForest WI 53532, (715) 305-6791; Facebook page badgerstateconcrete 'Badger State Concrete', same phone, based in Poynette WI (N3299 State Road 22), service area De Forest, Madison, Poynette, 244 followers. A SECOND PHONE (715) 383-3225 is printed on their logo and yard sign (seen in a listing photo); the mockup uses the listing/Facebook number. REAL: logo (Facebook profile picture, badger head on a flag circle, 816px); nine job photos from the Google listing's own viewer (all 41 tiles labelled for this listing and each looked at): stamped patio with diamond inlay (hero), two-car driveway, stamped patio and fire pit with their own badger yard sign, backyard sport court, patio under a pavilion, curved walkway and under-deck patio, pole-building floor, rebar grid prep, stamped side walkway. Rejected nothing for branding (no other company's name seen); left out interiors and duplicates. Reviews verbatim from Google: Tony Jarona, Jeremy Bergener, Reyer Mulder. Brand colours sampled from the logo (red lightened to #ee5257, navy dark from the flag blue). Generated asset: compose concrete/field/flow/offset tile (fingerprint unique in library). DO NOT SAY: cure times, years in business, licensing or insurance (not seen); any town beyond DeForest, Madison, Poynette.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD"
+ },
+ "il-rc-lawns-poplar-grove": {
+  "channel": "phone",
+  "fb": "",
+  "note": "in HubSpot (company 374899240636, created 2026-11-26 by the no-website-leads task; contact 608923536072 Rory Crotty created 2026-11-30, name from a Google review: 'RC Lawns (Rory Crotty) and son Julian') | SOURCE: tools/leads/list-2026-11-26 (Tier B, 5.0 from 24 Google reviews). NO WEBSITE: no Website button on the Google listing; a Google search of the phone in quotes returns only Nextdoor, Instagram ('RC Lawns and Junk Removal'), Facebook and people-search pages (2026-11-30). | BUILT 2026-11-30 as a new spec mockup, GOLD (Claude in Chrome). IDENTITY: Google listing 'RC Lawns', Landscaper, 310 Constitution Dr SW, Poplar Grove IL 61065, (608) 449-8244. Facebook page search shows 'RC Lawns', Landscaping, Poplar Grove IL, 100% recommend, 418 followers (page not opened; fb left blank because its URL was not captured). REAL: logo (green RC with a mower silhouette, from a logo tile in the listing's own gallery, cropped and background whitened); nine job photos from the Google listing's own viewer (21 tiles, all labelled for this listing, each looked at): striped front lawn (hero), curved block-wall bed, mulched front beds, striped backyard by a paver patio, hosta beds by a deck, edged walkway bed, trimmed front shrubs, tree ring mulch, truck and trailer. Rejected: a TV-screen still of a film scene, a personal photo of a woman on a mower, and close-ups of crew faces. Reviews verbatim from Google: Gerry Reid, Ryan Sullivan, Patrick McCarty. Brand colours sampled from the logo (green lightened to #4fa860; charcoal dark). Generated asset: landscaping motion tile. DO NOT SAY: years in business, licensing or insurance (not seen); 'junk removal' rests only on their Instagram name.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD"
+ },
+ "ia-lackeys-tree-service-davenport": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/lackeystreeservice/",
+  "note": "REBUILD PITCH 2026-11-30. In HubSpot as 'Lackeys Tree Service' (company 374899868354, created 2026-11-26 by the no-website-leads task, which listed it as having no website: wrong, see below; contact 609407768294 'Ray' created 2026-11-30, first name from Google reviews). SOURCE: tools/leads/list-2026-11-26 (Tier B, 4.9 from 41 Google reviews). CURRENT SITE lackeystreeservice.com (opened 2026-11-30 in Claude in Chrome): a Wix template. Observed: footer reads '(c)2021 by Lackeys Tree Service'; three pages only (Home, Services, Testimonials); seven images, three of them Wix library stock; no logo, the header is the name in plain text; the Services page still carries template boilerplate ('Log Bucking ... experienced Tree Care Consultant'); a mailto link labelled 'Website Request'. The Google listing shows no Website button, so the site is not linked from Google. Meanwhile the business has 4.9 from 41 Google reviews, 100% recommend from 36 on Facebook and 1.1K Facebook followers. IMPROVED in the mockup: their own badge logo, nine of their own photos with captions, real tree-service copy in place of the template text, three verbatim Google reviews with the 4.9/41 score up front, service area, phone in plain view and a mobile call bar. IDENTITY: Google listing 'Lackeys Tree Service', service-area business, (563) 508-4297; their site prints the same phone and lackeystrees@gmail.com; Facebook page lackeystreeservice 'Lackey's Tree Service', 7007 Holdorf Drive, Blue Grass IA 52726, same phone. REAL: logo (round saw-blade badge 'Lackey's Tree Service, Rooted in Excellence', captured by full-size screenshot of the Facebook profile picture and cropped); six job photos from the Google listing's own viewer (all labelled for this listing) and three uploaded to their own Wix site (account b2c972 files; Wix stock images skipped; one site image was a crop of a listing photo and was not reused). Reviews verbatim from Google: James Wooldridge, Chris Utterback, Pam Turney (one 1-star review exists among the 41; not quoted). Brand colours sampled from the logo (dark olive). Generated asset: tree motion hero. DO NOT SAY: stump grinding or any service not on their site or reviews; years in business beyond a 'SINCE 2018' graphic seen on a Facebook post.",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target",
+  "enrich_level": "GOLD"
  }
 }
