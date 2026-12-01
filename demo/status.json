@@ -2389,7 +2389,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-12",
   "fb": "https://www.facebook.com/groups/229274974225920/",
-  "note": "in HubSpot 2026-10-03 (company 350219033289) | No-website VERIFIED 2026-10-03, search-based only - unattended run, NO BROWSER. (1) BBB profile HTML fetched live: no Visit Website element and no Additional Websites field, proved meaningful against a same-session control (the Eric Sebree BBB profile DOES render a Visit Website button). (2) Domain-scoped WebSearch across pleasantviewforestry.com / pleasantviewforestryandlandscaping.com / pvforestry.com returned ZERO links. (3) Plain + extended WebSearch on name + city + owner surfaced only BBB, HomeAdvisor/Angi, Birdeye, Yelp, landscape.directory and home8.org - no first-party domain. Only social presence is a Facebook GROUP (not a page), facebook.com/groups/229274974225920. Confidence HIGH. OWNER: 'Jerry' - FIRST NAME ONLY, surname not establishable (BBB lists no principal; WI DFI corporate search returns no entity, consistent with a sole proprietorship). Corroborated across six HomeAdvisor reviews 2018-2023 plus one Birdeye review. REVENUE PROOF: since 1/1/2000 (26 yrs); 4.7/5 over 42 HomeAdvisor jobs and 4.6/5 over 23 Birdeye/Google reviews; runs a crew; owns chipping and flatbed haul capacity; hours 8 AM-9 PM seven days; emergency service. CALL WARNINGS: ask for 'Jerry', do not guess a surname; one 1-star HomeAdvisor review (Jun 2019) over an unfinished wet-weather job with a long public owner reply - leave it alone; founding-year conflict (HomeAdvisor 1997 vs BBB 2000) - say 'since 2000'. | ENRICHED 2026-10-12 BRONZE: Google listing 'Pleasant View forestry and landscape', 806 A S Marr St Fond du Lac, (920) 375-6383 - name+city+phone match. REAL: 3 own GBP photos (header tree-trim job = hero; Garden landscape bed; By-owner bucket-lift takedown, cropped to cut a rental yard's name off the lift mast) + 3 verbatim Google reviews (Tom M. 2023, Becky S. 2025, Diane K. 2025), Google 4.7/19. One candidate image in the DOM was a byte-identical Gibbons Masonry photo left over from Maps Recents - rejected. PLACEHOLDER: logo (initials badge) - the only social presence is a FB GROUP, no logo exists. Colours stay pool. | FB-DM 2026-10-28: only a Facebook GROUP, not a business page - not messageable. | FB-DM 2026-11-03: fb URL is a facebook.com/groups/ page, not a business page; rule 2, skipped.",
+  "note": "in HubSpot 2026-10-03 (company 350219033289) | No-website VERIFIED 2026-10-03, search-based only - unattended run, NO BROWSER. (1) BBB profile HTML fetched live: no Visit Website element and no Additional Websites field, proved meaningful against a same-session control (the Eric Sebree BBB profile DOES render a Visit Website button). (2) Domain-scoped WebSearch across pleasantviewforestry.com / pleasantviewforestryandlandscaping.com / pvforestry.com returned ZERO links. (3) Plain + extended WebSearch on name + city + owner surfaced only BBB, HomeAdvisor/Angi, Birdeye, Yelp, landscape.directory and home8.org - no first-party domain. Only social presence is a Facebook GROUP (not a page), facebook.com/groups/229274974225920. Confidence HIGH. OWNER: 'Jerry' - FIRST NAME ONLY, surname not establishable (BBB lists no principal; WI DFI corporate search returns no entity, consistent with a sole proprietorship). Corroborated across six HomeAdvisor reviews 2018-2023 plus one Birdeye review. REVENUE PROOF: since 1/1/2000 (26 yrs); 4.7/5 over 42 HomeAdvisor jobs and 4.6/5 over 23 Birdeye/Google reviews; runs a crew; owns chipping and flatbed haul capacity; hours 8 AM-9 PM seven days; emergency service. CALL WARNINGS: ask for 'Jerry', do not guess a surname; one 1-star HomeAdvisor review (Jun 2019) over an unfinished wet-weather job with a long public owner reply - leave it alone; founding-year conflict (HomeAdvisor 1997 vs BBB 2000) - say 'since 2000'. | ENRICHED 2026-10-12 BRONZE: Google listing 'Pleasant View forestry and landscape', 806 A S Marr St Fond du Lac, (920) 375-6383 - name+city+phone match. REAL: 3 own GBP photos (header tree-trim job = hero; Garden landscape bed; By-owner bucket-lift takedown, cropped to cut a rental yard's name off the lift mast) + 3 verbatim Google reviews (Tom M. 2023, Becky S. 2025, Diane K. 2025), Google 4.7/19. One candidate image in the DOM was a byte-identical Gibbons Masonry photo left over from Maps Recents - rejected. PLACEHOLDER: logo (initials badge) - the only social presence is a FB GROUP, no logo exists. Colours stay pool. | FB-DM 2026-10-28: only a Facebook GROUP, not a business page - not messageable. | FB-DM 2026-11-03: fb URL is a facebook.com/groups/ page, not a business page; rule 2, skipped. | FB-DM 2026-12-01: not staged; fb URL is a Facebook group, not a business page.",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -2739,7 +2739,8 @@
    "t1_video_built": "2026-11-25",
    "t1_drive": "2026-11-25",
    "t1_note": "built during outreach pause, not attached",
-   "sent": "2026-11-25"
+   "sent": "2026-11-25",
+   "seen": "<=2026-12-01"
   }
  },
  "ia-southeast-iowa-tree-service-milton": {
@@ -2772,7 +2773,8 @@
    "t1_video_built": "2026-11-25",
    "t1_drive": "2026-11-25",
    "t1_note": "built during outreach pause, not attached",
-   "sent": "2026-11-25"
+   "sent": "2026-11-25",
+   "seen": "<=2026-12-01"
   }
  },
  "ia-whites-tree-service-shellsburg": {
@@ -2824,7 +2826,7 @@
  "ia-tidy-up-landscape-dubuque": {
   "channel": "phone",
   "fb": "https://www.facebook.com/TidyUpLandscapeandMaintenance",
-  "note": "in HubSpot (company 319150424771 'Tidy Up Lawncare & Maintenance (Family-Owned)', imported 2026-04-20, lead status UNQUALIFIED, lifecycle opportunity: Ricky's call whether that still stands; a duplicate company 374734262992 was created 2026-11-27 by the no-website-leads task; contact 607470940874 Brandon Horkheimer created tonight) | SOURCE: tools/leads/list-2026-11-26 (Tier B, 4.9 from 43 Google reviews, no Website button). NO WORKING WEBSITE: the HubSpot record lists tidyuplawn.com; opened 2026-11-27 it shows a builder 'Site not found / This site is not published' page. Facebook page lists no website. | BUILT 2026-11-27 as a new spec mockup, BRONZE (Claude in Chrome). IDENTITY: Google listing 'Tidy Up Landscape and Maintenance' (service-area business, Dubuque area), (563) 513-3496; Facebook facebook.com/TidyUpLandscapeandMaintenance 'Tidy Up Landscape & Maintenance (Brandon Horkheimer)', same phone, ZIP 52001, service areas Dubuque, East Dubuque, Kieler, Dickeyville, Platteville, Lancaster, Dyersville, Anamosa, Guttenberg, Galena; 487 followers, 100% recommend of 6. REAL: seven job photos from the Google listing's own photo viewer (each DOM tile labelled 'Photos of Tidy Up Landscape and Maintenance', each looked at): new-home mulch beds, rock terraces by steps, stone steps on a slope, garden-shed plantings, shade bed, finished front yard, downspout drain line. Rejected: an 'Arbor Masters' graphic and a kitchen photo (both unlabelled Maps Recents leaks), a duplicate, a photo with two people's faces, and a house-number shot. Reviews: Brendan Kotz, Sally Janes, Kywren Phend (Google, 5 stars, verbatim). Services and towns are from the Facebook intro and service-area list. PLACEHOLDER: logo (Facebook allowed only one download per page tonight; the profile picture could not be saved). Palette amethyst-dusk from palettes.pick(). DO NOT SAY: anything about the dead domain beyond 'it shows Site not found'; review dates are 3 years old for two of the three. | FB-DM 2026-11-27: not staged, HubSpot company 319150424771 carries lifecycle opportunity from the April import, so it may not be a cold prospect; Ricky to confirm before a first-touch DM.",
+  "note": "in HubSpot (company 319150424771 'Tidy Up Lawncare & Maintenance (Family-Owned)', imported 2026-04-20, lead status UNQUALIFIED, lifecycle opportunity: Ricky's call whether that still stands; a duplicate company 374734262992 was created 2026-11-27 by the no-website-leads task; contact 607470940874 Brandon Horkheimer created tonight) | SOURCE: tools/leads/list-2026-11-26 (Tier B, 4.9 from 43 Google reviews, no Website button). NO WORKING WEBSITE: the HubSpot record lists tidyuplawn.com; opened 2026-11-27 it shows a builder 'Site not found / This site is not published' page. Facebook page lists no website. | BUILT 2026-11-27 as a new spec mockup, BRONZE (Claude in Chrome). IDENTITY: Google listing 'Tidy Up Landscape and Maintenance' (service-area business, Dubuque area), (563) 513-3496; Facebook facebook.com/TidyUpLandscapeandMaintenance 'Tidy Up Landscape & Maintenance (Brandon Horkheimer)', same phone, ZIP 52001, service areas Dubuque, East Dubuque, Kieler, Dickeyville, Platteville, Lancaster, Dyersville, Anamosa, Guttenberg, Galena; 487 followers, 100% recommend of 6. REAL: seven job photos from the Google listing's own photo viewer (each DOM tile labelled 'Photos of Tidy Up Landscape and Maintenance', each looked at): new-home mulch beds, rock terraces by steps, stone steps on a slope, garden-shed plantings, shade bed, finished front yard, downspout drain line. Rejected: an 'Arbor Masters' graphic and a kitchen photo (both unlabelled Maps Recents leaks), a duplicate, a photo with two people's faces, and a house-number shot. Reviews: Brendan Kotz, Sally Janes, Kywren Phend (Google, 5 stars, verbatim). Services and towns are from the Facebook intro and service-area list. PLACEHOLDER: logo (Facebook allowed only one download per page tonight; the profile picture could not be saved). Palette amethyst-dusk from palettes.pick(). DO NOT SAY: anything about the dead domain beyond 'it shows Site not found'; review dates are 3 years old for two of the three. | FB-DM 2026-11-27: not staged, HubSpot company 319150424771 carries lifecycle opportunity from the April import, so it may not be a cold prospect; Ricky to confirm before a first-touch DM. | FB-DM 2026-12-01: still not staged; waiting on Ricky to confirm it is a cold prospect (HubSpot lifecycle opportunity from the April import).",
   "photos": "real",
   "ready": true,
   "stage": "none",
@@ -2855,7 +2857,8 @@
   "enrich_level": "GOLD",
   "fb_dm": {
    "staged": "2026-11-30",
-   "variant": "A"
+   "variant": "A",
+   "sent": "2026-11-30"
   }
  },
  "il-rc-lawns-poplar-grove": {
@@ -2892,7 +2895,11 @@
   "photos": "real",
   "ready": true,
   "stage": "none",
-  "enrich_level": "GOLD"
+  "enrich_level": "GOLD",
+  "fb_dm": {
+   "staged": "2026-12-01",
+   "variant": "B"
+  }
  },
  "il-affordable-stump-removal-moline": {
   "channel": "phone",
