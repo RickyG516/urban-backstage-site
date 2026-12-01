@@ -2875,5 +2875,32 @@
   "ready": true,
   "stage": "rebuild-target",
   "enrich_level": "GOLD"
+ },
+ "ia-hawkeye-tree-service-bettendorf": {
+  "channel": "phone",
+  "fb": "",
+  "note": "in HubSpot (company 374737333951, created 2026-11-26 by the no-website-leads task; contact 610116796138 'Derriek' created 2026-12-01, first name from Google reviews, spelled 'Derriek' and 'Derrick' by different reviewers) | SOURCE: tools/leads/list-2026-11-26 (Tier B, 5.0 from 19). Built 2026-12-01 as a spec mockup, BRONZE. IDENTITY: Google listing 'Hawkeye Tree Service', 506 30th St, Bettendorf IA 52722, (563) 505-1244, no Website button ('Add website'); a quoted phone search finds only Yelp, Yahoo Local and people-search sites, no website. Two gallery photos show a chipper lettered 'HAWKEYE TREE'. Facebook searched ('Hawkeye Tree Service' and '+ Bettendorf'): no matching page; 'Hawkeye Tree Services' (402 followers) is in Portugal Cove-St. Philip's, Newfoundland: not them. REAL: 10 job photos from the listing's own photo viewer (26 tiles labelled 'Photo N', all looked at; skipped a near-duplicate pair, a crew close-up and low-res 480px shots); 3 verbatim Google reviews (Erin Chapman, Heather Vaughn, Laura Hauber). PLACEHOLDER: logo (initials badge, data-placeholder=logo, swap-notice present). Palette from palettes.pick (amethyst-dusk), pack P27. Generated asset: tree motion.svg in the gallery; hero is the climber photo. DO NOT SAY: licensed, insured, years in business, emergency/24-hour service, stump grinding (none seen).",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "BRONZE"
+ },
+ "ia-blue-line-tree-service-durant": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/FrommeltGrinding",
+  "note": "in HubSpot (company 374899240637, created 2026-11-26 by the no-website-leads task; contact 610115274456 'Nick Frommelt' created 2026-12-01, name and title from his own business card in the Google gallery) | SOURCE: tools/leads/list-2026-11-26 (Tier B, 5.0 from 16). Built 2026-12-01 as a spec mockup, GOLD. IDENTITY: Google listing 'Blue Line Tree Service LLC', 1993 Yankee Ave, Durant IA 52747, (319) 481-1564, no Website button; Facebook page facebook.com/FrommeltGrinding 'Blue Line Tree Service', same address and phone, 100% recommend (12 reviews), 738 followers; business card photo in the listing: 'Blue Line Tree Service, 319-481-1564, Nick Frommelt, Owner/Operator, 820 Seminary St, Wilton IA 52778'. Quoted phone search: Facebook, BBB profile and people-search only, no website. REAL: logo cropped from the business-card photo (Iowa outline, sunset, pine, blue line); 10 job photos from the listing's viewer (54 tiles labelled 'Photo N', all looked at; rejected a 'Nick's Stump Grinding' logo graphic (probably his earlier name, not used), two dog photos, a red-X graphic and a collage); 3 verbatim Google reviews (Jonathan Hynes, David McMahon (Thomas), NicoleB). Brand colours sampled from the logo: navy dark, amber accent from the sunset. Services, 'free estimates, fully insured' and the 'Rooted in Service, Driven by Honor' line are from his card. Pack P29. Generated asset: tree motion.svg in the gallery. Only one Facebook download used (profile picture, 40px, not used). DO NOT SAY: years in business, licensed, 24-hour service.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD"
+ },
+ "il-affordable-stump-removal-moline": {
+  "channel": "phone",
+  "fb": "",
+  "note": "in HubSpot (company 374737333950, created 2026-11-26 by the no-website-leads task; NOTE the company record says Davenport, IA but the Google listing is Moline, IL 61265: not changed tonight; contact 610116052683 'Randy' created 2026-12-01, first name from Google reviews) | SOURCE: tools/leads/list-2026-11-26 (Tier B, 5.0 from 25). Built 2026-12-01 as a spec mockup, BRONZE. IDENTITY: Google listing 'Affordable Stump Removal', Moline IL 61265, (309) 235-3270, unclaimed ('Claim this business'), no Website button; quoted phone search finds Manta 'Affordable Stump Removal Moline IL' and people-search sites only, no website. Different businesses with similar names exist ('Affordable Stump and Tree Removal' (309) 208-2998, 'Affordable Stump Removal LLC' (414) 327-1777): not them. Facebook searched: several pages named 'Affordable Stump Removal', none showing this phone or Moline: no confirmed page. REAL: 8 stump photos from the listing's viewer (all 8 tiles labelled 'Photo N', looked at; the listing is unclaimed so they are likely customer uploads of this job work); 3 verbatim Google reviews (Tomi Wagner, Josh Hoover, Brock 'tekchip' Hatfield). PLACEHOLDER: logo (initials badge, swap-notice present). Palette from palettes.pick_batch (aqua-basalt), pack P30. Generated asset: tree motion-hero.svg as the hero. DO NOT SAY: tree removal or trimming (only stumps seen), insured, years in business, last name.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "BRONZE"
  }
 }
