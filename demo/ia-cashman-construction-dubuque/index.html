@@ -1,0 +1,327 @@
+<!-- style-pack: P08 | layout: L-C | trade: general-contractor | accent: #3f7cb3 -->
+<!-- brand-colors: sampled from real logo (navy/mustard/charcoal) + blueprint-blue GC variant -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="unc-added" content="2026-12-02">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Cashman Construction LLC | New Builds, Additions &amp; Remodels | Dubuque, IA</title>
+<meta name="description" content="Cashman Construction LLC — new home builds, additions, remodels, decks and repairs in Dubuque, Iowa. 10+ years, fully insured. Call (563) 543-0725.">
+<link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#1c2126;--accent:#3f7cb3;--off:#f4f6f8;--muted:#78828d;--panel:#262d35}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Work Sans',system-ui,sans-serif;background:var(--off);color:var(--dark);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Staatliches',system-ui,sans-serif;font-weight:400;letter-spacing:.015em;line-height:1.05;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+nav.top{position:sticky;top:0;z-index:900;display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 24px;background:var(--dark);border-bottom:3px solid var(--accent)}
+nav.top .mark{display:inline-flex;align-items:center}
+nav.top .mark img{height:46px;width:auto;background:#fff;border-radius:50%;padding:2px}
+nav.top .links{display:flex;gap:20px;align-items:center;font-size:.92rem;color:#d7dde3}
+nav.top .call{background:var(--accent);color:#fff;font-weight:700;padding:9px 18px;border-radius:4px;white-space:nowrap;font-family:'Work Sans'}
+@media(max-width:860px){nav.top .links a:not(.call){display:none}}
+/* ---- HERO P08: diagonal split, color block + photo ---- */
+.hero{position:relative;background:var(--dark);min-height:84vh;display:flex;overflow:hidden}
+.hero-left{position:relative;z-index:3;width:54%;display:flex;align-items:center;padding:0 clamp(24px,5vw,70px)}
+.hero-right{position:absolute;top:0;right:0;width:62%;height:100%;
+  clip-path:polygon(18% 0,100% 0,100% 100%,0% 100%)}
+.hero-right img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.hero-right::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--dark) 0%,rgba(28,33,38,.0) 32%)}
+.kick{display:inline-block;color:var(--accent);border:1px solid var(--accent);border-radius:3px;padding:6px 15px;
+  font-family:'Work Sans';font-weight:700;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:20px}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.5rem);color:#fff;margin-bottom:18px;max-width:560px}
+.hero h1 span{color:var(--accent)}
+.hero p{font-size:1.08rem;color:#c3cad1;max-width:460px;margin-bottom:30px;font-family:'Work Sans'}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:15px 32px;border-radius:4px;
+  border:2px solid var(--accent);transition:.2s;font-family:'Work Sans'}
+.btn:hover{background:transparent;color:var(--accent)}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff;margin-left:12px}
+.btn.ghost:hover{background:#fff;color:var(--dark)}
+@media(max-width:860px){.hero{flex-direction:column;min-height:auto}.hero-left{width:100%;padding:60px 24px 40px}
+  .hero-right{position:relative;width:100%;height:46vh;clip-path:none}}
+/* ---- sections ---- */
+section{padding:80px 0}
+.lab{display:block;text-align:center;color:var(--accent);font-family:'Work Sans';font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;margin-bottom:10px}
+.st{text-align:center;font-size:clamp(1.7rem,3.6vw,2.5rem);margin-bottom:14px}
+.ss{text-align:center;max-width:620px;margin:0 auto 50px;color:var(--muted);font-family:'Work Sans'}
+/* stat band */
+.stats{background:var(--dark)}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:820px){.tgrid{grid-template-columns:repeat(2,1fr)}}
+.tcard{border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:26px 18px;text-align:center}
+.tcard strong{display:block;font-family:'Staatliches';font-size:1.9rem;color:var(--accent);margin-bottom:4px}
+.tcard span{font-size:.88rem;color:#b9c0c7;font-family:'Work Sans'}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:820px){.grid3{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #e2e6ea;border-left:4px solid var(--accent);border-radius:6px;padding:28px 24px}
+.card h3{font-size:1.15rem;margin-bottom:10px;text-transform:none;font-family:'Work Sans';font-weight:700}
+.card p{font-size:.93rem;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}
+.reveal.on{opacity:1;transform:none}
+/* gallery */
+.gal{background:#eceff2}
+.gg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.gg figure{margin:0}
+.gg img{aspect-ratio:4/3;object-fit:cover;border-radius:6px;width:100%;background:var(--dark)}
+.gg figcaption{margin-top:.7rem;font-size:.86rem;line-height:1.4;color:#50585f;font-family:'Work Sans'}
+.gg figcaption strong{display:block;color:var(--dark);margin-bottom:.15rem;font-weight:700}
+/* about / story */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+.about h2{text-align:left;font-size:clamp(1.6rem,3.4vw,2.2rem)}
+.about p{font-family:'Work Sans';color:var(--muted);margin-top:14px;font-size:1rem}
+.tag{display:inline-block;margin-top:18px;font-family:'Staatliches';font-size:1.1rem;color:var(--accent);letter-spacing:.03em}
+/* phase timeline */
+.phases{background:var(--dark);color:#fff}
+.phases .st,.phases .ss{color:#fff}
+.phases .ss{color:#b9c0c7}
+.ptrack{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:ph}
+@media(max-width:820px){.ptrack{grid-template-columns:1fr}}
+.pstep{position:relative;padding:0 18px 20px;border-top:3px solid var(--accent)}
+.pstep::before{counter-increment:ph;content:counter(ph);position:absolute;top:-19px;left:18px;
+  width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-family:'Staatliches';font-size:1.1rem}
+.pstep h3{margin-top:26px;font-size:1.02rem;font-family:'Work Sans';font-weight:700;text-transform:none}
+.pstep p{margin-top:8px;font-size:.88rem;color:#b9c0c7;font-family:'Work Sans'}
+/* reviews */
+#reviews{background:var(--off)}
+#reviews .score{display:table;margin:0 auto 34px;background:var(--dark);color:#fff;font-weight:700;border-radius:999px;padding:.4rem 1.1rem;font-size:.92rem;font-family:'Work Sans'}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.rcard{background:#fff;border:1px solid rgba(0,0,0,.08);border-left:4px solid var(--accent);border-radius:8px;padding:22px 22px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.rcard .s{color:var(--dark);letter-spacing:.14em;font-size:.95rem}
+.rcard blockquote{margin:.6rem 0 1rem;font-size:.98rem;line-height:1.6;color:var(--dark);font-family:'Work Sans'}
+.rcard cite{font-style:normal;font-weight:700;font-size:.9rem;font-family:'Work Sans'}
+.rcard .when{display:block;font-weight:400;color:var(--muted);font-size:.82rem;margin-top:2px}
+/* service area */
+.chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:800px;margin:0 auto}
+.chip{border:1px solid var(--accent);color:var(--accent);padding:10px 20px;border-radius:26px;font-size:.88rem;background:rgba(63,124,179,.07);font-family:'Work Sans';font-weight:600}
+/* faq */
+.q{border-bottom:1px solid #dfe3e6;padding:16px 0}
+.q summary{cursor:pointer;font-weight:700;font-family:'Work Sans';font-size:1rem}
+.q p{margin-top:10px;color:var(--muted);font-size:.93rem;font-family:'Work Sans'}
+/* contact */
+.cwrap{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+@media(max-width:860px){.cwrap{grid-template-columns:1fr}}
+.form{background:#fff;border:1px solid #e2e6ea;border-radius:8px;padding:28px}
+.form label{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;margin:14px 0 6px;color:var(--muted);font-family:'Work Sans'}
+.form input,.form textarea,.form select{width:100%;padding:12px;border:1px solid #d7dce0;border-radius:4px;font:inherit}
+.form button{margin-top:20px;width:100%;background:var(--accent);color:#fff;border:none;padding:15px;border-radius:4px;
+  font-weight:700;font-size:1rem;cursor:pointer;font-family:'Work Sans'}
+.callbox{background:var(--dark);color:#fff;border-radius:8px;padding:30px}
+.callbox a.big{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:14px 26px;border-radius:4px;margin-top:12px;font-family:'Work Sans'}
+footer{background:var(--dark);color:#8a94a0;text-align:center;padding:30px 24px;font-size:.86rem;font-family:'Work Sans'}
+/* sticky mobile call bar */
+.sticky{display:none}
+@media(max-width:768px){.sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:950;background:var(--accent);
+  color:#fff;text-align:center;padding:15px;font-weight:700;font-family:'Work Sans'}body{padding-bottom:58px}}
+/* kobe */
+#kobe{position:fixed;right:18px;bottom:18px;z-index:940;font-family:'Work Sans'}
+#kobe-btn{background:var(--accent);color:#fff;border:none;border-radius:26px;padding:13px 22px;font-weight:700;cursor:pointer}
+#kobe-panel{position:absolute;right:0;bottom:54px;width:290px;background:#fff;border:1px solid #dcdfdc;
+  border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.2);overflow:hidden}
+#kobe-head{background:var(--dark);color:#fff;padding:11px 14px;font-weight:600;font-size:.9rem}
+#kobe-body{padding:12px;max-height:210px;overflow:auto;font-size:.88rem}
+#kobe-form{display:flex;border-top:1px solid #e3e6e3}
+#kobe-form input{flex:1;border:none;padding:11px;font:inherit}
+#kobe-form button{border:none;background:var(--accent);color:#fff;padding:0 15px;font-weight:700;cursor:pointer}
+@media(max-width:768px){#kobe{bottom:70px}}
+@media print{
+  nav.top{position:static} .sticky,#kobe{display:none!important}
+  .reveal{opacity:1;transform:none}
+  .card,.gg figure,.tcard,.rcard,.pstep{break-inside:avoid} .hero{min-height:auto}
+  .hero-right{clip-path:none;position:relative;width:100%;height:280px;margin-top:20px}
+  .hero-left{width:100%}
+}
+</style>
+</head>
+<body>
+<nav class="top">
+  <a href="#" class="mark"><img src="images/logo-web.png" alt="Cashman Construction LLC logo"></a>
+  <div class="links">
+    <a href="#services">Services</a><a href="#work">Our Work</a><a href="#reviews">Reviews</a><a href="#area">Service Area</a><a href="#faq">FAQ</a>
+    <a class="call" href="tel:+15635430725">(563) 543-0725</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-left">
+    <div>
+      <span class="kick">Dubuque, IA</span>
+      <h1>Built For Dubuque&rsquo;s Hills &mdash; <span>Decks, Additions &amp; Remodels</span> Done Right</h1>
+      <p>New home builds, additions, remodels and repairs across the Dubuque area. Fully insured, 10+ years in, no project too big or too small.</p>
+      <a class="btn" href="#contact">Get a free estimate</a><a class="btn ghost" href="tel:+15635430725">Call now</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="images/hero-stairs-view.jpg" alt="New deck and staircase Cashman Construction built on a steep Dubuque lot">
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="tgrid">
+      <div class="tcard"><strong>10+ yrs</strong><span>Experience</span></div>
+      <div class="tcard"><strong>5.0&#9733;</strong><span>3 reviews on Facebook</span></div>
+      <div class="tcard"><strong>Insured</strong><span>Fully insured crew</span></div>
+      <div class="tcard"><strong>Owner-run</strong><span>Kyle runs every job himself</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <span class="lab">What we build</span>
+    <h2 class="st">What We Build</h2>
+    <p class="ss">Precision in every project, pride in every build &mdash; from a whole new home to a single rotten board.</p>
+    <div class="grid3">
+      <div class="card reveal"><h3>New home builds</h3><p>Ground-up new construction, framed and finished the same way Kyle would build his own.</p></div>
+      <div class="card reveal"><h3>Additions</h3><p>Extra bedrooms, bump-outs and room additions tied into your existing structure cleanly.</p></div>
+      <div class="card reveal"><h3>Remodels</h3><p>Kitchens, bathrooms, basements and full interior remodels, from demo to trim.</p></div>
+      <div class="card reveal"><h3>Decks &amp; staircases</h3><p>Dubuque&rsquo;s hillside lots are our specialty &mdash; custom decks and stairs built to handle real grade changes.</p></div>
+      <div class="card reveal"><h3>Small repairs</h3><p>Doors, trim, flooring and the punch-list jobs other contractors won&rsquo;t return calls for.</p></div>
+      <div class="card reveal"><h3>Free walkthrough</h3><p>Kyle looks at the job in person before quoting a number &mdash; no blind bids.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="gal">
+  <div class="wrap">
+    <span class="lab">Recent work</span>
+    <h2 class="st">Recent Work</h2>
+    <p class="ss">Real jobs, pulled straight off the Cashman Construction Facebook page.</p>
+    <div class="gg">
+      <figure><img src="images/gallery-deck-stairs.jpg" loading="lazy" alt="Finished wood deck and staircase built on a sloped Dubuque backyard"><figcaption><strong>Hillside deck &amp; stairs</strong>Full rebuild on a steep backyard grade</figcaption></figure>
+      <figure><img src="images/gallery-deck-railing.jpg" loading="lazy" alt="New deck railing and stairs next to driveway"><figcaption><strong>Deck &amp; railing rebuild</strong>New framing, decking and rail system</figcaption></figure>
+      <figure><img src="images/gallery-deck-house.jpg" loading="lazy" alt="New deck and staircase attached to house exterior"><figcaption><strong>Attached deck build</strong>Tied cleanly into the existing house line</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center">
+    <div>
+      <img src="images/logo-web.png" alt="Cashman Construction LLC logo" style="max-width:280px;margin:0 auto">
+    </div>
+    <div>
+      <span class="lab" style="text-align:left">Who you&rsquo;re hiring</span>
+      <h2>Kyle Cashman, Owner</h2>
+      <p>Cashman Construction is Kyle &mdash; the same guy who shows up for the estimate, builds the job, and answers the phone after. Customers keep saying the same thing: on time, clean, and he does what he says he&rsquo;ll do.</p>
+      <span class="tag">&ldquo;Precision in every project, pride in every build.&rdquo;</span>
+    </div>
+  </div>
+</section>
+
+<section class="phases">
+  <div class="wrap">
+    <span class="lab">How a job goes</span>
+    <h2 class="st">How A Job With Cashman Goes</h2>
+    <p class="ss">Same process whether it&rsquo;s a new deck or a full remodel.</p>
+    <div class="ptrack">
+      <div class="pstep"><h3>Call &amp; walkthrough</h3><p>Kyle comes out, looks at the job and talks through what you actually need.</p></div>
+      <div class="pstep"><h3>Quote &amp; plan</h3><p>A real number based on the walkthrough, not a guess over the phone.</p></div>
+      <div class="pstep"><h3>Build it</h3><p>Materials ordered, work scheduled, and the job done the way it was quoted.</p></div>
+      <div class="pstep"><h3>Final walkthrough</h3><p>You walk it with Kyle before he calls it done.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-reviews="real">
+  <div class="wrap">
+    <span class="lab">In their words</span>
+    <h2 class="st">What Dubuque Says</h2>
+    <p class="ss">Real reviews from Cashman Construction&rsquo;s Facebook page, word for word.</p>
+    <span class="score">&#9733; 5.0 average, 3 reviews on Facebook</span>
+    <div class="rgrid">
+      <figure class="rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;I would highly recommend Kyle. On time, great communication and did a five star job!&rdquo;</blockquote><cite>Kelley Donovan<span class="when">Facebook review</span></cite></figure>
+      <figure class="rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;For a person that has a lovely family he chooses to come and help me out every extra minute he gets. I would highly recommend kyle for future jobs. He does a great job and is very clean with his work.&rdquo;</blockquote><cite>Layla Vondal<span class="when">Facebook review</span></cite></figure>
+      <figure class="rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;Kyle did an awesome job putting in our hardwood stairs. Would recommend him for your project. Good quality work.&rdquo;</blockquote><cite>John Vondal<span class="when">Facebook review</span></cite></figure>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <span class="lab">Where we work</span>
+    <h2 class="st">Where We Work</h2>
+    <p class="ss">Dubuque and the towns around it.</p>
+    <div class="chips">
+      <span class="chip">Dubuque</span><span class="chip">Asbury</span><span class="chip">Peosta</span><span class="chip">Epworth</span><span class="chip">Dyersville</span><span class="chip">Galena, IL</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:820px">
+    <span class="lab">Straight answers</span>
+    <h2 class="st">Questions We Get A Lot</h2>
+    <div style="margin-top:30px">
+      <details class="q"><summary>Are you licensed and insured?</summary><p>Yes, Cashman Construction LLC is fully insured. Ask and we&rsquo;ll send proof before the job starts.</p></details>
+      <details class="q"><summary>Do you only take on big projects?</summary><p>No. We do full new builds and additions, but we also take small repair jobs &mdash; a door, some trim, a punch list other contractors won&rsquo;t call back for.</p></details>
+      <details class="q"><summary>How long does a deck or addition take?</summary><p>Depends on the scope and the weather. Kyle gives you a real timeline at the walkthrough, not a guess over the phone.</p></details>
+      <details class="q"><summary>Can you build on a steep or hillside lot?</summary><p>That&rsquo;s a lot of our deck and stair work &mdash; Dubuque has no shortage of steep backyards, and that&rsquo;s where we&rsquo;ve built most of our decks.</p></details>
+      <details class="q"><summary>Do you give free estimates?</summary><p>Yes. Kyle walks the job in person before quoting a number.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <span class="lab">Get in touch</span>
+    <h2 class="st">Get A Number On It</h2>
+    <p class="ss">Tell us about the job and Kyle will get back to you.</p>
+    <div class="cwrap">
+      <div class="callbox">
+        <h3 style="color:#fff;font-size:1.2rem;margin-bottom:10px;font-family:'Work Sans';text-transform:none">Quickest way is a call</h3>
+        <p style="color:#b9c0c7;font-size:.95rem;font-family:'Work Sans'">Kyle usually answers. If not, leave a message and the call comes back.</p>
+        <a class="big" href="tel:+15635430725">(563) 543-0725</a>
+        <p style="color:#8a94a0;font-size:.85rem;margin-top:18px;font-family:'Work Sans'">Cashman Construction LLC &middot; Dubuque, IA</p>
+      </div>
+      <form class="form" onsubmit="event.preventDefault();this.innerHTML='&lt;p style=&quot;padding:30px 0;text-align:center;font-family:\'Work Sans\'&quot;&gt;Thanks &mdash; we&rsquo;ll be in touch shortly.&lt;/p&gt;'">
+        <label for="n">Name</label><input id="n" name="name" placeholder="Your name">
+        <label for="p">Phone</label><input id="p" name="phone" type="tel" placeholder="(563) 555-0100">
+        <label for="s">What do you need?</label>
+        <select id="s" name="service"><option>New home build</option><option>Addition</option><option>Remodel</option><option>Deck or stairs</option><option>Small repair</option><option>Something else</option></select>
+        <label for="m">Details</label><textarea id="m" name="message" rows="4" placeholder="Tell us about the job"></textarea>
+        <button type="submit">Send it over</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>Cashman Construction LLC &middot; Dubuque, IA &middot; <a href="tel:+15635430725">(563) 543-0725</a></footer>
+<a class="sticky" href="tel:+15635430725">Call (563) 543-0725</a>
+
+<div id="kobe">
+  <button id="kobe-btn" aria-label="Chat with us">Chat</button>
+  <div id="kobe-panel" hidden>
+    <div id="kobe-head">Chat with Cashman Construction</div>
+    <div id="kobe-body"><p>Hi &mdash; Cashman Construction. New build, addition, remodel, deck or a small repair? Tell us the job and we&rsquo;ll get you a time to walk it.</p></div>
+    <form id="kobe-form"><input placeholder="Type a message" aria-label="Message"><button>Send</button></form>
+  </div>
+</div>
+<div class="spec-flag" style="position:fixed;left:14px;bottom:14px;z-index:930;background:rgba(0,0,0,.72);
+  color:#3f7cb3;font-size:.72rem;padding:6px 12px;border-radius:4px;border:1px solid #3f7cb355">Speculative preview build &mdash; Urban Niche Co.</div>
+<script>
+(function(){
+ var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on')})},{threshold:.12});
+ document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)});
+ setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('on')})},2500);
+ var b=document.getElementById('kobe-btn'),p=document.getElementById('kobe-panel');
+ b.onclick=function(){p.hidden=!p.hidden};
+ document.getElementById('kobe-form').onsubmit=function(e){e.preventDefault();
+  var i=this.querySelector('input'),d=document.getElementById('kobe-body');
+  if(!i.value.trim())return;
+  var u=document.createElement('p');u.style.cssText='margin:8px 0;font-weight:600';u.textContent=i.value;d.appendChild(u);i.value='';
+  var r=document.createElement('p');r.style.cssText='margin:8px 0';r.textContent="Thanks — we'll get right back to you. For anything urgent, give us a call.";
+  setTimeout(function(){d.appendChild(r);d.scrollTop=d.scrollHeight},600)};
+})();
+</script>
+</body>
+</html>
