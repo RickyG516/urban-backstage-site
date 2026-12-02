@@ -278,5 +278,85 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376379996902
+  },
+  "6083484416": {
+    "name": "Owl Cafe",
+    "slug": "wi-owl-cafe-platteville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375958480588
+  },
+  "6083483339": {
+    "name": "Brothers On 2nd",
+    "slug": "wi-brothers-on-2nd-platteville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375958480589
+  },
+  "6083489149": {
+    "name": "Red N Deb's Bar & Grill",
+    "slug": "wi-red-n-debs-platteville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376018246341
+  },
+  "6083309000": {
+    "name": "Ogger's Pub and Grub",
+    "slug": "wi-oggers-pub-and-grub-platteville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375956319930
+  },
+  "6083485105": {
+    "name": "Downtown Designs Salon & Spa",
+    "slug": "wi-downtown-designs-salon-spa-platteville",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376016816830
+  },
+  "6083484247": {
+    "name": "Cuttin' Up",
+    "slug": "wi-cuttin-up-platteville",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 375958480590
+  },
+  "6083482264": {
+    "name": "Jayne's Family Hair Care",
+    "slug": "wi-jaynes-family-hair-care-platteville",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376387187400
+  },
+  "6083482221": {
+    "name": "Al's Auto Service",
+    "slug": "wi-als-auto-service-platteville",
+    "vertical": "auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375956319931
+  },
+  "6087329400": {
+    "name": "Trace Automotive Repair Inc",
+    "slug": "wi-trace-automotive-repair-platteville",
+    "vertical": "auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375956319932
+  },
+  "6085683014": {
+    "name": "Donnie's Tire & Auto",
+    "slug": "wi-donnies-tire-auto-dickeyville",
+    "vertical": "auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376016816831
   }
 }
