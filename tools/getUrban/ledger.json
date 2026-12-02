@@ -750,5 +750,85 @@
     "date": "2026-12-02",
     "site": "bad site",
     "hubspot": 376516154090
+  },
+  "6087443424": {
+    "name": "Nick's Cafe",
+    "slug": "wi-nicks-cafe-cuba-city",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376516157141
+  },
+  "6087447111": {
+    "name": "Cuba City Tap",
+    "slug": "wi-cuba-city-tap-cuba-city",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516872898
+  },
+  "6087232356": {
+    "name": "Zippy's Brass Rail",
+    "slug": "wi-zippys-brass-rail-lancaster",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376514725597
+  },
+  "6087237979": {
+    "name": "Madison Street Steakhouse and Grill",
+    "slug": "wi-madison-street-steakhouse-lancaster",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376568679105
+  },
+  "6087237230": {
+    "name": "Classic Cuts Salon",
+    "slug": "wi-classic-cuts-salon-lancaster",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516872899
+  },
+  "6087234690": {
+    "name": "Pinks Hair Studio",
+    "slug": "wi-pinks-hair-studio-lancaster",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376517604042
+  },
+  "6088850177": {
+    "name": "Hometown Hair & Barber",
+    "slug": "wi-hometown-hair-barber-cuba-city",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376514725598
+  },
+  "6087443535": {
+    "name": "Banfield Beauty Bar",
+    "slug": "wi-banfield-beauty-bar-cuba-city",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516157142
+  },
+  "6087236800": {
+    "name": "Bryhan's Auto Body & Paint LLC",
+    "slug": "wi-bryhans-auto-body-lancaster",
+    "vertical": "auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376517604043
+  },
+  "6087448422": {
+    "name": "Hops Auto Service",
+    "slug": "wi-hops-auto-service-cuba-city",
+    "vertical": "auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516157143
   }
 }

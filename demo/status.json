@@ -3560,5 +3560,65 @@
   "fb": "https://www.facebook.com/profile.php?id=61575730708455",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is a Bakesy order storefront only | IG none | email baronybakery@gmail.com | HubSpot 376516154090",
   "stage": "none"
+ },
+ "wi-nicks-cafe-cuba-city": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/119NicksCafe/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google website link is the Facebook page only | IG none | email none | HubSpot 376516157141",
+  "stage": "none"
+ },
+ "wi-cuba-city-tap-cuba-city": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61563161765608",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376516872898",
+  "stage": "none"
+ },
+ "wi-zippys-brass-rail-lancaster": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100057081386308",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376514725597",
+  "stage": "none"
+ },
+ "wi-madison-street-steakhouse-lancaster": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61551009201666",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google website link is the Facebook profile only | IG none | email none | HubSpot 376568679105",
+  "stage": "none"
+ },
+ "wi-classic-cuts-salon-lancaster": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100057879600388",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376516872899",
+  "stage": "none"
+ },
+ "wi-pinks-hair-studio-lancaster": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/share/14YpoFWmUeU/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google website link is a Facebook share link only, no hours listed | IG none | email none | HubSpot 376517604042",
+  "stage": "none"
+ },
+ "wi-hometown-hair-barber-cuba-city": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100057192800199",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376514725598",
+  "stage": "none"
+ },
+ "wi-banfield-beauty-bar-cuba-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website, hours or photos on Google listing | IG none | email none | HubSpot 376516157142",
+  "stage": "none"
+ },
+ "wi-bryhans-auto-body-lancaster": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100065186492729",
+  "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376517604043",
+  "stage": "none"
+ },
+ "wi-hops-auto-service-cuba-city": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/hopsautoservice",
+  "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376516157143",
+  "stage": "none"
  }
 }
