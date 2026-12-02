@@ -1,0 +1,319 @@
+<!-- style-pack: P16 -->
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hutch &amp; Son's Landscapes &amp; Driveways | Sunderland</title>
+<meta name="description" content="Family-run landscaping and driveway specialists serving Sunderland and the North East. Block paving, resin driveways, patios, turfing and fencing. 100% recommended, 21 reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#1f3d2b;
+    --forest-dark:#13261a;
+    --moss:#7a9b5a;
+    --moss-light:#a8c98a;
+    --cream:#f7f6f0;
+    --white:#ffffff;
+    --grey:#5f6b60;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--forest-dark);background:var(--cream);line-height:1.6;}
+  h1,h2,h3,.display{font-family:'Outfit',sans-serif;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:15px 30px;font-weight:700;font-size:15.5px;border:none;border-radius:50px;cursor:pointer;transition:transform .15s ease;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-moss{background:var(--moss);color:var(--forest-dark);}
+  .btn-ghost{border:2px solid rgba(255,255,255,.7);color:#fff;background:transparent;}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid #e4e4dc;}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;max-width:1180px;margin:0 auto;}
+  .nav-logo{display:flex;align-items:center;gap:10px;}
+  .nav-logo img{height:52px;width:auto;border-radius:50%;}
+  .nav-links{display:flex;gap:28px;}
+  .nav-links a{color:var(--forest-dark);font-weight:600;font-size:14.5px;}
+  .nav-call{background:var(--forest);color:#fff;padding:11px 22px;border-radius:50px;font-weight:700;font-size:14.5px;}
+  @media(max-width:880px){.nav-links{display:none;}}
+
+  .hero{position:relative;color:#fff;}
+  .hero-bg{position:absolute;inset:0;background-image:url('images/hero-cover.jpg');background-size:cover;background-position:center;}
+  .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,38,26,.55) 0%,rgba(19,38,26,.82) 75%,rgba(19,38,26,.93) 100%);}
+  .hero-content{position:relative;max-width:720px;margin:0 auto;text-align:center;padding:100px 24px 90px;}
+  .hero .kicker{color:var(--moss-light);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:13px;}
+  .hero h1{font-size:clamp(34px,5.5vw,56px);line-height:1.1;margin:16px 0 18px;}
+  .hero p.sub{color:#dce6da;font-size:17.5px;margin-bottom:30px;}
+  .hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .hero-badges{display:flex;gap:28px;justify-content:center;margin-top:36px;flex-wrap:wrap;}
+  .hero-badges div{font-size:13px;color:#cfd9cd;font-weight:600;text-align:center;}
+  .hero-badges strong{display:block;color:var(--moss-light);font-size:24px;font-family:'Outfit',sans-serif;}
+
+  section{padding:76px 0;}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 46px;}
+  .section-head .eyebrow{color:var(--moss);font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:13px;}
+  .section-head h2{font-size:clamp(28px,4vw,38px);margin-top:8px;color:var(--forest-dark);}
+  .section-head p{color:var(--grey);margin-top:12px;font-size:16px;}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+  .svc-card{background:#fff;border:1px solid #e8e8de;border-radius:18px;padding:26px;}
+  .svc-card h3{font-size:16.5px;margin-bottom:6px;color:var(--forest);}
+  .svc-card p{font-size:13.5px;color:var(--grey);}
+
+  .stat-band{background:var(--forest);color:#fff;padding:36px 0;}
+  .stat-band .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:24px;text-align:center;}
+  .stat-band .stat-num{font-family:'Outfit',sans-serif;font-size:32px;font-weight:700;color:var(--moss-light);display:block;}
+  .stat-band .stat-label{font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:#d6dfd3;}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+  .gallery-grid img{border-radius:16px;height:220px;width:100%;object-fit:cover;}
+  .gallery-grid > *:first-child{grid-column:span 2;grid-row:span 2;height:100%;}
+  @media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,1fr);}.gallery-grid > *:first-child{grid-column:span 2;height:220px;}}
+
+  .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+  .review-card{background:#fff;border-radius:18px;padding:26px;border:1px solid #e8e8de;}
+  .review-card .stars{color:var(--moss);font-size:15px;margin-bottom:10px;}
+  .review-card p{font-size:14.5px;color:var(--forest-dark);margin-bottom:14px;}
+  .review-card .who{font-weight:700;font-size:13.5px;color:var(--grey);}
+
+  .area-pills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+  .area-pills span{background:#fff;border:1px solid #d9e3d3;color:var(--forest);font-weight:600;font-size:14px;padding:10px 20px;border-radius:50px;}
+
+  .faq-item{border-bottom:1px solid #e4e4dc;padding:20px 0;}
+  .faq-item summary{font-weight:700;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;}
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";color:var(--moss);font-size:22px;}
+  .faq-item[open] summary::after{content:"\2212";}
+  .faq-item p{margin-top:12px;color:var(--grey);font-size:15px;}
+
+  .contact{background:var(--forest);color:#fff;border-radius:28px;padding:50px;display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+  @media(max-width:800px){.contact{grid-template-columns:1fr;padding:30px;}}
+  .contact h2{font-size:30px;margin-bottom:14px;}
+  .contact .cinfo a{display:flex;gap:10px;align-items:center;font-weight:600;margin-bottom:14px;font-size:16px;color:#fff;}
+  .contact .cinfo a:hover{color:var(--moss-light);}
+  form.lead-form{background:#fff;border-radius:18px;padding:26px;color:var(--forest-dark);}
+  form.lead-form label{display:block;font-weight:700;font-size:13px;margin-top:14px;margin-bottom:5px;}
+  form.lead-form label:first-child{margin-top:0;}
+  form.lead-form input,form.lead-form select,form.lead-form textarea{width:100%;padding:11px 12px;border:1px solid #ddd;border-radius:10px;font-family:inherit;font-size:14.5px;}
+  form.lead-form button{margin-top:18px;width:100%;background:var(--moss);border:none;border-radius:50px;padding:14px;font-weight:700;font-size:15.5px;cursor:pointer;}
+
+  footer{background:var(--forest-dark);color:#b7c1b3;padding:36px 0 110px;text-align:center;font-size:13.5px;}
+  footer .f-logo{height:48px;margin:0 auto 14px;border-radius:50%;}
+
+  .mobile-call{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--moss);}
+  .mobile-call a{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;font-weight:700;color:var(--forest-dark);font-size:16px;}
+  @media(max-width:767px){.mobile-call{display:block;}}
+
+  @media print{
+    .mobile-call{display:none !important;}
+    header{position:static;}
+    section{padding:30px 0;break-inside:avoid;}
+    .svc-card,.review-card,.contact{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="nav-logo"><img src="images/logo-web.png" alt="Hutch & Son's Landscapes & Driveways logo"></div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#gallery">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service Area</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-call" href="tel:07402029062">Call 07402 029062</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="kicker">Sunderland &amp; the North East &bull; Family Run</span>
+    <h1>Driveways and Gardens Built to Last</h1>
+    <p class="sub">Block paving, resin driveways, patios, turfing and fencing &mdash; done properly, cleaned up after, and finished on time.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-moss" href="#contact">Get a Free Quote</a>
+      <a class="btn btn-ghost" href="tel:07402029062">Call 07402 029062</a>
+    </div>
+    <div class="hero-badges">
+      <div><strong>100%</strong>Recommended</div>
+      <div><strong>21</strong>Reviews</div>
+      <div><strong>Family</strong>Run Business</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What We Do</div>
+      <h2>Our Services</h2>
+      <p>Domestic, commercial and subcontract groundwork across the North East.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card"><h3>Block Paving</h3><p>Hard-wearing block paved driveways and patios, laid to last.</p></div>
+      <div class="svc-card"><h3>Resin Driveways</h3><p>Smooth, low-maintenance resin finishes in a range of colours.</p></div>
+      <div class="svc-card"><h3>Patios &amp; Porcelain Tiling</h3><p>Porcelain and natural stone patios built for any garden.</p></div>
+      <div class="svc-card"><h3>Turfing &amp; Artificial Grass</h3><p>Real turf or artificial grass, fitted clean and level.</p></div>
+      <div class="svc-card"><h3>Fencing</h3><p>Garden fencing installed to a proper, secure standard.</p></div>
+      <div class="svc-card"><h3>Brickwork &amp; Walling</h3><p>Garden walls, steps and brickwork finished to match your home.</p></div>
+      <div class="svc-card"><h3>Groundworks</h3><p>Excavation, drainage and groundwork for driveways and gardens.</p></div>
+      <div class="svc-card"><h3>Plant Hire &amp; Aggregates</h3><p>Plant hire and aggregate supply for domestic and commercial jobs.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="stat-band">
+  <div class="wrap">
+    <div><span class="stat-num">100%</span><span class="stat-label">Recommend Rate</span></div>
+    <div><span class="stat-num">21</span><span class="stat-label">Facebook Reviews</span></div>
+    <div><span class="stat-num">Free</span><span class="stat-label">No-Obligation Quotes</span></div>
+    <div><span class="stat-num">Family</span><span class="stat-label">Run Since Day One</span></div>
+  </div>
+</div>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Recent Work</div>
+      <h2>A Few Driveways We've Finished</h2>
+    </div>
+    <div class="gallery-grid">
+      <img src="images/driveway-block-paving-1.jpg" alt="Block paved driveway with artificial grass inlay by Hutch and Sons">
+      <img src="images/driveway-block-paving-2.jpg" alt="Block paved driveway finished by Hutch and Sons">
+      <img src="images/steps-closeup.jpg" alt="Block paved steps and entrance by Hutch and Sons">
+      <img src="images/hero-cover.jpg" alt="Raised patio and landscaping by Hutch and Sons">
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What Customers Say</div>
+      <h2>100% Recommended, 21 Reviews</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"We couldn't be happier with the work from Hutch &amp; Sons! From start to finish, their team was professional, friendly, and incredibly easy to deal with. Our new driveway looks perfect and has completely transformed the front of our home."</p>
+        <div class="who">&mdash; Georgina Kelly</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Completed my driveway and large patio area. Fabulous job, completed on time, lovely people to have around. Excellent work, attention to detail. Tidy and methodical, would highly recommend."</p>
+        <div class="who">&mdash; Deborah Donnelly</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Lewis and the team have just finished my garden landscaping, including a new fence, patio and artificial grass. I'm blown away with the results. Friendly, reliable and professional, would highly recommend."</p>
+        <div class="who">&mdash; Sarah Harris</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Where We Work</div>
+      <h2>Sunderland &amp; the North East</h2>
+    </div>
+    <div class="area-pills">
+      <span>Sunderland</span>
+      <span>Newcastle upon Tyne</span>
+      <span>Durham</span>
+      <span>South Shields</span>
+      <span>Whitley Bay</span>
+      <span>Gateshead</span>
+      <span>Chester-le-Street</span>
+      <span>North Shields</span>
+      <span>Ponteland</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff;">
+  <div class="wrap" style="max-width:780px;">
+    <div class="section-head">
+      <div class="eyebrow">Questions</div>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div>
+      <details class="faq-item" open>
+        <summary>Do you offer free quotes?</summary>
+        <p>Yes, every job starts with a free, no-obligation quote &mdash; call or message us with the details.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What areas do you cover?</summary>
+        <p>We cover Sunderland and the wider North East, including Newcastle, Durham, South Shields, Gateshead and Chester-le-Street.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you do both driveways and gardens?</summary>
+        <p>Yes &mdash; block paving, resin driveways, patios, turfing, fencing and general groundwork, domestic or commercial.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How long does a driveway take?</summary>
+        <p>Most driveways are completed within a few days depending on size and ground conditions &mdash; we'll give you a clear timeframe with your quote.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you clean up after the job?</summary>
+        <p>Always. Every job is left clean and tidy, and we keep in touch throughout so you know exactly what's happening.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Get Your Free Quote</h2>
+        <p style="color:#dce6da;margin-bottom:22px;">Call, message, or send your project details below &mdash; Lewis will get back to you directly.</p>
+        <div class="cinfo">
+          <a href="tel:07402029062">&#128222; 07402 029062</a>
+          <a href="mailto:lewis.hutchinson@hutchandsons.info">&#9993; lewis.hutchinson@hutchandsons.info</a>
+          <a href="https://www.facebook.com/people/Hutch-Sons-Landscapes-Driveways/100083032645420/" target="_blank" rel="noopener">&#128172; Message us on Facebook</a>
+        </div>
+      </div>
+      <form class="lead-form" onsubmit="return false;">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+        <label for="phone">Phone</label>
+        <input id="phone" type="tel" placeholder="07000 000000">
+        <label for="service">Project Type</label>
+        <select id="service">
+          <option>Driveway (Block Paving)</option>
+          <option>Driveway (Resin)</option>
+          <option>Patio</option>
+          <option>Turfing / Artificial Grass</option>
+          <option>Fencing</option>
+          <option>Not sure yet</option>
+        </select>
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="3" placeholder="Tell us about your project..."></textarea>
+        <button type="submit">Request Free Quote</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img class="f-logo" src="images/logo-web.png" alt="Hutch & Son's Landscapes & Driveways">
+  <p>Hutch &amp; Son's Landscapes &amp; Driveways &bull; Sunderland, UK &bull; 07402 029062</p>
+  <p>Family Run &bull; 100% Recommended &bull; Free Quotes</p>
+</footer>
+
+<div class="mobile-call">
+  <a href="tel:07402029062">&#128222; Tap to Call &mdash; Free Quote</a>
+</div>
+
+</body>
+</html>
