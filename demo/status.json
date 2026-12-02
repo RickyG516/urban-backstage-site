@@ -2909,5 +2909,32 @@
   "ready": true,
   "stage": "none",
   "enrich_level": "BRONZE"
+ },
+ "wi-solums-tree-service-la-crosse": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/SolumsTreeService/",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD",
+  "note": "in HubSpot (company 375957028540, contact 610831118058 'Nick Solum', both created 2026-12-02; owner name and title from his own business card in the Google gallery) | SOURCE: tools/leads/list-2026-11-26 (Tier C, 5.0 from 9). Built 2026-12-02 as a spec mockup, GOLD. IDENTITY: Google listing 'Solum's Tree Service', service-area listing centred on La Crosse WI, (608) 386-9737, no Website button; Facebook facebook.com/SolumsTreeService, same name and phone (161 followers); the business card photo in the listing reads 'Solum's Tree Service, Nick Solum - Owner, (608)386-9737, Fully Insured', and the Genie TZ-50 lift in the hero photo is lettered 'Solum's Tree Service 608-386-9737'. Google search on the name finds only Yelp, HomeAdvisor, Mapquest, directories and the FB page: no website. REAL: logo (green sTs oval) cropped from the business-card photo (it is a photo of a screen, so slight moire); 9 job photos from the listing viewer (all 10 tiles labelled 'Photo N' looked at; 3 were sideways and were rotated, 1 phone screenshot cropped to remove the status bars; the card itself is used only for the logo); 3 verbatim Google reviews (Matthew Bauer, Jennifer Dehning, Arial Kann). Brand colours from the logo green. Services, 'free estimates' and 'fully insured' are from his card. Generated asset: tree motion.svg in the gallery. Service-area chips (Onalaska, Holmen, West Salem, French Island, La Crescent) are an assumption labelled 'call to check your address'. Facebook checked: page exists, no photo downloaded from it. DO NOT SAY: years in business, licensed, certified arborist, 24-hour service."
+ },
+ "ia-supreme-fencing-mount-pleasant": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/61576240679727",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target",
+  "enrich_level": "GOLD",
+  "note": "REBUILD PITCH, current domain supremefencing.net | in HubSpot (company 375956314821, created 2026-12-02; not in the dial queue) | SOURCE A: Facebook Ad Library search 'concrete Iowa', active ad seen 2026-12-02 (Send message button, no landing link). Built 2026-12-02, GOLD. IDENTITY: Facebook page 'Supreme Fencing LLC', Mount Pleasant IA 52641, (319) 423-1449, preston@supremefencing.net; Google listing 'Supreme Fencing LLC', same phone, Website button supremefencing.net, 5.0 from 12; their truck door magnet and yard signs in the listing photos read 'Supreme Fencing LLC, Mt. Pleasant, Iowa, 319-423-1449, Secure your space in style'. WHY REBUILD (seen 2026-12-02): the site is a Squarespace template; its footer Facebook and Instagram links point to Squarespace's own accounts (facebook.com/squarespace, instagram.com/squarespace), not the business; the phone number does not appear anywhere on the home page; the home page carries one image (an illustration, not a job photo); the menu still has empty Shop and Cart pages; the copy is generic ('24/7 support access', 'Safety guardian'). IMPROVED: phone in the header, sticky call button and contact block; 10 real fence jobs from their Google listing; real reviews; service list and area. REAL: logo from the Facebook profile picture (200px, synthwave 'Supreme Fence' mark, the one Facebook download of the night); 11 of 41 listing photos (all looked at, all are fence jobs, two show their own sign and one their own truck); 3 verbatim Google reviews (Mary Lamb, Jeremy, Julian Bujanowski). The site's own single image is an illustration, not used. Brand colours from the logo (indigo dark, hot pink accent). Owner first name Preston from reviews and the email. DO NOT SAY: years in business, licensed, warranty terms, prices."
+ },
+ "il-jrs-landscaping-rockford": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/100091508736218",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD",
+  "note": "in HubSpot (company 376379992769, contact 610830389950 'Maria', both created 2026-12-02; the first name comes from a Google review that thanks 'Maria and Leo' of the family business, so CONFIRM the name on the call) | SOURCE: tools/leads/list-2026-11-26 (Tier C, 4.6 from 11). Built 2026-12-02 as a spec mockup, GOLD. IDENTITY: Google listing 'JRS Landscaping & Lawncare Inc', 3028 Gladstone Ave, Rockford IL, (815) 914-6508, no Website button; Facebook page 'JRS Landscaping', Rockford IL, same phone, 172 followers; a logo tile in the listing gallery prints 'JR's Landscaping & Lawn Care Inc. 815-914-6508'. A quoted Google search on the name and phone finds Facebook, Yelp and Instagram only: no website. REAL: logo from that gallery tile; 11 of 60 listing photos (45 tiles had images, all looked at; skipped crew close-ups with faces, two dark phone screenshots and duplicates); 3 verbatim Google reviews (Cynthia Ann Parra, James Thompson, Brian Hamann). Brand colours from the logo (leaf green on near-black). Fencing service is from their own Facebook post ('We do wood and chainlink fencing'). Area chips beyond Rockford are an assumption labelled 'call to check'. DO NOT SAY: years in business, licensed, insured, prices."
  }
 }
