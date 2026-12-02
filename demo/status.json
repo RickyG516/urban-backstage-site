@@ -3050,5 +3050,65 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-palace-saloon-dyersville": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/palacesaloondyersville",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376379996906",
+  "stage": "none"
+ },
+ "ia-mixteca-grill-dyersville": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100094182367638",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376028025566",
+  "stage": "none"
+ },
+ "ia-chan-garden-dyersville": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/changardendyersville",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376016815842",
+  "stage": "none"
+ },
+ "ia-big-house-emporium-dyersville": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/TheBigHouseEmporium",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is only their Facebook page | IG none | email none | HubSpot 376018245366",
+  "stage": "none"
+ },
+ "ia-plaza-antique-mall-dyersville": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/PlazaAntiqueMall/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | antique store | bad site: Google listing website link is only their Facebook page | IG none | email none | HubSpot 375957031670",
+  "stage": "none"
+ },
+ "ia-jumble-coffee-peosta": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100086971381879",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is only their Facebook profile | IG none | email none | HubSpot 376387186424",
+  "stage": "none"
+ },
+ "ia-ultimate-impressions-salon-peosta": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/ultimateimpressionssalonandspa",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376018245367",
+  "stage": "none"
+ },
+ "ia-three-paws-salon-spa-dyersville": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/ThreePawsSpa",
+  "note": "GET URBAN PROSPECT 2026-12-02 | pet groomer | bad site: Google listing website link is a booking-only page (threepaws.myonlineappointment.com) | IG none | email none | HubSpot 376016815843",
+  "stage": "none"
+ },
+ "ia-taqueria-monterrey-dyersville": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61567899691683",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is only their Facebook profile | IG none | email none | HubSpot 376028025567",
+  "stage": "none"
+ },
+ "ia-head-shed-salon-dyersville": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/Amanda.Pudge.Verla.Jill.Doris.Kayla",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376028025568",
+  "stage": "none"
  }
 }

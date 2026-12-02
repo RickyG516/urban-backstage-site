@@ -118,5 +118,85 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376016811719
+  },
+  "5638752284": {
+    "name": "The Palace Saloon Bar & Grill",
+    "slug": "ia-palace-saloon-dyersville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376379996906
+  },
+  "5638752199": {
+    "name": "Mixteca Grill & Agave House",
+    "slug": "ia-mixteca-grill-dyersville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376028025566
+  },
+  "5638750184": {
+    "name": "Chan Garden",
+    "slug": "ia-chan-garden-dyersville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376016815842
+  },
+  "5638752612": {
+    "name": "The Big House: Eating & Drinking Emporium",
+    "slug": "ia-big-house-emporium-dyersville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376018245366
+  },
+  "5638758945": {
+    "name": "Plaza Antique Mall",
+    "slug": "ia-plaza-antique-mall-dyersville",
+    "vertical": "antique store",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 375957031670
+  },
+  "5635438866": {
+    "name": "Jumble Coffee Company",
+    "slug": "ia-jumble-coffee-peosta",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376387186424
+  },
+  "5635840008": {
+    "name": "Ultimate Impressions Salon-Spa",
+    "slug": "ia-ultimate-impressions-salon-peosta",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376018245367
+  },
+  "5635806468": {
+    "name": "Three Paws Salon and Spa",
+    "slug": "ia-three-paws-salon-spa-dyersville",
+    "vertical": "pet groomer",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376016815843
+  },
+  "5632300042": {
+    "name": "Taquer\u00eda Monterrey",
+    "slug": "ia-taqueria-monterrey-dyersville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376028025567
+  },
+  "5638758269": {
+    "name": "The Head Shed Salon",
+    "slug": "ia-head-shed-salon-dyersville",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376028025568
   }
 }
