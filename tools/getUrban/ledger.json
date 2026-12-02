@@ -598,5 +598,85 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376513999607
+  },
+  "8159472080": {
+    "name": "The Copper Leaf Cafe & Catering Co.",
+    "slug": "il-copper-leaf-cafe-stockton",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376517599986
+  },
+  "8157773222": {
+    "name": "Temperly Auto Repair",
+    "slug": "il-temperly-auto-repair-galena",
+    "vertical": "auto repair",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376516154075
+  },
+  "8158458140": {
+    "name": "The Old School Saloon",
+    "slug": "il-old-school-saloon-scales-mound",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376515442395
+  },
+  "8158452417": {
+    "name": "Southside Hornet",
+    "slug": "il-southside-hornet-scales-mound",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376514001621
+  },
+  "8155912161": {
+    "name": "L & J Bootlegger Saloon",
+    "slug": "il-bootlegger-saloon-hanover",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376514722493
+  },
+  "8155913843": {
+    "name": "Viking Inn",
+    "slug": "il-viking-inn-hanover",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516154078
+  },
+  "8159479950": {
+    "name": "Country Roots Salon & Spa",
+    "slug": "il-country-roots-salon-stockton",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376515442398
+  },
+  "8158215119": {
+    "name": "Studio B Salon",
+    "slug": "il-studio-b-salon-stockton",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376568675065
+  },
+  "8159472352": {
+    "name": "Buckhorn Saloon",
+    "slug": "il-buckhorn-saloon-stockton",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516154079
+  },
+  "8159472591": {
+    "name": "Red Knight Pub",
+    "slug": "il-red-knight-pub-stockton",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376514722494
   }
 }

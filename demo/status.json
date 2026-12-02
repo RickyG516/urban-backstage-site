@@ -3446,5 +3446,65 @@
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | tire / auto repair | no site: no website and no photos on the Google listing | IG none | email none | HubSpot 376513999607",
   "stage": "none"
+ },
+ "il-copper-leaf-cafe-stockton": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/share/194TyqMemT/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook share link only, no website | IG none | email none | HubSpot 376517599986",
+  "stage": "none"
+ },
+ "il-temperly-auto-repair-galena": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100077101291244",
+  "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | bad site: Google listing website link is a Facebook profile only, no website | IG none | email none | HubSpot 376516154075",
+  "stage": "none"
+ },
+ "il-old-school-saloon-scales-mound": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/TheOldSchoolSaloon/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376515442395",
+  "stage": "none"
+ },
+ "il-southside-hornet-scales-mound": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/southsidehornet",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376514001621",
+  "stage": "none"
+ },
+ "il-bootlegger-saloon-hanover": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100057156711984",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 376514722493",
+  "stage": "none"
+ },
+ "il-viking-inn-hanover": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 376516154078",
+  "stage": "none"
+ },
+ "il-country-roots-salon-stockton": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61557034752591",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google listing website link is a Facebook profile only, no website | IG none | email none | HubSpot 376515442398",
+  "stage": "none"
+ },
+ "il-studio-b-salon-stockton": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/studiobsalon/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376568675065",
+  "stage": "none"
+ },
+ "il-buckhorn-saloon-stockton": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100057487357613",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 376516154079",
+  "stage": "none"
+ },
+ "il-red-knight-pub-stockton": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/pages/Red%20Knight%20Pub/1159471684",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376514722494",
+  "stage": "none"
  }
 }
