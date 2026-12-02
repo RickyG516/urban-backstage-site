@@ -358,5 +358,85 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376016816831
+  },
+  "5636526679": {
+    "name": "Mega's Grill & Eatery",
+    "slug": "ia-megas-grill-and-eatery-maquoketa",
+    "vertical": "restaurant",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375957032637
+  },
+  "5635818028": {
+    "name": "Parker's Pit Stop",
+    "slug": "ia-parkers-pit-stop-bellevue",
+    "vertical": "bar & grill",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 375957032638
+  },
+  "5635992052": {
+    "name": "Hank's Place",
+    "slug": "ia-hanks-place-bellevue",
+    "vertical": "bar",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376379997883
+  },
+  "5638725141": {
+    "name": "Veach Diesel & Automotive Repair",
+    "slug": "ia-veach-diesel-automotive-bellevue",
+    "vertical": "auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375956318967
+  },
+  "5638724441": {
+    "name": "Horizon Lanes & Hall",
+    "slug": "ia-horizon-lanes-hall-bellevue",
+    "vertical": "bowling alley / pizza / banquet hall",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375957032639
+  },
+  "5638724893": {
+    "name": "Upper Kutz Salon and Spa",
+    "slug": "ia-upper-kutz-salon-spa-bellevue",
+    "vertical": "salon",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375957032640
+  },
+  "5636522240": {
+    "name": "Dan's Barbershop",
+    "slug": "ia-dans-barbershop-maquoketa",
+    "vertical": "barber",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375958480583
+  },
+  "5636554224": {
+    "name": "Strands Hair Studio",
+    "slug": "ia-strands-hair-studio-maquoketa",
+    "vertical": "salon",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376028025580
+  },
+  "5636524884": {
+    "name": "Lyn's Body Shop",
+    "slug": "ia-lyns-body-shop-maquoketa",
+    "vertical": "auto body",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376018246334
+  },
+  "5636746140": {
+    "name": "Bakeshop on Main",
+    "slug": "ia-bakeshop-on-main-maquoketa",
+    "vertical": "bakery",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376028025581
   }
 }

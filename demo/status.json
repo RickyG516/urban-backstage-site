@@ -3230,5 +3230,65 @@
   "fb": "https://www.facebook.com/profile.php?id=100063701192935",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing (tire, auto, towing, gas) | IG none | email none | HubSpot 376016816831",
   "stage": "none"
+ },
+ "ia-megas-grill-and-eatery-maquoketa": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100063655898763",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurant | no site: no website on the Google listing (Add website shown) | IG none | email none | HubSpot 375957032637",
+  "stage": "none"
+ },
+ "ia-parkers-pit-stop-bellevue": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61557508607454",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bar & grill | bad site: Google listing website link is only a Facebook profile (profile.php?id=61557508607454) | IG none | email none | HubSpot 375957032638",
+  "stage": "none"
+ },
+ "ia-hanks-place-bellevue": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/hanksplaceLLC",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bar | no site: no website and no hours on the Google listing | IG none | email none | HubSpot 376379997883",
+  "stage": "none"
+ },
+ "ia-veach-diesel-automotive-bellevue": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on the Google listing | IG none | email none | HubSpot 375956318967",
+  "stage": "none"
+ },
+ "ia-horizon-lanes-hall-bellevue": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100057550684748",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bowling alley / pizza / banquet hall | no site: no website on the Google listing | IG none | email none | HubSpot 375957032639",
+  "stage": "none"
+ },
+ "ia-upper-kutz-salon-spa-bellevue": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salon | no site: no website and no hours on the Google listing; Google lists the name as Upper Cutz, the building sign reads Upper Kutz Salon and Spa | IG none | email none | HubSpot 375957032640",
+  "stage": "none"
+ },
+ "ia-dans-barbershop-maquoketa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | barber | no site: no website on the Google listing | IG none | email none | HubSpot 375958480583",
+  "stage": "none"
+ },
+ "ia-strands-hair-studio-maquoketa": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/strandshair",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salon | no site: no website on the Google listing; booking is by phone or Facebook message only | IG none | email none | HubSpot 376028025580",
+  "stage": "none"
+ },
+ "ia-lyns-body-shop-maquoketa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | auto body | no site: no website and no hours on the Google listing | IG none | email none | HubSpot 376018246334",
+  "stage": "none"
+ },
+ "ia-bakeshop-on-main-maquoketa": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/SweetThingsBakery",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bakery | no site: no website on the Google listing | IG none | email none | HubSpot 376028025581",
+  "stage": "none"
  }
 }
