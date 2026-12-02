@@ -4,7 +4,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-20 (company 347739362026) | No-website VERIFIED 2026-09-20 by the two-test method plus a direct page fetch, no browser on this unattended run: (1) plain WebSearch 'ACG Builders Coon Rapids Iowa general contractor' returned only aggregators - TheBlueBook ProView, BBB, YellowPages, HomeAdvisor, Birdeye, the Coon Rapids city business list - zero first-party domains; (2) domain-scoped WebSearch across acgbuilders.com / acgbuildersllc.com / acgbuildersia.com returned ZERO links; (3) the full BBB profile HTML was fetched live this run and confirmed to contain no Visit Website element anywhere. Confidence HIGH on the no-website finding. Owner Jason Schultes per BBB Business Management / Principal Contacts. REVENUE PROOF is STRONG: 23 years (started 1/1/2003, LLC incorporated 10/31/2007), BBB Accredited A+ since 8/8/2016, and a PAID ProView listing in The Blue Book commercial construction bid directory since 2016 - a commercial-bid spend, the best signal on this record. Residential and commercial both. CALL WARNING: one aggregator listing flags the business 'temporarily closed' - BBB is live and accreditation current so it is probably stale data, but operating status is MEDIUM confidence, not high. Do not open assuming they are busy.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-action-plus-plumbing-h3v8nr": {
@@ -12,7 +12,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-07 (company 344923634381) | contact 548331013878 (Bryon Dutton, Owner) | NO-WEBSITE VERIFIED LIVE IN CHROME 2026-09-07: actionplusplumbing.com and actionplusplumbingheatingandcooling.com both return browser error pages, do not resolve. BBB profile has NO 'Visit Website' button (DOM query returned empty array). PHCC of Iowa member profile prints no website line. Three independent signals. | REVENUE: Iowa licence C130801 active, BBB file since 12/2015 A+, PHCC contractor member, USDOT 3415394. | PHONE CONFLICT: 515-509-6264 (PHCC, primary) vs 515-450-9302 (BBB) vs 515-367-3232 (Yelp/YP) - all same address.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-afg-concrete-fz9grp": {
@@ -47,7 +47,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-05 (company 344389468917) | contact 547132154571 Curtis Pruitt | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: BBB profile renders no 'Visit Website' button, asappestcontroliowa.com does not resolve | owner Curtis L Pruitt from BBB Business Management block | revenue proof: 20 yrs (started 7/1/2006), LLC inc 6/26/2018, BBB A+ accredited 6/8/2026, toll-free 866 line alongside local, 12 service categories | phone (515) 402-7378 from BBB profile | PHONE ONLY, no FB for the Iowa operation | WARNING: many unrelated 'ASAP Pest Control' companies (Ontario CA, Palm Bay FL) with real sites - do not cite any of them",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-b-and-b-construction-manchester": {
@@ -97,7 +97,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-19 (company 347220595422) | No-website VERIFIED 2026-09-19 by two-test method, no browser on this unattended run: (1) BBB profile fetched live - NO Visit Website button and no Additional Websites field, fully absent, strongest signal tier; independently the PHCC of Iowa member directory shows a blank website field; (2) plain WebSearch returned zero first-party domains and a domain-scoped WebSearch across bensonsheating.com / bensonsheatingandair.com / bensonsheatingac.com / bensonshvac.com returned results ONLY from bensonshvac.com, which is an unrelated Tallahassee FL company founded 1981 - a namesake, not this business. Confidence HIGH on the no-website finding. Owner Jim Benson per BBB Business Management. REVENUE PROOF IS THE WEAK POINT and is MEDIUM confidence: PHCC of Iowa contractor member (paid association) and capital-equipment service lines are solid, but BBB is Not Rated and not accredited, no review count surfaced, and the '28 years' figure is directory aggregation rather than a primary source. | ENRICHMENT ATTEMPT 2026-10-07 - DROPPED: FB search 'Bensons Heating Eldon' returns facebook.com/BensonsIsBetter, which is Benson's Heating & AC of Tallahassee FL (bensonshvac.com) - a namesake, never cite it. No Eldon Google listing with reviews.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-besco-electric-oskaloosa": {
@@ -113,7 +113,7 @@
   "fb": "",
   "note": "in HubSpot 2026-10-08 (company 351448980180) | No-website VERIFIED 2026-10-08, unattended run, no browser, method = directory signal + same-office/same-metro control + domain-scoped search + extended blocked-domain brand search: (1) BBB profile carries NO 'Visit Website' element (direct fetch this session) -- CONTROL in the SAME BBB office (0664), SAME metro and SAME floor category, Central Iowa Hardwood Floors (Des Moines), DID render one, so the element works for Des Moines flooring businesses and the absence is real; further controls Royal Home Flooring -> myroyalflooring.com and GC Construction of Illinois -> gcconstructionofil.com; (2) domain-scoped search on bestinflooring.com and best-in-flooring.com returned ZERO links; bestinfloors.com DOES resolve but is an unrelated generic flooring content-farm blog with no Des Moines and no Hanke link -- NOT theirs; (3) extended brand search on name + Des Moines + Keith Hanke with directories blocked returned no owned domain; (4) what he DOES have is a Thryv/localsearch rented shell at bestinflooring.localsearch.com (Thryv terms in footer, ypcdn.com image host, @localsearch.com contact email, no street address, no owner name) -- a rented template, which qualifies as no real website. CONFIDENCE HIGH. Owner Keith Hanke (BBB principal contact). Revenue proof: BBB ACCREDITED SINCE 5/16/2016 -- ten straight years of paid dues, the strongest not-dormant signal; BBB A+; started 1/1/2003 (23 yrs); two locations on file (1729 48th St Des Moines + PO Box 602 Waukee); 19 service categories; seven-day hours. Same phone on BBB, YP and the shell -- no call-tracking substitution. No Facebook found -- PHONE ONLY. CALL WARNINGS: (a) BBB customer reviews = 0 -- no review stat to quote; (b) THREE-WAY founding-year conflict (BBB 2003 vs YP field '50 Years' vs YP/shell text '38 years of experience') -- do NOT state a year, ask; (c) SCALE UNPROVEN -- sole proprietorship, mobile carpet repair marketing, no employee count published anywhere; do not assume a crew, showroom or fleet; (d) Iowa SOS not checked. PAGE NOT LIVE YET: this batch could not be pushed (proxy refuses push for this repo from the scheduled cloud task) -- flip ready to true once the push lands and the URL loads. | 2026-10-30 enrich screen: Maps search 'Best in Flooring Des Moines IA' returned no listing by that name (only The Flooring Guys, Floors Direct, Louie's, Green Family); no identity match, nothing harvested. Still PRIMED.",
   "photos": 0,
-  "ready": false,
+  "ready": true,
   "stage": "none"
  },
  "ia-better-home-improvements-bettendorf": {
@@ -121,7 +121,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | BBB lists betterhomeimprovementsllc.com but domain has NO DNS - verified dead | owner spelling varies by source | RE-VERIFIED 2026-08-25 (Chrome): betterhomeimprovementsllc.com still dead, browser error page.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-bluffs-paving-crescent": {
@@ -149,7 +149,7 @@
   "fb": "",
   "note": "no FB page exists | FB searched, no confident match | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-brecht-construction-norway": {
@@ -165,7 +165,7 @@
   "fb": false,
   "note": "in HubSpot 2026-08-19 (company 340893225686, contact 537700123350) | BBB renders NO Visit Website button | breonroofing.com tested live in Chrome 2026-08-19 -> browser error page, dead | 32 yrs since Aug 1994, TWO Iowa locations (Sheldon + Boone, ~250 mi apart) | Iowa reg C136643 active, second reg C118431 also active | BuildZoom 92, top third statewide | CAUTION: three different phone numbers across sources, BBB number used | no-website RE-VERIFIED 2026-08-21 in Chrome: breonroofing.com = NXDOMAIN",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-buhmeyer-construction-iowa-city": {
@@ -183,7 +183,7 @@
   "fb": "",
   "note": "no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-carpet-specialists-iowa-city": {
@@ -191,7 +191,7 @@
   "fb": null,
   "note": "in HubSpot 2026-09-26 (company 348798515916) | No-website VERIFIED 2026-09-26 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) LIVE web_fetch of the full BBB profile HTML (bbb.org/us/ia/iowa-city/profile/flooring-contractors/the-carpet-specialists-inc-0664-32144507): confirmed directly that no 'Visit Website' element and no Additional Websites field exists. (2) Domain-scoped WebSearch across thecarpetspecialists.com / carpetspecialists.com / carpetspecialistsic.com / thecarpetspecialistsinc.com: BOTH live domains belong to other companies - carpetspecialists.com is 'Carpet Specialists Carpet One Floor & Home' of ISHPEMING MICHIGAN, and thecarpetspecialists.com is a carpet/upholstery CLEANING company in the Greater Sacramento area. Neither is Iowa City. (3) Plain WebSearch of name + city + owner at add time: zero first-party domain, only LinkedIn, b2bhint, bidroom, BuildZoom, people-search, rocketreach. Confidence HIGH. Owner Steve Paulsen, President/Owner, per BBB Business Management + Principal + Customer Contact, corroborated by LinkedIn title; Paul Kaefring listed elsewhere as Secretary. REVENUE PROOF: incorporated 12/28/1995, ~30 years; Iowa contractor licence C002256; a published trade reference cites working with 'Steve and his crew' for around 20 years, so there is a crew and a two-decade builder relationship, not a solo operator. CALL WARNINGS: BBB 'Not Rated', file only opened 3/30/2022 - do not cite a rating. Two out-of-state namesakes own the obvious domains.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-central-iowa-builders-jefferson": {
@@ -227,7 +227,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-07 (company 344797807346) | contact 548163258081 (Kenneth Christner, Owner) | NO-WEBSITE VERIFIED LIVE IN CHROME 2026-09-07: christnerconcrete.com does not resolve, browser returned an error page. BBB profile has NO 'Visit Website' button (DOM query returned empty array). Independently confirmed dead in Chrome 2026-09-05 by the prior batch. | REVENUE: 19 years - started 3/1/2007, LLC incorporated 7/26/2007. BBB Accredited since 4/30/2018 (8 consecutive paid years), rating A+. | PHONE ONLY, no Facebook page found. | 2026-10-12 - enrichment: FB 'Christners Concrete and hardscape services' is a PA namesake ((724) 454-0566, 15666); FB 'Christner Concrete' (Cedar Rapids, 7 followers) has no phone or photos - cannot verify. Nothing harvested.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-cordes-heating-cooling-bf6wwp": {
@@ -265,7 +265,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-19 (company 347526763218) | No-website VERIFIED 2026-09-19 by two-test method, no browser on this unattended run: (1) BBB profile fetched live - the Visit Website button points at facebook.com/people/Cy-Ment-Construction-Corporation/100089489055503/, i.e. Facebook-as-website, which qualifies; (2) plain WebSearch returned zero first-party domains (BBB, Yahoo Local, Procore, Facebook, Bizapedia, YellowPages, BuildZoom, Porch, Manta, hub.biz only) and a domain-scoped WebSearch across cymentconstruction.com / cy-ment.com / cymentconcrete.com / cy-mentconstruction.com returned zero links. Confidence HIGH. Owner Stanley Penning per BBB Business Management. Revenue proof: 30 yrs (started 1/1/1996), incorporated 2/8/2006, BBB Accredited since 4/8/2013, A+, two BBB trade categories, directory revenue estimate $2.5M-$5M. CALL WARNING: hub.biz names Todd Olson as contact while BBB names Stanley Penning - unresolved.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-dan-gorman-construction-tde74u": {
@@ -281,7 +281,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-24 (company 348474743529) | No-website VERIFIED 2026-09-24 by the two-test method plus a live BBB profile fetch - no browser on this unattended run. (1) Plain WebSearch \"Dan's Tree Service\" Orange City Iowa arborist returned only Angi, BBB, opencorporates, YellowPages, Facebook and Manta - no owned domain. (2) Domain-scoped WebSearch on danstreeservice.com and danstreeservicellc.com returned a LIVE site belonging to an UNRELATED Dan's Tree Service serving Williamsburg since 2003 - not this business. (3) A live fetch of the BBB profile itself confirmed there is no Visit Website button on it. Confidence HIGH. Owner Dan Venma per BBB Business Management and Principal Contacts. REVENUE PROOF: started 1/1/2010 (16 years per BBB), LLC incorporated 4/14/2009, Iowa entity #378884, BBB A+ with no complaints surfaced, Angi 5.0, reviewer describes Dan as a trained arborist, address 801 5th St SE Orange City IA 51041. CALL WARNINGS: two other Dan's Tree Services exist (danstreeservice.com in Williamsburg, danstreeserviceil.com in Illinois) plus Dan's Custom Landscapes in Ames IA - do not confuse them on the call; BBB lists an alt number (712) 737-8995 that several directories use as primary; and he is A+ but NOT accredited, so do not imply he pays BBB for anything. | ENRICHMENT ATTEMPT 2026-09-24 - DROPPED at identity gate: the recorded fb URL facebook.com/danstreeservicellc is the FULTON, IL Dan's Tree Service (6146 Penrose Rd, links danstreeserviceil.com, (563) 249-3096) - NOT this Orange City prospect. fb field cleared. Google Maps search 'Dan's Tree Service Orange City Iowa' returned no Orange City listing (only out-of-area namesakes). Nothing harvestable; stays BASE.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-de-ronde-flooring-mf5xka": {
@@ -349,7 +349,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-08 (company 338751863504) | no website: BBB Website field blank; dimmerbros.com and dimmerbrothers.com both loaded live in browser 2026-08-08 -> error page, nothing served | no FB found, PHONE ONLY | revenue proof: ~9 employees, ~$780K est, est. 1971, Iowa reg C098712 ACTIVE issued 2026-04-27, Blue Book since 2010 | phone from BBB, matched by BuildZoom | address conflict: 2885 Davenport St (BBB/BuildZoom) vs 3009 Burlington St (Yelp) | DO NOT RAISE: licensing (2nd licence type shows Inactive/cancelled) or reviews (zero reviews anywhere, BBB Not Rated)",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-dolan-concrete-masonry-pm1aag": {
@@ -375,7 +375,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-27 (company 342394132186) | contact 541921274569 Ray Eash | no-website RE-VERIFIED live in Chrome 2026-08-28: eashconstruction.com is LIVE but belongs to an unrelated Kentucky company (Ken, Construction & Handyman Services LLC DBA, 270-308-8051) - the 08-27 record wrongly said it did not resolve, corrected; eashconstructionllc.com and eashconstructioniowa.com dead; BBB has no Visit Website button | revenue: 15 yrs, BBB A+ since 2019, 2 SBA PPP loans totalling $41,600, 1+ employee on LinkedIn | page BUILT AND PUBLISHED 2026-08-28 - the 08-27 run created the CRM record but never pushed the page, this URL 404'd for a day",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-eastern-iowa-masonry-cedar-rapids": {
@@ -383,7 +383,7 @@
   "fb": true,
   "note": "in HubSpot 2026-08-19 (company 341016893131, contact 537700657872) | BBB renders NO Visit Website button | easterniowamasonry.com tested live in Chrome 2026-08-19 -> browser error page, dead | 5.0 on Angi, commercial + residential | scope includes flashing systems, caulking, building-envelope waterproofing | WEAKEST paper trail in batch: BBB has no entity type and no start date, no Iowa licence located | no-website RE-VERIFIED 2026-08-21 in Chrome: easterniowamasonry.com = NXDOMAIN",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-energy-management-network-vjit5t": {
@@ -464,7 +464,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-11 | no website | 5.0 stars across 114 Google reviews, recent reviews still landing | owner Justin Bates | DO NOT PITCH SEO, scored 5/20 winnability - site and lead capture is the play | ENRICHMENT ATTEMPT 2026-10-23 - DROPPED: NO LONGER NO-WEBSITE. Google listing (4301 F Ave NE, (319) 431-7033, 5.0/115) now links grinditupcedarrapids.com, which serves a live branded multi-page site (Home/Stump Grinding/Gallery/Contact). Pull from dial queue or recast as website-build pitch.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-hartwig-plumbing-46ly39": {
@@ -472,7 +472,7 @@
   "fb": "",
   "note": "no FB page exists",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-hintermeister-electric-30kxyc": {
@@ -480,7 +480,7 @@
   "fb": "",
   "note": "BBB, n49, BuildZoom, D&B all present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-hinz-plumbing-w9r4tb": {
@@ -488,7 +488,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-30 (company 343066927816) | contact 543547634386 | NO-WEBSITE verified live in Chrome 2026-08-30: hinzplumbinginc.com is an error page; BBB has no Visit Website button; PHCC of Iowa lists him with a blank website field. NAMESAKE: hinzplumbing.com IS live but belongs to Hinz Plumbing LLC of Italy, TEXAS - unrelated. REVENUE: 233 permitted projects, BuildZoom 96 = top 20% of 39,764 Iowa contractors, incorporated 1997. WARNING: BBB C+ / not accredited over 1 unanswered complaint - do not raise BBB or reviews on this call. Owners John and Jennifer Hinz.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-hoddy-gates-electrical-central-city": {
@@ -529,7 +529,7 @@
   "fb": "",
   "note": "in HubSpot 2026-10-07 (company 351053146839) | No-website VERIFIED 2026-10-07, unattended run, no browser, method = directory signal + domain-scoped search + live fetch: (1) live BBB profile carries NO 'Visit Website' element at all -- same-session CONTROL profile C D Insulation LLC (Williamsburg IA, same BBB insulation category) DID render a 'Visit Website' button -> cdinsulationllc.com, so the absence is real and not a fetch artifact; (2) domain-scoped WebSearch on iowainsulation.com returned exactly ONE stale indexed page, http://www.iowainsulation.com/alliantenergygreen.html; (3) LIVE FETCH of that page AND of the root http://www.iowainsulation.com/ both returned HTTP 404 -- the historic site is gone and nothing serves at the root. CONFIDENCE HIGH. Owner Mr. Michael R Bradley, President (BBB principal contact); Mrs. Keeley Taylor, Office Manager also listed. Revenue proof: started 1/11/1989, BBB 'Years in Business: 37', BBB A+ with no complaints on file, listed under MECHANICAL insulation contracting (commercial pipe/duct/boiler work, not residential attics), fixed premises at 955 W K Ave. No Facebook or social link on the BBB profile -- PHONE ONLY. CALL WARNINGS: (a) BBB displays NO review count and NO star rating, so there is no review stat to quote and the count is unknown, not zero; (b) do NOT open with 'you have no website' -- iowainsulation.com was a real site that now 404s, so the honest framing is 'your site is gone', not 'you never had one'. PAGE NOT LIVE YET: this batch could not be pushed (no push credential reachable on this run) -- flip ready to true once the push lands and the URL loads. | NIGHTLY 2026-11-26 SCREEN: Google listing 'Iowa Insulation Inc', 955 W K Ave, Nevada, (515) 382-5507 matches; 3.7 from 6 reviews and the listing still shows iowainsulation.com (site not opened tonight). Rating too low to quote; stays PRIMED.",
   "photos": 0,
-  "ready": false,
+  "ready": true,
   "stage": "none"
  },
  "ia-jeff-george-plumbing-burlington": {
@@ -545,7 +545,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-jj-tree-service-dubuque": {
@@ -553,7 +553,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | no website, no FB, no owner name found - directory listings only | LOCAL to Dubuque | ENRICHMENT ATTEMPT 2026-10-22 - DROPPED: no Maps listing: search returns Trees Plus, Kutsch's, Dubuque Tree Service (1.0/2), none match name/phone (563) 583-7547. Nothing harvestable.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-js-paint-powerwash-42vrxg": {
@@ -561,7 +561,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: no matching Google listing (Maps returns J's Xterior and Jim Heskje, different phones).",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-keeling-tree-service-mason-city": {
@@ -579,7 +579,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-konfrst-tree-service-council-bluffs": {
@@ -597,7 +597,7 @@
   "fb": "",
   "note": "Yelp, Manta, YellowPages, BuildZoom present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-l-and-c-builders-new-hampton": {
@@ -605,7 +605,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-09 (company 345400423134) | contact 549203094253 (Dennis Steinlage, Owner) | NO-WEBSITE VERIFIED LIVE IN CHROME 2026-09-09: BBB profile has NO 'Visit Website' button - same-session control profile DID show one. lcbuildersllc.com DOES resolve and serves a GoDaddy Website Builder placeholder reading only the business name + 'UNDER CONSTRUCTION COMING SOON', footer 'Copyright (c) 2026 LC Builders llc', GoDaddy Airo upsell banner, empty Contact Us block. *** OWNERSHIP OF THAT DOMAIN IS UNCONFIRMED *** - the placeholder carries no phone, address or state, so it could be a namesake. Do NOT assert it is his on the call; ask whether he ever started one. The no-website finding stands on BBB regardless. | REVENUE: started 1/1/1980 (46 yrs), LLC 9/6/2005, BBB Accredited A+ since 3/17/2014, Iowa contractor licence, appears in a New Hampton Community School District building bid document, eight distinct BBB trade categories. | CAUTION: a separate 'Darren Steinlage Construction LLC' also operates in New Hampton - different entity, do not conflate. | Pre-verified by the 2026-09-08 run and deliberately left unused that night; built today. | PHONE ONLY - no Facebook page found.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-lee-foundation-spraying-insulation-gshdvb": {
@@ -613,7 +613,7 @@
   "fb": "",
   "note": "",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-lewis-electric-sioux-city": {
@@ -697,7 +697,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-01 (company 343247463118) | contact 544361391826 | NO-WEBSITE verified live in Chrome 2026-09-01: markstreecare.com resolves to a HugeDomains BROKER 'this domain is for sale' listing (redirects to hugedomains.com/domain_profile.cfm?d=markstreecare.com) - a domain squatter is auctioning his own business name. markstreecaredubuque.com serves no business site. BBB profile has NO 'Visit Website' button. REVENUE: 23 yrs, started 5/17/2003, sole proprietor Mark A Heiderscheit, real customer reviews on the BBB file. Durango is effectively a Dubuque suburb - closest prospect to home base in the library. NAMESAKE WARNING: HubSpot holds an UNRELATED 'Mark's Tree Care' in Rockford IL (815-962-2302, company 335080932071) - do not conflate on the call. | ENRICHMENT ATTEMPT 2026-10-22 - DROPPED: no matching listing: Maps returns ExTreem Stump Removal & Tree Service (Dubuque, (563) 513-6225), a different phone. Nothing harvestable.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-may-masonry-ames": {
@@ -713,7 +713,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | no website | since 2001 | ENRICHMENT ATTEMPT 2026-10-22 - DROPPED: identity passes (name, Cedar Rapids, (319) 329-4835) but listing is 4.2/5 with no photos, no website, no logo, reviews thin (one 9 yrs old). Below BRONZE; not built.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-michael-painting-waterloo": {
@@ -721,7 +721,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-07 (company 338692733662) | no website | michaelpaintinganddecorating.com and michaelpaintingdecorating.com both fail to resolve (verified live in browser 2026-08-07) | only web presence is a Thryv/localsearch auto-template | phone verified on BBB + their own CLAIMED Procore profile, whose website field is blank | 85 projects / $1.235M avg / 19 active",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-midwest-pest-management-625dzl": {
@@ -729,7 +729,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-mike-holmes-construction-qa70hw": {
@@ -737,7 +737,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-milam-concrete-nevada": {
@@ -824,7 +824,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-03 (company 343694327535) | contact 545124841151 | NO-WEBSITE (search-index + directory verification 2026-09-03; NO live browser available this run - Chrome extension offline, in-app browser denied navigation, sandbox has no DNS or outbound HTTP). BBB profile renders no 'Visit Website' button and lists no email at all. Search passes across BBB, HomeAdvisor, Nextdoor, YellowPages, Manta, homeyou and b2bhint surfaced no business-owned domain, no Facebook page and - unusually - no decoy domain on the name either, which makes the absence cleaner than the other two in this batch. REVENUE: 26 yrs (started 8/1/2000), INCORPORATED 7/1/2004, Iowa entity 296296 (NIKLASEN CARPENTRY, INC.) - a corporation, not a side job. BBB Accredited A+ since 2/6/2012, fourteen consecutive years. 5.0 on HomeAdvisor. Sixteen distinct BBB categories. ADDRESS CONFLICT, RESOLVED: BBB canonical is 15117 190th Ave, Monticello IA 52310; YellowPages/Manta/homeyou/Nextdoor/HomeAdvisor all list 25478 Old Highway Rd, FARLEY IA 52046. Same phone, same owner, BBB's /farley/ URL 301s to /monticello/ - ONE business, two addresses. Nothing negative on file.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-palace-roofing-construction-q32rcy": {
@@ -832,7 +832,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-pauley-sons-fammt9": {
@@ -840,7 +840,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-perfection-painting-des-moines": {
@@ -867,7 +867,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: Maps returns P & K Pest Control, Sheldon IA, (712) 324-4656, pkpest.com, 3.7/3 - fails city+phone gate; if it IS the same family business it has a website. Re-qualify.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-plato-electric-x098ay": {
@@ -875,7 +875,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-punelli-heating-air-nqzju1": {
@@ -883,7 +883,7 @@
   "fb": "https://www.facebook.com/104458022953046/",
   "note": "FB: only result, exact business name | ENRICHMENT ATTEMPT 2026-09-26 - DROPPED: fb field points at an auto-generated 'Unofficial Page' with no content; Maps search on name+phone returns Prybil Heating & Air (different company).",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-r-and-b-painting-cedar-rapids": {
@@ -912,7 +912,7 @@
   "fb": "",
   "note": "whodoyou, OpenCorporates, BuildZoom, D&B present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-rd-primmer-roofing-walker": {
@@ -920,7 +920,7 @@
   "fb": false,
   "note": "in HubSpot 2026-08-18 (company 340776393413) | BBB profile renders NO Visit Website button, control-tested against Robison Construction same session | rdprimmerroofing.com tested live in Chrome 2026-08-18 -> Chrome error page, dead | NAMESAKE: primmerroofing.com IS live but is an unrelated Tampa FL company, phone (813) 802-8826 | Iowa reg C138098 active, bonded $25k, BBB A+, 4 reviews all 5-star, 0 complaints | phone from BBB, corroborated on BuildZoom | PHONE ONLY, no Facebook",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-redmond-roofing-dubuque": {
@@ -928,7 +928,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-25 (company 348445484792) | No-website VERIFIED 2026-09-25 by the two-test method plus a live BBB profile fetch - search-based only, NO BROWSER on this unattended run. (1) Live BBB profile HTML fetched at pool add-time showed NO 'Visit Website' element, proved against same-session CONTROL profiles Connor Construction and Cramer's Construction which DID render the button. (2) Plain WebSearch 'Redmond Roofing Dubuque Iowa Joshua Redmond' returned only BBB, DexKnows, homeyou, Yelp and OnDubuque - zero first-party domain. (3) Domain-scoped WebSearch across redmondroofing.com / redmondroofingdubuque.com / redmondroofingandremodeling.com returned ONLY redmondroofing.com, positively identified as an UNRELATED Redmond WASHINGTON roofer (Bob Hernacki, 425-836-0123, trading since 1987, serving Bellevue/Kirkland/Issaquah). Confidence HIGH. Owner Joshua Redmond per BBB Business Management, sole proprietorship. REVENUE PROOF: started 1/1/2011 - 15 years - BBB A+, file opened 3/28/2012, fixed address 1760 Auburn St, and the book covers roofing plus room additions, basement finishing and garage conversions, a wider book than a one-truck roofer. CALL WARNINGS: do not reference redmondroofing.com or imply he has a site - that is the Washington company. Crew size unknown, so do not assume plural crews. No Facebook page found: PHONE ONLY.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-ridge-view-roofing-hopkinton-z3k8fp": {
@@ -936,7 +936,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-03 (company 343693948631) | contact 545279617760 | NO-WEBSITE (search-index + directory verification 2026-09-03; NO live browser available this run - Chrome extension offline, in-app browser denied navigation, sandbox has no DNS or outbound HTTP). BBB profile renders no 'Visit Website' button. TWO DECOY DOMAINS FETCHED AND POSITIVELY IDENTIFIED AS OTHER COMPANIES: ridgeviewroofing.org = 'Ridgeview Roofing and Construction', 6018 Sandy Meadow Ln, Hamilton MICHIGAN 49419, ph (269) 615-5260, licence #2101220714, GoDaddy Website Builder, copyright 2018 - fetched and read in full, different state/phone/licence. ridgeview-roofing.com = Harrisville RHODE ISLAND, also unrelated. REVENUE: 7 yrs (started 6/6/2019), LLC inc 10/11/2024, Iowa SOS entity 804453, Iowa contractor licence C149161 Active, BBB Accredited A+ since 1/6/2025, open 7am-4pm Mon THROUGH SAT. DO NOT SAY 'I saw your website' - the sites on this name belong to two other companies in two other states.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-robert-l-smith-construction-mtpleasant": {
@@ -972,7 +972,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-07 (company 338640957155) | added 2026-08-05 | no site of their own; YellowPages lists cardellarwinc.localsearch.com (Thryv template) | est. 1972, 20-49 employees | SMW Local 91 signatory + MCA of Iowa member | phone from smw91.org contractor roster",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-santee-construction-eldridge-q7d4mv": {
@@ -980,7 +980,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-03 (company 343675026106) | contact 545130467047 | NO-WEBSITE (search-index + directory verification 2026-09-03; NO live browser available this run - Chrome extension offline, in-app browser denied navigation, sandbox has no DNS or outbound HTTP). BBB profile renders no 'Visit Website' button; BuildZoom contractor profile (17 permits) carries no website field. DECOY: santeeconstruction.com is a LIVE site belonging to an UNRELATED family home-building company in Lawrence, KANSAS. REVENUE: 17 permitted projects on public record 2020-2025 across Davenport, Iowa City and Eldridge, including a COMMERCIAL approach/walk at 902 E River Dr Davenport (permit 25-54411, 2025-09-30) and a 28ft trench footing + 5ft retaining wall + 48x12 pad in Iowa City (permit BLDR25-0278, 2025-08-01). Iowa contractor licence C123939 Active, verified by BuildZoom July 2026. BuildZoom score 100 - top 13% of 39,764 Iowa licensed contractors. 34 yrs (started 1/1/1992). BBB Accredited A+. ALT PHONE 563-508-1555. KNOWN NEGATIVE: one hostile BBB review calling it the 'worst concrete job' - do not raise it, but be ready if he does.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-sawvell-construction-bellevue": {
@@ -988,7 +988,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-27 (company 348882690782) | No-website VERIFIED 2026-09-27 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) BBB profile (bbb.org/us/ia/bellevue/profile/roofing-contractors/sawvell-construction-0664-32025860) carries no 'Visit Website' element - recorded from a live profile HTML fetch at pool add time 2026-09-25. (2) Domain-scoped WebSearch across sawvellconstruction.com / sawvellconstructioninc.com / sawvellandsons.com / sawvellroofing.com returned ZERO links, run 2026-09-27. (3) Plain WebSearch of name + city + owner surfaced only BBB, HomeAdvisor, BuildZoom, D&B, Birdeye, YellowPages, Yelp, homeyou and merchantcircle - all third-party directories, no first-party domain. Confidence HIGH on no website. Owner Allen Sawvell per BBB Business Management. REVENUE PROOF: BBB file open since 9/30/2008 (18 years of record); Iowa contractor registration C140853; D&B lists 'SAWVELL CONSTRUCTION, INC.' so it is incorporated; BuildZoom score 90, which BuildZoom states is above 47 percent of Iowa contractors; 4.5 stars across 2 reviews; documented work 'remove and replace roofing with ice guard and valley installations'. CALL WARNINGS - UNRESOLVED BASE: BBB has him at PO Box 131 Bellevue with (563) 513-1427, while 'Sawvell & Son's Construction' is listed in LE CLAIRE IA at 1123 Sycamore Dr on (563) 332-4902 and several directories file 'Sawvell Construction' under Le Claire. Same family, a relocation, or a relative - NOT settled. Open by asking which town he works out of. Also: no years-in-business figure is published anywhere, so say 'since at least 2008'; BBB is 'Not Rated' for insufficient information.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-schroeder-construction-lemars": {
@@ -996,7 +996,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-20 (company 347665643213) | No-website VERIFIED 2026-09-20 by the two-test method, no browser on this unattended run: (1) plain WebSearch 'Schroeder Construction Le Mars Iowa concrete contractor' returned ONLY aggregators (BBB, ZoomInfo, YellowPages, D&B) plus two unrelated same-name Iowa firms (Schroeder Concrete & Construction Corp of Greene IA, and a Schroeder Construction Facebook page in Carroll IA) - zero first-party domains; (2) domain-scoped WebSearch across schroederconstruction.com / schroederconstructionlemars.com / schroederconstructioniowa.com / prestonschroeder.com returned ZERO links. Third signal: BBB profile carries no Visit Website button. Confidence HIGH on the no-website finding. Owner Preston J Schroeder per BBB Business Management. REVENUE PROOF is SOLID: 30 years (started 1/1/1996), BBB Accredited A+ (accredited 3/13/2023), five service lines - concrete flatwork, siding, windows, decks, seamless gutters. CALL WARNING: two unrelated same-name Iowa companies exist; do not quote anything back to him that you did not verify on the Le Mars profile.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-sgr-plumbing-heating-w8k5rd": {
@@ -1004,7 +1004,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-31 (company 343274809040) | contact 544082052830 | NO-WEBSITE verified live in Chrome 2026-08-31: sgrplumbingheating.com is an error page. NAMESAKE: sgrplumbingandheating.com IS live but is an unrelated UK company in Essex, England (Gas Safe, 01708 397 122, prices in GBP) - not this business. PHCC of Iowa lists them with a blank website field. REVENUE: started 1/1/2006, incorporated 2008, ~20 yrs, ~6 employees, in The Blue Book since 2010 (commercial subcontract work). Owners Brian and Becky Cooper. ALT PHONE (319) 465-4314 if the PHCC number does not answer.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-shaffer-plumbing-heating-anamosa": {
@@ -1032,7 +1032,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-30 (company 343077728976) | contact 543543224036 | NO-WEBSITE verified live in Chrome 2026-08-30: stufflebeem.com, stufflebeemllc.com, stufflebeemelectric.com all error pages; BBB profile has no Visit Website button and no Additional Websites section. LICENCE VERIFIED: Iowa Electrical Examining Board record for STEVEN R STUFFLEBEEM - Electrical Contractor, status ACTIVE. 17 yrs, BBB A+ accredited since 2016. Phone from the state licence record. Owner Steve Stufflebeem.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-superior-wood-floors-tile-fzi0sg": {
@@ -1040,7 +1040,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-the-roofing-company-dubuque": {
@@ -1048,7 +1048,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-11 | no website | 4.7 stars across 41 Google reviews | owner Daniel Heim answers the phone himself | Tier A, score 75 | Dubuque, drivable for an in-person close | ENRICHMENT ATTEMPT 2026-10-23 - DROPPED at identity gate: Google listing 'The Roofing Company', 995 N Booth St, Dubuque (4.6/48) shows (563) 495-8746 and a Website button, not (563) 583-3609. Same number appears on Professional Roofing and TRC Roofing -Dubuque. Cannot confirm it is the same business; nothing used.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-tile-pros-webstercity": {
@@ -1074,7 +1074,7 @@
   "fb": "https://www.facebook.com/165462856813089/",
   "note": "FB: only result, exact business name | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHMENT ATTEMPT 2026-09-27 - DROPPED: fb field points at an auto-generated 'Unofficial Page' (0 followers, only a 2018 Tupperware event) - carries (641) 585-5445 but no content; no GBP (Maps returned Nelson Plumbing Heating & Elec and North Iowa Plumbing Heating). Nothing harvestable.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-tr-painting-victor": {
@@ -1082,7 +1082,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-18 (company 347220017894) | contact 554356756193 (Cory L Timm, Owner) | NO-WEBSITE FINDING, METHOD = search-index absence + domain-scoped search, NOT a live browser load (no Chrome and no in-app browser on this unattended run). (1) Plain name+city WebSearch returned only BBB, BuildZoom, a BBB category page and YellowPages - zero first-party domain. (2) Domain-scoped WebSearch: trpaintingllc.com = 'T&R Painting LLC' of KENTUCKY (namesake, different name and state); trpainting.com = 'Todd Robinson Painting' of Tumwater WASHINGTON (namesake); trpaintingiowa.com = no links. (3) BBB profile carries no 'Visit Website' button (pool signal 2026-09-15). Confidence HIGH. | REVENUE: Iowa contractor registration C142230 verified ACTIVE by BuildZoom as of June 2026; $25,000 surety bond on file; BuildZoom score 92 = top 32% of 39,764 Iowa licensed contractors; in business since 2/13/2017 (9 years); BBB Accredited A+ since 7/11/2024; 609 Williams St, Victor IA 52347. | CALL WARNINGS: two unrelated namesakes (KY and WA) - do not imply he has a site; the 11-25-2025 license date is a RENEWAL, not a start date. | PHONE ONLY - no Facebook page found.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-tree-cutters-council-bluffs-t4x9pb": {
@@ -1090,7 +1090,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-07 (company 338481182457) | added 2026-08-05 | no website, no Facebook page found | 5.0 across 132 reviews | BBB A+ accredited since 2017 | 16-county area IA+NE | cash/check only | phone from BBB profile | 2026-10-07: NOW HAS WEBSITES - treecutterscb.pro and tree-cutters.vercel.app both list (712) 355-1032 (Sep 2026). Not a no-website prospect any more; re-qualify before dialing.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-tsq-metals-dubuque": {
@@ -1146,7 +1146,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-01 (company 343387561712) | contact 544356517622 | NO-WEBSITE verified live in Chrome 2026-09-01: weberconstructionelectric.com FAILS TO RESOLVE (Chrome error page); weberconstructionandelectric.com serves no business site. BBB profile has NO 'Visit Website' button. CAUTION: the generic domain weberelectric.com resolves to a GoDaddy /lander parked page but is NOT attributable to this business - common-name coincidence, do not use it as the hook. REVENUE: 36 yrs, started 1/1/1990, sole proprietor Randy Weber - longest track record in this batch. Runs BOTH electrical and general construction from one shop, unusual for a town this size and the real differentiator. Wadena is in Clayton County, ~40 min from Dubuque. DO NOT ASSERT LICENCE STATUS: no Iowa electrical licence-board lookup was run this batch.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-wernimont-electric-pomeroy": {
@@ -1154,7 +1154,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-09 (company 345336523489) | contact 549150369512 (Milo Wernimont, Owner) | NO-WEBSITE VERIFIED LIVE IN CHROME 2026-09-09: wernimontelectric.com and wernimontelectricandconstruction.com both fail to resolve (browser error pages). BBB profile has NO 'Visit Website' button - same-session control profile DID show one. Presence is directory-only (Yellowpages, Manta, BuildZoom, CMac, TheBlueBook ProView). TheBlueBook ProView page is CAPTCHA-gated and could NOT be opened, so nothing is claimed about its contents. | REVENUE: started 1/1/2007 (19 yrs), BBB Accredited A+ since 8/17/2020, Class B Iowa electrical licence plus six further licences on file, TheBlueBook commercial-buyer listing, two phone lines. | NAMESAKE WARNING: 'Jason Wernimont Electric' of Linn Grove IA is a DIFFERENT owner and DOES have a live site. Do not conflate. | Alt phone (712) 468-2314. | PHONE ONLY - no Facebook page found.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-widick-roofing-construction-jakbn0": {
@@ -1162,7 +1162,7 @@
   "fb": "",
   "note": "",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-winegar-plumbing-h4kq7m": {
@@ -1170,7 +1170,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-05 (company 344298319580) | contact 546984198882 Craig Winegar | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: winegarplumbing.com and www both fail to resolve, BBB renders no 'Visit Website' button | owner Craig Winegar President (Matt VP, Wendy Sec/Treas) from BBB | revenue proof: 34 yrs (started 11/1/1991), Corporation inc 2012, ~4 staff, ~$288.9K est revenue, Craig holds 4 Iowa licences incl hydronics | phone (563) 652-4202 from BBB (pool row had 528-0552 which is a wrong digit; BBB alt is 528-0554) | PHONE ONLY | WARNING: winegarandsonplumbing.com is an unrelated MARYLAND namesake, verified in Chrome - never reference it",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-woodhouse-lee-concrete-t8rv2c": {
@@ -1178,7 +1178,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-05 (company 344303723218) | contact 547137643240 Tom Woodhouse | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: woodhouseandlee.com, woodhouselee.com and woodhouseandleeconstruction.com all fail to resolve, BBB renders no 'Visit Website' button; only web presence is a Thryv/localsearch.com rented template | owner Tom Woodhouse President (Mary VP) from BBB | revenue proof: 43 yrs (started 1/1/1983), Corporation inc 1986, BBB A+ accredited since 9/2/2002, commercial + residential + snow removal | phone (515) 989-3893 from BBB/Yelp | PHONE ONLY | HOOK: the Thryv page carries 515-809-0634, a DIFFERENT number than their real one",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-woodys-heating-air-west-branch": {
@@ -1186,7 +1186,7 @@
   "fb": false,
   "note": "in HubSpot 2026-08-19 (company 340907598566, contact 537719367409) | BBB renders NO Visit Website button | woodysheatingandair.com tested live in Chrome 2026-08-19 -> browser error page, dead | 27 yrs since 1999, BBB A+, 4.32 over 12 reviews | does replacements and remodel work, not just service calls | secondary number 319-430-2743 | no-website RE-VERIFIED 2026-08-21 in Chrome: woodysheatingandair.com = NXDOMAIN | ENRICHMENT ATTEMPT 2026-10-22 - DROPPED: identity FAIL: Maps 'Woody's Heating and Air Conditioning' is Ottumwa IA, (641) 682-3407, not West Branch (319) 643-4084. Namesake.",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "ia-ym-construction-albia-p4m2vt": {
@@ -1194,7 +1194,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-31 (company 343289036530) | contact 544035169008 | NO-WEBSITE verified live in Chrome 2026-08-31: ymconstructionllc.com, ymconstruction.net AND ymconstructioniowa.com all return browser error pages; BBB profile has no Visit Website button and no Additional Websites section. REVENUE: LLC incorporated 2/12/2010, operating since 6/1/2016, BBB Accredited since 10/8/2018, BBB categories include Commercial Roofing (not a one-truck outfit). Owner Monroe Shrock. DO NOT CONFUSE with Rubel Roofing & Construction, the other Albia IA prospect already in the library.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-ag-lawn-order-coulterville": {
@@ -1202,7 +1202,7 @@
   "fb": "",
   "note": "Childhood friend of Ricky (AG Lawn & Order, FB page id 61562503043437). Rebuilt v2 2026-10-21: logo + 4 real job photos from his FB, phone (618) 571-1394 from FB contact info. Offer: free mockup, he pays hosting ~$100 + a review. Not a cold prospect. Booked-up post on FB (spring), payments via Jobber.",
   "photos": "real",
-  "ready": false,
+  "ready": true,
   "stage": "none"
  },
  "il-aldos-concrete-landscaping-5j51rs": {
@@ -1220,7 +1220,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-17 (company 347242723022) | contact 553902872264 (Robert Ellett, Owner) | NO-WEBSITE FINDING: verified 2026-09-17 without a browser (none available on this scheduled run): (1) the CIB AGC member profile has NO website line at all, where every other profile on that source that has a site prints a clickable URL under phone/fax; (2) the profile's contact email is a protonmail.com address rather than a company domain; (3) domain-scoped WebSearch on allwallcoatings.com, all-wallcoatings.com and allwallcoatingsllc.com each returned ZERO links - every result for this business is a third-party directory (Blue Book, D&B, Yahoo Local, NAPC, G2X GovCon). Confidence HIGH. | REVENUE: commercial and industrial contractor, not residential side work. Service-Disabled Veteran-Owned Small Business with a federal contracting registration (UEI UTMFLLEFJMV3). Owner Robert Ellett has been IUPAT since 1993. Member of Central Illinois Builders of AGC. Listed in The Blue Book network since 2021. 3343 Gifford Ave, Armstrong IL - ZIP not independently verified, left blank in HubSpot on purpose. | PHONE ONLY - no Facebook page found.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-allenhouse-xyf77w": {
@@ -1228,7 +1228,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: Google 'Allen House Inc' 828 E Jackson Macomb (309) 837-1554 matches, but 3.0/1 and no photos - nothing harvestable.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-anderson-roofing-bfthqu": {
@@ -1244,7 +1244,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | EMAIL FOUND | union signatory Local 21, MBE/WBE certified | $1M-$10M contracts, 10-50 employees | historic masonry preservation",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-b-and-sons-lawncare-peoria": {
@@ -1252,7 +1252,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | ZERO digital footprint - no site, no FB, no email | strong pitch angle | owner single-sourced to BBB",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-bentley-construction-carlinville": {
@@ -1268,7 +1268,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-27 (company 348859282140) | No-website VERIFIED 2026-09-27 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) LIVE web_fetch of the full BBB profile HTML (bbb.org/us/il/canton/profile/tree-service/big-jims-tree-service-0724-90008929): no 'Visit Website' element and no Additional Websites field anywhere on the page - the absence was read off the page, not inferred from a scrape summary. (2) Domain-scoped WebSearch across bigjimstreeservicecanton.com / bigjimstree.com / bigjimstreeserviceil.com returned ZERO links. (3) Plain WebSearch of name + city + owner surfaced only BBB, a Facebook page, YellowPages and D&B. Confidence HIGH. Owner James Kem per BBB Business Management. REVENUE PROOF: BBB 'Years in Business: 27', started 1/1/1999 and started locally 1/1/1999; certified with the State of Illinois AND with Fulton County (two separate certifications); BBB file open since 6/16/2008; two working lines, (309) 668-3264 and (309) 224-1205. CALL WARNINGS: bigjimstreeservice.com is a DIFFERENT Big Jim's Tree Service in Vernal Utah - do not cite it; BBB is 'Not Rated' for insufficient information, not for complaints; a directory summary says 'since 2005' against BBB's 1999, so say 'coming up on thirty years' rather than a hard number. | 2026-10-07: their FB page (profile.php?id=100057039807001, phone + Canton address match) has a latest post reading just 'Closed'. Confirm they are still operating before dialing.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-blondell-plumbing-moline": {
@@ -1292,7 +1292,7 @@
   "fb": true,
   "note": "in HubSpot 2026-08-19 (company 340907598567, contact 537700738772) | BBB renders NO Visit Website button, control-verified | breckenkamppainting.com tested live in Chrome 2026-08-19 -> browser error page, dead | BBB A+, 16 yrs since 2010 | IUPAT union, Painters DC 58 signatory | Bluebook/Procore across 7 CSI divisions | sole proprietorship despite Inc in the name | address conflict: BBB 3820 Stonegate Rd vs Yelp 5410 S 24th St | no-website RE-VERIFIED 2026-08-21 in Chrome: breckenkamppainting.com = NXDOMAIN",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-budget-rooter-535r60": {
@@ -1300,7 +1300,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-cover-electric-peoria": {
@@ -1308,7 +1308,7 @@
   "fb": false,
   "note": "in HubSpot 2026-08-19 (company 340893225687, contact 537476297429) | BBB renders NO Visit Website button, control-verified | IBEW Local 34/NECA directory prints URLs for ~35 of ~45 signatories and none for Cover | coverelectric.com tested live in Chrome 2026-08-19 -> REDIRECTS TO /lander, PARKED DOMAIN | 56 yrs since 1970, IBEW 34 signatory, NECA member, +Five warranty contractor | Manta revenue estimate is modelled, do not quote it | no-website RE-VERIFIED 2026-08-21 in Chrome: coverelectric.com redirects to /lander = PARKED DOMAIN (strong hook)",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-cranford-plumbing-dunlap": {
@@ -1334,7 +1334,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-15 (company 340442835681) | NO-WEBSITE VERIFIED 2026-08-15: designedroofingsystems.com and .net both fail to resolve (loaded live in Chrome, browser error page); designedroofing.com is an unrelated Ontario Canada contractor; CIB AGC member profile renders the website field as the literal string http://NULL; BBB profile has no website field at all. REVENUE: $1,135,000 Illinois Capital Development Board emergency award 2024-07-24 (ref 102-040-011, Dickson Mounds State Museum, ~24,000 s.f. ballasted EPDM + ~700 l.f. coping tuckpointing); in business since 9/1/1990; 80 permitted projects; BuildZoom 91 = top 37% of 65,686 IL contractors; IDFPR roofing license 104006217; CIB AGC member. PHONE SOURCE: BBB profile 0724-3004377, corroborated at cibagc.org. PHONE ONLY, no Facebook page. CAUTION: BBB Not Rated / not accredited - do not pitch reputation; do not name the Corporate Secretary (BBB says Carl Anders, CIB AGC says Joe Anders); do not raise the Dickson Mounds artifact water damage - that was the old 1969 roof they were hired to fix. OPEN: ILSOS entity status CAPTCHA-blocked, unverified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-dewco-insulation-8uet11": {
@@ -1342,7 +1342,7 @@
   "fb": "",
   "note": "",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-dl-excavating-liberty": {
@@ -1368,7 +1368,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-elby-smith-sawmill-m2v8dc": {
@@ -1376,7 +1376,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-30 (company 342988477140) | contact 543573224154 | NO-WEBSITE verified live in Chrome 2026-08-30: elbysmith.com, elbysmithconstruction.com and elbysmithcustomsawmill.com all error pages; BBB has no Visit Website button and no Additional Websites section - contact is three BBB email forms only. REVENUE: 19 BBB trade categories, owns a working sawmill, BBB A+ accredited 8/2025, started 2/2021 (5 yrs - thinnest proof in this batch). NAME CAVEAT: owner of record is Joseph E Smith, not 'Elby'. IL SOS/IDFPR lookups are CAPTCHA-gated and were NOT run.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-eric-sebree-construction-lewistown": {
@@ -1400,7 +1400,7 @@
   "fb": "https://www.facebook.com/foxsrepairandremodeling",
   "note": "in HubSpot 2026-09-01 (company 343318705898) | contact 544351868619 | NO-WEBSITE verified live in Chrome 2026-09-01: foxsrepairandremodeling.com FAILS TO RESOLVE (Chrome error page); foxsrepair.com serves no business site. BBB profile has NO 'Visit Website' button and lists no dedicated domain. REVENUE: 12 yrs, LLC formed 8/11/2014, owner Brian Fox, 1 employee (true owner-operator). THREE positive written customer reviews on the BBB file - bathroom remodel, kitchen remodel, general handyman. BBB categories: remodeling, painting, handyman, drywall, bath/kitchen remodel. NOTE: Freeport IL is already a Fuehrer Painting location-page town, so UNC has content footprint in this market. | ENRICHMENT ATTEMPT 2026-10-07 - SKIPPED: FB page facebook.com/foxsrepairandremodeling matches name + Freeport + (815) 291-8369, but 1 review, ~10 low-res photos, and the latest floor-install post credits 'Brian's Handyman Service' - photo attribution ambiguous, not used.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none",
   "fb_dm": {
    "t1_skipped": "2026-11-20",
@@ -1413,7 +1413,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | no website | BBB only source | possible FB page with 'Connstruction' typo - unverified, eyeball manually | since 2019",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-gerard-tuck-pointing-0m1wfw": {
@@ -1450,7 +1450,7 @@
   "fb": true,
   "note": "in HubSpot 2026-08-19 (company 341027490547, contact 537700738770) | BBB website field points at Facebook | gmsipes.com (their staff email domain) tested live in Chrome 2026-08-19 -> RESOLVES but serves an UNDER CONSTRUCTION placeholder: logo, (c) 2026 line, nav links only, no content | FMCSA USDOT 2015080 ACTIVE, 5 power units, 6 drivers, 0 crashes | named on IDOT contract awards | AGC of Illinois member since 2021 | no-website RE-VERIFIED 2026-08-21 in Chrome: gmsipesconstruction.com = NXDOMAIN | ENRICHMENT ATTEMPT 2026-10-22 - DROPPED: identity passes (503 E Adams St, Rushville, (217) 322-6543) but 4.6/8 with no photos, no website, reviews mostly one-liners ('Good'). Nothing harvestable.",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-granite-city-termite-pest": {
@@ -1458,7 +1458,7 @@
   "fb": "",
   "note": "in HubSpot 2026-10-08 (company 351464412905) | No-website VERIFIED 2026-10-08, unattended run, no browser, method = directory signal + same-office control + domain-scoped search + extended blocked-domain brand search: (1) BBB profile carries NO 'Visit Website' element (direct fetch this session; also absent on /details and /customer-reviews) -- same-session CONTROL Madison County Termite & Pest Control LLC (Edwardsville IL, SAME BBB category and SAME office prefix 0734) DID render one -> Madisoncountypest.com, so the absence is real; (2) domain-scoped search on granitecitytermite.com, granitecitypestcontrol.com and granitecitytermitepest.com returned ZERO links; (3) extended brand search with bbb.org/yelp.com/yellowpages.com blocked surfaced only aggregators, no owned domain; (4) FALSE POSITIVE RUN DOWN: directories auto-fill granitecity.com -- that is a Wildfire Internet city portal for the town, not theirs. CONFIDENCE HIGH. Owner Ms. Fay Barnett (BBB principal contact); 'Bill Barnett' is named as owner in a Yahoo Local caption/review and signs a Birdeye reply -- ASK who you have. Revenue proof: BBB started 1/1/1984 (42 yrs), incorporated, BBB file open since 2005, 12 reviews 4.5 avg via Birdeye, Saturday 8-12 hours on top of weekdays, fixed storefront at 2818 Nameoki Rd, runs Termidor and the Advance Termite Bait System (restricted-use, licensed applicator only). Facebook presence likely (4 FB-sourced reviews) but no URL retrievable -- PHONE ONLY. Alt phone (618) 215-6791 on a Claims Pages record, unverified. CALL WARNINGS: (a) BBB rating is NOT RATED -- no rating to quote; (b) SEVERE founding-year conflict (BBB 1984 vs YP '59 years'/'since 1967' vs 'over 40 years') -- do NOT state a year, ask; (c) visible reviews are 8-10 years old -- do not call them recently reviewed; (d) BBB complaint count never renders -- do not claim zero complaints; (e) IL SOS/IDFPR and pesticide licence NOT checked (CAPTCHA-gated). PAGE NOT LIVE YET: this batch could not be pushed (proxy refuses push for this repo from the scheduled cloud task) -- flip ready to true once the push lands and the URL loads. | NIGHTLY 2026-11-26 SCREEN: Google Maps shows no matching listing in the results (Gateway, Madison County, Swat and Garella are different businesses). Stays PRIMED.",
   "photos": 0,
-  "ready": false,
+  "ready": true,
   "stage": "none"
  },
  "il-granite-style-design-8lquwv": {
@@ -1514,7 +1514,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-ii-bulls-mechanical-5cswbm": {
@@ -1532,7 +1532,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-22 (company 348107422396) | contact 556273524455 (David H. Donahue, President) | NO-WEBSITE VERIFIED 2026-09-22 by the TWO-TEST method, NO BROWSER on this unattended run: (1) plain WebSearch 'J.A. Fritch Peoria sheet metal heating' plus an owner-targeted second search returned Peoria Chamber, BBB, D&B, Bloomberg, Procore, Yelp, betterbuiltci, hvacservice.io and Nextdoor - all aggregators or memberships. The only Fritch domain in the set is fritchheating.com, which is a DIFFERENT company (see call warning). (2) domain-scoped WebSearch across jafritch.com / jafritchandsons.com / fritchsons.com returned ZERO links. Third signal: sourced from the westcentralbtc.org SMART Local 1 sheet metal directory, a section that prints a website line for essentially every other contractor listed - this entry had none. Confidence HIGH. | REVENUE PROOF STRONG: founded in Peoria in the early 1930s, ~94 years and four generations; industrial and commercial sheet metal contractor with its own fabrication shop at 1016 NE Adams St; union signatory listed in the SMART Local 1 building-trades directory; Greater Peoria Chamber member; carries D&B, Bloomberg and Procore construction-network profiles. | CALL WARNING, THE BIG ONE: Fritch Heating & Cooling (fritchheating.com) is a SEPARATE related company - founder's grandson Michael J. Fritch split it off in 1981 for the residential market and it is a well-known Peoria consumer brand with a full website. Do NOT open with 'you have no website' as though you missed it; he will assume you have confused him with the relatives' company and hang up. Lead with the industrial/commercial side having no web presence of its own while the residential spin-off does. Founding year prints as 1931 on BBB and 1932 in a Peoria Magazine feature - say 'since the 1930s', never a year.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-jc-construction-gutters-odin": {
@@ -1586,7 +1586,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-kvi-electrical-eureka": {
@@ -1594,7 +1594,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-21 (company 347814818497) | contact 555793485551 (Scott McKnight, President) | NO-WEBSITE VERIFIED 2026-09-21 by the TWO-TEST method, NO BROWSER on this unattended run: (1) plain WebSearch 'KVI Inc Eureka Illinois electrical contractor' returned zero first-party domains - only Dun & Bradstreet, an Illinois Commerce Commission docket PDF, betterbuiltci.com, the westcentralbtc.org IBEW directory PDF, buzzfile, ezlocal and cylex; (2) domain-scoped WebSearch across kviinc.com / kvi-inc.com / kvielectric.com / kviinc.net returned ZERO links. Original signal: no website line in the IBEW Local 34 Commercial & Industrial listing while neighbouring entries print one. Confidence HIGH. | REVENUE PROOF STRONG: D&B models ~$629,293 annual revenue at ~6 employees, ~14 yrs in electrical work; IBEW signatory listed in BOTH the Local 34 (Peoria) and Local 16 contractor directories, so manpower scales through the hall; on record in Illinois Commerce Commission docket P2023-0432, i.e. utility-side work. | CALL WARNING: this is an INDUSTRIAL buyer, not residential - the lead-gen pitch will not land; the value is bid-shortlist credibility and recruiting. NEVER quote the $629K D&B figure back to him, it is a modelled estimate not filed accounts. One aggregator (ezlocal) miscategorises KVI as a 'Manufacturer' - do not open with that frame. No Facebook page - phone only.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-landgrebe-interior-springfield": {
@@ -1602,7 +1602,7 @@
   "fb": false,
   "note": "in HubSpot 2026-08-18 (company 339032405697) | record created 2026-08-11 but the mockup URL it carried was never built and 404'd for a week - page built 2026-08-18 at that same slug, record repaired not duplicated | landgrebeconstruction.com re-tested live in Chrome 2026-08-18 -> Chrome error page, mail-only domain | CIB AGC profile shows website field as literal 'http://NULL' | IL SOS file 56630996 CORP ACTIVE | IL Treasurer sole-source contract Oct 2021, Marine Bank Building, $93/hr prevailing wage | trade_type corrected Insulation -> General Contractor",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-mansfield-electric-6jy0pj": {
@@ -1610,7 +1610,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-mccoy-concrete-streator": {
@@ -1636,7 +1636,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-28 (company 348738411244) | No-website VERIFIED 2026-09-28 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) LIVE web_fetch of the full BBB profile HTML (bbb.org/us/il/quincy/profile/insulation-contractors/mixer-insulation-inc-0734-310618644): the profile carries a tel link and an 'Email Business' link and NO 'Visit Website' element at all. (2) PLAIN WebSearch of name + city + owner surfaced only BBB, homeyou, D&B, YellowPages, Manta and chamberofcommerce.com - no first-party domain. (3) DOMAIN-SCOPED WebSearch on mixerinsulation.com returned ZERO links. Confidence HIGH. Owner Robert 'Rob' Mixer per BBB Business Management; 'Rob Mixer Insulation' is the registered alternate name on the same profile. REVENUE PROOF: 25 years - started 1/1/2001, incorporated; BBB A+ with no complaints; D&B directory estimates approx $332,969 revenue on 5 employees, so a real crew not a one-truck operation; FMCSA DOT-registered, so own trucks; fixed street address at 200 Maine St. CALL WARNINGS: the revenue and headcount figures are third-party DIRECTORY ESTIMATES - do not quote them back to him as fact. ZIP conflict: BBB says 62301, Manta says 62305; confirm on the call.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-murray-custom-cabinetry-gh5alo": {
@@ -1644,7 +1644,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-neumans-insulation-springfield": {
@@ -1652,7 +1652,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-11 | no website | 4.5 stars across 65 reviews | family owned 34 years, Gary Neuman | insulation plus siding and small remodeling | ENRICHMENT ATTEMPT 2026-10-23 - DROPPED: no Google Business Profile found by name+city or by phone (217) 717-9515 (Maps: no results); no Facebook page on record. Nothing harvestable.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-north-park-heating-i211nr": {
@@ -1680,7 +1680,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-08 (company 338635461308) | no website: owns NO domain at all, company email is on mac.com; novapainting.com and novapaintingdecorating.com loaded live in browser 2026-08-08 -> error pages; novapaintinginc.com no A record; BBB + NIBCA website fields blank; Blue Book shows 'Phone/Alt Phone' where peers show 'Phone Website' | no FB found, PHONE ONLY | revenue proof: union shop (PDC 30 employer list), bonded to $500,000 public/private, Blue Book since 2000, NIBCA member | phone from BBB, matched by Blue Book | THREE numbers in circulation: (815) 229-8780 primary, (815) 703-5226 alt, NIBCA prints 815.703-4836 | mailing PO Box 7413 Rockford 61126; address conflict vs Belvidere 5316 Waters Bend Dr | DO NOT RAISE: Rockford Chamber listing is dead; MBE flag is self-reported; Don Bunjes as owner is unconfirmed - ask for Jennifer; no headcount exists anywhere so don't guess their size",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-paint-productions-km5ojd": {
@@ -1688,7 +1688,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-papas-painting-drywall-lincoln": {
@@ -1696,7 +1696,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | NO website and NO Facebook - strong web-presence pitch | BBB A+ accredited 2025 | dba Macmar Industries LLC",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-pikuza-electric-moline": {
@@ -1704,7 +1704,7 @@
   "fb": "https://www.facebook.com/pikuzaelectric/",
   "note": "in HubSpot 2026-08-04 | CORRECTED 2026-08-25: pikuzaelectric.com is LIVE and PARKED - unbranded electrician lead-gen page, banner states 'Parked domain... no affiliation with prior owner or business', all CTAs dial (833) 763-0280 not their (309) 762-0819. Prior note said only that the GBP site 404s; that understated the hook. Old pikuzaelectric.business.site still 404s. Verified in Chrome 2026-08-25. | 188 permits, BuildZoom top 16% of IL contractors | ENRICHMENT ATTEMPT 2026-09-26 - DROPPED, BUSINESS MAY BE CLOSED: the Google listing that carries Pikuza's reviews (Sue B. naming Ed) is now titled 'Not now' and marked PERMANENTLY CLOSED; FB page last posted ~2019, photos from 2016, domain lapsed/parked. Logo + 4 photos were harvested and NOT shipped. Confirm they are still operating before dialling or enriching.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-precision-tree-peoria": {
@@ -1712,7 +1712,7 @@
   "fb": "",
   "note": "in HubSpot 2026-10-08 (company 351464412906) | No-website VERIFIED 2026-10-08, unattended run, no browser, method = directory signal + same-region control + 12-domain domain-scoped sweep + extended blocked-domain brand search: (1) BBB profile carries NO 'Visit Website' element (direct fetch this session) -- same-session CONTROL Bennett & Sons Tree Service (Peoria Heights IL, SAME 0724 region and SAME tree-service category) DID render one -> bennetttree.com; (2) twelve domains tested across two passes (precisiontreeservicepeoria.com, precisiontreeserviceinc.com, precisiontreeil.com, precisiontreepeoria.com, pretree.com, pretreeservice.com, precisiontree.com, precisiontreeservice.net, precisiontreeinc.com and others) -- all either zero links or a DIFFERENT company; (3) extended search on name + Peoria + the verified phone 208-1568 with the namesake domain blocked returned only Claims Pages, a city directory and one PAID promotional listing -- no owned domain; (4) supporting signal: published business email is pretree@comcast.net, an ISP address not a domain address. CONFIDENCE HIGH. Owner Mr. Michael Wilkins, President (BBB principal contact). Revenue proof: BBB started 5/1/1998 (28 yrs), INCORPORATED, BBB A+, BBB file open since 5/13/1999, and a book that includes LOT CLEARING, hazardous/storm-damage clean-up and EMERALD ASH BORER PREVENTATIVE TREATMENT -- a plant-health-care line most cut-and-chip outfits do not offer. No Facebook for the Peoria company -- PHONE ONLY. CALL WARNINGS: (a) ***WORST NAMESAKE RISK IN THE LIBRARY*** -- a DIFFERENT company in Ryland Heights KY uses the IDENTICAL legal name 'Precision Tree Service, Inc.' and runs a full site at precisiontreeinc.com, phone (859) 484-8887 (verified by direct fetch this session); at least ten more namesakes exist (Mazon IL, Wisconsin, North Carolina, Charles City IA, Eatonton GA, plus five out-of-state USDOT carriers). NEVER cite reviews, photos or 'work I saw online' -- it is someone else's. Confirm you have Michael Wilkins in Peoria first. (b) founding-year conflict (BBB 5/1/1998 vs a promo page claiming 1996) -- do not state a year; (c) UNVERIFIED CLAIMS on a paid 'Spotlight' page at countyadvisoryboard.com (ISA Certified Arborist 18 yrs, tree risk assessment certified, 21 yrs Army engineer, Peoria Academy of Science) -- self-described, treat as questions not facts; (d) 0 BBB reviews, no review count anywhere; (e) no USDOT, so no fleet proof; (f) address is residential in character, may be home-based -- do not comment on premises; (g) IL SOS/IDFPR NOT checked. PAGE NOT LIVE YET: this batch could not be pushed (proxy refuses push for this repo from the scheduled cloud task) -- flip ready to true once the push lands and the URL loads. | NIGHTLY 2026-11-25 SCREEN: Maps returns 'Precision tree services', 306 Muller Rd, (309) 657-7069 with a website: phone differs from the page's (309) 208-1568, identity not established. Nothing used; stays PRIMED.",
   "photos": 0,
-  "ready": false,
+  "ready": true,
   "stage": "none"
  },
  "il-r-maquet-plumbing-pekin": {
@@ -1757,7 +1757,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-rns-electric-washington-h6q3zn": {
@@ -1783,7 +1783,7 @@
   "fb": "https://www.facebook.com/p/Serranos-Concrete-100068212158702/",
   "note": "in HubSpot 2026-08-04 | no website | co-owner implies 2nd principal, possibly Hulisses/Ulises Serrano | since 2001 | RE-VERIFIED 2026-08-25 (Chrome): serranosconcrete.com does not resolve, browser error page. | ENRICHMENT ATTEMPT 2026-09-26 - SKIPPED: FB page empty; GBP 3.7 from 3 incl. a complaint; only asset is a ~300px photo of a business card - too low-res for a logo.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none",
   "fb_dm": {
    "t1_skipped": "2026-11-20",
@@ -1796,7 +1796,7 @@
   "fb": "https://www.facebook.com/2018brett/",
   "note": "in HubSpot 2026-08-09 (company 338767896305) | no website: sewardmasonryinc.com loaded live in browser 2026-08-09 -> RESOLVES, title 'Seward Masonry Inc.', body is literally the two words 'Under Construction' (hosting placeholder); sewardmasonry.com -> does not resolve; FB Intro lists phone + email, no website link. They own the domain (company email runs on it) and never built a site. Found via the http://NULL inverted signal in the CIB AGC website field | revenue proof: Bricklayers Local 8 UNION SIGNATORY listed in the 2025 Construction Contractors Directory, member of TWO trade associations (CIB AGC + Southern Illinois Builders Association), listed on Procore and ConstructConnect, FB 148 followers / 100% recommend across 5 reviews with a 2026-07-16 post drawing 107 reactions | phone, fax, address, owner and the http://NULL field all confirmed directly on https://cibagc.org/cm-business/seward-masonry-inc/ 2026-08-09 | IL SOS File #71044874 CORP ACTIVE eff. 01-11-2017, agent BRETT A. SEWARD | CORRECTED: Procore lists 798 Park St, correct address is 812 Park St. CIB AGC lists them as ASSOCIATE member, not full contractor member | DO NOT RAISE: don't assert years in business (SOS incorporation 2017 but firm reads older); a recent widely-shared FB post honours 'Joann Seward' as 'one of the best all around masons and mason tenders' - reads celebratory not memorial, but DO NOT assume and DO NOT bring it up cold | ENRICHMENT ATTEMPT 2026-10-21 - SKIPPED: FB identity passes (Seward Masonry Inc., Taylor Springs, (217) 532-3213, 5 FB reviews) but no logo, no GBP checked, and the only job photos (scaffold on a brick school, foundation dig) are retrievable only as ~700px screen captures. Not built.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none",
   "fb_dm": {
    "t1_skipped": "2026-11-20",
@@ -1809,7 +1809,7 @@
   "fb": "https://www.facebook.com/p/Sewell-Brothers-Tree-Experts-100089526379977/",
   "note": "in HubSpot 2026-08-04 | sewellbrothers.com DEAD - domain no longer resolves, BBB lists FB as their web presence | BBB A+ since 1993, est 1963 | ENRICHMENT ATTEMPT 2026-09-26 - DROPPED, nothing harvestable: FB page identity matches (Bartonville, (309) 697-1668) but the profile image is clip-art, posts are shared articles, 2 FB reviews; Google Maps search returns Leveled Up Tree & Crane (a different company) - no Sewell GBP. | 2026-10-07: BBB profile has 0 reviews; Maps by address still returns no Sewell listing. Nothing new.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-sisson-lawn-landscaping-sterling": {
@@ -1868,7 +1868,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-08 (company 338725414604) | no website: tobinbrothers.com loaded live in browser 2026-08-08 -> Chrome error page, domain owned but serves nothing; tobinbros.com no A record; CIB AGC website field = literal 'http://NULL' | no FB found, PHONE ONLY | revenue proof: 63 years, started 1963-01-01, BBB file since 1985, CIB AGC + MIMCA member, own fax line | phone from BBB, matched by CIB AGC + Blue Book | alt (309) 208-6124 | DO NOT RAISE: don't say 'no website' - they own the domain, lead with 'it's sitting empty'; zero reviews; entity/IDPH licence unverified (IL SOS + IDFPR are CAPTCHA-gated)",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-toonco-painting-collinsville": {
@@ -1894,7 +1894,7 @@
   "fb": false,
   "note": "in HubSpot 2026-08-19 (company 340934618859, contact 537722340064) | BBB renders NO Visit Website button, control-verified vs Knapp Concrete | tqrfg.com (listed as their site on Procore) tested live in Chrome 2026-08-19 -> browser error page, DEAD - this closes the open question from the 2026-08-18 run | Roofers Local 69 signatory, IL licence 104012273 | revenue proof THIN | DO NOT MENTION the public complaint about unreturned calls | no-website RE-VERIFIED 2026-08-21 in Chrome: topqualityroofingco.com is LIVE but belongs to an UNRELATED Top Quality Roofing LLC in FLORIDA (407-782-2442, 'serving Florida since 1996'). Namesake only - Mount Zion IL firm still has no site. DO NOT let the call imply he already has a website",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "il-triple-d-roofing-wyoming": {
@@ -1971,7 +1971,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "landscaping-connercuts-racine": {
@@ -1999,7 +1999,7 @@
   "fb": "",
   "note": "",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "landscaping-zaisers-burlington": {
@@ -2023,7 +2023,7 @@
   "fb": "",
   "note": "FB: page surfaces alongside Dubuque directory listings — city context matches | ENRICH ATTEMPT 2026-09-28 - DROPPED at identity gate: the recorded fb page facebook.com/Sanders.Lawn.Landscape is 'Sanders Lawn Care and Landscaping' run by Damien Sanders in Union/Clark/Champaign County OHIO, (937) 505-7767, and announced a rename to Midwest Rolling Operations LLC - a different business from the Dubuque (563) 599-2244 prospect. fb field cleared. Still BASE.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "tree-service-cherry-new-berlin": {
@@ -2041,7 +2041,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-a1-pest-control-aslkvp": {
@@ -2049,7 +2049,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-aaa-roofing-wisconsin-dells": {
@@ -2065,7 +2065,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-27 (company 348743508703) | No-website VERIFIED 2026-09-27 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) BBB profile for AB Concrete, LLC (bbb.org/us/wi/wisc-rapids/profile/concrete-contractors/ab-concrete-llc-0694-44004084) carries no 'Visit Website' element and no Additional Websites field - recorded from a live profile HTML fetch at pool add time the same day, re-confirmed this run via a bbb.org-scoped search. (2) Domain-scoped WebSearch across abconcretellc.com / abconcretewi.com / ab-concrete.com / abconcrete.com - hits exist but ALL belong to other companies, see call warning. (3) Plain WebSearch of name + city + owner surfaced only BBB, The Blue Book, D&B, the wirapids.gov contractor PDF, YellowPages and homeyou. Confidence HIGH. Owner Todd J. Bloyd per BBB Business Management. REVENUE PROOF: started and incorporated 3/29/2004 as an LLC (22 years); on the City of Wisconsin Rapids 2026 approved Concrete Contractor list, which the city re-approves annually so it is current-year proof of trading; listed on The Blue Book ProView as a concrete subcontractor, i.e. GCs hire them; fixed commercial address at 11011 State Hwy 13 S plus a working fax line. BBB file open since 8/10/2005. CALL WARNINGS: abconcretellc.com is AB Concrete LLC of WESTMORELAND COUNTY PENNSYLVANIA (fetched and confirmed 2026-09-27) and ab-concrete.com is a separate concrete-supplies operation - do not tell Todd he has a site; BBB is 'Not Rated' for insufficient information; BBB prints 'Years in Business: 21' against a 3/29/2004 start date giving 22, so say 'twenty-plus years'.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-ae-painting-berlin": {
@@ -2083,7 +2083,7 @@
   "fb": "https://www.facebook.com/profile.php?id=100063951526700",
   "note": "in HubSpot 2026-08-04 | TWO dead domains alcarservices.com + alcarroofingandhomeimprovement.com - strong website pitch | alt phone (608) 782-1133 | BBB A+ since 1987 | RE-VERIFIED 2026-08-25 (Chrome): alcarservices.com still dead, browser error page. | ENRICHMENT ATTEMPT 2026-09-26 - DROPPED at identity gate: GBP 'Alcar Roofing & Home Improvement', 93 Copeland Ave La Crosse lists (608) 782-1133, not (608) 385-8871; FB page lists no phone. 3.8 from 13. | 2026-10-07: BBB ties (608) 385-8871 to 3006 Maple Dr; Google listing is 93 Copeland Ave (608) 782-1133, 3.8/13 mixed. Owner appears to be Allen Carder. Still not enriched.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-armada-coatings-bg1sus": {
@@ -2091,7 +2091,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-arteaga-construction-milwaukee": {
@@ -2099,7 +2099,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-15 (company 340321388257) | NO-WEBSITE VERIFIED 2026-08-15: arteagaconstruction.com resolves but redirects to /lander and serves a GoDaddy PARKED-DOMAIN page ('parked free, courtesy of GoDaddy.com / Get This Domain') - confirmed live in Chrome; a raw non-JS fetch returns an empty shell with no title and no body copy. BBB website field blank, no Visit Website button. WMA member directory shows no site link. arteagaconstructions.com and arteaga-construction.com belong to an unrelated SF Bay Area company. REVENUE: incorporated 1986; 39 permitted projects totaling $1,285,900, 15 in the last 3 years; BuildZoom 103 = top 10% of 94,017 WI contractors; Milwaukee HVAC license 862111 and WI DSPS 862111-HVACCONT both active July 2026; Milwaukee concrete license RWCL-25-00092 active; union shop, MBE/SBE; SAM-registered federal contractor, award 2025-10-09; City Hall, VA Madison and Tomah, USDA Forest Products Lab, UWM, Indian Community School. PHONE SOURCE: BBB profile 0694-14000209, corroborated at wma-online.org. PHONE ONLY, no Facebook. CAUTION: WisDOT DENIED their DBE application - never mention it; do not quote 'workforce over 100' (their own copy; ZoomInfo says 20-49); WI entity M048090 / Nicholas De Arteaga is a DIFFERENT company, do not attach it. OPEN: WI DFI status not directly confirmed (JS-gated); OpenCorporates indexes entity P023959.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-badgerland-bat-removal-madison": {
@@ -2115,7 +2115,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-25 (company 348478615249) | No-website VERIFIED 2026-09-25 by the two-test method plus a live BBB profile fetch - search-based only, NO BROWSER on this unattended run. (1) Live BBB profile HTML fetched at pool add-time showed NO 'Visit Website' element (non-accredited profile). (2) Domain-scoped WebSearch on bbselectric.com and bbselectricinc.com returned ZERO links. (3) An unscoped search on the literal string 'bbselectric.com' RESOLVED the ambiguity that had held this row since 2026-09-24: the aggregator summaries citing 'www.bbselectric.com' actually resolve to bbs-electric.com, a DIFFERENT BBS Electric in QUINCY ILLINOIS founded by a man named Brad. Not Doug's. Confidence HIGH on website. Owner Doug Bowar per BBB and HomeAdvisor. REVENUE PROOF IS THE WEAK POINT: established approximately 2002 per Buzzfile/Manta - about 20 years - incorporated, BBB A+ with file opened 5/17/2016, fixed commercial address at 8250 W Mineral Point Rd; but directories estimate approximately 2 staff and approximately $213k revenue. A real long-running shop, but a small one. QUALIFY BUDGET EARLY. CALL WARNINGS: do not mention BBS Electric of Quincy IL. TWO phone numbers in circulation - BBB lists (608) 575-3304, directories use (608) 798-3944; confirm which is his. BuildZoom also lists a 'Bowar Daniel A' licence locally, likely a relative - do not confuse them. No Facebook page found: PHONE ONLY.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-bdm-carpentry-muskego": {
@@ -2131,7 +2131,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-blaze-electric-ladysmith-b6q3wn": {
@@ -2198,7 +2198,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-24 (company 348576132815) | No-website VERIFIED 2026-09-24 by the two-test method plus a live BBB profile fetch - no browser on this unattended run. (1) Plain WebSearch Davenport Flooring Eau Claire Wisconsin David Davenport returned only BBB, Yelp and YellowPages - no owned domain. (2) Domain-scoped WebSearch on davenportflooring.com returned exactly one result: a GoDaddy lander reading davenportflooring.com is for sale - Buy now for $899. (3) The live BBB profile fetch confirmed no Visit Website button. Confidence HIGH on the website finding. THE HOOK: his own name domain is parked for sale at $899. Owner Mr. David Davenport per BBB Business Management and Principal Contacts. REVENUE PROOF IS THE WEAK POINT: started 4/1/2008 (18 years per BBB) at a fixed address, 4505 Fuller Ave, but no review count, crew size, fleet or commercial work was found - treat him as an owner-operator until the call says otherwise. CALL WARNINGS: BBB rating is Not Rated (insufficient information, NOT complaints) so do NOT reference an A+; davenporthardwoodflooring.com is a different business, likely Davenport IA; and Davey Hardwood Floors on Silvermine Dr is a separate Eau Claire flooring company with a confusingly similar name. No Facebook page found - phone only.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-daytonwood-painting-rfqreh": {
@@ -2225,7 +2225,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-24 (company 348402992847) | No-website VERIFIED 2026-09-24 by the two-test method, re-run on top of the 2026-09-23 pool verification - no browser on this unattended run. (1) Plain WebSearch \"Don's Concrete\" Racine WI Babington concrete sawing returned only BBB, two FMCSA-data aggregators (bubba.ai, newbizbot.ai) and HomeAdvisor category pages - no owned domain. (2) Domain-scoped WebSearch on donsconcrete.com, donsconcreteinc.com and donsconcretewi.com returned ZERO links. (3) The BBB profile carries no Visit Website button. Confidence HIGH. Owner Don (Donald William) Babington per BBB Business Management, corroborated by the FMCSA carrier record registered to DONALD WILLIAM BABINGTON dba Don's Concrete Inc; Tara Babington also listed as an officer. REVENUE PROOF - strongest in this batch: started 5/1/2008 (18 years), incorporated, ACTIVE registered motor carrier USDOT #1879517 running his own trucks, BBB A+, and he does both concrete sawing and flatwork where most crews sub the sawing out. Address 1820 Blake Ave, Racine WI 53404. CALL WARNINGS: Don's Concrete & Snow Removal in Eau Claire WI is a different company; he is A+ but NOT BBB-accredited. No Facebook page found - phone only.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-double-d-resurfacing-milwaukee": {
@@ -2233,7 +2233,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | no website, no FB, no email | since 1997 | bowling lane specialty not independently confirmed",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-four-seasons-landscaping-platteville": {
@@ -2249,7 +2249,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-27 (company 342354948809) | contact 541899711203 Justin Genteman | no-website RE-VERIFIED live in Chrome 2026-08-28: gentemanenterprises.com, gentemanconstruction.com and genteman.com all fail to resolve, BBB has no Visit Website button | revenue: 15 yrs, LLC since 2011, BBB A+ accredited since 2022, 35 BBB service categories, 2 service addresses | page BUILT AND PUBLISHED 2026-08-28 - 08-27 run created the CRM record but never pushed the page",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-greenway-pest-fredonia": {
@@ -2291,7 +2291,7 @@
   "fb": false,
   "note": "in HubSpot 2026-08-18 (company 340730623730) | BBB profile read live in Chrome 2026-08-18, NO Visit Website button, control-tested against Robison Construction | johnsheehanconstruction.com and sheehanconstruction.com both tested live in Chrome 2026-08-18 -> Chrome error pages, both dead | started 1991-05-01, 35 yrs, BBB A+ accredited 2018, 0 complaints | Blue Book listed since 2016 for GC sourcing, 3 counties | sole prop, crew size unconfirmed | PHONE ONLY",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-johnson-tree-care-monona": {
@@ -2299,7 +2299,7 @@
   "fb": "https://www.facebook.com/p/Johnson-Tree-Care-100063249816940/",
   "note": "in HubSpot 2026-08-04 | no website - BBB website field points to a Twitter account | address varies across directories | 2026-09-26 - NO LONGER A NO-WEBSITE PROSPECT: FB page links johnsontreecarellc.com, which now serves a live branded site ('Johnson Tree Care | ISA Certified Arborist & Tree Services Madison, WI'). Pull from the dial queue / recast as website-build pitch.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-kempen-masonry-pewaukee": {
@@ -2315,7 +2315,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-28 (company 342484270787 - PRE-EXISTING record created 2026-08-28 with a COMPLETELY EMPTY description, repaired in place this run, not duplicated; the 1 AM pool builder re-added this business as a fresh candidate the same night, so its HubSpot dedupe gave a false negative) | No-website VERIFIED 2026-09-28, search+fetch only - NO BROWSER on this unattended run. (1) BBB profile carries no 'Visit Website' element (live profile HTML fetched by the pool builder at add time, same day). (2) PLAIN WebSearch of name + city + owner surfaced only Nextdoor, D&B, Yelp, YellowPages, BuildZoom, amfibi, sheboyganlife.com, chamberofcommerce.com and all-contractors.com - no first-party domain. (3) UNSCOPED search on the bare domain string klunckmasonry.com returned ZERO links to that domain. Strongest corroboration: the published contact email is klunckmasonry@yahoo.com, which is what a business with no domain uses. Confidence HIGH. Owner Jim Klunck per BBB Business Management plus Nextdoor, Yelp and chamberofcommerce.com. REVENUE PROOF: 3.9 stars from 8 reviewers across Yelp and aggregators - real review volume; approx 2-5 staff per directories; listed on thebluebook.com as a commercial subcontractor, i.e. GCs hire them; published trade hours Mon-Fri 7:00 AM - 5:00 PM; fixed street address at 2704 S 18th St. CALL WARNINGS: UNRESOLVED FOUNDING-YEAR CONFLICT - chamberofcommerce.com says 'Since 1978', other directories say ~1991, and the BBB file was opened 1998 with no start date printed. Do NOT state a founding year or a years-in-business number. BBB profile is thin and Not Rated, so 'still trading' rests on the reviews, the Blue Book listing and the published hours, not on BBB.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-knock-out-property-washburn": {
@@ -2357,7 +2357,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-28 (company 348948847336) | No-website VERIFIED 2026-09-28 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) LIVE web_fetch of the full BBB profile HTML (bbb.org/us/wi/madison/profile/painting-contractors/midwest-painting-service-0694-1000029846): the profile carries a tel link, an 'Email Business' link and a 'Write a Review' link and NO 'Visit Website' element at all. (2) PLAIN WebSearch of name + city + owner surfaced only Alignable, Nextdoor, HomeAdvisor, BBB, Yelp, downtobid and competitors' own domains - no first-party domain. (3) DOMAIN-SCOPED WebSearch on midwestpaintingservice.com returned ZERO links. Confidence HIGH. Owner Dan Uhlir per BBB Business Management, corroborated by an Alignable recommendation naming him as owner. REVENUE PROOF: 30 years - started 3/1/1996 and started locally 3/1/1996, sole proprietorship; BBB A+; fixed street address at 706 Hintze Road; published hours Mon-Fri 9-5; listed under 9 BBB categories including Commercial Painting Contractors, so commercial as well as residential. No employee count or review volume available - that is the thin spot. CALL WARNINGS: none adverse. Housekeeping only - an unrelated 'Midwest Painting Pros' in Waukesha WI is already in this CRM (company 339427931872); different business.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-nass-electric-newlondon": {
@@ -2365,7 +2365,7 @@
   "fb": "",
   "note": "in HubSpot 2026-10-09 (company 351580934893) | No-website VERIFIED 2026-10-09, unattended run, no browser, method = directory signal + same-office control + domain-scoped search + extended brand search: (1) live BBB profile fetched this session carries NO 'Visit Website' element at all, only an 'Email Business' form -- same-session CONTROL in the SAME BBB office (0694), KMI-Kalish Masonry of Waukesha WI, DID render a 'Visit Website' button to agentcleanwaukesha.com, so the element renders when a domain exists and this absence is real; (2) domain-scoped WebSearch on nasselectric.com, nasselectricllc.com and nasselectricwi.com returned ZERO links; (3) extended brand search with the major directories and facebook blocked surfaced only aggregators (procore, homeyou, buildzoom, FMCSA mirrors). CONFIDENCE HIGH. Owner Barrie C. Nass and Robbie D. Nass (both Owner), David Nass Founder. Revenue proof: BBB-accredited since 1 July 2008 -- EIGHTEEN consecutive years of paid dues, strongest not-dormant signal in this batch; 22 years in business (started 2004); A+ no complaints; two owners plus a named founder; two phone lines plus a dedicated fax = staffed office. No social link on BBB -- PHONE ONLY. CALL WARNINGS: (a) BBB shows NO review count and NO star rating -- count unknown, not zero; (b) single BBB category 'Electrician' so commercial scope is UNCONFIRMED, qualify on the call; (c) USDOT 1678133 lists only 1 power unit / 1 driver with MCS-150 last filed Aug 2007 -- do NOT cite a fleet, the figure is stale; (d) nasscorporation.com 'NASS ELECTRICAL' is an unrelated Bahrain company. PAGE NOT LIVE YET: this batch could not be pushed from the scheduled cloud task (proxy denies push) -- flip ready to true once the push lands and the URL loads. | NIGHTLY 2026-11-25 SCREEN: Google listing 'Nass Electric LLC', (920) 740-7746 matches; 4.7 from 3 reviews but only one has text, no photos, no website. Below the 3-review floor; stays PRIMED.",
   "photos": 0,
-  "ready": false,
+  "ready": true,
   "stage": "none"
  },
  "wi-peaveys-painting-union-grove": {
@@ -2373,7 +2373,7 @@
   "fb": "https://www.facebook.com/peaveyspainting/",
   "note": "in HubSpot 2026-08-04 | no website - BBB website field points to a FB profile | log home restoration/staining specialty | USDOT 4401822, since 2013 | RE-VERIFIED 2026-08-25 (Chrome): peaveyspainting.com does not resolve - browser error page, no site. This matters because the ORIGINAL finding rested only on 'BBB website field points to a FB profile', a signal the engine has since measured as unreliable (wrong 2/2 on 2026-08-18). Finding now stands on a direct browser check, not the BBB button. | ENRICHMENT ATTEMPT 2026-09-27 - DROPPED: no Google Business Profile (Maps returned only Pegasus Painting, a union hall and Sommers Painting); FB page facebook.com/peaveyspainting now returns 'This content isn't available right now' - page deleted or restricted. Nothing harvestable. Re-verify the business is still operating before dialing. | ENRICHMENT ATTEMPT 2026-10-21 - FB page still returns content not available. Nothing harvestable.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-perfect-paradise-landscaping-wausau": {
@@ -2399,7 +2399,7 @@
   "fb": false,
   "note": "in HubSpot 2026-08-19 (company 340950972110, contact 537700657870) | BBB renders NO Visit Website button | posspainting.com tested live in Chrome 2026-08-19 -> REDIRECTS TO /lander AND SERVES A PARKED-DOMAIN PAGE with ad tiles - he owns the domain and it is parked | founded 1954, 72 years, LLC inc 2005 | two Muskego locations | no review volume anywhere - do not assume how busy they are | no-website RE-VERIFIED 2026-08-21 in Chrome: posspainting.com redirects to /lander = PARKED DOMAIN (strong hook) | 2026-10-12 - enrichment: Google shows 'Poss Painting Co' Lakeview Dr (414) 425-5760, 0 reviews; a second listing 'Poss Painting Contractors, Llc.' S82w12877 Acker Dr is marked Permanently closed. Nothing harvestable.",
   "photos": 0,
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-primetime-roofing-fpfviu": {
@@ -2407,7 +2407,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-pro-serve-painting-p4l1hc": {
@@ -2415,7 +2415,7 @@
   "fb": "",
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-reliable-home-improvement-depere": {
@@ -2433,7 +2433,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-26 (company 342076221120) | no-website VERIFIED in Chrome 2026-08-26: richweilerconstruction.com, weilerconstruction.com, richweiler.com all error pages; BBB has no Visit Website button | TRAP: aggregators list weilercorp.com for them - that is Weiler Abrasives, unrelated | NAMESAKE: weilerconstruction.com is B. Weiler Construction, Guelph ONTARIO | revenue proof USDOT 996592: 11 power units, 4 drivers, 60k mi 2025, 0 inspections, 0 crashes | phone verified against FMCSA SAFER (.gov) | owner Rich J. Weiler, President (BBB) | seed = phone digits, variant 1 (variant 7 collided with wi-john-sheehan-construction-west-allis)",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-sean-kollman-concrete-hxmq56": {
@@ -2441,7 +2441,7 @@
   "fb": "",
   "note": "Porch, Yelp, Manta, Angi present — no FB. 'Kohlman Concrete' is a different company | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-snuff-um-out-0x7cey": {
@@ -2449,7 +2449,7 @@
   "fb": "",
   "note": "FB searched, no confident match | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-sterr-contracting-mayville": {
@@ -2457,7 +2457,7 @@
   "fb": "https://www.facebook.com/sterrcontractingllc",
   "note": "in HubSpot 2026-10-09 (company 351588424421) | No-website VERIFIED 2026-10-09, unattended run, no browser, method = directory signal + domain-scoped search (incl .net) + extended brand search + email-domain corroboration: (1) live BBB profile fetched this session has a 'Visit Website' button resolving to facebook.com/sterrcontractingllc -- a FACEBOOK PAGE, not a domain, qualifies; (2) domain-scoped WebSearch on sterrcontracting.net, sterrcontractingllc.net and sterrexcavating.com returned ZERO links; (3) extended brand search with the major directories and facebook blocked surfaced only aggregators (septic.com, procore, bubba.ai, dexknows, mccog); (4) CORROBORATING -- the contact email on his DOT record is sterrcontracting@sbcglobal.net, an ISP mailbox not a domain mailbox, which is positive evidence of no owned domain (an @owndomain address is what exposed Craft Masonry's live site in this same batch). CONFIDENCE HIGH. Owner Kevin K. Sterr. Revenue proof -- STRONGEST FLEET EVIDENCE IN THIS BATCH: USDOT 1826556 lists FIVE power units and TWO drivers; three current WI licences on the BBB profile (Master Plumber RSW 224254, POWTS Maintainer RSW 224254, Dwelling Contractor DC 039900150); 29 years (started 15/4/1997), incorporated 12/2/2001, A+ no complaints. FACEBOOK-AS-WEBSITE case. HubSpot trade_type = 'Other' (no septic/excavating enum option); library display label is 'Excavating / Septic'. CALL WARNINGS: (a) BBB shows NO review count and NO star rating -- nothing to quote; (b) BBB file opened 3/4/2024 and accredited 4/4/2024, ONE DAY apart -- no long BBB history behind the A+, do not imply one; (c) founding-year conflict 1997 vs 2001 -- do not state a year, ask; (d) the profile also carries Plumber and Repiping Specialist categories and WI plumbing is saturated for us -- pitch the septic licence stack, not plumbing; (e) the (414) area code is well outside Mayville/Dodge County -- ask where he is actually based; (f) the BBB profile also prints (608) 266-2112, which is the WI Dept of Safety and Professional Services, NOT his number -- do not dial it; (g) DOT mileage on file is 20,000 miles for 2020, not refreshed since Jan 2023 -- do not quote it as current. PAGE NOT LIVE YET: this batch could not be pushed from the scheduled cloud task (proxy denies push) -- flip ready to true once the push lands and the URL loads. | FB-DM 2026-11-02: FB page shows no phone number (name and Mayville match only); identity gate not met, skipped. | NIGHTLY 2026-11-26 SCREEN: Google Maps shows no matching listing (Sterr Dairy and Krieser Construction only). Stays PRIMED.",
   "photos": 0,
-  "ready": false,
+  "ready": true,
   "stage": "none"
  },
  "wi-strongs-plumbing-heating-fonddulac": {
@@ -2491,7 +2491,7 @@
   "fb": "",
   "note": "in HubSpot 2026-08-04 | no website, no FB | phone verified against federal FMCSA SAFER record | alt (715) 257-9081 in circulation | owner from D&B lineage only",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-t-and-t-builders-pound": {
@@ -2499,7 +2499,7 @@
   "fb": "",
   "note": "in HubSpot 2026-09-14 (company 346242107120) | contact 552057555655 (Todd J. Tachick, Owner) | NO-WEBSITE FINDING: BBB profile renders NO 'Visit Website' button (confirmed 2026-09-07 and re-confirmed 2026-09-14 against a same-session control profile that DID show one). Domains tested in a live Chrome session 2026-09-14: tandtbuildersinc.com and ttbuildersinc.com do not resolve; tandtbuilders.com serves a Wix \"this domain isn't connected to a site\" placeholder with OWNERSHIP UNCONFIRMED - ask, do not assert; ttbuilders.com could not be read that session and is unverified either way. RE-CHECKED 2026-09-16: zero pages indexed on any of the four domains (domain-scoped search returned no links), and no company website surfaced in a full name search - only BBB, D&B, Procore, Manta, Yahoo Local and elocal directory listings. *** TODAY'S CHECK WAS NOT BROWSER-BASED *** - Chrome extension offline and the in-app browser pane was auto-declined on this scheduled run, so today's evidence is search-index absence, not a live page load. The authoritative browser verification is the 2026-09-14 one. | REVENUE: started 1/1/1975, incorporated 3/6/1975 (51 years); D&B estimates ~$1,000,000 annual revenue and ~20 employees; BBB Accredited A+ since 4/9/2020; masonry and concrete contracting across Oconto and Marinette counties; 10786 Wescott Lake Rd, Pound WI 54161. Barbara Tachick listed as VP, Randall Tachick also named by D&B. | Pre-verified by the 2026-09-08 and 2026-09-14 runs and left unused both times; built today. | PHONE ONLY - no Facebook page found.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-thomson-heating-cooling-mtt7ps": {
@@ -2523,7 +2523,7 @@
   "fb": "https://www.facebook.com/WCRNISM/",
   "note": "in HubSpot 2026-09-23 (company 348086174432) | No-website VERIFIED 2026-09-23 by the two-test method plus a sister-business check, search-based only - no browser on this unattended run. (1) Plain WebSearch 'Wisconsin Concrete Restoration Boscobel silo repair Rick Howell' returned only BBB, Facebook, Yelp, Kompass and claimspages - zero first-party domain. (2) Domain-scoped WebSearch across wisconsinconcreterestoration.com / northeastsilo.com / wcrsilo.com / nesilo.com returned ZERO links. (3) A third search on the sister operation 'Northeast Silo Manufacturing' Boscobel also surfaced no owned domain, closing the loophole that the silo-manufacturing side might carry a site covering both. Only web presence is the shared Facebook page facebook.com/WCRNISM. Confidence HIGH. Owner Rick Howell per BBB Business Management. REVENUE PROOF: started 8/1991 - 35 years - Wisconsin corporation, BBB A+ accredited, runs two operations out of the yard at 611 Superior St (restoration plus Northeast Silo Manufacturing Co.), and ag-structure restoration is equipment-heavy staging-and-hoisting work, not a one-truck trade. CALL WARNINGS: Boscobel holds at least two other silo businesses - Midwest Silo Company of Boscobel WI Inc (505 E Prairie St) and MidWest Silo & Jetcrete LLC - so confirm 611 Superior St; and the Facebook page is shared between the two Howell businesses. | ENRICHMENT ATTEMPT 2026-09-24 - DROPPED at identity gate: FB page facebook.com/WCRNISM ('Wisconsin Concrete Restoration Co / Northeast Silo Manufacturing Co', Boscobel) lists (563) 419-4280 and jensonriley08@gmail.com, not (608) 375-4888 - phone does not match; 0 FB reviews. Stays BASE until the number is reconciled. | ENRICHMENT ATTEMPT 2026-09-29 - DROPPED at identity gate: FB page WCRNISM lists (563) 419-4280 (and a personal gmail), not (608) 375-4888; 0 FB reviews; no Google Business Profile.",
   "photos": "generated",
-  "ready": true,
+  "ready": false,
   "stage": "none"
  },
  "wi-aaa-tree-stump-oshkosh": {
