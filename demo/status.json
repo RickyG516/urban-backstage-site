@@ -3386,5 +3386,65 @@
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: Google listing has no website link | IG none | email none | HubSpot 376379997889",
   "stage": "none"
+ },
+ "ia-downtown-pub-preston": {
+  "channel": "email",
+  "fb": "https://www.facebook.com/DowntownPrestonIA/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bar & grill | bad site: Google listing website link is only the Facebook page | IG none | email downtownpub2010food@gmail.com | HubSpot 376514720490",
+  "stage": "none"
+ },
+ "ia-coes-bar-bernard": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100057242360775",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bar & grill | no site: no website on the Google listing | IG none | email none | HubSpot 376516153030",
+  "stage": "none"
+ },
+ "ia-pearls-place-bernard": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurant | no site: no website on the Google listing | IG none | email none | HubSpot 376514720491",
+  "stage": "none"
+ },
+ "ia-garage-bar-grill-preston": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bar | no site: no website and no hours on the Google listing | IG none | email none | HubSpot 376515441364",
+  "stage": "none"
+ },
+ "ia-alfreds-bar-grill-bernard": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61555324679612",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bar & grill | no site: no website on the Google listing | IG none | email none | HubSpot 376516153031",
+  "stage": "none"
+ },
+ "ia-olys-garage-preston": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/olysgarageprestoniowa",
+  "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on the Google listing | IG none | email none | HubSpot 376567956156",
+  "stage": "none"
+ },
+ "ia-berthel-built-transmissions-bellevue": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | transmission / auto repair | no site: no website on the Google listing | IG none | email none | HubSpot 376517598949",
+  "stage": "none"
+ },
+ "ia-milano-nails-spa-maquoketa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | nail salon | no site: no website on the Google listing | IG none | email none | HubSpot 376513999605",
+  "stage": "none"
+ },
+ "ia-solutions-full-service-salon-maquoketa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salon | no site: no website, no hours and no photos on the Google listing | IG none | email none | HubSpot 376513999606",
+  "stage": "none"
+ },
+ "ia-c-and-r-tires-maquoketa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | tire / auto repair | no site: no website and no photos on the Google listing | IG none | email none | HubSpot 376513999607",
+  "stage": "none"
  }
 }

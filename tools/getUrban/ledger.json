@@ -518,5 +518,85 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376379997889
+  },
+  "5636895262": {
+    "name": "The Downtown Pub",
+    "slug": "ia-downtown-pub-preston",
+    "vertical": "bar & grill",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376514720490
+  },
+  "5638793216": {
+    "name": "Coe's Bar",
+    "slug": "ia-coes-bar-bernard",
+    "vertical": "bar & grill",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516153030
+  },
+  "5638793307": {
+    "name": "Pearl's Place",
+    "slug": "ia-pearls-place-bernard",
+    "vertical": "restaurant",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376514720491
+  },
+  "5636894997": {
+    "name": "The Garage Bar & Grill",
+    "slug": "ia-garage-bar-grill-preston",
+    "vertical": "bar",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376515441364
+  },
+  "5638793110": {
+    "name": "Alfred's Bar & Grill",
+    "slug": "ia-alfreds-bar-grill-bernard",
+    "vertical": "bar & grill",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516153031
+  },
+  "5636894281": {
+    "name": "Oly's Garage",
+    "slug": "ia-olys-garage-preston",
+    "vertical": "auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376567956156
+  },
+  "5635902997": {
+    "name": "Berthel Built Transmissions",
+    "slug": "ia-berthel-built-transmissions-bellevue",
+    "vertical": "transmission / auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376517598949
+  },
+  "5636521952": {
+    "name": "Milano Nails Spa",
+    "slug": "ia-milano-nails-spa-maquoketa",
+    "vertical": "nail salon",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376513999605
+  },
+  "5636527018": {
+    "name": "Solutions Full Service Salon",
+    "slug": "ia-solutions-full-service-salon-maquoketa",
+    "vertical": "salon",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376513999606
+  },
+  "5636525913": {
+    "name": "C & R Tires",
+    "slug": "ia-c-and-r-tires-maquoketa",
+    "vertical": "tire / auto repair",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376513999607
   }
 }

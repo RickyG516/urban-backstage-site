@@ -78,3 +78,13 @@ il-a-cut-above-galena   # Get Urban salons/barbers, not a trade contractor
 il-salon-603-galena   # Get Urban salons/barbers, not a trade contractor
 il-beauty-nails-galena   # Get Urban nail salon, not a trade contractor
 il-mcryans-barber-beauty-galena   # Get Urban salons/barbers, not a trade contractor
+ia-downtown-pub-preston   # Get Urban bar & grill, not a trade contractor
+ia-coes-bar-bernard   # Get Urban bar & grill, not a trade contractor
+ia-pearls-place-bernard   # Get Urban restaurant, not a trade contractor
+ia-garage-bar-grill-preston   # Get Urban bar, not a trade contractor
+ia-alfreds-bar-grill-bernard   # Get Urban bar & grill, not a trade contractor
+ia-olys-garage-preston   # Get Urban auto repair, not a trade contractor
+ia-berthel-built-transmissions-bellevue   # Get Urban transmission / auto repair, not a trade contractor
+ia-milano-nails-spa-maquoketa   # Get Urban nail salon, not a trade contractor
+ia-solutions-full-service-salon-maquoketa   # Get Urban salon, not a trade contractor
+ia-c-and-r-tires-maquoketa   # Get Urban tire / auto repair, not a trade contractor
