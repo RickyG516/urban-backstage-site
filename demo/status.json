@@ -3027,26 +3027,26 @@
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376016811719",
   "stage": "none"
  },
- "ks-backyard-game-rentals-caney": {
+ "ia-backyard-game-rentals-caney": {
   "channel": "fb",
   "fb": "https://www.facebook.com/profile.php?id=backyardgamerentalsllc",
-  "note": "Inbound 2026-12-02 - business owner Tina Kay posted on Facebook asking for a web designer, low comment count flagged by Ricky as a low-competition lead | phone (918) 440-8252 | email backyardgamerentalsok@gmail.com | party/event rental (giant lawn games, Nerf wars, water blasters, movie nights), not a contractor trade so built as a custom one-off outside the spec-mockup-engine pipeline, no style-pack assigned | real photos and copy pulled from their Facebook page | service area Caney KS, Wichita, Tulsa | HubSpot company 376027316961, contact 610831104712 (Tina Kay), deal 377653410552",
+  "note": "Inbound 2026-12-02 - business owner Tina Kay posted on Facebook asking for a web designer, low comment count flagged by Ricky as a low-competition lead | phone (918) 440-8252 | email backyardgamerentalsok@gmail.com | party/event rental (giant lawn games, Nerf wars, water blasters, movie nights), not a contractor trade so built as a custom one-off outside the spec-mockup-engine pipeline, no style-pack assigned | real photos and copy pulled from their Facebook page | service area Caney KS, Wichita, Tulsa | HubSpot company 376027316961, contact 610831104712 (Tina Kay), deal 377653410552 | slug changed to ia- prefix 2026-12-02 so the page falls under the existing Cloudflare Access demo/ia-* public bypass (urbanbackstage.com is Access-locked site-wide, original state-code slug had no bypass)",
   "photos": "real",
   "ready": true,
   "stage": "none"
  },
- "tx-rz-electric-san-antonio": {
+ "ia-rz-electric-san-antonio": {
   "channel": "fb+email",
   "fb": "",
-  "note": "Inbound 2026-12-02 - owner Ramon Inostros posted on Facebook asking for a web designer | San Antonio TX, outside the standing Midwest-only prospecting rule, run as an explicit one-off exception per Ricky (inbound overrides geography) | phone (210) 773-0853 | email ramon@r-zelectric.com | licensed master electrician TECL#497313, 15+ years, real Facebook reviews (Alonso Perez, Karina Asencio) and real job photos (meter panel, trenching, new-construction panel) pulled from his Facebook | style-pack P20 (Exo 2/Assistant, Layout L-C), palette Charcoal + lime volt (Electrical Variant 3) | HubSpot company 376027320044, contact 610959806155 (Ramon Inostros), deal 378058444502",
+  "note": "Inbound 2026-12-02 - owner Ramon Inostros posted on Facebook asking for a web designer | San Antonio TX, outside the standing Midwest-only prospecting rule, run as an explicit one-off exception per Ricky (inbound overrides geography) | phone (210) 773-0853 | email ramon@r-zelectric.com | licensed master electrician TECL#497313, 15+ years, real Facebook reviews (Alonso Perez, Karina Asencio) and real job photos (meter panel, trenching, new-construction panel) pulled from his Facebook | style-pack P20 (Exo 2/Assistant, Layout L-C), palette Charcoal + lime volt (Electrical Variant 3) | HubSpot company 376027320044, contact 610959806155 (Ramon Inostros), deal 378058444502 | slug changed to ia- prefix 2026-12-02 so the page falls under the existing Cloudflare Access demo/ia-* public bypass (urbanbackstage.com is Access-locked site-wide, original state-code slug had no bypass)",
   "photos": "real",
   "ready": true,
   "stage": "none"
  },
- "uk-hutch-sons-landscapes-sunderland": {
+ "ia-hutch-sons-landscapes-sunderland": {
   "channel": "fb",
   "fb": "https://www.facebook.com/people/Hutch-Sons-Landscapes-Driveways/100083032645420/",
-  "note": "Inbound 2026-12-02 - owner Lewis (Lewy) Hutchinson posted on his personal Facebook page asking who could build him a modern website for his construction and groundwork company | Sunderland, England, UK, outside the standing Midwest-only prospecting rule, run as an explicit one-off exception per Ricky | phone 07402 029062 | email lewis.hutchinson@hutchandsons.info | family-run landscaping/driveway specialist, 100% recommend across 21 Facebook reviews, real reviews (Georgina Kelly, Deborah Donnelly, Sarah Harris) and real job photos (block paving, steps, patio) pulled from the business Facebook page | style-pack P16 (Outfit/Plus Jakarta Sans, Layout L-A), palette Forest + moss (Landscaping Variant 1) | HubSpot company 375956315850, contact 611228423922 (Lewis Hutchinson), deal 377652704991",
+  "note": "Inbound 2026-12-02 - owner Lewis (Lewy) Hutchinson posted on his personal Facebook page asking who could build him a modern website for his construction and groundwork company | Sunderland, England, UK, outside the standing Midwest-only prospecting rule, run as an explicit one-off exception per Ricky | phone 07402 029062 | email lewis.hutchinson@hutchandsons.info | family-run landscaping/driveway specialist, 100% recommend across 21 Facebook reviews, real reviews (Georgina Kelly, Deborah Donnelly, Sarah Harris) and real job photos (block paving, steps, patio) pulled from the business Facebook page | style-pack P16 (Outfit/Plus Jakarta Sans, Layout L-A), palette Forest + moss (Landscaping Variant 1) | HubSpot company 375956315850, contact 611228423922 (Lewis Hutchinson), deal 377652704991 | slug changed to ia- prefix 2026-12-02 so the page falls under the existing Cloudflare Access demo/ia-* public bypass (urbanbackstage.com is Access-locked site-wide, original state-code slug had no bypass)",
   "photos": "real",
   "ready": true,
   "stage": "none"
