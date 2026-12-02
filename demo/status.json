@@ -3290,5 +3290,65 @@
   "fb": "https://www.facebook.com/SweetThingsBakery",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakery | no site: no website on the Google listing | IG none | email none | HubSpot 376028025581",
   "stage": "none"
+ },
+ "il-caliza-mediterranean-galena": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61581094329039",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook profile only, no website | IG none | email none | HubSpot 375956319938",
+  "stage": "none"
+ },
+ "il-sabor-azteca-galena": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61562660957043",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 375957032644",
+  "stage": "none"
+ },
+ "il-charlies-place-galena": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/p/Charlies-Place-100057515947073/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376028025587",
+  "stage": "none"
+ },
+ "il-dillons-galena": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 376379997888",
+  "stage": "none"
+ },
+ "il-bella-rosa-galena": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/bellarosagalena",
+  "note": "GET URBAN PROSPECT 2026-12-02 | boutique | no site: Google listing has no website link | IG none | email none | HubSpot 375957032645",
+  "stage": "none"
+ },
+ "il-cotton-club-galena": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | boutique | no site: Google listing has no website link | IG none | email none | HubSpot 376016816833 | door and gift tag show (815) 777-1935, Google listing shows (779) 214-0239",
+  "stage": "none"
+ },
+ "il-a-cut-above-galena": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: Google listing has no website link | IG none | email none | HubSpot 375956319939",
+  "stage": "none"
+ },
+ "il-salon-603-galena": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: Google listing has no website link | IG none | email none | HubSpot 375958480591",
+  "stage": "none"
+ },
+ "il-beauty-nails-galena": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100075451827302",
+  "note": "GET URBAN PROSPECT 2026-12-02 | nail salon | bad site: Google listing website link is a third-party booking page (lldtek.org), no website of its own | IG none | email none | HubSpot 376016816834",
+  "stage": "none"
+ },
+ "il-mcryans-barber-beauty-galena": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: Google listing has no website link | IG none | email none | HubSpot 376379997889",
+  "stage": "none"
  }
 }

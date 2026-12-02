@@ -184,7 +184,7 @@
     "hubspot": 376016815843
   },
   "5632300042": {
-    "name": "Taquer\u00eda Monterrey",
+    "name": "Taquería Monterrey",
     "slug": "ia-taqueria-monterrey-dyersville",
     "vertical": "restaurants/cafes/bars",
     "date": "2026-12-02",
@@ -208,7 +208,7 @@
     "hubspot": 376018245361
   },
   "5635645271": {
-    "name": "Devour Caf\u00e9",
+    "name": "Devour Café",
     "slug": "ia-devour-cafe-dubuque",
     "vertical": "bakeries/cafes/coffee",
     "date": "2026-12-02",
@@ -438,5 +438,85 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376028025581
+  },
+  "8152819446": {
+    "name": "Caliza Mediterranean Cuisine",
+    "slug": "il-caliza-mediterranean-galena",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 375956319938
+  },
+  "8157760503": {
+    "name": "Sabor Ázteca",
+    "slug": "il-sabor-azteca-galena",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375957032644
+  },
+  "8157774407": {
+    "name": "Charlie's Place Eatery",
+    "slug": "il-charlies-place-galena",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376028025587
+  },
+  "8157779141": {
+    "name": "Dillon's",
+    "slug": "il-dillons-galena",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376379997888
+  },
+  "8154022094": {
+    "name": "Bella Rosa",
+    "slug": "il-bella-rosa-galena",
+    "vertical": "boutique",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375957032645
+  },
+  "7792140239": {
+    "name": "Cotton Club",
+    "slug": "il-cotton-club-galena",
+    "vertical": "boutique",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376016816833
+  },
+  "8157770056": {
+    "name": "A Cut Above",
+    "slug": "il-a-cut-above-galena",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375956319939
+  },
+  "8157778040": {
+    "name": "Salon 603",
+    "slug": "il-salon-603-galena",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 375958480591
+  },
+  "8152812558": {
+    "name": "Beauty Nails",
+    "slug": "il-beauty-nails-galena",
+    "vertical": "nail salon",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376016816834
+  },
+  "8157771188": {
+    "name": "McRyan's Barber & Beauty",
+    "slug": "il-mcryans-barber-beauty-galena",
+    "vertical": "salons/barbers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376379997889
   }
 }
