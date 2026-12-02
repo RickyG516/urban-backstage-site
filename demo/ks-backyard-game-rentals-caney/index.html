@@ -1,0 +1,402 @@
+<!-- style: custom one-off, not spec-mockup-engine pipeline (non-contractor lead) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backyard Game Rentals LLC | Giant Games & Party Rentals | Caney, KS</title>
+<meta name="description" content="Giant lawn games, foam parties, water blasters, snow cone & cotton candy machines, and movie nights delivered to your backyard. Serving Caney KS, Wichita KS, Tulsa OK, Bartlesville OK and surrounding areas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0d0f0a;
+    --green:#3fb648;
+    --green-dark:#1f6e2a;
+    --orange:#f2932e;
+    --cream:#fbf8f1;
+    --grey:#5c6259;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Nunito',sans-serif;color:var(--black);background:var(--cream);line-height:1.5;}
+  h1,h2,h3,.display{font-family:'Baloo 2',cursive;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:40px;font-weight:800;font-size:16px;transition:transform .15s ease;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--orange);color:var(--black);}
+  .btn-dark{background:var(--black);color:var(--cream);}
+  .btn-outline{border:2px solid var(--black);color:var(--black);}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:var(--black);}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:10px 24px;max-width:1180px;margin:0 auto;}
+  .nav-logo{display:flex;align-items:center;gap:10px;}
+  .nav-logo img{height:48px;width:auto;}
+  .nav-links{display:flex;gap:26px;align-items:center;}
+  .nav-links a{color:var(--cream);font-weight:700;font-size:15px;}
+  .nav-call{background:var(--green);color:var(--black);padding:10px 20px;border-radius:30px;font-weight:800;}
+  .nav-toggle{display:none;background:none;border:none;color:var(--cream);font-size:28px;cursor:pointer;}
+  @media (max-width:880px){
+    .nav-links{display:none;}
+    .nav-toggle{display:block;}
+  }
+
+  /* HERO */
+  .hero{position:relative;color:#fff;overflow:hidden;}
+  .hero-bg{position:absolute;inset:0;background:url('images/foam-party.jpg') center 35%/cover no-repeat;}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,10,.78) 0%,rgba(13,15,10,.55) 45%,rgba(13,15,10,.88) 100%);}
+  .hero-inner{position:relative;z-index:2;padding:90px 24px 110px;max-width:1180px;margin:0 auto;text-align:center;}
+  .hero-badge{display:inline-block;background:var(--orange);color:var(--black);font-weight:800;padding:6px 16px;border-radius:30px;font-size:13px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:22px;}
+  .hero h1{font-size:clamp(34px,6vw,64px);line-height:1.08;margin-bottom:18px;}
+  .hero h1 span{color:var(--orange);}
+  .hero p.sub{font-size:19px;max-width:640px;margin:0 auto 34px;color:#eee;}
+  .hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+  .hero-note{margin-top:22px;font-size:14px;color:#ddd;}
+
+  /* TRUST BAR */
+  .trust{background:var(--green-dark);color:#fff;padding:14px 0;}
+  .trust .wrap{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font-weight:700;font-size:14px;text-align:center;}
+  .trust span{opacity:.95;}
+
+  /* SECTION HEADS */
+  section{padding:72px 0;}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 44px;}
+  .section-head .eyebrow{color:var(--green-dark);font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:13px;}
+  .section-head h2{font-size:clamp(28px,4vw,40px);margin-top:8px;}
+  .section-head p{color:var(--grey);margin-top:12px;font-size:16px;}
+
+  /* SERVICES / PACKAGES */
+  .pkg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;}
+  .pkg-card{background:#fff;border:3px solid var(--black);border-radius:18px;padding:26px;position:relative;}
+  .pkg-card .price{position:absolute;top:-16px;right:20px;background:var(--orange);color:var(--black);font-weight:800;padding:6px 16px;border-radius:30px;font-size:14px;border:3px solid var(--black);}
+  .pkg-card h3{font-size:21px;margin-bottom:10px;}
+  .pkg-card ul{list-style:none;color:var(--grey);font-size:14.5px;}
+  .pkg-card li{padding:3px 0;}
+  .pkg-card li::before{content:"\2713  ";color:var(--green-dark);font-weight:800;}
+  .lawn-note{background:var(--green);color:var(--black);border-radius:14px;padding:16px 22px;font-weight:800;text-align:center;margin-top:28px;font-size:15.5px;}
+
+  /* GALLERY */
+  .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .gallery-grid img{border-radius:16px;height:260px;width:100%;object-fit:cover;border:3px solid var(--black);}
+  @media(max-width:700px){.gallery-grid{grid-template-columns:1fr 1fr;} .gallery-grid img{height:180px;}}
+
+  /* HOW IT WORKS */
+  .how-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px;counter-reset:step;}
+  .how-step{text-align:center;}
+  .how-step .num{width:46px;height:46px;border-radius:50%;background:var(--black);color:var(--orange);font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:19px;}
+  .how-step h4{font-size:16px;margin-bottom:6px;}
+  .how-step p{font-size:13.5px;color:var(--grey);}
+
+  /* TRUST LINE (no reviews yet) */
+  .trustline{background:var(--black);color:#fff;border-radius:20px;padding:40px;text-align:center;}
+  .trustline h3{font-size:24px;margin-bottom:12px;color:var(--orange);}
+  .trustline p{color:#ddd;max-width:620px;margin:0 auto;font-size:16px;}
+
+  /* AREA */
+  .area-pills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+  .area-pills span{background:#fff;border:2px solid var(--black);padding:9px 18px;border-radius:30px;font-weight:700;font-size:14.5px;}
+
+  /* FAQ */
+  .faq-item{border-bottom:2px solid #e3ddce;padding:20px 0;}
+  .faq-item summary{font-weight:800;font-size:16.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;}
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";font-size:24px;color:var(--green-dark);}
+  .faq-item[open] summary::after{content:"\2212";}
+  .faq-item p{margin-top:12px;color:var(--grey);font-size:15px;}
+
+  /* CONTACT */
+  .contact{background:var(--green-dark);color:#fff;border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+  @media(max-width:800px){.contact{grid-template-columns:1fr;padding:30px;}}
+  .contact h2{font-size:30px;margin-bottom:14px;}
+  .contact .cinfo a{display:flex;gap:10px;align-items:center;font-weight:700;margin-bottom:14px;font-size:16px;}
+  form.lead-form{background:#fff;border-radius:16px;padding:26px;color:var(--black);}
+  form.lead-form label{display:block;font-weight:800;font-size:13px;margin-bottom:5px;margin-top:14px;}
+  form.lead-form label:first-child{margin-top:0;}
+  form.lead-form input,form.lead-form select,form.lead-form textarea{width:100%;padding:11px 12px;border:2px solid #ddd;border-radius:9px;font-family:inherit;font-size:14.5px;}
+  form.lead-form button{margin-top:18px;width:100%;background:var(--orange);border:none;padding:14px;border-radius:30px;font-weight:800;font-size:15.5px;cursor:pointer;}
+
+  footer{background:var(--black);color:#bbb;padding:36px 0 110px;text-align:center;font-size:13.5px;}
+  footer .f-logo{height:40px;margin:0 auto 14px;}
+
+  /* STICKY MOBILE CALL BAR */
+  .mobile-call{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--orange);}
+  .mobile-call a{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;font-weight:800;color:var(--black);font-size:16px;}
+  @media(max-width:767px){.mobile-call{display:block;}}
+
+  @media print{
+    .mobile-call, header .nav-toggle{display:none !important;}
+    header{position:static;}
+    .hero-bg::after{background:rgba(13,15,10,.6);}
+    section{padding:30px 0;break-inside:avoid;}
+    .pkg-card, .gallery-grid img, .contact{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="nav-logo">
+      <img src="images/logo-web.png" alt="Backyard Game Rentals LLC logo">
+    </div>
+    <div class="nav-links">
+      <a href="#packages">Packages</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#area">Service Area</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-call" href="tel:9184408252">Call (918) 440-8252</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <span class="hero-badge">Caney, KS &bull; Serving KS &amp; OK</span>
+    <h1>Turn Your Backyard Into The Party <span>Everyone Talks About</span></h1>
+    <p class="sub">Giant lawn games, foam parties, water blaster battles, snow cone and cotton candy machines, inflatable movie nights &mdash; delivered, set up, and ready to go for your next event.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#contact">Check Your Date</a>
+      <a class="btn btn-outline" style="color:#fff;border-color:#fff;" href="tel:9184408252">Call (918) 440-8252</a>
+    </div>
+    <p class="hero-note">Rent 5 Giant Lawn Games, Get 2 Free &bull; DIY pickup or we deliver</p>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <span>Caney, KS</span>
+    <span>Wichita, KS</span>
+    <span>Tulsa, OK</span>
+    <span>Bartlesville, OK</span>
+    <span>Independence, KS</span>
+    <span>Coffeyville, KS</span>
+  </div>
+</div>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What We Rent</div>
+      <h2>Packages &amp; Pricing</h2>
+      <p>Pick your games, pick your date, and we'll have everything ready for your crowd.</p>
+    </div>
+    <div class="pkg-grid">
+      <div class="pkg-card">
+        <span class="price">$15 each</span>
+        <h3>Giant Lawn Games</h3>
+        <ul>
+          <li>Giant Connect 4</li>
+          <li>Cornhole</li>
+          <li>Giant Tumbling Blocks</li>
+          <li>Giant UNO</li>
+          <li>Ladder Ring Toss</li>
+          <li>Jumbo Pong</li>
+          <li>Giant Tower Stack</li>
+          <li>Ring Toss</li>
+          <li>Putting Golf (Mini Putting Game)</li>
+          <li>Inflatable Bowling Set</li>
+          <li>Croquet Set</li>
+          <li>Axe Throwing Machine</li>
+        </ul>
+      </div>
+      <div class="pkg-card">
+        <span class="price">$60</span>
+        <h3>Nerf Wars Package</h3>
+        <ul>
+          <li>15 Nerf Blasters</li>
+          <li>8 Tactical Vests</li>
+          <li>8 Protective Glasses</li>
+          <li>4 Battle Barricades</li>
+          <li>120 Nerf Darts</li>
+        </ul>
+      </div>
+      <div class="pkg-card">
+        <span class="price">$60</span>
+        <h3>Relay Race Package</h3>
+        <ul>
+          <li>Sack Races</li>
+          <li>Tug-of-War</li>
+          <li>Parachute</li>
+          <li>Three-Legged Race</li>
+          <li>Spoon &amp; Egg Race</li>
+        </ul>
+      </div>
+      <div class="pkg-card">
+        <span class="price">$60</span>
+        <h3>Water Blaster Package</h3>
+        <ul>
+          <li>12 Water Blasters</li>
+          <li>6 Noodle Blasters</li>
+          <li>8 Protective Glasses</li>
+          <li>4 Inflatable Barricades</li>
+          <li>1 Foldable Barricade</li>
+        </ul>
+      </div>
+      <div class="pkg-card">
+        <span class="price">$165</span>
+        <h3>Movie Night Package</h3>
+        <ul>
+          <li>20-foot inflatable screen</li>
+          <li>Projector included</li>
+          <li>Set up in your backyard</li>
+          <li>Perfect for family nights &amp; block parties</li>
+        </ul>
+      </div>
+      <div class="pkg-card">
+        <span class="price">From $75</span>
+        <h3>Add-On Extras</h3>
+        <ul>
+          <li>Snow Cone Machine &mdash; $75 (cups, straws &amp; syrup included)</li>
+          <li>Cotton Candy Machine &mdash; $75 (sugar &amp; paper cones included)</li>
+          <li>Skee-Ball / Jumbo Soccer Dartboard &mdash; $50 each</li>
+          <li>Foam Party Experience &mdash; $200/1 hr, $375/2 hrs</li>
+        </ul>
+      </div>
+    </div>
+    <div class="lawn-note">Rent 5 Giant Lawn Games &amp; Get 2 Free Add-On Games (equal or lesser value)</div>
+  </div>
+</section>
+
+<section id="gallery" style="background:#f2ede1;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">See It In Action</div>
+      <h2>Real Games, Real Backyards</h2>
+      <p>No stock photos. This is what shows up at your event.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="images/foam-party.jpg" alt="Kids playing in a foam party set up by Backyard Game Rentals LLC">
+      <img src="images/giant-connect-4.jpg" alt="Giant Connect 4 game set up in a backyard">
+      <img src="images/giant-tower-stack.jpg" alt="Giant Tower Stack lawn game on grass">
+    </div>
+  </div>
+</section>
+
+<section id="how-it-works">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Simple. Convenient. Fun.</div>
+      <h2>How It Works</h2>
+    </div>
+    <div class="how-grid">
+      <div class="how-step"><div class="num">1</div><h4>Browse</h4><p>Check out the games and packages online.</p></div>
+      <div class="how-step"><div class="num">2</div><h4>Choose Your Game</h4><p>Pick exactly what fits your event.</p></div>
+      <div class="how-step"><div class="num">3</div><h4>Pickup or Delivery</h4><p>Grab it yourself or have it delivered.</p></div>
+      <div class="how-step"><div class="num">4</div><h4>Sign &amp; Pay</h4><p>Quick contract, secure payment.</p></div>
+      <div class="how-step"><div class="num">5</div><h4>Enjoy Your Event</h4><p>We handle the rest. You have the fun.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#f2ede1;">
+  <div class="wrap">
+    <div class="trustline">
+      <h3>New to the Caney/Wichita/Tulsa area and growing fast</h3>
+      <p>Backyard Game Rentals LLC is a locally owned rental business bringing giant games, foam parties, and backyard entertainment to families across Kansas and Oklahoma. Every game you see here is in our own trailer, not a stock photo.</p>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Where We Deliver</div>
+      <h2>From Caney Out To Wichita And Tulsa</h2>
+    </div>
+    <div class="area-pills">
+      <span>Caney, KS</span>
+      <span>Wichita, KS</span>
+      <span>Independence, KS</span>
+      <span>Coffeyville, KS</span>
+      <span>Copan, OK</span>
+      <span>Dewey, OK</span>
+      <span>Bartlesville, OK</span>
+      <span>Tulsa, OK</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#f2ede1;">
+  <div class="wrap" style="max-width:780px;">
+    <div class="section-head">
+      <div class="eyebrow">Questions</div>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <details class="faq-item" open>
+      <summary>Do you deliver and set up, or is it pickup only?</summary>
+      <p>Both options are available depending on the package &mdash; many of our giant lawn games are DIY pickup and return, while packages like the Foam Party Experience and Movie Night are delivered and set up for you. Ask when you book and we'll confirm what's included.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How far in advance should I book?</summary>
+      <p>Weekends and summer dates fill up fast, especially for birthday parties and block parties. We recommend booking at least 2-3 weeks out, though we'll always do what we can for last-minute requests.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What if it rains on my event day?</summary>
+      <p>Reach out as soon as you know weather might be an issue. We'll work with you on rescheduling for outdoor packages like the Foam Party or Water Blaster Package.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Is there a deposit or contract?</summary>
+      <p>Yes &mdash; every rental includes a simple contract and payment to lock in your date and games. It only takes a couple of minutes.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What areas do you serve?</summary>
+      <p>We're based in Caney, KS and regularly serve Wichita, Independence, and Coffeyville in Kansas, plus Copan, Dewey, Bartlesville, and Tulsa in Oklahoma. Outside that area? Just ask.</p>
+    </details>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Let's Get Your Date Booked</h2>
+        <p style="color:#e9f5ea;margin-bottom:22px;">Call, message us on Facebook, or send your event details below and we'll get back to you with availability.</p>
+        <div class="cinfo">
+          <a href="tel:9184408252">&#128222; (918) 440-8252</a>
+          <a href="mailto:backyardgamerentalsok@gmail.com">&#9993; backyardgamerentalsok@gmail.com</a>
+          <a href="https://facebook.com/backyardgamesrentals" target="_blank" rel="noopener">&#128172; Message us on Facebook</a>
+        </div>
+      </div>
+      <form class="lead-form" onsubmit="return false;">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+        <label for="phone">Phone</label>
+        <input id="phone" type="tel" placeholder="(918) 000-0000">
+        <label for="date">Event Date</label>
+        <input id="date" type="date">
+        <label for="package">Interested In</label>
+        <select id="package">
+          <option>Giant Lawn Games</option>
+          <option>Nerf Wars Package</option>
+          <option>Relay Race Package</option>
+          <option>Water Blaster Package</option>
+          <option>Foam Party Experience</option>
+          <option>Movie Night Package</option>
+          <option>Not sure yet</option>
+        </select>
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="3" placeholder="Tell us about your event..."></textarea>
+        <button type="submit">Check Availability</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img class="f-logo" src="images/logo-web.png" alt="Backyard Game Rentals LLC">
+  <p>Backyard Game Rentals LLC &bull; Caney, KS &bull; (918) 440-8252</p>
+  <p>Serving Wichita KS, Independence KS, Coffeyville KS, Copan OK, Dewey OK, Bartlesville OK &amp; Tulsa OK</p>
+</footer>
+
+<div class="mobile-call">
+  <a href="tel:9184408252">&#128222; Tap to Call &mdash; Check Availability</a>
+</div>
+
+</body>
+</html>

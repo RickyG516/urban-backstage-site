@@ -1,0 +1,346 @@
+<!-- style-pack: P20 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R & Z Electric | San Antonio's Trusted Electrician</title>
+<meta name="description" content="Licensed master electrician serving San Antonio and surrounding areas. Panel upgrades, EV chargers, new construction wiring, troubleshooting and repairs. Free estimates, se habla español.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;700;800&family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --charcoal:#1b1f22;
+    --charcoal-2:#262b2f;
+    --lime:#c6ff1a;
+    --lime-dim:#9fd60f;
+    --white:#f5f7f6;
+    --grey:#8a9199;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Assistant',sans-serif;color:var(--charcoal);background:var(--white);line-height:1.55;}
+  h1,h2,h3,.display{font-family:'Exo 2',sans-serif;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  .clip{clip-path:polygon(0 0,100% 0,100% 88%,0 100%);}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;font-weight:800;font-size:15.5px;border:none;cursor:pointer;transition:transform .15s ease;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-lime{background:var(--lime);color:var(--charcoal);}
+  .btn-ghost{border:2px solid var(--white);color:var(--white);background:transparent;}
+
+  header{position:sticky;top:0;z-index:50;background:var(--charcoal);border-bottom:3px solid var(--lime);}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:10px 24px;max-width:1180px;margin:0 auto;}
+  .nav-logo img{height:50px;width:auto;}
+  .nav-links{display:flex;gap:26px;}
+  .nav-links a{color:var(--white);font-weight:700;font-size:14.5px;text-transform:uppercase;letter-spacing:.3px;}
+  .nav-call{background:var(--lime);color:var(--charcoal);padding:10px 20px;font-weight:800;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);}
+  @media(max-width:880px){.nav-links{display:none;}}
+
+  .hero{position:relative;background:var(--charcoal);color:var(--white);overflow:hidden;}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:70px 24px 100px;max-width:1180px;margin:0 auto;}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;padding-bottom:60px;}}
+  .hero .kicker{color:var(--lime);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:13.5px;}
+  .hero h1{font-size:clamp(32px,5vw,54px);line-height:1.1;margin:14px 0 18px;}
+  .hero h1 span{color:var(--lime);}
+  .hero p.sub{color:#c7cdd1;font-size:17px;max-width:520px;margin-bottom:28px;}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
+  .hero-badges{display:flex;gap:18px;margin-top:30px;flex-wrap:wrap;}
+  .hero-badges div{font-size:13px;color:#aeb5ba;font-weight:700;}
+  .hero-badges strong{display:block;color:var(--lime);font-size:22px;font-family:'Exo 2',sans-serif;}
+  .hero-img{position:relative;}
+  .hero-img img{clip-path:polygon(6% 0,100% 0,100% 90%,94% 100%,0 100%,0 10%);border:3px solid var(--lime);}
+
+  .stat-band{background:var(--lime);color:var(--charcoal);padding:20px 0;}
+  .stat-band .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:20px;text-align:center;font-weight:800;}
+  .stat-band .stat-num{font-family:'Exo 2',sans-serif;font-size:28px;display:block;}
+  .stat-band .stat-label{font-size:12.5px;text-transform:uppercase;letter-spacing:.5px;}
+
+  section{padding:76px 0;}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 46px;}
+  .section-head .eyebrow{color:var(--lime-dim);font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:13px;}
+  .section-head h2{font-size:clamp(28px,4vw,38px);margin-top:8px;color:var(--charcoal);}
+  .section-head p{color:var(--grey);margin-top:12px;font-size:16px;}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;}
+  .svc-card{background:var(--charcoal-2);color:var(--white);padding:24px;clip-path:polygon(0 0,100% 0,100% 92%,92% 100%,0 100%);}
+  .svc-card h3{font-size:16.5px;margin-bottom:6px;color:var(--lime);}
+  .svc-card p{font-size:13.5px;color:#b9bfc3;}
+
+  .callout{background:var(--charcoal);color:var(--white);padding:50px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;clip-path:polygon(0 0,100% 0,100% 100%,0 94%);}
+  @media(max-width:850px){.callout{grid-template-columns:1fr;padding:34px;}}
+  .callout h3{color:var(--lime);font-size:26px;margin-bottom:14px;}
+  .callout p{color:#c7cdd1;font-size:15.5px;}
+  .callout img{clip-path:polygon(0 8%,92% 0,100% 92%,8% 100%);}
+
+  .about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
+  @media(max-width:850px){.about-wrap{grid-template-columns:1fr;}}
+  .about-wrap img{clip-path:polygon(0 0,94% 0,100% 10%,100% 100%,6% 100%,0 90%);}
+  .about-wrap h2{font-size:30px;margin-bottom:16px;}
+  .about-wrap p{color:var(--grey);margin-bottom:14px;}
+  .badge-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px;}
+  .badge-row span{background:var(--charcoal);color:var(--lime);font-weight:800;font-size:12.5px;padding:8px 14px;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px);}
+
+  .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+  .review-card{background:var(--white);border:2px solid var(--charcoal-2);padding:26px;}
+  .review-card .stars{color:var(--lime-dim);font-size:15px;margin-bottom:10px;}
+  .review-card p{font-size:14.5px;color:var(--charcoal);margin-bottom:12px;}
+  .review-card .who{font-weight:800;font-size:13.5px;color:var(--grey);}
+
+  .area-pills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+  .area-pills span{background:var(--charcoal);color:var(--lime);font-weight:700;font-size:14px;padding:9px 18px;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px);}
+
+  .faq-item{border-bottom:2px solid #e2e5e3;padding:20px 0;}
+  .faq-item summary{font-weight:800;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;}
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";color:var(--lime-dim);font-size:22px;}
+  .faq-item[open] summary::after{content:"\2212";}
+  .faq-item p{margin-top:12px;color:var(--grey);font-size:15px;}
+
+  .contact{background:var(--charcoal);color:var(--white);padding:50px;display:grid;grid-template-columns:1fr 1fr;gap:40px;clip-path:polygon(0 4%,100% 0,100% 100%,0 100%);}
+  @media(max-width:800px){.contact{grid-template-columns:1fr;padding:30px;}}
+  .contact h2{font-size:30px;margin-bottom:14px;}
+  .contact .cinfo a{display:flex;gap:10px;align-items:center;font-weight:700;margin-bottom:14px;font-size:16px;color:var(--white);}
+  .contact .cinfo a:hover{color:var(--lime);}
+  form.lead-form{background:var(--white);padding:26px;color:var(--charcoal);}
+  form.lead-form label{display:block;font-weight:800;font-size:13px;margin-top:14px;margin-bottom:5px;}
+  form.lead-form label:first-child{margin-top:0;}
+  form.lead-form input,form.lead-form select,form.lead-form textarea{width:100%;padding:11px 12px;border:2px solid #ddd;font-family:inherit;font-size:14.5px;}
+  form.lead-form button{margin-top:18px;width:100%;background:var(--lime);border:none;padding:14px;font-weight:800;font-size:15.5px;cursor:pointer;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);}
+
+  footer{background:#111416;color:#9aa0a4;padding:36px 0 110px;text-align:center;font-size:13.5px;}
+  footer .f-logo{height:42px;margin:0 auto 14px;}
+
+  .mobile-call{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--lime);}
+  .mobile-call a{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;font-weight:800;color:var(--charcoal);font-size:16px;}
+  @media(max-width:767px){.mobile-call{display:block;}}
+
+  @media print{
+    .mobile-call{display:none !important;}
+    header{position:static;}
+    section{padding:30px 0;break-inside:avoid;}
+    .svc-card,.review-card,.contact,.callout{break-inside:avoid;}
+    .clip,.hero-img img,.about-wrap img,.callout,.contact{clip-path:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="nav-logo"><img src="images/logo-web.png" alt="R & Z Electric logo"></div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service Area</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-call" href="tel:2107730853">Call (210) 773-0853</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <span class="kicker">San Antonio, TX &bull; Licensed Master Electrician</span>
+      <h1>Reliable. Professional. <span>Done Right The First Time.</span></h1>
+      <p class="sub">R &amp; Z Electric handles everything from a flickering outlet to a full new-construction panel install &mdash; residential, commercial, and new builds across San Antonio.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-lime" href="#contact">Get A Free Estimate</a>
+        <a class="btn btn-ghost" href="tel:2107730853">Call (210) 773-0853</a>
+      </div>
+      <div class="hero-badges">
+        <div><strong>15+</strong>Years Experience</div>
+        <div><strong>TECL#497313</strong>Licensed &amp; Insured</div>
+        <div><strong>1 Year</strong>Warranty Parts &amp; Labor</div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/new-construction-panel.jpg" alt="New construction electrical panel install by R and Z Electric">
+    </div>
+  </div>
+</section>
+
+<div class="stat-band">
+  <div class="wrap">
+    <div><span class="stat-num">15+</span><span class="stat-label">Years Experience</span></div>
+    <div><span class="stat-num">100%</span><span class="stat-label">Recommend Rate</span></div>
+    <div><span class="stat-num">24/7</span><span class="stat-label">Emergency Response</span></div>
+    <div><span class="stat-num">Free</span><span class="stat-label">Estimates</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What We Handle</div>
+      <h2>Our Services</h2>
+      <p>Residential, commercial, apartments, new construction, and remodels.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card"><h3>Service Upgrades &amp; Panel Replacements</h3><p>Old panel, flipping breakers, or ready to go bigger &mdash; we handle the full upgrade.</p></div>
+      <div class="svc-card"><h3>Meter Loop Upgrades &amp; New Installs</h3><p>New meter loops and upgrades done to code, first time.</p></div>
+      <div class="svc-card"><h3>EV Charger Installation</h3><p>Home EV charger installs sized right for your vehicle and panel.</p></div>
+      <div class="svc-card"><h3>Lighting Installation &amp; Upgrades</h3><p>Interior, exterior, and energy-efficient lighting upgrades.</p></div>
+      <div class="svc-card"><h3>Ceiling Fans &amp; Exhaust Fans</h3><p>Clean installs, properly wired and balanced.</p></div>
+      <div class="svc-card"><h3>Outlet &amp; Switch Installation</h3><p>New circuits, replacements, and GFCI/AFCI protection.</p></div>
+      <div class="svc-card"><h3>Temporary Poles &amp; Overhead Services</h3><p>Construction power and overhead service connections.</p></div>
+      <div class="svc-card"><h3>Underground Services &amp; Trenching</h3><p>Trenching and underground electrical runs done right.</p></div>
+      <div class="svc-card"><h3>New Construction &amp; Remodels</h3><p>Full rough-in to finish wiring on new builds and remodels.</p></div>
+      <div class="svc-card"><h3>Multi-Meter &amp; Gutter Assemblies</h3><p>Multi-unit meter banks and gutter assemblies for apartments.</p></div>
+      <div class="svc-card"><h3>Hot Tub &amp; Spa Connections</h3><p>Properly rated circuits and disconnects for hot tubs and spas.</p></div>
+      <div class="svc-card"><h3>Inspection Report Repairs</h3><p>Fast turnaround on repairs flagged by a home inspection.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--charcoal-2);padding:0;">
+  <div class="wrap" style="padding:76px 24px;">
+    <div class="callout">
+      <div>
+        <h3>Buying, Selling, or Upgrading? Get Your Panel Inspection-Ready</h3>
+        <p>A faulty panel can kill a home sale or your family's safety. R &amp; Z Electric offers free panel inspections and same-week upgrades &mdash; including EV charger-ready service upgrades for the car you're about to buy.</p>
+        <a class="btn btn-lime" style="margin-top:20px;" href="tel:2107730853">Schedule A Free Inspection</a>
+      </div>
+      <img src="images/meter-panel.jpg" alt="Electrical meter panel service by R and Z Electric">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-wrap">
+      <img src="images/trenching.jpg" alt="R and Z Electric underground trenching work in San Antonio">
+      <div>
+        <div class="eyebrow" style="color:var(--lime-dim);font-weight:800;text-transform:uppercase;font-size:13px;">About Us</div>
+        <h2>Ramon Inostros, Master Electrician / Owner</h2>
+        <p>R &amp; Z Electric is a licensed, insured electrical contractor that shows up when it says it will and does the job right the first time &mdash; from small repairs to full new-construction wiring.</p>
+        <p>Every job comes backed by a 1-year warranty on parts and labor, and free estimates on every project, big or small.</p>
+        <div class="badge-row">
+          <span>Licensed &amp; Insured</span>
+          <span>TECL#497313</span>
+          <span>Se Habla Espa&ntilde;ol</span>
+          <span>Free Estimates</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="background:var(--charcoal-2);">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What Customers Say</div>
+      <h2 style="color:#fff;">Real Reviews From Real Jobs</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"I've had a great experience working with Ramon and R&amp;Z Electric. He's reliable, professional, and always does quality work. Communication is great, he shows up when he says he will, and makes sure the job is done right. Definitely someone I trust and would recommend to anyone looking for a good electrician."</p>
+        <div class="who">&mdash; Alonso Perez</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"I highly recommend this electrician! He did the wiring throughout my house, and I'm very happy with his work."</p>
+        <div class="who">&mdash; Karina Asencio</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Where We Work</div>
+      <h2>San Antonio &amp; Surrounding Areas</h2>
+    </div>
+    <div class="area-pills">
+      <span>San Antonio, TX</span>
+      <span>Lytle, TX</span>
+      <span>New Braunfels, TX</span>
+      <span>Schertz, TX</span>
+      <span>Converse, TX</span>
+      <span>Universal City, TX</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--charcoal-2);">
+  <div class="wrap" style="max-width:780px;">
+    <div class="section-head">
+      <div class="eyebrow">Questions</div>
+      <h2 style="color:#fff;">Frequently Asked Questions</h2>
+    </div>
+    <div style="background:#fff;padding:10px 30px;">
+      <details class="faq-item" open>
+        <summary>Are you licensed and insured?</summary>
+        <p>Yes. R &amp; Z Electric is a licensed master electrician (TECL#497313) and fully insured for residential and commercial work.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you offer free estimates?</summary>
+        <p>Yes, every project starts with a free estimate &mdash; call or text (210) 773-0853 to get one scheduled.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can you install an EV charger at my home?</summary>
+        <p>Yes. We size the circuit and charger to your vehicle and panel capacity, and can upgrade your panel first if it's needed.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you work on new construction?</summary>
+        <p>Yes, from temporary power and rough-in through final trim-out, on new builds and full remodels.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you offer a warranty?</summary>
+        <p>Every job includes a 1-year warranty on parts and labor.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Get Your Free Estimate</h2>
+        <p style="color:#c7cdd1;margin-bottom:22px;">Call, text, or send your project details below &mdash; Ramon will get back to you directly.</p>
+        <div class="cinfo">
+          <a href="tel:2107730853">&#128222; (210) 773-0853</a>
+          <a href="mailto:ramon@r-zelectric.com">&#9993; ramon@r-zelectric.com</a>
+          <a href="https://facebook.com/rzelectricofficial" target="_blank" rel="noopener">&#128172; Message us on Facebook</a>
+        </div>
+      </div>
+      <form class="lead-form" onsubmit="return false;">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+        <label for="phone">Phone</label>
+        <input id="phone" type="tel" placeholder="(210) 000-0000">
+        <label for="service">Service Needed</label>
+        <select id="service">
+          <option>Panel Upgrade</option>
+          <option>EV Charger Install</option>
+          <option>New Construction / Remodel</option>
+          <option>Troubleshooting / Repair</option>
+          <option>Not sure yet</option>
+        </select>
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="3" placeholder="Tell us about your project..."></textarea>
+        <button type="submit">Request Free Estimate</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img class="f-logo" src="images/logo-web.png" alt="R & Z Electric">
+  <p>R &amp; Z Electric &bull; San Antonio, TX &bull; (210) 773-0853 &bull; TECL#497313</p>
+  <p>Licensed &amp; Insured &bull; Se Habla Espa&ntilde;ol &bull; Free Estimates</p>
+</footer>
+
+<div class="mobile-call">
+  <a href="tel:2107730853">&#128222; Tap to Call &mdash; Free Estimate</a>
+</div>
+
+</body>
+</html>
