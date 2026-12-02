@@ -652,10 +652,12 @@
   "stage": "none",
   "fb_dm": {
    "t1_skipped": "2026-11-18",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send",
+   "t1_note": "video SENT 2026-12-02 21:53Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant B: Figured it was easier to just show you than ask again. Here's the homepage.",
    "t1_drive": "2026-12-02",
    "t1_video_built": "2026-11-26",
-   "t1_video": "2026-12-02"
+   "t1_video": "2026-12-02",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "B"
   }
  },
  "ia-mann-construction-eldora": {
@@ -777,8 +779,10 @@
    "t1_skipped": "2026-11-19",
    "t1_video_built": "2026-11-19",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send",
-   "t1_video": "2026-12-02"
+   "t1_note": "video SENT 2026-12-02 21:48Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant A: Didn't want to leave you hanging on this. Here's what the homepage could look like.",
+   "t1_video": "2026-12-02",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "A"
   }
  },
  "ia-muller-plumbing-heating-iowa-city": {
@@ -866,7 +870,9 @@
    "t2_drive": "2026-10-22",
    "t1_video": "2026-12-02",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send"
+   "t1_note": "video SENT 2026-12-02 22:02Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant A: Didn't want to leave you hanging on this. Here's what the homepage could look like.",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "A"
   }
  },
  "ia-pk-termite-control-yoilo8": {
@@ -1336,7 +1342,9 @@
    "t2_drive": "2026-11-06",
    "t1_video": "2026-12-02",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send"
+   "t1_note": "video SENT 2026-12-02 21:39Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant B: Figured it was easier to just show you than ask again. Here's the homepage.",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "B"
   }
  },
  "il-designed-roofing-springfield": {
@@ -1519,7 +1527,9 @@
    "t2_drive": "2026-10-22",
    "t1_video": "2026-12-02",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send"
+   "t1_note": "video SENT 2026-12-02 22:10Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant C: Never heard back, so I'll just put it in front of you. Quick look at what your homepage could be.",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "C"
   }
  },
  "il-hard-rock-terrazzo-f5nrfi": {
@@ -1581,7 +1591,9 @@
    "t2_sent": "2026-10-23",
    "t1_video": "2026-12-02",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send"
+   "t1_note": "video SENT 2026-12-02 22:06Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant B: Figured it was easier to just show you than ask again. Here's the homepage.",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "B"
   },
   "note": "in HubSpot 2026-10-06 (company 350984720078) | No-website VERIFIED 2026-10-06, unattended run, no browser: (1) live BBB profile HTML carries NO 'Visit Website' element, only tel: + Email Business + Write a Review -- same-session CONTROL profile Primetime Painting Inc (Iowa City IA) DID render a 'Visit Website' button -> primetimepainters.com, so the absence is real not a fetch artifact; (2) domain-scoped WebSearch on jlmtreeservice.com, jlmtreeserviceandremoval.com and jlmtree.com returned ZERO links; (3) plain WebSearch on name+city+owner surfaced only BBB category pages and out-of-state namesakes. CONFIDENCE HIGH. Owner Mr. Joshua L Moore (BBB principal contact). Revenue proof: sole prop started 12/4/2014, BBB 'Years in Business: 11', service span includes stump grinding (owned grinder). Facebook page listed on BBB as the only social link, NOT as a website. BBB prints city+ZIP only, no street address -- not guessed. CALL WARNING: BBB 'Not Rated' is an insufficient-information rating, not a bad one; zero reviews and zero complaints on file so there is NO review stat to quote. Several same-name tree services exist in other states and in central IL -- confirm Steeleville. | ENRICHED 2026-10-08 GOLD. Identity: Google listing 'JLM Tree Service and Removal', 607 N Truman St Steeleville, (618) 317-1044, 'Add website' (none); FB page jlmtreeservice matches name+Steeleville+phone (502 followers, 100% recommend/19). REAL: logo (yellow tree mark off his own GBP 'By owner' upload; confirmed his by a crew shirt in a customer photo printing JLM + the mark + 618.317.1044), brand yellow #d8dc00 sampled (ink #5f6200 for text on light), 3 job photos from his GBP gallery (hero = climber tied in with saw; tiles = pine limbed up beside a house, bucket work over a street) + motion.svg kept as process tile, 3 verbatim Google reviews 5.0/8 (Cheri S., Brenda S., Kathy F.). Rejected: a before-shot with another company's lettered pickup in frame, a stump-grinder shot taken through a window screen. Placeholder: none. Owner Josh Moore; reviews say 'Josh and his crew' so 'sole man on the saw' copy replaced with 'leads the crew and works beside them'. FB lists 24-hour emergency service, insured, free estimates.",
   "photos": "real",
@@ -1941,7 +1953,9 @@
    "t2_drive": "2026-10-27",
    "t1_video": "2026-12-02",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send"
+   "t1_note": "video SENT 2026-12-02 21:44Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant C: Never heard back, so I'll just put it in front of you. Quick look at what your homepage could be.",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "C"
   }
  },
  "il-willis-electric-eu8wtz": {
@@ -2197,7 +2211,9 @@
    "t2_drive": "2026-10-22",
    "t1_video": "2026-12-02",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send"
+   "t1_note": "video SENT 2026-12-02 21:57Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant C: Never heard back, so I'll just put it in front of you. Quick look at what your homepage could be.",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "C"
   }
  },
  "wi-concrete-coverings-newlisbon": {
@@ -2674,12 +2690,14 @@
    "variant": "A",
    "prev_staged": "2026-11-05",
    "prev_skipped": "2026-11-06",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send",
+   "t1_note": "video SENT 2026-12-02 21:35Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant A: Didn't want to leave you hanging on this. Here's what the homepage could look like.",
    "t1_drive": "2026-12-02",
    "sent": "2026-11-06",
    "t1_video_built": "2026-11-25",
    "seen": "<=2026-11-27",
-   "t1_video": "2026-12-02"
+   "t1_video": "2026-12-02",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "A"
   }
  },
  "il-eric-farwell-construction-plymouth": {
@@ -2695,11 +2713,13 @@
    "prev_staged": "2026-11-05",
    "prev_skipped": "2026-11-06",
    "t1_skipped": "2026-11-18",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send",
+   "t1_note": "video SENT 2026-12-02 21:30Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant C: Never heard back, so I'll just put it in front of you. Quick look at what your homepage could be.",
    "t1_drive": "2026-12-02",
    "sent": "2026-11-06",
    "t1_video_built": "2026-11-26",
-   "t1_video": "2026-12-02"
+   "t1_video": "2026-12-02",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "C"
   }
  },
  "ia-petrushkas-dubuque": {
@@ -2747,10 +2767,12 @@
    "t1_skipped": "2026-11-24",
    "t1_video_built": "2026-11-24",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send",
+   "t1_note": "video SENT 2026-12-02 21:26Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant B: Figured it was easier to just show you than ask again. Here's the homepage.",
    "sent": "2026-11-23",
    "seen": "2026-11-24",
-   "t1_video": "2026-12-02"
+   "t1_video": "2026-12-02",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "B"
   }
  },
  "ia-dt-construction-services-vinton": {
@@ -2765,10 +2787,12 @@
    "variant": "B",
    "t1_video_built": "2026-11-25",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send",
+   "t1_note": "video SENT 2026-12-02 21:17Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant C: Never heard back, so I'll just put it in front of you. Quick look at what your homepage could be.",
    "sent": "2026-11-25",
    "seen": "<=2026-12-01",
-   "t1_video": "2026-12-02"
+   "t1_video": "2026-12-02",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "C"
   }
  },
  "ia-southeast-iowa-tree-service-milton": {
@@ -2781,12 +2805,14 @@
   "fb_dm": {
    "t1_video_built": "2026-11-25",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send",
+   "t1_note": "video SENT 2026-12-02 21:09Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant A: Didn't want to leave you hanging on this. Here's what the homepage could look like.",
    "staged": "2026-11-27",
    "variant": "B",
    "sent": "2026-11-27",
    "seen": "<=2026-11-30",
-   "t1_video": "2026-12-02"
+   "t1_video": "2026-12-02",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "A"
   }
  },
  "il-kaskaskia-outdoor-specialties-tuscola": {
@@ -2801,10 +2827,12 @@
    "variant": "A",
    "t1_video_built": "2026-11-25",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send",
+   "t1_note": "video SENT 2026-12-02 21:21Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant A: Didn't want to leave you hanging on this. Here's what the homepage could look like.",
    "sent": "2026-11-25",
    "seen": "<=2026-12-01",
-   "t1_video": "2026-12-02"
+   "t1_video": "2026-12-02",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "A"
   }
  },
  "ia-whites-tree-service-shellsburg": {
@@ -2877,7 +2905,9 @@
    "seen": "<=2026-11-30",
    "t1_video": "2026-12-02",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send"
+   "t1_note": "video SENT 2026-12-02 21:13Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant B: Figured it was easier to just show you than ask again. Here's the homepage.",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "B"
   }
  },
  "wi-badger-state-concrete-deforest": {
@@ -2894,7 +2924,9 @@
    "sent": "2026-11-30",
    "t1_video": "2026-12-02",
    "t1_drive": "2026-12-02",
-   "t1_note": "video attached as follow-up under Ricky's own 'want to see it?' text (inbox sweep 2026-12-02, no reply from prospect), draft typed, awaiting Ricky send"
+   "t1_note": "video SENT 2026-12-02 22:14Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant A: Didn't want to leave you hanging on this. Here's what the homepage could look like.",
+   "t1_sent": "2026-12-02",
+   "t1_variant": "A"
   }
  },
  "il-rc-lawns-poplar-grove": {
