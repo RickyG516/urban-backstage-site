@@ -3110,5 +3110,65 @@
   "fb": "https://www.facebook.com/Amanda.Pudge.Verla.Jill.Doris.Kayla",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376028025568",
   "stage": "none"
+ },
+ "ia-jitterz-coffee-cafe-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | no site: no website on Google listing | IG none | email none | HubSpot 376018245361",
+  "stage": "none"
+ },
+ "ia-devour-cafe-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/devourdubuque/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is the Facebook page only, no hours on listing | IG none | email none | HubSpot 375958480570",
+  "stage": "none"
+ },
+ "ia-sweet-memories-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | no site: no website on Google listing, no Facebook page found | IG none | email none | HubSpot 376028025560",
+  "stage": "none"
+ },
+ "ia-donut-brothers-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/61596597748667/",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is a Facebook page only, unclaimed listing | IG none | email none | HubSpot 376379996900",
+  "stage": "none"
+ },
+ "ia-bluff-street-time-shop-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/BluffStreetTimeShop",
+  "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | no site: no website on Google listing | IG none | email none | HubSpot 376016815838",
+  "stage": "none"
+ },
+ "ia-lux-nails-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61550843255200",
+  "note": "GET URBAN PROSPECT 2026-12-02 | nail salons | no site: no website on Google listing | IG none | email none | HubSpot 376016815839",
+  "stage": "none"
+ },
+ "ia-kobusch-chiropractic-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/kobusch.chiropractic",
+  "note": "GET URBAN PROSPECT 2026-12-02 | chiropractors/wellness | no site: no website, listing only links a Standard Process supplement storefront | IG none | email none | HubSpot 376028025561",
+  "stage": "none"
+ },
+ "ia-reality-check-piercings-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/realitycheckdbq",
+  "note": "GET URBAN PROSPECT 2026-12-02 | tattoo shops | no site: no website and no hours on Google listing | IG none | email none | HubSpot 376018245362",
+  "stage": "none"
+ },
+ "ia-benson-tattoo-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/tobybenson13",
+  "note": "GET URBAN PROSPECT 2026-12-02 | tattoo shops | bad site: Google website link is a Facebook profile only | IG none | email none | HubSpot 376379996901",
+  "stage": "none"
+ },
+ "ia-romper-stomper-childcare-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/RomperStompersChildcare",
+  "note": "GET URBAN PROSPECT 2026-12-02 | daycares | no site: no website on Google listing | IG none | email none | HubSpot 376379996902",
+  "stage": "none"
  }
 }

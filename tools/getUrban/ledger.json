@@ -198,5 +198,85 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376028025568
+  },
+  "5635573838": {
+    "name": "Jitterz Coffee & Cafe",
+    "slug": "ia-jitterz-coffee-cafe-dubuque",
+    "vertical": "bakeries/cafes/coffee",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376018245361
+  },
+  "5635645271": {
+    "name": "Devour Caf\u00e9",
+    "slug": "ia-devour-cafe-dubuque",
+    "vertical": "bakeries/cafes/coffee",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 375958480570
+  },
+  "5635560445": {
+    "name": "Sweet Memories",
+    "slug": "ia-sweet-memories-dubuque",
+    "vertical": "bakeries/cafes/coffee",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376028025560
+  },
+  "5632399229": {
+    "name": "Donut Brothers",
+    "slug": "ia-donut-brothers-dubuque",
+    "vertical": "bakeries/cafes/coffee",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376379996900
+  },
+  "5638450786": {
+    "name": "Bluff Street Time Shop",
+    "slug": "ia-bluff-street-time-shop-dubuque",
+    "vertical": "jewelry stores",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376016815838
+  },
+  "5635134972": {
+    "name": "Lux Nails",
+    "slug": "ia-lux-nails-dubuque",
+    "vertical": "nail salons",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376016815839
+  },
+  "5635884730": {
+    "name": "Kobusch Chiropractic",
+    "slug": "ia-kobusch-chiropractic-dubuque",
+    "vertical": "chiropractors/wellness",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376028025561
+  },
+  "5636908323": {
+    "name": "Reality Check Piercings by Barb",
+    "slug": "ia-reality-check-piercings-dubuque",
+    "vertical": "tattoo shops",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376018245362
+  },
+  "5635563010": {
+    "name": "Benson Tattoo",
+    "slug": "ia-benson-tattoo-dubuque",
+    "vertical": "tattoo shops",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376379996901
+  },
+  "5635561500": {
+    "name": "Romper Stomper Childcare Center",
+    "slug": "ia-romper-stomper-childcare-dubuque",
+    "vertical": "daycares",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376379996902
   }
 }
