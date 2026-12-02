@@ -3506,5 +3506,59 @@
   "fb": "https://www.facebook.com/pages/Red%20Knight%20Pub/1159471684",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376514722494",
   "stage": "none"
+ },
+ "ia-kava-kava-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/Kava-Kaf%C3%AA-111978957059937",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is the Facebook page only | IG none | email none | HubSpot 376516154086",
+  "stage": "none"
+ },
+ "ia-hot-diggity-dogz-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100044267302909",
+  "note": "GET URBAN PROSPECT 2026-12-02 | food trucks | bad site: Google website link is a Facebook profile only | IG none | email none | HubSpot 376515442410",
+  "stage": "none"
+ },
+ "ia-mysons-tacos-dubuque": {
+  "channel": "IG",
+  "fb": "https://www.instagram.com/mysonstacos",
+  "note": "GET URBAN PROSPECT 2026-12-02 | food trucks | bad site: Google website link is Instagram only, Google hours inconsistent | IG @mysonstacos | email none | HubSpot 376515442411",
+  "stage": "none"
+ },
+ "ia-be-one-wellness-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/BeOneWellness",
+  "note": "GET URBAN PROSPECT 2026-12-02 | chiropractors/wellness | bad site: Google website link is a Vagaro booking page only | IG none | email none | HubSpot 376516154089",
+  "stage": "none"
+ },
+ "ia-springers-tae-kwon-do-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/SpringersMartialArtsAcademy",
+  "note": "GET URBAN PROSPECT 2026-12-02 | gyms/fitness studios | no site: no website or hours on unclaimed Google listing | IG none | email none | HubSpot 376517599993",
+  "stage": "none"
+ },
+ "ia-hammer-time-muay-thai-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | gyms/fitness studios | bad site: Google website link is a Calendly booking page only; a reviewer said they could not find any website or pricing | IG none | email none | HubSpot 376515442412",
+  "stage": "none"
+ },
+ "ia-nails-for-u-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | nail salons | bad site: Google website link is a spammy third-party directory page (placejack.pw) | IG none | email none | HubSpot 376567957205",
+  "stage": "none"
+ },
+ "ia-dotties-cafe-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/dottiescafe",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link dottiescafe.top is a third-party knockoff that says it is not the official website; listing unclaimed | IG none | email none | HubSpot 376515442414",
+  "stage": "none"
+ },
+ "ia-barony-bakery-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61575730708455",
+  "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is a Bakesy order storefront only | IG none | email baronybakery@gmail.com | HubSpot 376516154090",
+  "stage": "none"
  }
 }

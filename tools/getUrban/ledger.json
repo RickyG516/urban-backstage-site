@@ -678,5 +678,77 @@
     "date": "2026-12-02",
     "site": "bad site",
     "hubspot": 376514722494
+  },
+  "5632271323": {
+    "name": "Kava Kava",
+    "slug": "ia-kava-kava-dubuque",
+    "vertical": "bakeries/cafes/coffee",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376516154086
+  },
+  "5632582425": {
+    "name": "Hot Diggity Dogz",
+    "slug": "ia-hot-diggity-dogz-dubuque",
+    "vertical": "food trucks",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376515442410
+  },
+  "5632316363": {
+    "name": "Myson's Tacos and Burritos",
+    "slug": "ia-mysons-tacos-dubuque",
+    "vertical": "food trucks",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376515442411
+  },
+  "5635830730": {
+    "name": "Be One Wellness",
+    "slug": "ia-be-one-wellness-dubuque",
+    "vertical": "chiropractors/wellness",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376516154089
+  },
+  "5635821400": {
+    "name": "Springer's Tae Kwon-Do",
+    "slug": "ia-springers-tae-kwon-do-dubuque",
+    "vertical": "gyms/fitness studios",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376517599993
+  },
+  "8156188322": {
+    "name": "Hammer Time Muay Thai & Fitness",
+    "slug": "ia-hammer-time-muay-thai-dubuque",
+    "vertical": "gyms/fitness studios",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376515442412
+  },
+  "5635836667": {
+    "name": "Nails for U",
+    "slug": "ia-nails-for-u-dubuque",
+    "vertical": "nail salons",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376567957205
+  },
+  "5635569617": {
+    "name": "Dottie's Cafe",
+    "slug": "ia-dotties-cafe-dubuque",
+    "vertical": "bakeries/cafes/coffee",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376515442414
+  },
+  "5635649582": {
+    "name": "Barony Bakery",
+    "slug": "ia-barony-bakery-dubuque",
+    "vertical": "bakeries/cafes/coffee",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376516154090
   }
 }
