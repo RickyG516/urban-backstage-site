@@ -22,6 +22,35 @@ which ffmpeg || apt-get install -y ffmpeg
 ```
 Playwright's Chromium is preinstalled in the cloud container (do not run `playwright install`).
 
+
+## 1A. INBOX SWEEP (added 2026-12-02, Ricky: "turn anyone who hasn't opened or replied to the
+## 'want to see the website' question into a video follow-up") — this now runs BEFORE step 1
+
+The thread list in Messenger is the source of truth, not status.json (Ricky's hand-sent
+texts were never logged). Every weekday:
+1. Open https://www.facebook.com/messages/ in a NEW tab. Scroll the chat list with the mouse
+   (4 wheel ticks at a time over the list, x≈180 y≈550) and after each scroll run the grab
+   snippet in tools/hype-edit/inbox-sweep.js so every row lands in window.__threads
+   (id, name, preview). ~75 rows takes ~20 scrolls; stop when the count stops growing.
+2. Candidates = rows whose preview starts with "You:" (Ricky's text is the LAST message, so
+   no reply) AND whose name matches a mockup in demo/ (title match; see
+   tools/hype-edit/followup-candidates-*.json for the matching code) AND whose mockup has
+   at least one real job photo (hook_photos > 0; no-photo mockups are held, Ricky 2026-11-26)
+   AND the text is at least 3 days old (a question asked yesterday is not a no-reply yet).
+   Rows that read "You sent a video" already got the video: skip. Any row whose preview is
+   the prospect's words (auto-reply "Hi, thanks for contacting us", "No thanks", a reaction):
+   skip, they replied. A `t1_video` stamp dated within the last 14 days = skip (already
+   drafted/sent). Personal chats (e2ee threads) are never candidates.
+3. Build each candidate (step 2), then attach (step 3) with THIS draft line, no exceptions:
+   `Didn't want to leave you hanging on this. Here's what the homepage could look like.`
+   The NO-REPLY GATE in step 3 still applies: screenshot the thread, scroll up once, any bubble
+   from the prospect = skip.
+4. Cap 5 per weekday run (the 2026-12-02 one-off did 16 by hand with Ricky watching).
+5. Only if the sweep yields fewer than 5 does step 1 (select.py, brand-new first touches) fill
+   the rest.
+6. Stamp `fb_dm.t1_video` = today, `t1_note` = "video attached as follow-up under Ricky's own
+   'want to see it?' text (inbox sweep <date>, no reply), draft typed, awaiting Ricky send".
+
 ## 1. Who is due
 ```
 python3 tools/hype-edit/select.py --cap 5 --json        # add --all to see the whole pool
