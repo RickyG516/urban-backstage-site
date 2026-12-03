@@ -3663,5 +3663,59 @@
   "enriched": "2026-12-02",
   "fb": "https://www.facebook.com/profile.php?id=61590083667084",
   "note": "sourced 2026-12-02: running FB ads, Ricky has mutual friends with owner Kyle Cashman | carpenter, Bryant neighborhood Dubuque IA, 292 followers, 5.0 rating 3 reviews | no website anywhere (confirmed via web search, FB only) | built 2026-12-02: 4 real job photos (deck/stair builds on hillside lots) + real logo pulled from FB profile photo, all identity-gate checked (name+city+phone match) | 3 real reviews used verbatim (Kelley Donovan, Layla Vondal, John Vondal) | style-pack P08, GC trade, charcoal+blueprint-blue variant | NOT yet sent to prospect - mockup built and pushed live only, Ricky holding outreach for now, possible trade-for-services angle (Airbnb/greenhouse work) under consideration"
+ },
+ "ia-bri-x-creative-studio-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/BTCreativeStudio",
+  "note": "GET URBAN PROSPECT 2026-12-02 | photographers | no site: no website on Google listing | IG none | email none | HubSpot 376516912880",
+  "stage": "none"
+ },
+ "ia-siebe-studio-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | photographers | no site: no website on Google listing, no hours listed | IG none | email none | HubSpot 376568006349",
+  "stage": "none"
+ },
+ "ia-light-burst-photography-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/LightBurstPhotos",
+  "note": "GET URBAN PROSPECT 2026-12-02 | photographers | bad site: Google listing links only to a dubsado.com booking portal, no website | IG none | email none | HubSpot 376514774751",
+  "stage": "none"
+ },
+ "ia-tonys-jewelry-loan-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100057457569683",
+  "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | bad site: listing site tonysjewelryloan.yolasite.com (free Yola builder) shows a browser error page | IG none | email none | HubSpot 376516204225",
+  "stage": "none"
+ },
+ "ia-jerrys-pawn-jewelry-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/JerrysPawnJewelry",
+  "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | bad site: Google listing website is the Facebook page; jerryspawnandjewelry.com (linked on FB) is a blank parked /lander page | IG none | email none | HubSpot 376568006350",
+  "stage": "none"
+ },
+ "ia-shamrock-imports-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | gift shop | bad site: listing links to a third-party subdomain shamrock-imports.edan.io, not their own site; opening it closed the browser tab | IG none | email none | HubSpot 376516204226",
+  "stage": "none"
+ },
+ "ia-a-new-you-day-spa-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | med spas | bad site: listing site anewyoudbq.com does not resolve (DNS NXDOMAIN, dead domain) | IG none | email none | HubSpot 376516204227",
+  "stage": "none"
+ },
+ "ia-suns-alterations-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-02 | alterations/tailor | no site: no website on Google listing | IG none | email none | HubSpot 376516204228",
+  "stage": "none"
+ },
+ "ia-down-home-decor-dyersville": {
+  "channel": "email",
+  "fb": "https://www.facebook.com/DownHomeDecorDyersville",
+  "note": "GET URBAN PROSPECT 2026-12-02 | home decor store | no site: no website on Google listing | IG none | email downhomedecor17@gmail.com | HubSpot 376515498691",
+  "stage": "none"
  }
 }

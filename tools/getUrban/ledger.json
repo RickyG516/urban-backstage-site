@@ -830,5 +830,77 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376516157143
+  },
+  "5635429409": {
+    "name": "Bri X Creative Studio",
+    "slug": "ia-bri-x-creative-studio-dubuque",
+    "vertical": "photographers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516912880
+  },
+  "5635566111": {
+    "name": "Siebe Studio",
+    "slug": "ia-siebe-studio-dubuque",
+    "vertical": "photographers",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376568006349
+  },
+  "8156314932": {
+    "name": "Light Burst Photography",
+    "slug": "ia-light-burst-photography-dubuque",
+    "vertical": "photographers",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376514774751
+  },
+  "5635572320": {
+    "name": "Tony's Jewelry & Loan",
+    "slug": "ia-tonys-jewelry-loan-dubuque",
+    "vertical": "jewelry stores",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376516204225
+  },
+  "5635830657": {
+    "name": "Jerry's Pawn & Jewelry",
+    "slug": "ia-jerrys-pawn-jewelry-dubuque",
+    "vertical": "jewelry stores",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376568006350
+  },
+  "5635835000": {
+    "name": "Shamrock Imports",
+    "slug": "ia-shamrock-imports-dubuque",
+    "vertical": "gift shop",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376516204226
+  },
+  "5633079585": {
+    "name": "A New You Day Spa",
+    "slug": "ia-a-new-you-day-spa-dubuque",
+    "vertical": "med spas",
+    "date": "2026-12-02",
+    "site": "bad site",
+    "hubspot": 376516204227
+  },
+  "5635836386": {
+    "name": "Suns Alterations",
+    "slug": "ia-suns-alterations-dubuque",
+    "vertical": "alterations/tailor",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376516204228
+  },
+  "5638756482": {
+    "name": "Down Home Decor",
+    "slug": "ia-down-home-decor-dyersville",
+    "vertical": "home decor store",
+    "date": "2026-12-02",
+    "site": "no site",
+    "hubspot": 376515498691
   }
 }
