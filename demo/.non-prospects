@@ -126,3 +126,6 @@ ia-shamrock-imports-dubuque   # Get Urban gift shop, not a trade contractor
 ia-a-new-you-day-spa-dubuque   # Get Urban med spas, not a trade contractor
 ia-suns-alterations-dubuque   # Get Urban alterations/tailor, not a trade contractor
 ia-down-home-decor-dyersville   # Get Urban home decor store, not a trade contractor
+ia-backyard-game-rentals-caney   # inbound one-off 2026-12-02 (owner asked for a web designer); party rental, not a trade contractor
+ia-hutch-sons-landscapes-sunderland   # inbound one-off 2026-12-02 (UK, Ricky exception); not in the Midwest dial queue
+ia-rz-electric-san-antonio   # inbound one-off 2026-12-02 (TX, Ricky exception); not in the Midwest dial queue
