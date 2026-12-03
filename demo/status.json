@@ -3662,7 +3662,8 @@
   "enrich_level": "GOLD",
   "enriched": "2026-12-02",
   "fb": "https://www.facebook.com/profile.php?id=61590083667084",
-  "note": "sourced 2026-12-02: running FB ads, Ricky has mutual friends with owner Kyle Cashman | carpenter, Bryant neighborhood Dubuque IA, 292 followers, 5.0 rating 3 reviews | no website anywhere (confirmed via web search, FB only) | built 2026-12-02: 4 real job photos (deck/stair builds on hillside lots) + real logo pulled from FB profile photo, all identity-gate checked (name+city+phone match) | 3 real reviews used verbatim (Kelley Donovan, Layla Vondal, John Vondal) | style-pack P08, GC trade, charcoal+blueprint-blue variant | NOT yet sent to prospect - mockup built and pushed live only, Ricky holding outreach for now, possible trade-for-services angle (Airbnb/greenhouse work) under consideration"
+  "note": "sourced 2026-12-02: running FB ads, Ricky has mutual friends with owner Kyle Cashman | carpenter, Bryant neighborhood Dubuque IA, 292 followers, 5.0 rating 3 reviews | no website anywhere (confirmed via web search, FB only) | built 2026-12-02: 4 real job photos (deck/stair builds on hillside lots) + real logo pulled from FB profile photo, all identity-gate checked (name+city+phone match) | 3 real reviews used verbatim (Kelley Donovan, Layla Vondal, John Vondal) | style-pack P08, GC trade, charcoal+blueprint-blue variant | NOT yet sent to prospect - mockup built and pushed live only, Ricky holding outreach for now, possible trade-for-services angle (Airbnb/greenhouse work) under consideration",
+  "ready": true
  },
  "ia-bri-x-creative-studio-dubuque": {
   "channel": "FB",
@@ -3717,5 +3718,32 @@
   "fb": "https://www.facebook.com/DownHomeDecorDyersville",
   "note": "GET URBAN PROSPECT 2026-12-02 | home decor store | no site: no website on Google listing | IG none | email downhomedecor17@gmail.com | HubSpot 376515498691",
   "stage": "none"
+ },
+ "ia-limitless-landscape-marion": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/limitlesslandscapesolutions",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD",
+  "note": "in HubSpot (company 376516226765, contact 611744841409 'Ryan', both created 2026-12-03) | SOURCE A: Facebook Ad Library search 'landscaping Iowa', active ad seen 2026-12-03 (no landing link on the ad). Built 2026-12-03 as a spec mockup, GOLD. IDENTITY: Facebook page 'Limitless Landscape Solutions - Cedar Rapids, Iowa', 801 62nd St Marion IA, (319) 984-8436, 1.2K followers, 100% recommend (33 reviews), no Website field; Google listing 'Limitless Landscape Solutions LLC', same phone, 4.7 from 26, no Website button (service-area listing, no street address shown); listing photos carry their own green 'LIMITLESS Landscaping Solutions' excavator watermark. NO WEBSITE: the email domain on the Facebook page, limitlesslandscapesolutionsllc.com (and limitlesslandscapesolutions.com), serves a GoDaddy parking lander. REAL: logo cropped from their own watermark on a listing photo (about 300px wide); hero + 10 of 29 Google listing photos (all 29 looked at; skipped a crew photo, near-duplicates and plain lawn shots); 3 verbatim Google reviews (Angie Heinrich, Hannah Bachman, Alysia Erritt). Brand colours from the logo (excavator green #3dd431 on near-black). Facebook photos not downloaded (Facebook download quota used earlier in the run). Owner first name Ryan comes from reviews and the page's business email: CONFIRM on the call. Area chips are the towns listed on their Facebook page. DO NOT SAY: years in business, licensed, insured, free estimates, prices."
+ },
+ "ia-shanes-tree-service-moulton": {
+  "channel": "phone",
+  "fb": "",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target",
+  "enrich_level": "GOLD",
+  "note": "REBUILD PITCH, current domain shanestreeservice.com | in HubSpot (company 376568025821, created 2026-12-03; not in the dial queue) | SOURCE: Ad Library lead first seen 2026-11-24 on 'tree service Iowa' (harvest-log), screened 2026-12-03. Built 2026-12-03, GOLD. IDENTITY: Google listing 'Shane’s Tree Service LLC', 27778 610th St, Moulton IA 52572, (641) 895-3895, 5.0 from 5, Website button shanestreeservice.com; the site shows the same phone and 'Moulton, Iowa'; their bucket truck in the listing photos is lettered 641-895-3895, and their flyer in the gallery prints the logo, 'Licensed, Insured, Bonded, Free Estimates' and the same phone. Facebook searched ('Shane's Tree Service Moulton'): no matching page (top result is a Quebec business), fb left empty. WHY REBUILD (seen 2026-12-03): a one-page Wix site whose page title is just 'Home'; about 650 characters of text; no job photos (4 small images only); the only other page is a default '/contact-8'. IMPROVED: logo, 6 real job photos (bucket truck work), 3 real reviews, service list, FAQ, phone in header, sticky mobile call bar. REAL: logo cropped from their flyer in the Google gallery; hero + 5 of 7 Google photos (all looked at; flyer used for the logo only); 3 verbatim Google reviews (Chanel Fowler, Jim Spurgeon, Kristin Bakke; skipped one that mentions hiring another tree company). Brand colours from the flyer (deep green #00411d, green #50d57c). DO NOT SAY: years in business (site says 12, flyer says 15), named towns beyond Moulton, prices."
+ },
+ "ia-central-iowa-roofing-pella": {
+  "channel": "phone",
+  "fb": "",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target",
+  "enrich_level": "GOLD",
+  "note": "REBUILD PITCH, current domain centraliowaroofinginc.com | in HubSpot (company 376516932342, created 2026-12-03; not in the dial queue) | SOURCE: harvest-log 2026-12-02 lead (seen on Ad Library 'roofing Iowa', site not opened then), screened 2026-12-03. Built 2026-12-03, GOLD. IDENTITY: site contact page '505 Woodlawn Drive, Pella, IA 50219, Phone: Will 641-780-7015'; Google listing 'Central Iowa Roofing and Buildings', same address and phone, Website button centraliowaroofinginc.com, 4.2 from 5; their pickup in a site photo is lettered 641-780-7015. Owners per the site: Ron Branderhorst and Will Van Wyngarden. Facebook not checked tonight (photos came from Google and their own site). WHY REBUILD (seen 2026-12-03): IONOS MyWebsite builder site in a fixed-width boxed layout with 'Web View | Mobile View' and 'Login | Logout | Edit page' builder links in the footer; the 'Our Team' page still carries template filler ('FirstName LastName Position/Title', a Peace Corps bio, and a nonprofit 'membership and donations / outreach programs' bio under Will's name). IMPROVED: responsive layout, 11 job photos, real reviews, services, phone in header and sticky call bar. REAL: CIR logo from their site; hero + 6 Google listing photos + 5 photos from their own site (all looked at; skipped the Owens Corning / Pink Panther badge, a stock-looking shake-shingle header, the owners' portrait and duplicates); 3 verbatim 5-star Google reviews (Nicolas Lirio, Teresa Ulferts, philip Stanley); score badge shows the true 4.2. Brand colours from the logo (red #ac1a2d, lifted to #e8505f on charcoal for contrast). Owens Corning Preferred Contractor and free estimates are stated on their own site. DO NOT SAY: years in business, licensed/insured, anything about the 1-star review (a no-show complaint, 2 years ago), named towns beyond Pella."
  }
 }
