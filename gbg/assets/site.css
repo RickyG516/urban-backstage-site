@@ -98,7 +98,8 @@ body.menu-open .menu-col>*{opacity:1;transform:none}
 .now b{color:#fff;font-weight:600}
 .now::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:tw 2s infinite}
 .now a{color:var(--accent-hi);margin-left:6px}
-@media(max-width:700px){.now{left:16px;right:16px;bottom:84px;font-size:.62rem}.hero .cta .btn-ghost{display:none}.hero-house{min-height:400px}.hero-top{padding-top:64px}}
+@media(max-width:700px){.now{position:static;left:auto;right:auto;bottom:auto;justify-content:center;margin:14px 0 2px;font-size:.62rem}.hero .cta .btn-ghost{display:none}.hero{min-height:auto;min-height:auto}.hero-house{min-height:0;flex:0 0 auto;aspect-ratio:1410/424;margin-top:4px}.hero-top{padding-top:74px;padding-bottom:0}.hero-bottom{padding-top:18px}}
+@media(min-width:701px) and (max-width:900px){.hero{min-height:auto}.hero-house{min-height:0;flex:0 0 auto;aspect-ratio:1380/480}.hero-top{padding-top:72px}.now{position:static;justify-content:center;margin:18px 0 4px;left:auto;bottom:auto}}
 
 /* inner page hero */
 .phero{position:relative;padding:clamp(120px,16vh,170px) 0 clamp(40px,6vw,70px);background:radial-gradient(100% 80% at 80% 0%,#23150b 0%,transparent 60%),var(--ink);overflow:hidden}
@@ -302,3 +303,15 @@ footer .legal{margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid var(--li
 .post-meta{display:block;font-size:.78rem;color:var(--mute);margin-top:.9rem;letter-spacing:.04em}
 .postlist .mini p{color:#b0aba2}
 @media(max-width:860px){.postlist{grid-template-columns:1fr!important}}
+
+/* Featured: three cards (junk removal joined 2026-12-03) */
+.two.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.two.three{grid-template-columns:1fr}}
+.card.c3::before{background:radial-gradient(60% 50% at 85% 10%,rgba(227,107,30,.22),transparent 70%),linear-gradient(180deg,#100e0d,#060606)}
+.card .haul{position:absolute;right:26px;top:26px;width:62px;height:56px;z-index:-1;pointer-events:none}
+.card .haul i{position:absolute;width:18px;height:18px;border-radius:3px;background:var(--accent);opacity:0;animation:haul 5s ease-in-out infinite}
+.card .haul i:nth-child(1){left:0;bottom:0}
+.card .haul i:nth-child(2){left:22px;bottom:0;animation-delay:.3s}
+.card .haul i:nth-child(3){left:11px;bottom:22px;animation-delay:.6s}
+@keyframes haul{0%,12%{transform:translateY(-34px);opacity:0}28%,68%{transform:none;opacity:.85}86%,100%{transform:translateX(64px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.card .haul i{animation:none;opacity:.85}}

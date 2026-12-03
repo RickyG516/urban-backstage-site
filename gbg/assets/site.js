@@ -292,7 +292,7 @@ LightShow.prototype.stop=function(){this.running=false;cancelAnimationFrame(this
 CFG.shows=CFG.shows||[];window.GBG=CFG;
 var heroSvg=$('#heroHouse');
 if(heroSvg){
-  buildHouse(heroSvg,window.innerWidth<700?'230 90 1140 440':'110 70 1380 480');
+  buildHouse(heroSvg,window.innerWidth<700?'95 118 1410 424':'110 70 1380 480');
   var heroNow=$('#heroNow');
   var hs=new LightShow(heroSvg,{onTheme:function(c){if(heroNow)heroNow.textContent=c.name}});
   var start=seasonalId();
