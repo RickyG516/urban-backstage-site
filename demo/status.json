@@ -3013,91 +3013,121 @@
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100063573583514",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376379992806",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-freds-barber-shop-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 375958475503",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-carlas-barber-styling-shop-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376018241264",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-goodfellas-barbershop-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/BetosCutzofDubuque",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376016811717",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-university-cut-n-style-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/universitycutnstyle",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google listing website link is only their Facebook page | IG none | email none | HubSpot 376018241265",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-kellys-cafe-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100092582281760",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is only their Facebook profile | IG none | email none | HubSpot 375956314856",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-fat-tuesdays-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/fattuesdaysdbq",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: fattuesdaysdbq.weebly.com is a near-empty Weebly builder page, menu page has no text, no tap-to-call | IG none | email none | HubSpot 376018241266",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-souldog-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61564062926864",
   "note": "GET URBAN PROSPECT 2026-12-02 | pet groomer | no site: no website on Google listing | IG none | email none | HubSpot 376027324137",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-the-paws-mahal-pet-spa-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/thepawsmahalpetspa",
   "note": "GET URBAN PROSPECT 2026-12-02 | pet groomer | no site: no website on Google listing | IG none | email none | HubSpot 375958475504",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-gotta-have-it-boutique-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/gottahaveitincboutiqueonbluff/",
   "note": "GET URBAN PROSPECT 2026-12-02 | boutique | bad site: Google listing website link is only their Facebook page | IG none | email none | HubSpot 375956314857",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-auto-dynamics-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/AutoDynamicsDubuque",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376027324138",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-pro-care-automotive-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 375956314858",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-merfeld-brothers-automotive-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376016811718",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-mechanical-advantage-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376027324139",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": true
  },
  "ia-kcs-downtown-auto-center-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/kcsdowntownauto",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376016811719",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-backyard-game-rentals-caney": {
   "channel": "fb",
@@ -3127,595 +3157,794 @@
   "channel": "FB",
   "fb": "https://www.facebook.com/palacesaloondyersville",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376379996906",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-mixteca-grill-dyersville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100094182367638",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376028025566",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-chan-garden-dyersville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/changardendyersville",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376016815842",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-big-house-emporium-dyersville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/TheBigHouseEmporium",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is only their Facebook page | IG none | email none | HubSpot 376018245366",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-plaza-antique-mall-dyersville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/PlazaAntiqueMall/",
   "note": "GET URBAN PROSPECT 2026-12-02 | antique store | bad site: Google listing website link is only their Facebook page | IG none | email none | HubSpot 375957031670",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-jumble-coffee-peosta": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100086971381879",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is only their Facebook profile | IG none | email none | HubSpot 376387186424",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-ultimate-impressions-salon-peosta": {
   "channel": "FB",
   "fb": "https://www.facebook.com/ultimateimpressionssalonandspa",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376018245367",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-three-paws-salon-spa-dyersville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/ThreePawsSpa",
   "note": "GET URBAN PROSPECT 2026-12-02 | pet groomer | bad site: Google listing website link is a booking-only page (threepaws.myonlineappointment.com) | IG none | email none | HubSpot 376016815843",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-taqueria-monterrey-dyersville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61567899691683",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is only their Facebook profile | IG none | email none | HubSpot 376028025567",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-head-shed-salon-dyersville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/Amanda.Pudge.Verla.Jill.Doris.Kayla",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376028025568",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-jitterz-coffee-cafe-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | no site: no website on Google listing | IG none | email none | HubSpot 376018245361",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-devour-cafe-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/devourdubuque/",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is the Facebook page only, no hours on listing | IG none | email none | HubSpot 375958480570",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-sweet-memories-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | no site: no website on Google listing, no Facebook page found | IG none | email none | HubSpot 376028025560",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-donut-brothers-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/61596597748667/",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is a Facebook page only, unclaimed listing | IG none | email none | HubSpot 376379996900",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-bluff-street-time-shop-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/BluffStreetTimeShop",
   "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | no site: no website on Google listing | IG none | email none | HubSpot 376016815838",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-lux-nails-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61550843255200",
   "note": "GET URBAN PROSPECT 2026-12-02 | nail salons | no site: no website on Google listing | IG none | email none | HubSpot 376016815839",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-kobusch-chiropractic-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/kobusch.chiropractic",
   "note": "GET URBAN PROSPECT 2026-12-02 | chiropractors/wellness | no site: no website, listing only links a Standard Process supplement storefront | IG none | email none | HubSpot 376028025561",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-reality-check-piercings-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/realitycheckdbq",
   "note": "GET URBAN PROSPECT 2026-12-02 | tattoo shops | no site: no website and no hours on Google listing | IG none | email none | HubSpot 376018245362",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-benson-tattoo-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/tobybenson13",
   "note": "GET URBAN PROSPECT 2026-12-02 | tattoo shops | bad site: Google website link is a Facebook profile only | IG none | email none | HubSpot 376379996901",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-romper-stomper-childcare-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/RomperStompersChildcare",
   "note": "GET URBAN PROSPECT 2026-12-02 | daycares | no site: no website on Google listing | IG none | email none | HubSpot 376379996902",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "wi-owl-cafe-platteville": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 375958480588",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-brothers-on-2nd-platteville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/Brotherson2ndPlattevilleWI",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 375958480589",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-red-n-debs-platteville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/RedNDeb/",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google website link is the Facebook page only, menu link goes to urbanspoon.com | IG none | email none | HubSpot 376018246341",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-oggers-pub-and-grub-platteville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61586562776349",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing (opened 2025) | IG none | email none | HubSpot 375956319930",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-downtown-designs-salon-spa-platteville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/Downtown-Designs-Salon-Spa-llc-266959806685388/",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google website link is the Facebook page only | IG none | email none | HubSpot 376016816830",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-cuttin-up-platteville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/cuttinup348/",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google website link is the Facebook page only | IG none | email none | HubSpot 375958480590",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-jaynes-family-hair-care-platteville": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website and no hours on Google listing | IG none | email none | HubSpot 376387187400",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-als-auto-service-platteville": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 375956319931",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-trace-automotive-repair-platteville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61552946577370",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 375956319932",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-donnies-tire-auto-dickeyville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100063701192935",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing (tire, auto, towing, gas) | IG none | email none | HubSpot 376016816831",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-megas-grill-and-eatery-maquoketa": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100063655898763",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurant | no site: no website on the Google listing (Add website shown) | IG none | email none | HubSpot 375957032637",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-parkers-pit-stop-bellevue": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61557508607454",
   "note": "GET URBAN PROSPECT 2026-12-02 | bar & grill | bad site: Google listing website link is only a Facebook profile (profile.php?id=61557508607454) | IG none | email none | HubSpot 375957032638",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-hanks-place-bellevue": {
   "channel": "FB",
   "fb": "https://www.facebook.com/hanksplaceLLC",
   "note": "GET URBAN PROSPECT 2026-12-02 | bar | no site: no website and no hours on the Google listing | IG none | email none | HubSpot 376379997883",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-veach-diesel-automotive-bellevue": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on the Google listing | IG none | email none | HubSpot 375956318967",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-horizon-lanes-hall-bellevue": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057550684748",
   "note": "GET URBAN PROSPECT 2026-12-02 | bowling alley / pizza / banquet hall | no site: no website on the Google listing | IG none | email none | HubSpot 375957032639",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-upper-kutz-salon-spa-bellevue": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salon | no site: no website and no hours on the Google listing; Google lists the name as Upper Cutz, the building sign reads Upper Kutz Salon and Spa | IG none | email none | HubSpot 375957032640",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-dans-barbershop-maquoketa": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | barber | no site: no website on the Google listing | IG none | email none | HubSpot 375958480583",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-strands-hair-studio-maquoketa": {
   "channel": "FB",
   "fb": "https://www.facebook.com/strandshair",
   "note": "GET URBAN PROSPECT 2026-12-02 | salon | no site: no website on the Google listing; booking is by phone or Facebook message only | IG none | email none | HubSpot 376028025580",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-lyns-body-shop-maquoketa": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto body | no site: no website and no hours on the Google listing | IG none | email none | HubSpot 376018246334",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-bakeshop-on-main-maquoketa": {
   "channel": "FB",
   "fb": "https://www.facebook.com/SweetThingsBakery",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakery | no site: no website on the Google listing | IG none | email none | HubSpot 376028025581",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-caliza-mediterranean-galena": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61581094329039",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook profile only, no website | IG none | email none | HubSpot 375956319938",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-sabor-azteca-galena": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61562660957043",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 375957032644",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-charlies-place-galena": {
   "channel": "FB",
   "fb": "https://www.facebook.com/p/Charlies-Place-100057515947073/",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376028025587",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-dillons-galena": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 376379997888",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-bella-rosa-galena": {
   "channel": "FB",
   "fb": "https://www.facebook.com/bellarosagalena",
   "note": "GET URBAN PROSPECT 2026-12-02 | boutique | no site: Google listing has no website link | IG none | email none | HubSpot 375957032645",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-cotton-club-galena": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | boutique | no site: Google listing has no website link | IG none | email none | HubSpot 376016816833 | door and gift tag show (815) 777-1935, Google listing shows (779) 214-0239",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-a-cut-above-galena": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: Google listing has no website link | IG none | email none | HubSpot 375956319939",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-salon-603-galena": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: Google listing has no website link | IG none | email none | HubSpot 375958480591",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-beauty-nails-galena": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100075451827302",
   "note": "GET URBAN PROSPECT 2026-12-02 | nail salon | bad site: Google listing website link is a third-party booking page (lldtek.org), no website of its own | IG none | email none | HubSpot 376016816834",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-mcryans-barber-beauty-galena": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: Google listing has no website link | IG none | email none | HubSpot 376379997889",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-downtown-pub-preston": {
   "channel": "email",
   "fb": "https://www.facebook.com/DowntownPrestonIA/",
   "note": "GET URBAN PROSPECT 2026-12-02 | bar & grill | bad site: Google listing website link is only the Facebook page | IG none | email downtownpub2010food@gmail.com | HubSpot 376514720490",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-coes-bar-bernard": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057242360775",
   "note": "GET URBAN PROSPECT 2026-12-02 | bar & grill | no site: no website on the Google listing | IG none | email none | HubSpot 376516153030",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-pearls-place-bernard": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurant | no site: no website on the Google listing | IG none | email none | HubSpot 376514720491",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-garage-bar-grill-preston": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | bar | no site: no website and no hours on the Google listing | IG none | email none | HubSpot 376515441364",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-alfreds-bar-grill-bernard": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61555324679612",
   "note": "GET URBAN PROSPECT 2026-12-02 | bar & grill | no site: no website on the Google listing | IG none | email none | HubSpot 376516153031",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-olys-garage-preston": {
   "channel": "FB",
   "fb": "https://www.facebook.com/olysgarageprestoniowa",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on the Google listing | IG none | email none | HubSpot 376567956156",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-berthel-built-transmissions-bellevue": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | transmission / auto repair | no site: no website on the Google listing | IG none | email none | HubSpot 376517598949",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-milano-nails-spa-maquoketa": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | nail salon | no site: no website on the Google listing | IG none | email none | HubSpot 376513999605",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-solutions-full-service-salon-maquoketa": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salon | no site: no website, no hours and no photos on the Google listing | IG none | email none | HubSpot 376513999606",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": true
  },
  "ia-c-and-r-tires-maquoketa": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | tire / auto repair | no site: no website and no photos on the Google listing | IG none | email none | HubSpot 376513999607",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": true
  },
  "il-copper-leaf-cafe-stockton": {
   "channel": "FB",
   "fb": "https://www.facebook.com/share/194TyqMemT/",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook share link only, no website | IG none | email none | HubSpot 376517599986",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-temperly-auto-repair-galena": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100077101291244",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | bad site: Google listing website link is a Facebook profile only, no website | IG none | email none | HubSpot 376516154075",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-old-school-saloon-scales-mound": {
   "channel": "FB",
   "fb": "https://www.facebook.com/TheOldSchoolSaloon/",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376515442395",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-southside-hornet-scales-mound": {
   "channel": "FB",
   "fb": "https://www.facebook.com/southsidehornet",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376514001621",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-bootlegger-saloon-hanover": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057156711984",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 376514722493",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-viking-inn-hanover": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 376516154078",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-country-roots-salon-stockton": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61557034752591",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google listing website link is a Facebook profile only, no website | IG none | email none | HubSpot 376515442398",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-studio-b-salon-stockton": {
   "channel": "FB",
   "fb": "https://www.facebook.com/studiobsalon/",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376568675065",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-buckhorn-saloon-stockton": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057487357613",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: Google listing has no website link | IG none | email none | HubSpot 376516154079",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "il-red-knight-pub-stockton": {
   "channel": "FB",
   "fb": "https://www.facebook.com/pages/Red%20Knight%20Pub/1159471684",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google listing website link is a Facebook page only, no website | IG none | email none | HubSpot 376514722494",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-kava-kava-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/Kava-Kaf%C3%AA-111978957059937",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is the Facebook page only | IG none | email none | HubSpot 376516154086",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-hot-diggity-dogz-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100044267302909",
   "note": "GET URBAN PROSPECT 2026-12-02 | food trucks | bad site: Google website link is a Facebook profile only | IG none | email none | HubSpot 376515442410",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-mysons-tacos-dubuque": {
   "channel": "IG",
   "fb": "https://www.instagram.com/mysonstacos",
   "note": "GET URBAN PROSPECT 2026-12-02 | food trucks | bad site: Google website link is Instagram only, Google hours inconsistent | IG @mysonstacos | email none | HubSpot 376515442411",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-be-one-wellness-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/BeOneWellness",
   "note": "GET URBAN PROSPECT 2026-12-02 | chiropractors/wellness | bad site: Google website link is a Vagaro booking page only | IG none | email none | HubSpot 376516154089",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-springers-tae-kwon-do-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/SpringersMartialArtsAcademy",
   "note": "GET URBAN PROSPECT 2026-12-02 | gyms/fitness studios | no site: no website or hours on unclaimed Google listing | IG none | email none | HubSpot 376517599993",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-hammer-time-muay-thai-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | gyms/fitness studios | bad site: Google website link is a Calendly booking page only; a reviewer said they could not find any website or pricing | IG none | email none | HubSpot 376515442412",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-nails-for-u-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | nail salons | bad site: Google website link is a spammy third-party directory page (placejack.pw) | IG none | email none | HubSpot 376567957205",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-dotties-cafe-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/dottiescafe",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link dottiescafe.top is a third-party knockoff that says it is not the official website; listing unclaimed | IG none | email none | HubSpot 376515442414",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-barony-bakery-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61575730708455",
   "note": "GET URBAN PROSPECT 2026-12-02 | bakeries/cafes/coffee | bad site: Google website link is a Bakesy order storefront only | IG none | email baronybakery@gmail.com | HubSpot 376516154090",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-nicks-cafe-cuba-city": {
   "channel": "FB",
   "fb": "https://www.facebook.com/119NicksCafe/",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google website link is the Facebook page only | IG none | email none | HubSpot 376516157141",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-cuba-city-tap-cuba-city": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61563161765608",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376516872898",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-zippys-brass-rail-lancaster": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057081386308",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 376514725597",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-madison-street-steakhouse-lancaster": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=61551009201666",
   "note": "GET URBAN PROSPECT 2026-12-02 | restaurants/cafes/bars | bad site: Google website link is the Facebook profile only | IG none | email none | HubSpot 376568679105",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-classic-cuts-salon-lancaster": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057879600388",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376516872899",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-pinks-hair-studio-lancaster": {
   "channel": "FB",
   "fb": "https://www.facebook.com/share/14YpoFWmUeU/",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | bad site: Google website link is a Facebook share link only, no hours listed | IG none | email none | HubSpot 376517604042",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-hometown-hair-barber-cuba-city": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057192800199",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376514725598",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-banfield-beauty-bar-cuba-city": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website, hours or photos on Google listing | IG none | email none | HubSpot 376516157142",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": true
  },
  "wi-bryhans-auto-body-lancaster": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100065186492729",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376517604043",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "wi-hops-auto-service-cuba-city": {
   "channel": "FB",
   "fb": "https://www.facebook.com/hopsautoservice",
   "note": "GET URBAN PROSPECT 2026-12-02 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 376516157143",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": true
  },
  "ia-cashman-construction-dubuque": {
   "channel": "facebook_dm",
   "enrich_level": "GOLD",
   "enriched": "2026-12-02",
   "fb": "https://www.facebook.com/profile.php?id=61590083667084",
-  "note": "sourced 2026-12-02: running FB ads, Ricky has mutual friends with owner Kyle Cashman | carpenter, Bryant neighborhood Dubuque IA, 292 followers, 5.0 rating 3 reviews | no website anywhere (confirmed via web search, FB only) | built 2026-12-02: 4 real job photos (deck/stair builds on hillside lots) + real logo pulled from FB profile photo, all identity-gate checked (name+city+phone match) | 3 real reviews used verbatim (Kelley Donovan, Layla Vondal, John Vondal) | style-pack P08, GC trade, charcoal+blueprint-blue variant | NOT yet sent to prospect - mockup built and pushed live only, Ricky holding outreach for now, possible trade-for-services angle (Airbnb/greenhouse work) under consideration"
+  "note": "sourced 2026-12-02: running FB ads, Ricky has mutual friends with owner Kyle Cashman | carpenter, Bryant neighborhood Dubuque IA, 292 followers, 5.0 rating 3 reviews | no website anywhere (confirmed via web search, FB only) | built 2026-12-02: 4 real job photos (deck/stair builds on hillside lots) + real logo pulled from FB profile photo, all identity-gate checked (name+city+phone match) | 3 real reviews used verbatim (Kelley Donovan, Layla Vondal, John Vondal) | style-pack P08, GC trade, charcoal+blueprint-blue variant | NOT yet sent to prospect - mockup built and pushed live only, Ricky holding outreach for now, possible trade-for-services angle (Airbnb/greenhouse work) under consideration",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-bri-x-creative-studio-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/BTCreativeStudio",
   "note": "GET URBAN PROSPECT 2026-12-02 | photographers | no site: no website on Google listing | IG none | email none | HubSpot 376516912880",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": true
  },
  "ia-siebe-studio-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | photographers | no site: no website on Google listing, no hours listed | IG none | email none | HubSpot 376568006349",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-light-burst-photography-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/LightBurstPhotos",
   "note": "GET URBAN PROSPECT 2026-12-02 | photographers | bad site: Google listing links only to a dubsado.com booking portal, no website | IG none | email none | HubSpot 376514774751",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-tonys-jewelry-loan-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057457569683",
   "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | bad site: listing site tonysjewelryloan.yolasite.com (free Yola builder) shows a browser error page | IG none | email none | HubSpot 376516204225",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-jerrys-pawn-jewelry-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/JerrysPawnJewelry",
   "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | bad site: Google listing website is the Facebook page; jerryspawnandjewelry.com (linked on FB) is a blank parked /lander page | IG none | email none | HubSpot 376568006350",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-shamrock-imports-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | gift shop | bad site: listing links to a third-party subdomain shamrock-imports.edan.io, not their own site; opening it closed the browser tab | IG none | email none | HubSpot 376516204226",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-a-new-you-day-spa-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | med spas | bad site: listing site anewyoudbq.com does not resolve (DNS NXDOMAIN, dead domain) | IG none | email none | HubSpot 376516204227",
-  "stage": "none"
+  "stage": "none",
+  "photos": "real",
+  "ready": true
  },
  "ia-suns-alterations-dubuque": {
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-02 | alterations/tailor | no site: no website on Google listing | IG none | email none | HubSpot 376516204228",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  },
  "ia-down-home-decor-dyersville": {
   "channel": "email",
   "fb": "https://www.facebook.com/DownHomeDecorDyersville",
   "note": "GET URBAN PROSPECT 2026-12-02 | home decor store | no site: no website on Google listing | IG none | email downhomedecor17@gmail.com | HubSpot 376515498691",
-  "stage": "none"
+  "stage": "none",
+  "photos": "generated",
+  "ready": false
  }
 }
