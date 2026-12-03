@@ -2928,7 +2928,9 @@
    "t1_drive": "2026-12-02",
    "t1_note": "video SENT 2026-12-02 22:14Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant A: Didn't want to leave you hanging on this. Here's what the homepage could look like.",
    "t1_sent": "2026-12-02",
-   "t1_variant": "A"
+   "t1_variant": "A",
+   "replied": "2026-12-02",
+   "reply_note": "6:31 PM: 'Damn not bad we already have a website tho'. Checked: FB contact info has no site, Google shows only directories, badgerstateconcrete.com redirects to a blank /lander (parked). Reply sent ~7:30 PM asking for the link and pointing out the blank domain."
   }
  },
  "il-rc-lawns-poplar-grove": {
