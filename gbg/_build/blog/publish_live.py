@@ -11,7 +11,7 @@ printed; the caller commits and pushes. On any failure it restores the live repo
 Guards:
   - live repo must exist, be on main and have a clean tree (it is pulled first)
   - live assets (site.css, site.js, og.png, favicon.svg) and netlify.toml are never overwritten
-  - only .html, .xml and site.webmanifest files may change; anything else aborts
+  - only .html, .xml, site.webmanifest and the quote calculator (assets/quote.css, quote.js) may change
   - every page must be indexable with a gbgdubuque.com canonical and parseable JSON-LD
   - with --slug, the new post page must exist and be in the change set
 """
@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 LIVE = os.path.abspath(os.path.join(ROOT, '..', 'gbg-dubuque-site'))
 PRESERVE = ['assets/site.css', 'assets/site.js', 'assets/og.png', 'assets/favicon.svg', 'netlify.toml']
-ALLOWED = re.compile(r'.*\.(html|xml)$|^site\.webmanifest$')
+ALLOWED = re.compile(r'.*\.(html|xml)$|^site\.webmanifest$|^assets/quote\.(css|js)$')
 
 
 def git(*args, cwd=LIVE):

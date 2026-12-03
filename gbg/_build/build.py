@@ -96,8 +96,8 @@ SERVICES = [
        lead='The couch nobody wants to carry. The appliance in the garage. The pile in the basement. We load it, haul it and leave the space clear.',
        bullets=['Furniture, appliances, mattresses and single-item pickups','Garage, basement, shed and attic cleanouts where items are reachable','Move-out and estate loads of household goods','Priced by how much space it takes in the trailer, quoted before we load','Reusable items go to donation and metal goes to scrap where we can','Serving Dubuque and communities within about 30 miles'],
        steps=[('Send photos','Text or upload a few shots of the pile. We quote from what we can see.'),('Agree the price','You get the number before anyone shows up. No surprises on the day.'),('We load and go','We carry it out, sweep the space and haul it away.')],
-       faqs=[('How do you price junk removal?','By how much space the load takes in the trailer, not by the hour. We quote from photos first so you know the number before we arrive. Very heavy material like concrete or soil is priced separately because disposal is charged by weight.'),
-             ('What will you not take?','Hoarder cleanouts, biohazard situations such as animal waste, rot or mold, and hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. We also do not handle construction and demolition debris. We will tell you before booking rather than on the day.'),
+       faqs=[('How much does junk removal cost?','It depends on how much of the trailer your load fills: $75 for a single item, $150 for a quarter trailer, $250 for a half, $325 for three quarters and $400 for a full trailer. Fridges, freezers and AC units add $25 each for the freon. Concrete, dirt, rock and commercial or construction debris are quoted from photos. Use the calculator on this page for your number, and we confirm it before we load anything.'),
+             ('What will you not take?','Hoarder cleanouts, biohazard situations such as animal waste, rot or mold, and hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. We will tell you before booking rather than on the day.'),
              ('Do I need to move everything outside first?','No. We carry it out. We only ask that the items are reachable and that we are not working around a space that needs a specialist.'),
              ('Does any of it get donated?','Where an item is in usable shape we try to route it to donation, and metal goes to scrap. Not everything qualifies, but it keeps loads out of the landfill where we can.'),
              ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
@@ -188,7 +188,7 @@ KNOW = {
     'Bins pick up odor and residue after every pickup, and a quick rinse at home rarely gets it all. A recurring clean takes the chore off your list and keeps the curb tidy.',
     'It is a small service, so it pairs well with [yard spraying](/yard-spraying/) and the rest of our exterior work. One schedule, one team.']),
   'junk-removal': ('What we do not take', [
-    'We are not set up for hoarder cleanouts, biohazard situations such as animal waste, rot or mold, or hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. We also do not take construction and demolition debris.',
+    'We are not set up for hoarder cleanouts, biohazard situations such as animal waste, rot or mold, or hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. Commercial and construction debris is quote only: send photos and we will price it.',
     'If a job turns out to be one of these, we will say so up front and point you to someone equipped for it. Planning a bigger project? See our [service areas](/service-areas/) or ask about [trash can cleaning](/trash-can-cleaning/) for the curb.']),
   'epoxy-coating': ('What decides how an epoxy floor turns out', [
     'Prep decides the result. The slab has to be clean, sound and ready to bond before any coating goes on, which is why we inspect your garage floor first and tell you what it needs.',
@@ -780,7 +780,7 @@ def build_home():
         <div class="step"><b>Agree the price</b><span>You get the number before anyone shows up.</span></div>
         <div class="step"><b>We load and go</b><span>We carry it out, sweep up and haul it away.</span></div>
       </div>
-      <div class="cta-row rv d3"><a href="junk-removal/" class="btn btn-ghost">Junk removal details</a><a href="#contact" class="btn btn-primary" data-service="Junk Removal">Get a junk removal price</a></div>
+      <div class="cta-row rv d3"><a href="junk-removal/" class="btn btn-ghost">Junk removal details</a><a href="junk-removal/#quote" class="btn btn-primary">Get a junk removal price</a></div>
     </div>
     <div class="rv d1">{art_junk()}</div>
   </div>
@@ -827,10 +827,129 @@ def build_home():
 ''' + sticky(r) + footer(r)
     write('index.html', h)
 
+# Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
+QUOTE_SERVICES = ['junk-removal']
+QUOTE_V = '1'
+
+def quote_head(r):
+    return (f'<link rel="stylesheet" href="{r}assets/quote.css?v={QUOTE_V}">'
+            f'<script src="{r}assets/quote.js?v={QUOTE_V}" defer></script>')
+
+def quote_html(s):
+    """Static markup for the calculator. The form lives in the HTML so Netlify Forms detects it (form name: quote)."""
+    return f"""<section class="sec q-sec" id="quote">
+  <div class="wrap" style="text-align:center">
+    <div class="eyebrow rv">Instant price</div>
+    <h2 class="rv d1">Your {esc(s['name'].lower())} price, in about a minute.</h2>
+    <p class="lead rv d2" style="margin:0 auto">Tell us what is going. You see your price now, and we confirm it before we load anything.</p>
+    <div class="q-box" id="gbgQuote" data-service="{s['slug']}">
+      <div class="q-progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+
+      <div id="q1">
+        <div class="q-step-tag">Step 1 of 3</div>
+        <div class="q-h">What is going?</div>
+        <p class="q-sub">Count the items, or pick how big the pile is. Rough is fine.</p>
+        <div class="q-tabs" role="tablist">
+          <button type="button" class="q-tab on" data-mode="items" role="tab" aria-selected="true">Pick items<small>A few pieces of furniture or appliances</small></button>
+          <button type="button" class="q-tab" data-mode="load" role="tab" aria-selected="false">Pick a load size<small>Garage, basement or full cleanout</small></button>
+        </div>
+        <div id="qItems"></div>
+        <div id="qLoadMode" class="q-hidden">
+          <label class="q-label" for="qArea">Where is it?</label>
+          <select id="qArea"><option>Garage</option><option>Basement</option><option>Shed or barn</option><option>Attic</option><option>Rooms in the house</option><option>Yard or curb pile</option><option>Whole house or move out</option></select>
+          <label class="q-label">About how much? <i>Picture it piled in a trailer</i></label>
+          <div class="q-loads" id="qLoads"></div>
+        </div>
+        <div class="q-meter"><div id="qMeterSvg" style="width:140px;flex-shrink:0"></div><span><b id="qMeterT">Nothing added yet</b><span id="qMeterS"></span></span></div>
+        <details class="q-more">
+          <summary>Commercial job, or concrete, dirt or rock?</summary>
+          <div class="q-checks">
+            <label class="q-chk"><input type="checkbox" id="qCommercial"><span>Commercial or construction debris<small>Quote only. We price it from your photos.</small></span></label>
+            <label class="q-chk"><input type="checkbox" id="qHeavy"><span>Concrete, brick, dirt or rock<small>Priced by weight, so we quote it from photos.</small></span></label>
+          </div>
+        </details>
+        <details class="q-more">
+          <summary>Things we cannot take</summary>
+          <div class="q-checks" id="qNo"></div>
+        </details>
+        <div class="q-note bad q-hidden" id="qNoNote"></div>
+        <div class="q-btns"><button type="button" class="q-btn" id="qTo2" disabled>Next: where is it</button></div>
+      </div>
+
+      <div id="q2" class="q-hidden">
+        <div class="q-step-tag">Step 2 of 3</div>
+        <div class="q-h">Where is it?</div>
+        <p class="q-sub">So the crew knows what to expect.</p>
+        <label class="q-label" for="qWhere">Where will we pick it up?</label>
+        <select id="qWhere"><option>At the curb or in the driveway</option><option selected>In the garage</option><option>Inside, ground floor</option><option>Inside, upstairs</option><option>Inside, basement</option><option>A mix of places</option></select>
+        <div class="q-row">
+          <div><label class="q-label" for="qFlights">Flights of stairs</label><select id="qFlights"><option value="0">None</option><option value="1">1 flight</option><option value="2">2 flights</option><option value="3">3 or more</option></select></div>
+          <div><label class="q-label" for="qTown">Town</label><select id="qTown"></select></div>
+        </div>
+        <div class="q-checks" style="margin-top:12px">
+          <label class="q-chk"><input type="checkbox" id="qCarry"><span>Long carry<small>Truck cannot park within about 50 feet</small></span></label>
+          <label class="q-chk"><input type="checkbox" id="qApart"><span>Something needs taking apart<small>Swing set, trampoline, bed frame</small></span></label>
+        </div>
+        <div class="q-note warn q-hidden" id="qTownNote">That may be outside our usual area. Send it anyway and we will confirm we can make the trip.</div>
+        <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack1">Back</button><button type="button" class="q-btn" id="qTo3">See my price</button></div>
+      </div>
+
+      <div id="q3" class="q-hidden">
+        <div class="q-step-tag">Step 3 of 3</div>
+        <div class="q-price"><div class="n" id="qPriceN"></div><div class="s" id="qPriceS"></div></div>
+        <div class="q-lines" id="qLines"></div>
+        <div id="qBatch" class="q-hidden">
+          <div class="q-note warn" id="qBatchCopy"></div>
+          <label class="q-chk" style="margin-top:10px"><input type="checkbox" id="qPriority"><span>Add Priority Scheduling<small>$250 flat for any load under a half trailer</small></span></label>
+        </div>
+        <div class="q-note info">We confirm the exact price from your photos or on site <b>before we load anything</b>. If it would come in higher, we tell you first and you decide.</div>
+        <div class="q-h" style="margin-top:20px">Lock it in</div>
+        <p class="q-sub">Send it to us and we will text or call to confirm and schedule.</p>
+        <form id="qForm" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
+          <input type="hidden" name="form-name" value="quote">
+          <p class="q-hidden"><label>Leave this empty <input name="bot-field"></label></p>
+          <input type="hidden" name="service" value="{esc(s['name'])}">
+          <input type="hidden" name="quote_price" id="qFPrice">
+          <input type="hidden" name="priority" id="qFPriority">
+          <input type="hidden" name="town" id="qFTown">
+          <input type="hidden" name="quote_details" id="qFDetails">
+          <div class="q-row">
+            <div><label class="q-label" for="qName">Name</label><input type="text" name="name" id="qName" autocomplete="name"></div>
+            <div><label class="q-label" for="qPhone">Phone</label><input type="tel" name="phone" id="qPhone" autocomplete="tel"></div>
+          </div>
+          <div class="q-row">
+            <div><label class="q-label" for="qEmail">Email <i>(optional)</i></label><input type="email" name="email" id="qEmail" autocomplete="email"></div>
+            <div><label class="q-label" for="qAddr">Pickup address <i>(optional)</i></label><input type="text" name="address" id="qAddr" autocomplete="street-address"></div>
+          </div>
+          <label class="q-label" for="qPhoto">A photo of the pile <i>(optional, gets you a confirmed price fastest)</i></label>
+          <input type="file" name="photo" id="qPhoto" accept="image/*">
+          <label class="q-label" for="qNotes">Anything we should know? <i>(optional)</i></label>
+          <textarea name="notes" id="qNotes" placeholder="Gate code, dog in the yard, the couch is a sleeper"></textarea>
+          <label class="q-chk on" style="margin-top:12px"><input type="checkbox" id="qText" name="ok_to_text" value="yes" checked><span>OK to text me about this quote</span></label>
+          <div class="q-err q-hidden" id="qErr"></div>
+          <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack2">Back</button><button type="submit" class="q-btn" id="qSend">Send my quote</button></div>
+          <div class="q-fine">No spam. Your info is only used for this job. More photos? Text them to {PHONE_DISPLAY}.</div>
+        </form>
+      </div>
+
+      <div id="q4" class="q-hidden">
+        <div class="q-step-tag">Sent</div>
+        <div class="q-h">Got it, <span id="qDoneName"></span>.</div>
+        <div class="q-price"><div class="n" id="qDonePrice"></div><div class="s">Your quoted price</div></div>
+        <div class="q-note info">Next, we look at what you sent and text or call you to confirm the price and a pickup time. Nothing is booked until you say yes.</div>
+        <div id="qDonePreview"></div>
+        <div class="q-btns"><button type="button" class="q-btn ghost" id="qRestart">Start a new quote</button></div>
+      </div>
+    </div>
+  </div>
+</section>"""
+
 def build_service(s):
     r = '../'
     others = [x for x in SERVICES if x['slug'] != s['slug']]
+    has_quote = s['slug'] in QUOTE_SERVICES
     page = dict(title=s['title'], desc=s['desc'], path=s['slug'] + '/', main=url(s['slug'] + '/') + '#service',
+        extra_head=quote_head(r) if has_quote else '',
         schema=[business_ld(False), service_ld(s), faq_ld(s['faqs']),
                 crumbs_ld([('Home', url()), (s['name'], url(s['slug'] + '/'))])])
     if s['art'] == 'lights':
@@ -855,11 +974,12 @@ def build_service(s):
       <div class="eyebrow rv">{tag} &middot; Dubuque, Iowa</div>
       <h1 class="rv d1">{esc(s['h1a'])}<br><em>{esc(s['h1b'])}</em></h1>
       <p class="lead rv d2">{esc(s['lead'])}</p>
-      <div class="cta rv d3"><a class="btn btn-primary" href="#contact" data-service="{esc(s['name'])}">Get a free estimate</a><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
+      <div class="cta rv d3">{'<a class="btn btn-primary" href="#quote">Get my price</a>' if has_quote else f'<a class="btn btn-primary" href="#contact" data-service="{esc(s["name"])}">Get a free estimate</a>'}<a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
     </div>
     {art_block}
   </div>
 </header>
+{quote_html(s) if has_quote else ''}
 
 <section class="sec alt">
   <div class="wrap split">
