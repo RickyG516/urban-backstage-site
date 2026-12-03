@@ -19,8 +19,9 @@
 .q-item.has{color:#fff}
 .q-ctr{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .q-ctr button{width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#1b1b1e;color:var(--text,#e9e6e1);font-size:18px;line-height:1;cursor:pointer}
-.q-ctr output{min-width:22px;text-align:center;font-weight:700}
-.q-item.has output{color:var(--accent-hi,#ff8a3d)}
+.q-ctr .q-num{width:52px;padding:7px 4px;text-align:center;font-weight:700;border-radius:9px;-moz-appearance:textfield}
+.q-ctr .q-num::-webkit-inner-spin-button,.q-ctr .q-num::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.q-item.has .q-num{color:var(--accent-hi,#ff8a3d);border-color:var(--accent,#e36b1e)}
 .q-loads{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 @media(max-width:560px){.q-loads{grid-template-columns:1fr 1fr}}
 .q-load{border:1px solid rgba(255,255,255,.16);background:#1b1b1e;border-radius:12px;padding:10px 8px;cursor:pointer;text-align:center;color:var(--text,#e9e6e1);font:600 .86rem var(--sans)}
