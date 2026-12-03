@@ -96,16 +96,17 @@
       "drafted_on": "2026-11-30"
     },
     {
-      "slug": "permanent-lights-in-a-dubuque-winter",
-      "title": "Permanent lights in a Dubuque winter: what to ask",
-      "service_page": "/permanent-lights/",
-      "target_keyword": "permanent lights winter Iowa",
-      "angle": "Questions to ask an installer about mounting, wiring and controls in cold, snow and ice. What to check after a storm, and why fall or winter installs need a dry, safe roof. No product specs or warranty claims.",
+      "slug": "what-junk-removal-will-and-wont-haul",
       "status": "todo",
+      "title": "What a junk removal crew will and will not haul",
+      "service_page": "/junk-removal/",
+      "target_keyword": "junk removal Dubuque",
+      "angle": "Plain list of what usually goes (furniture, appliances, mattresses, household cleanouts) and what does not (paint, chemicals, hazardous waste, construction debris, biohazard), why, and where those items can go instead in general terms. Match the no-take list on /junk-removal/. No prices.",
       "months": [
-        11,
         12,
-        1
+        1,
+        2,
+        3
       ]
     },
     {
@@ -122,6 +123,59 @@
       ]
     },
     {
+      "slug": "moving-in-winter-clear-out-first",
+      "status": "todo",
+      "title": "Moving this winter? Clear out what you are not taking first",
+      "service_page": "/junk-removal/",
+      "target_keyword": "move out junk removal Dubuque",
+      "angle": "Sort before you pack, schedule the haul before the truck, keep walkways clear of snow and ice for carrying, what to leave behind for a landlord or buyer. No prices.",
+      "months": [
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "after-the-holidays-haul-away",
+      "status": "todo",
+      "title": "After the holidays: hauling away what the new stuff replaced",
+      "service_page": "/junk-removal/",
+      "target_keyword": "furniture removal Dubuque",
+      "angle": "The old couch, TV, mattress or treadmill that got replaced. Donate, sell or haul, how to decide fast, what to have ready for a quote from photos. No prices.",
+      "months": [
+        12,
+        1
+      ]
+    },
+    {
+      "slug": "old-appliance-removal-dubuque",
+      "status": "todo",
+      "title": "Getting rid of an old fridge, freezer, washer or dryer",
+      "service_page": "/junk-removal/",
+      "target_keyword": "appliance removal Dubuque",
+      "angle": "Why fridges and freezers need refrigerant handled properly, emptying and defrosting first, measuring doorways and stairs, what to tell a hauler about access. No prices or regulation specifics.",
+      "months": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "how-junk-removal-pricing-works",
+      "status": "todo",
+      "title": "How junk removal pricing works, and how to get a quote",
+      "service_page": "/junk-removal/",
+      "target_keyword": "junk removal cost Dubuque",
+      "angle": "Priced by how much trailer space the load takes, why heavy material like concrete or soil is priced by weight, what stairs and long carries change, how a photo quote works. No dollar figures.",
+      "months": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
       "slug": "tree-damage-after-ice-storm-dubuque",
       "title": "What to do about tree damage after an ice storm",
       "service_page": "/tree-service/",
@@ -133,6 +187,20 @@
         1,
         2,
         3
+      ]
+    },
+    {
+      "slug": "clearing-a-loved-ones-home",
+      "status": "todo",
+      "title": "Clearing out a parent's home: a calm, step by step plan",
+      "service_page": "/junk-removal/",
+      "target_keyword": "estate cleanout Dubuque",
+      "angle": "Respectful and practical: set aside papers and keepsakes first, give family a deadline, donate what is usable, then haul the rest in one trip. Accessible items only, no hoarder or biohazard work. No prices.",
+      "months": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
@@ -158,6 +226,18 @@
       "status": "todo",
       "months": [
         1,
+        2,
+        3
+      ]
+    },
+    {
+      "slug": "basement-cleanout-before-spring-thaw",
+      "status": "todo",
+      "title": "Clear the basement before the spring thaw",
+      "service_page": "/junk-removal/",
+      "target_keyword": "basement cleanout Dubuque",
+      "angle": "Why stuff stored on the floor is at risk when snow melts and rain comes, what to lift or toss, keeping drains and the sump area clear, getting the load out before spring. No weather statistics.",
+      "months": [
         2,
         3
       ]
@@ -266,6 +346,18 @@
         6,
         7,
         8
+      ]
+    },
+    {
+      "slug": "permanent-lights-in-a-dubuque-winter",
+      "title": "Permanent lights in a Dubuque winter: what to ask",
+      "service_page": "/permanent-lights/",
+      "target_keyword": "permanent lights winter Iowa",
+      "angle": "Questions to ask an installer about mounting, wiring and controls in cold, snow and ice. What to check after a storm, and why fall or winter installs need a dry, safe roof. No product specs or warranty claims.",
+      "status": "todo",
+      "months": [
+        10,
+        11
       ]
     }
   ]
