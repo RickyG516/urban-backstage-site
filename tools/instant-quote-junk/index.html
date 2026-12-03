@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junk Removal Quote | GBG Dubuque</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0c0c0e; --char:#1a1a1a; --panel:#141416; --panel2:#1b1b1e;
+    --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+    --text:#e9e6e1; --mute:#9a968f; --accent:#e36b1e; --accent-hi:#ff8a3d;
+    --ok:#7fc79a; --warn:#f2b45a; --bad:#ef7a6a;
+    --serif:'Cormorant Garamond',Georgia,serif; --sans:'Inter','Segoe UI',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.55}
+  a{color:var(--accent-hi)}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+  .draft{border:1px dashed rgba(242,180,90,.5);color:var(--warn);background:rgba(242,180,90,.06);border-radius:12px;padding:10px 14px;font-size:12.5px;margin-bottom:18px}
+  .draft b{color:#ffd28a}
+  .top{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;padding:30px 26px;background:radial-gradient(80% 120% at 90% -20%,rgba(227,107,30,.28),transparent 60%),var(--panel);margin-bottom:18px}
+  .eyebrow{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-hi);font-weight:600}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0}
+  h1{font-size:clamp(2.1rem,6vw,3rem);margin:.4rem 0 .5rem}
+  h1 em{color:var(--accent-hi);font-style:italic}
+  .top p{color:#cfcac2;margin:0;max-width:34rem}
+  .progress{display:flex;gap:6px;margin:0 0 16px}
+  .progress i{flex:1;height:4px;border-radius:3px;background:var(--line2)}
+  .progress i.on{background:var(--accent)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 20px;margin-bottom:14px}
+  .card h2{font-size:1.9rem;margin:.2rem 0 .3rem}
+  .card .lead{color:var(--mute);margin:0 0 14px;font-size:14px}
+  .hidden{display:none!important}
+  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 16px}
+  .tab{border:1px solid var(--line2);background:var(--panel2);color:var(--text);border-radius:12px;padding:12px;font:600 14px var(--sans);cursor:pointer;text-align:left}
+  .tab small{display:block;color:var(--mute);font-weight:400;font-size:12px;margin-top:2px}
+  .tab.on{border-color:var(--accent);background:rgba(227,107,30,.12)}
+  .cat{margin-top:14px}
+  .cat h3{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:600;margin:0 0 6px}
+  .item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+  .item .nm{font-size:14.5px}
+  .item .nm small{display:block;color:var(--mute);font-size:12px}
+  .step{display:flex;align-items:center;gap:6px;flex-shrink:0}
+  .step button{width:34px;height:34px;border-radius:10px;border:1px solid var(--line2);background:var(--panel2);color:var(--text);font-size:18px;cursor:pointer;line-height:1}
+  .step button:active{transform:scale(.96)}
+  .step output{min-width:24px;text-align:center;font-weight:700}
+  .item.has .nm{color:#fff}
+  .item.has output{color:var(--accent-hi)}
+  .loads{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media(max-width:560px){.loads{grid-template-columns:1fr 1fr}}
+  .load{border:1px solid var(--line2);background:var(--panel2);border-radius:12px;padding:12px 10px;cursor:pointer;text-align:center;color:var(--text);font:600 13.5px var(--sans)}
+  .load small{display:block;font-weight:400;color:var(--mute);font-size:11.5px;margin-top:3px}
+  .load svg{display:block;margin:0 auto 6px;width:100%;max-width:120px;height:auto}
+  .load.on{border-color:var(--accent);background:rgba(227,107,30,.12)}
+  label.f{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+  label.f .opt{color:var(--mute);font-weight:400}
+  select,input[type=text],input[type=tel],input[type=email],input[type=date],textarea{width:100%;padding:12px 13px;border-radius:11px;border:1px solid var(--line2);background:var(--panel2);color:var(--text);font:15px var(--sans);appearance:none;-webkit-appearance:none}
+  select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239a968f' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:36px}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(227,107,30,.18)}
+  textarea{min-height:80px;resize:vertical}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:560px){.row2{grid-template-columns:1fr}}
+  .checks{display:flex;flex-direction:column;gap:7px}
+  .chk{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line2);border-radius:11px;padding:10px 12px;background:var(--panel2);cursor:pointer;font-size:14px}
+  .chk input{margin-top:3px;accent-color:var(--accent);width:17px;height:17px;flex-shrink:0}
+  .chk.on{border-color:var(--accent);background:rgba(227,107,30,.10)}
+  .chk small{display:block;color:var(--mute);font-size:12px}
+  details.box{border:1px solid var(--line2);border-radius:12px;padding:12px 14px;margin-top:14px;background:var(--panel2)}
+  details.box summary{cursor:pointer;font-weight:600;font-size:14px}
+  details.box[open] summary{margin-bottom:10px}
+  .note{border-radius:12px;padding:12px 14px;font-size:13.5px;margin-top:14px;line-height:1.5}
+  .note.warn{background:rgba(242,180,90,.08);border:1px solid rgba(242,180,90,.35);color:#f6d6a3}
+  .note.bad{background:rgba(239,122,106,.08);border:1px solid rgba(239,122,106,.4);color:#f6c1b8}
+  .note.info{background:rgba(255,255,255,.03);border:1px solid var(--line2);color:#cfcac2}
+  .meter{margin:14px 0 0;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--panel2);display:flex;gap:14px;align-items:center}
+  .meter svg{width:150px;flex-shrink:0;height:auto}
+  .meter .t{font-size:13.5px;color:var(--mute)}
+  .meter .t b{display:block;color:var(--text);font-size:15px}
+  .btns{display:flex;gap:10px;margin-top:18px}
+  .btn{flex:1;border:none;border-radius:12px;padding:14px 16px;font:700 15px var(--sans);cursor:pointer}
+  .btn-p{background:var(--accent);color:#fff}
+  .btn-p:hover{background:var(--accent-hi)}
+  .btn-p:disabled{opacity:.4;cursor:not-allowed}
+  .btn-g{background:transparent;border:1px solid var(--line2);color:var(--text);flex:0 0 auto}
+  .result{text-align:center;padding:8px 0 4px}
+  .result .num{font-family:var(--serif);font-size:clamp(2.6rem,9vw,3.6rem);font-weight:700;color:var(--accent-hi);line-height:1}
+  .result .sub{color:var(--mute);font-size:13.5px;margin-top:8px}
+  .lines{margin-top:16px;border-top:1px solid var(--line)}
+  .line{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px}
+  .line span:first-child{color:var(--mute)}
+  .line span:last-child{font-weight:600;text-align:right}
+  .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+  @media(max-width:560px){.trust{grid-template-columns:1fr}}
+  .trust div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12.5px;color:var(--mute)}
+  .trust b{display:block;color:var(--text);font-size:13.5px}
+  .fine{color:var(--mute);font-size:12px;text-align:center;margin-top:10px}
+  .preview{margin-top:14px}
+  .preview pre{white-space:pre-wrap;background:#0a0a0b;border:1px solid var(--line);border-radius:10px;padding:12px;font:12.5px/1.5 ui-monospace,Consolas,monospace;color:#cfcac2;overflow:auto}
+  .err{color:var(--bad);font-size:13px;margin-top:8px}
+  .foot{text-align:center;color:var(--mute);font-size:12.5px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="draft" id="draftBanner"><b>Backstage draft.</b> Rates are placeholders until Ricky sets them in the CONFIG block. Submitting here sends nothing; it shows what GBG and the customer would receive.</div>
+
+  <div class="top">
+    <div class="eyebrow">GBG Dubuque &middot; Junk Removal</div>
+    <h1>Your junk removal price, <em>in about a minute.</em></h1>
+    <p>Tell us what is going and where it is. You get a price range right now, and we confirm the exact number before anyone shows up.</p>
+  </div>
+
+  <div class="progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+
+  <!-- STEP 1: WHAT IS GOING -->
+  <section class="card" id="s1">
+    <div class="eyebrow">Step 1 of 3</div>
+    <h2>What is going?</h2>
+    <p class="lead">Count the items, or pick how big the pile is if it is a cleanout. Rough is fine.</p>
+
+    <div class="tabs" role="tablist">
+      <button type="button" class="tab on" data-mode="items" role="tab" aria-selected="true">Pick items<small>A few pieces of furniture or appliances</small></button>
+      <button type="button" class="tab" data-mode="load" role="tab" aria-selected="false">Describe the pile<small>Garage, basement or full cleanout</small></button>
+    </div>
+
+    <div id="itemsMode"></div>
+
+    <div id="loadMode" class="hidden">
+      <label class="f">Where is it?</label>
+      <select id="area">
+        <option value="garage">Garage</option>
+        <option value="basement">Basement</option>
+        <option value="shed">Shed or barn</option>
+        <option value="attic">Attic</option>
+        <option value="rooms">Rooms in the house</option>
+        <option value="yard">Yard or curb pile</option>
+        <option value="whole">Whole house or move out</option>
+      </select>
+      <label class="f">About how much? <span class="opt">Picture it piled in a trailer</span></label>
+      <div class="loads" id="loads"></div>
+    </div>
+
+    <div class="meter" id="meter">
+      <svg viewBox="0 0 160 70" aria-hidden="true"><use href="#trailer"/><rect id="fillRect" x="23" y="47" width="104" height="0" fill="#e36b1e" opacity=".85"/></svg>
+      <div class="t"><b id="meterText">Nothing added yet</b><span id="meterSub">Add items to see how much trailer space it takes.</span></div>
+    </div>
+
+    <details class="box" id="heavyBox">
+      <summary>Any concrete, brick, dirt or rock?</summary>
+      <p class="lead" style="margin:0 0 10px">Heavy material is priced by weight because the dump charges by weight. We add a separate range for it.</p>
+      <div class="row2">
+        <div><label class="f" style="margin-top:0">Concrete, brick or block</label>
+          <select id="heavyConcrete"><option value="0">None</option><option value="0.5">A few pieces</option><option value="1">About a pickup bed</option><option value="2">About 2 pickup beds</option><option value="3">3 or more</option></select></div>
+        <div><label class="f" style="margin-top:0">Dirt, sod or rock</label>
+          <select id="heavySoil"><option value="0">None</option><option value="0.5">A few buckets or bags</option><option value="1">About a pickup bed</option><option value="2">About 2 pickup beds</option><option value="3">3 or more</option></select></div>
+      </div>
+    </details>
+
+    <details class="box" id="noBox">
+      <summary>Things we cannot take</summary>
+      <p class="lead" style="margin:0 0 10px">Tick anything that is part of the job so we can plan around it.</p>
+      <div class="checks" id="noList"></div>
+    </details>
+    <div class="note bad hidden" id="noNote"></div>
+
+    <div class="btns"><button type="button" class="btn btn-p" id="to2" disabled>Next: where is it &rarr;</button></div>
+  </section>
+
+  <!-- STEP 2: ACCESS AND LOCATION -->
+  <section class="card hidden" id="s2">
+    <div class="eyebrow">Step 2 of 3</div>
+    <h2>Where is it, and how do we get to it?</h2>
+    <p class="lead">Stairs and long carries take more time, so they move the price a little.</p>
+
+    <label class="f">Where will we pick it up?</label>
+    <select id="where">
+      <option value="curb">At the curb or in the driveway</option>
+      <option value="garage" selected>In the garage</option>
+      <option value="ground">Inside, ground floor</option>
+      <option value="upstairs">Inside, upstairs</option>
+      <option value="basement">Inside, basement</option>
+      <option value="mixed">A mix of places</option>
+    </select>
+
+    <div class="row2">
+      <div><label class="f">Flights of stairs</label>
+        <select id="flights"><option value="0">None</option><option value="1">1 flight</option><option value="2">2 flights</option><option value="3">3 or more</option></select></div>
+      <div><label class="f">Town</label><select id="town"></select></div>
+    </div>
+
+    <label class="f">Anything else?</label>
+    <div class="checks">
+      <label class="chk"><input type="checkbox" id="longCarry"><span>Long carry<small>Truck cannot park within about 50 feet</small></span></label>
+      <label class="chk"><input type="checkbox" id="disassembly"><span>Something needs taking apart<small>Swing set, trampoline, bed frame, sectional</small></span></label>
+    </div>
+
+    <label class="f">When do you need it gone?</label>
+    <select id="timing">
+      <option value="flexible">I am flexible</option>
+      <option value="week">Within the week</option>
+      <option value="rush">In the next 48 hours</option>
+    </select>
+
+    <div class="note warn hidden" id="townNote"></div>
+
+    <div class="btns"><button type="button" class="btn btn-g" id="back1">&larr; Back</button><button type="button" class="btn btn-p" id="to3">See my price &rarr;</button></div>
+  </section>
+
+  <!-- STEP 3: PRICE AND BOOKING -->
+  <section class="card hidden" id="s3">
+    <div class="eyebrow">Step 3 of 3 &middot; Your price</div>
+    <div class="result">
+      <div class="num" id="rangeNum">$0 to $0</div>
+      <div class="sub" id="rangeSub">Estimated range for what you told us</div>
+    </div>
+    <div class="lines" id="lines"></div>
+    <div class="note info" id="heavyNote" style="display:none"></div>
+    <div class="note info">This range comes from what you entered. We confirm the exact price from your photos or on site <b>before we load anything</b>. If it would come in above this range, we tell you first and you decide.</div>
+
+    <div class="trust">
+      <div><b>Price first</b>You get the number before anyone shows up.</div>
+      <div><b>We do the lifting</b>We carry it out and sweep up.</div>
+      <div><b>Donate and scrap</b>Usable items and metal stay out of the landfill where we can.</div>
+    </div>
+
+    <h2 style="margin-top:22px;font-size:1.7rem">Lock it in</h2>
+    <p class="lead">Send this to us and we will text or call to confirm the exact price and a pickup time.</p>
+    <form id="leadForm" name="junk-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
+      <input type="hidden" name="form-name" value="junk-quote">
+      <p class="hidden"><label>Leave this empty <input name="bot-field"></label></p>
+      <div class="row2">
+        <div><label class="f">Name</label><input type="text" name="name" id="cName" autocomplete="name" required></div>
+        <div><label class="f">Phone</label><input type="tel" name="phone" id="cPhone" autocomplete="tel" placeholder="(563) 555-0123" required></div>
+      </div>
+      <div class="row2">
+        <div><label class="f">Email <span class="opt">(for your copy of the quote)</span></label><input type="email" name="email" id="cEmail" autocomplete="email"></div>
+        <div><label class="f">Pickup address <span class="opt">(optional)</span></label><input type="text" name="address" id="cAddr" autocomplete="street-address"></div>
+      </div>
+      <label class="f">Photos <span class="opt">(optional, but they get you an exact price fastest)</span></label>
+      <input type="file" name="photos" id="cPhotos" accept="image/*" multiple>
+      <label class="f">Anything we should know? <span class="opt">(optional)</span></label>
+      <textarea name="notes" id="cNotes" placeholder="Gate code, dog in the yard, the couch is a sleeper..."></textarea>
+      <label class="chk" style="margin-top:12px"><input type="checkbox" id="cText" name="ok_to_text" value="yes" checked><span>OK to text me about this quote</span></label>
+      <input type="hidden" name="quote_range" id="fRange">
+      <input type="hidden" name="quote_low" id="fLow">
+      <input type="hidden" name="quote_high" id="fHigh">
+      <input type="hidden" name="quote_details" id="fDetails">
+      <div class="err hidden" id="formErr"></div>
+      <div class="btns"><button type="button" class="btn btn-g" id="back2">&larr; Back</button><button type="submit" class="btn btn-p" id="sendBtn">Send my quote &rarr;</button></div>
+      <div class="fine">No spam. Your info is only used for this job.</div>
+    </form>
+  </section>
+
+  <!-- DONE -->
+  <section class="card hidden" id="s4">
+    <div class="eyebrow">Sent</div>
+    <h2>Got it, <span id="doneName"></span>.</h2>
+    <p class="lead" id="doneLead"></p>
+    <div class="result"><div class="num" id="doneRange"></div><div class="sub">Your estimated range</div></div>
+    <div class="note info">Next: we look at what you sent, then text or call you with the exact price and a pickup time. Nothing is booked until you say yes.</div>
+    <div class="preview" id="preview"></div>
+    <div class="btns"><button type="button" class="btn btn-g" id="restart">Start a new quote</button></div>
+  </section>
+
+  <div class="foot">GBG Dubuque &middot; <a href="tel:+15635002494">(563) 500-2494</a> &middot; Serving Dubuque and about 30 miles around</div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="trailer">
+      <rect x="20" y="14" width="110" height="36" rx="3" fill="none" stroke="#9a968f" stroke-width="2.5"/>
+      <line x1="130" y1="44" x2="152" y2="44" stroke="#9a968f" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="152" cy="44" r="3" fill="#9a968f"/>
+      <circle cx="58" cy="56" r="9" fill="#0c0c0e" stroke="#9a968f" stroke-width="2.5"/>
+      <circle cx="84" cy="56" r="9" fill="#0c0c0e" stroke="#9a968f" stroke-width="2.5"/>
+    </g>
+  </defs>
+</svg>
+
+<script>
+(function(){
+'use strict';
+
+/* =====================================================================
+   CONFIG. Everything that sets the price lives here.
+   PLACEHOLDER NUMBERS: Ricky and Blocky set the real ones before launch.
+   ===================================================================== */
+var CONFIG = {
+  // 'demo' shows what would be sent. 'netlify' posts to the Netlify form "junk-quote" (live site only).
+  submitMode: 'demo',
+  // Usable volume of the trailer in cubic yards. Every item volume below is in cubic yards.
+  trailerYards: 14,
+  // Price for a load by the share of the trailer it fills, as [share, price]. Straight-line between points.
+  loadPrices: [[0, 0], [0.06, 85], [0.125, 125], [0.25, 195], [0.5, 325], [0.75, 440], [1, 550]],
+  // Past one full trailer, each extra cubic yard costs this.
+  extraYardRate: 36,
+  minimum: 85,
+  // The range shown is the computed price times these. Describe-the-pile is less certain, so its top end is wider.
+  rangeItems: [0.9, 1.15],
+  rangeLoad: [0.9, 1.3],
+  roundTo: 5,
+  // Multiplier on the load price by where the items are.
+  where: { curb: 0.95, garage: 1.0, ground: 1.05, upstairs: 1.08, basement: 1.08, mixed: 1.05 },
+  perFlight: 20,       // per flight of stairs (basement and upstairs already carry a small bump)
+  longCarry: 25,
+  disassembly: 40,
+  timing: { flexible: 0, week: 0, rush: 50 },
+  // Trip charge by town tier. 'ask' means outside the usual area: no price change, but we confirm first.
+  townTiers: { a: 0, b: 25, c: 50, ask: 0 },
+  towns: [
+    ['Dubuque', 'a'], ['Asbury', 'a'], ['East Dubuque', 'a'], ['Sageville', 'a'], ['Centralia', 'a'], ['Sherrill', 'b'],
+    ['Peosta', 'b'], ['Epworth', 'b'], ['Durango', 'b'], ['Kieler', 'b'], ['Galena', 'b'], ['Cuba City', 'b'], ['Hazel Green', 'b'],
+    ['Farley', 'c'], ['Dyersville', 'c'], ['Bellevue', 'c'], ['Platteville', 'c'], ['Elizabeth', 'c'], ['Somewhere else', 'ask']
+  ],
+  // Heavy material, priced per pickup-bed load as a [low, high] range. Shown separately.
+  heavy: { concrete: [150, 250], soil: [125, 200] },
+  // Describe-the-pile sizes: share of the trailer.
+  loads: [
+    { id: 'few', name: 'A few items', sub: 'Fits in a car trunk', share: 0.06 },
+    { id: 'bed', name: 'Pickup bed', sub: 'About 1/6 trailer', share: 0.17 },
+    { id: 'quarter', name: 'Quarter trailer', sub: 'A small room', share: 0.25 },
+    { id: 'half', name: 'Half trailer', sub: 'A packed 1-car garage', share: 0.5 },
+    { id: 'three', name: 'Three quarters', sub: 'A big basement', share: 0.75 },
+    { id: 'full', name: 'Full trailer', sub: 'Whole garage or move out', share: 1 },
+    { id: 'more', name: 'More than one', sub: 'Whole house cleanout', share: 1.6 }
+  ]
+};
+
+// Items: [id, name, cubic yards, extra fee, note]. Fees cover disposal costs (mattresses, refrigerant, electronics).
+var ITEMS = [
+  ['Furniture', [
+    ['couch', 'Couch or sofa', 2.0, 0],
+    ['sectional', 'Sectional', 4.0, 0, 'Counts as several pieces'],
+    ['loveseat', 'Loveseat', 1.5, 0],
+    ['chair', 'Recliner or armchair', 1.0, 0],
+    ['dresser', 'Dresser or chest', 1.25, 0],
+    ['table', 'Table', 1.0, 0],
+    ['diningchair', 'Dining or office chair', 0.25, 0],
+    ['desk', 'Desk', 1.0, 0],
+    ['shelf', 'Bookshelf or cabinet', 0.75, 0],
+    ['entertainment', 'Entertainment center', 1.5, 0],
+    ['bedframe', 'Bed frame', 0.75, 0]
+  ]],
+  ['Mattresses', [
+    ['mattress', 'Mattress', 1.0, 25],
+    ['boxspring', 'Box spring', 0.8, 25]
+  ]],
+  ['Appliances', [
+    ['fridge', 'Refrigerator', 2.0, 50, 'Refrigerant handled properly'],
+    ['freezer', 'Chest or upright freezer', 1.5, 50, 'Refrigerant handled properly'],
+    ['washer', 'Washer', 1.0, 0],
+    ['dryer', 'Dryer', 1.0, 0],
+    ['stove', 'Stove or range', 1.0, 0],
+    ['dishwasher', 'Dishwasher', 0.6, 0],
+    ['waterheater', 'Water heater (drained)', 0.8, 0],
+    ['ac', 'Window AC or dehumidifier', 0.3, 40, 'Refrigerant handled properly']
+  ]],
+  ['Electronics', [
+    ['tv', 'TV', 0.4, 25],
+    ['computer', 'Computer or monitor', 0.2, 15]
+  ]],
+  ['Outdoor and fitness', [
+    ['grill', 'Grill (no propane tank)', 0.75, 0],
+    ['patio', 'Patio set', 1.5, 0],
+    ['treadmill', 'Treadmill or exercise machine', 1.0, 0],
+    ['swingset', 'Swing set or playset', 3.0, 0, 'Usually needs taking apart'],
+    ['trampoline', 'Trampoline', 2.5, 0, 'Usually needs taking apart'],
+    ['tire', 'Tire', 0.15, 15]
+  ]],
+  ['Bags and boxes', [
+    ['bag', 'Trash bag (full)', 0.15, 0],
+    ['box', 'Box of stuff', 0.12, 0],
+    ['yardbag', 'Yard waste bag', 0.15, 0],
+    ['carpet', 'Carpet from one room (rolled)', 0.75, 0]
+  ]]
+];
+
+var NO_TAKE = [
+  ['paint', 'Paint, solvents or chemicals'],
+  ['propane', 'Propane tanks or motor oil'],
+  ['asbestos', 'Asbestos or anything that may contain it'],
+  ['cnd', 'Construction or demolition debris', 'Drywall, shingles, lumber from a tear out'],
+  ['bio', 'Biohazard', 'Animal waste, rot, mold'],
+  ['hoarder', 'Hoarder cleanout']
+];
+
+/* ===================================================================== */
+
+var $ = function(id){ return document.getElementById(id); };
+var state = { mode: 'items', qty: {}, load: null, no: {} };
+var lastQuote = null;
+
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function money(n){ return '$' + Math.round(n).toLocaleString('en-US'); }
+function roundTo(n){ var r = CONFIG.roundTo; return Math.round(n / r) * r; }
+function itemById(id){
+  for (var c = 0; c < ITEMS.length; c++) for (var i = 0; i < ITEMS[c][1].length; i++) if (ITEMS[c][1][i][0] === id) return ITEMS[c][1][i];
+  return null;
+}
+
+// Price for a share of one trailer, straight-line between the CONFIG points.
+function loadPrice(share){
+  var p = CONFIG.loadPrices;
+  if (share <= 0) return 0;
+  if (share >= 1) return p[p.length - 1][1] + (share - 1) * CONFIG.trailerYards * CONFIG.extraYardRate;
+  for (var i = 1; i < p.length; i++) {
+    if (share <= p[i][0]) {
+      var a = p[i - 1], b = p[i];
+      return a[1] + (b[1] - a[1]) * (share - a[0]) / (b[0] - a[0]);
+    }
+  }
+  return p[p.length - 1][1];
+}
+
+function volumeAndFees(){
+  var yards = 0, fees = 0, count = 0, feeLines = [], list = [];
+  if (state.mode === 'items') {
+    Object.keys(state.qty).forEach(function(id){
+      var q = state.qty[id]; if (!q) return;
+      var it = itemById(id);
+      yards += it[2] * q; count += q;
+      list.push(q + ' x ' + it[1]);
+      if (it[3]) { fees += it[3] * q; feeLines.push(it[1] + (q > 1 ? ' x ' + q : '')); }
+    });
+  } else if (state.load) {
+    var L = CONFIG.loads.filter(function(l){ return l.id === state.load; })[0];
+    yards = L.share * CONFIG.trailerYards;
+    list.push(L.name + ' (' + $('area').options[$('area').selectedIndex].text + ')');
+  }
+  return { yards: yards, share: yards / CONFIG.trailerYards, fees: fees, feeLines: feeLines, count: count, list: list };
+}
+
+function heavyRange(){
+  var c = +$('heavyConcrete').value, s = +$('heavySoil').value;
+  var lo = c * CONFIG.heavy.concrete[0] + s * CONFIG.heavy.soil[0];
+  var hi = c * CONFIG.heavy.concrete[1] + s * CONFIG.heavy.soil[1];
+  return { lo: lo, hi: hi, c: c, s: s };
+}
+
+function quote(){
+  var v = volumeAndFees();
+  var base = loadPrice(v.share);
+  var whereKey = $('where').value;
+  var access = base * (CONFIG.where[whereKey] - 1);
+  var flights = +$('flights').value * CONFIG.perFlight;
+  var carry = $('longCarry').checked ? CONFIG.longCarry : 0;
+  var dis = $('disassembly').checked ? CONFIG.disassembly : 0;
+  var timing = CONFIG.timing[$('timing').value];
+  var tier = $('town').value.split('|')[1];
+  var trip = CONFIG.townTiers[tier];
+  var total = Math.max(CONFIG.minimum, base + access + flights + carry + dis + timing + trip + v.fees);
+  var r = state.mode === 'items' ? CONFIG.rangeItems : CONFIG.rangeLoad;
+  var lo = Math.max(CONFIG.minimum, roundTo(total * r[0]));
+  var hi = Math.max(lo + CONFIG.roundTo * 4, roundTo(total * r[1]));
+  var h = heavyRange();
+  return { v: v, base: base, access: access, flights: flights, carry: carry, dis: dis, timing: timing, trip: trip, tier: tier,
+           total: total, lo: lo, hi: hi, heavy: h, whereKey: whereKey };
+}
+
+/* ---------- step 1 rendering ---------- */
+function renderItems(){
+  var html = '';
+  ITEMS.forEach(function(cat){
+    html += '<div class="cat"><h3>' + esc(cat[0]) + '</h3>';
+    cat[1].forEach(function(it){
+      html += '<div class="item" data-id="' + it[0] + '"><div class="nm">' + esc(it[1]) + (it[4] ? '<small>' + esc(it[4]) + '</small>' : '') + '</div>' +
+              '<div class="step"><button type="button" data-d="-1" aria-label="Remove one ' + esc(it[1]) + '">&minus;</button><output>0</output>' +
+              '<button type="button" data-d="1" aria-label="Add one ' + esc(it[1]) + '">+</button></div></div>';
+    });
+    html += '</div>';
+  });
+  $('itemsMode').innerHTML = html;
+  $('itemsMode').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-d]'); if (!b) return;
+    var row = b.closest('.item'), id = row.getAttribute('data-id');
+    var q = Math.max(0, Math.min(40, (state.qty[id] || 0) + (+b.getAttribute('data-d'))));
+    state.qty[id] = q;
+    row.querySelector('output').textContent = q;
+    row.classList.toggle('has', q > 0);
+    refresh1();
+  });
+}
+
+function trailerSvg(share){
+  var h = Math.round(34 * Math.min(1, share));
+  return '<svg viewBox="0 0 160 70" aria-hidden="true"><use href="#trailer"/><rect x="23" y="' + (48 - h) + '" width="104" height="' + h + '" fill="#e36b1e" opacity=".85"/></svg>';
+}
+
+function renderLoads(){
+  $('loads').innerHTML = CONFIG.loads.map(function(l){
+    return '<button type="button" class="load" data-id="' + l.id + '">' + trailerSvg(l.share) + esc(l.name) + '<small>' + esc(l.sub) + '</small></button>';
+  }).join('');
+  $('loads').addEventListener('click', function(e){
+    var b = e.target.closest('.load'); if (!b) return;
+    state.load = b.getAttribute('data-id');
+    Array.prototype.forEach.call(document.querySelectorAll('.load'), function(x){ x.classList.toggle('on', x === b); });
+    refresh1();
+  });
+}
+
+function renderNo(){
+  $('noList').innerHTML = NO_TAKE.map(function(n){
+    return '<label class="chk"><input type="checkbox" value="' + n[0] + '"><span>' + esc(n[1]) + (n[2] ? '<small>' + esc(n[2]) + '</small>' : '') + '</span></label>';
+  }).join('');
+  $('noList').addEventListener('change', function(e){
+    var cb = e.target; if (cb.type !== 'checkbox') return;
+    state.no[cb.value] = cb.checked;
+    cb.closest('.chk').classList.toggle('on', cb.checked);
+    var picked = NO_TAKE.filter(function(n){ return state.no[n[0]]; }).map(function(n){ return n[1].toLowerCase(); });
+    var note = $('noNote');
+    if (picked.length) {
+      note.innerHTML = '<b>We are not set up for ' + esc(picked.join(', ')) + '.</b> Leave those out and we can still take the rest. Your city or county can point you to a drop off for hazardous items.';
+      note.classList.remove('hidden');
+    } else note.classList.add('hidden');
+  });
+}
+
+function refresh1(){
+  var v = volumeAndFees();
+  var share = v.share;
+  var h = Math.round(34 * Math.min(1, share));
+  $('fillRect').setAttribute('y', 48 - h);
+  $('fillRect').setAttribute('height', h);
+  var any = state.mode === 'items' ? v.count > 0 : !!state.load;
+  var heavyAny = +$('heavyConcrete').value > 0 || +$('heavySoil').value > 0;
+  if (!any && !heavyAny) {
+    $('meterText').textContent = 'Nothing added yet';
+    $('meterSub').textContent = state.mode === 'items' ? 'Add items to see how much trailer space it takes.' : 'Pick the size that looks closest.';
+  } else if (!any) {
+    $('meterText').textContent = 'Heavy material only';
+    $('meterSub').textContent = 'Priced by weight. Add other items if there are any.';
+  } else {
+    var pct = Math.round(share * 100);
+    $('meterText').textContent = share > 1 ? 'About ' + (Math.round(share * 10) / 10) + ' trailer loads' : 'About ' + Math.max(5, pct) + '% of a trailer';
+    $('meterSub').textContent = state.mode === 'items' ? v.count + ' item' + (v.count === 1 ? '' : 's') + ', roughly ' + (Math.round(v.yards * 10) / 10) + ' cubic yards' : 'Based on the size you picked';
+  }
+  $('to2').disabled = !(any || heavyAny);
+}
+
+/* ---------- navigation ---------- */
+function go(n){
+  ['s1', 's2', 's3', 's4'].forEach(function(id, i){ $(id).classList.toggle('hidden', i !== n - 1); });
+  Array.prototype.forEach.call(document.querySelectorAll('.progress i'), function(el, i){ el.classList.toggle('on', i < n); });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function showQuote(){
+  var q = quote(); lastQuote = q;
+  var onlyHeavy = q.v.share === 0;
+  var rangeText;
+  if (onlyHeavy) {
+    rangeText = money(q.heavy.lo) + ' to ' + money(q.heavy.hi);
+  } else {
+    rangeText = money(q.lo) + ' to ' + money(q.hi);
+  }
+  $('rangeNum').textContent = rangeText;
+  $('rangeSub').textContent = onlyHeavy ? 'Estimated range for the heavy material' : (q.heavy.hi ? 'Estimated range, plus the heavy material below' : 'Estimated range for what you told us');
+
+  var lines = [];
+  lines.push(['What is going', q.v.list.join(', ') || 'Heavy material only']);
+  if (!onlyHeavy) lines.push(['Trailer space', q.v.share > 1 ? 'About ' + (Math.round(q.v.share * 10) / 10) + ' loads' : 'About ' + Math.max(5, Math.round(q.v.share * 100)) + '% of a trailer']);
+  if (q.v.feeLines.length) lines.push(['Disposal fees included', q.v.feeLines.join(', ')]);
+  lines.push(['Pickup', $('where').options[$('where').selectedIndex].text + (+$('flights').value ? ', ' + $('flights').options[$('flights').selectedIndex].text.toLowerCase() + ' of stairs' : '')]);
+  var extras = [];
+  if (q.carry) extras.push('long carry');
+  if (q.dis) extras.push('taking something apart');
+  if (q.timing) extras.push('within 48 hours');
+  if (extras.length) lines.push(['Extras', extras.join(', ')]);
+  lines.push(['Town', $('town').value.split('|')[0]]);
+  $('lines').innerHTML = lines.map(function(l){ return '<div class="line"><span>' + esc(l[0]) + '</span><span>' + esc(l[1]) + '</span></div>'; }).join('');
+
+  var hn = $('heavyNote');
+  if (q.heavy.hi && !onlyHeavy) {
+    hn.innerHTML = '<b>Heavy material: about ' + money(q.heavy.lo) + ' to ' + money(q.heavy.hi) + ' on top.</b> Concrete, dirt and rock are priced by weight, so we confirm this part from photos.';
+    hn.style.display = '';
+  } else if (onlyHeavy) {
+    hn.innerHTML = 'Concrete, dirt and rock are priced by weight, so we confirm the exact number from photos.';
+    hn.style.display = '';
+  } else hn.style.display = 'none';
+
+  $('townNote').classList.add('hidden');
+  go(3);
+}
+
+function townTierCheck(){
+  var tier = $('town').value.split('|')[1];
+  var n = $('townNote');
+  if (tier === 'ask') { n.textContent = 'That may be outside our usual area. You will still get a range, and we will confirm we can make the trip before booking.'; n.classList.remove('hidden'); }
+  else n.classList.add('hidden');
+}
+
+/* ---------- submit ---------- */
+function summaryText(q, d){
+  var t = [];
+  t.push('Junk removal quote: ' + d.range);
+  t.push('');
+  t.push('Name: ' + d.name);
+  t.push('Phone: ' + d.phone + (d.text ? ' (OK to text)' : ''));
+  if (d.email) t.push('Email: ' + d.email);
+  if (d.address) t.push('Address: ' + d.address);
+  t.push('Town: ' + $('town').value.split('|')[0]);
+  t.push('');
+  t.push('What is going: ' + (q.v.list.join(', ') || 'heavy material only'));
+  if (q.v.share) t.push('Trailer space: about ' + Math.round(q.v.share * 100) + '% (' + (Math.round(q.v.yards * 10) / 10) + ' cu yd)');
+  if (q.heavy.hi) t.push('Heavy material: concrete ' + q.heavy.c + ', soil ' + q.heavy.s + ' pickup beds (' + money(q.heavy.lo) + ' to ' + money(q.heavy.hi) + ')');
+  t.push('Pickup: ' + $('where').options[$('where').selectedIndex].text + ', stairs: ' + $('flights').options[$('flights').selectedIndex].text);
+  t.push('Long carry: ' + ($('longCarry').checked ? 'yes' : 'no') + ', take apart: ' + ($('disassembly').checked ? 'yes' : 'no'));
+  t.push('Timing: ' + $('timing').options[$('timing').selectedIndex].text);
+  var no = NO_TAKE.filter(function(n){ return state.no[n[0]]; }).map(function(n){ return n[1]; });
+  if (no.length) t.push('FLAGGED, we do not take: ' + no.join(', '));
+  if (d.photos) t.push('Photos attached: ' + d.photos);
+  if (d.notes) t.push('Notes: ' + d.notes);
+  t.push('');
+  t.push('Formula: base ' + money(q.base) + ', access ' + money(q.access + q.flights + q.carry + q.dis) + ', fees ' + money(q.v.fees) + ', timing ' + money(q.timing) + ', trip ' + money(q.trip) + ' = ' + money(q.total));
+  return t.join('\n');
+}
+
+function customerText(q, d){
+  return [
+    'Hi ' + d.name.split(' ')[0] + ',',
+    '',
+    'Thanks for your junk removal request. Here is what you sent us:',
+    '',
+    'Estimated price: ' + d.range,
+    'What is going: ' + (q.v.list.join(', ') || 'heavy material'),
+    'Town: ' + $('town').value.split('|')[0],
+    '',
+    'Next, we look at your details and photos, then text or call you with the exact price and a pickup time. We always confirm the price before we load anything, and nothing is booked until you say yes.',
+    '',
+    'Questions? Call or text (563) 500-2494.',
+    '',
+    'GBG Dubuque',
+    'https://gbgdubuque.com/junk-removal/'
+  ].join('\n');
+}
+
+function submit(e){
+  e.preventDefault();
+  var err = $('formErr');
+  var name = $('cName').value.trim(), phone = $('cPhone').value.trim(), email = $('cEmail').value.trim();
+  var digits = phone.replace(/\D/g, '');
+  if (!name || digits.length < 10) { err.textContent = 'Just need your name and a phone number so we can confirm the price.'; err.classList.remove('hidden'); return; }
+  if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { err.textContent = 'That email does not look right.'; err.classList.remove('hidden'); return; }
+  err.classList.add('hidden');
+
+  var q = lastQuote || quote();
+  var files = $('cPhotos').files;
+  var d = { name: name, phone: phone, email: email, address: $('cAddr').value.trim(), notes: $('cNotes').value.trim(),
+            text: $('cText').checked, range: $('rangeNum').textContent, photos: files.length ? files.length + ' photo' + (files.length > 1 ? 's' : '') : '' };
+  $('fRange').value = d.range;
+  $('fLow').value = q.lo; $('fHigh').value = q.hi;
+  $('fDetails').value = summaryText(q, d);
+
+  if (CONFIG.submitMode === 'netlify') {
+    var btn = $('sendBtn'); btn.disabled = true; btn.textContent = 'Sending...';
+    fetch('/', { method: 'POST', body: new FormData($('leadForm')) })
+      .then(function(r){ if (!r.ok) throw new Error(r.status); done(q, d, false); })
+      .catch(function(){ err.textContent = 'That did not send. Please call or text (563) 500-2494.'; err.classList.remove('hidden'); btn.disabled = false; btn.textContent = 'Send my quote →'; });
+  } else {
+    done(q, d, true);
+  }
+}
+
+function done(q, d, demo){
+  $('doneName').textContent = d.name.split(' ')[0];
+  $('doneRange').textContent = d.range;
+  $('doneLead').textContent = d.email ? 'We sent a copy to ' + d.email + '. Expect a text or call from GBG Dubuque.' : 'Expect a text or call from GBG Dubuque.';
+  $('preview').innerHTML = demo
+    ? '<details class="box" open><summary>Draft only: what GBG would receive</summary><pre>' + esc(summaryText(q, d)) + '</pre></details>' +
+      '<details class="box"><summary>Draft only: what the customer would receive' + (d.email ? '' : ' (if they give an email)') + '</summary><pre>' + esc(customerText(q, d)) + '</pre></details>'
+    : '';
+  go(4);
+}
+
+/* ---------- wire up ---------- */
+function init(){
+  renderItems(); renderLoads(); renderNo();
+  $('town').innerHTML = CONFIG.towns.map(function(t){ return '<option value="' + esc(t[0] + '|' + t[1]) + '">' + esc(t[0]) + '</option>'; }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(t){
+    t.addEventListener('click', function(){
+      state.mode = t.getAttribute('data-mode');
+      Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(x){ x.classList.toggle('on', x === t); x.setAttribute('aria-selected', x === t); });
+      $('itemsMode').classList.toggle('hidden', state.mode !== 'items');
+      $('loadMode').classList.toggle('hidden', state.mode !== 'load');
+      refresh1();
+    });
+  });
+  ['heavyConcrete', 'heavySoil'].forEach(function(id){ $(id).addEventListener('change', refresh1); });
+  $('town').addEventListener('change', townTierCheck);
+  $('to2').addEventListener('click', function(){ go(2); });
+  $('back1').addEventListener('click', function(){ go(1); });
+  $('to3').addEventListener('click', showQuote);
+  $('back2').addEventListener('click', function(){ go(2); });
+  $('leadForm').addEventListener('submit', submit);
+  $('restart').addEventListener('click', function(){ location.reload(); });
+  if (CONFIG.submitMode !== 'demo') $('draftBanner').remove();
+  refresh1();
+}
+init();
+})();
+</script>
+</body>
+</html>
