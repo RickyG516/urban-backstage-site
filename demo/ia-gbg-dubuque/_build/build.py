@@ -102,6 +102,20 @@ SERVICES = [
              ('Does any of it get donated?','Where an item is in usable shape we try to route it to donation, and metal goes to scrap. Not everything qualifies, but it keeps loads out of the landfill where we can.'),
              ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
        kw='junk removal Dubuque, furniture removal Dubuque Iowa, appliance removal, garage cleanout Dubuque'),
+  dict(slug='power-washing', name='Power Washing', short='Driveways, walks, patios and garage floors cleaned to an even, bright finish.',
+       inhouse=True, art='trash',
+       title='Power Washing in Dubuque, IA | GBG Dubuque',
+       desc='Power washing for driveways, sidewalks, patios and garage floors in Dubuque, Iowa and nearby towns. Pairs with driveway sealing, epoxy floors and trash can cleaning.',
+       h1a='Power washing,', h1b='concrete that looks new again.',
+       lead='Driveways, walks, patios and garage floors collect dirt, tire marks and grime. We clean them with a flat surface cleaner, so the finish comes out even instead of striped.',
+       bullets=['Driveways, sidewalks, patios and garage floors','Even, stripe-free finish with a flat surface cleaner','Oil and rust spots pretreated before washing','Pairs with driveway sealing, epoxy floors and trash can cleaning'],
+       steps=[('Look','We check the surface and any stains first.'),('Wash','Flat surface cleaner for an even finish, then edges by hand.'),('Rinse','Everything rinsed clean so it dries evenly.')],
+       faqs=[('How often should a driveway be power washed?','It depends on shade, trees and traffic. Many homeowners do it each spring, and it is always worth doing before a driveway is sealed.'),
+             ('Will power washing damage my concrete?','Too much pressure held close can etch concrete. A flat surface cleaner spreads the pressure evenly, and we adjust for older or softer surfaces.'),
+             ('Can you get oil stains out?','We pretreat oil and rust spots, which often lightens them a lot. Deep stains may not come out completely, and we will tell you before we start.'),
+             ('Can you combine it with other work?','Yes. A driveway gets cleaned before sealing anyway, a garage floor gets cleaned before an epoxy coating, and trash cans can be done on the same visit.'),
+             ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
+       kw='power washing Dubuque, pressure washing Dubuque Iowa, driveway cleaning Dubuque, concrete cleaning Dubuque'),
   dict(slug='epoxy-coating', name='Epoxy Coating', short='Durable, polished floors for garages and more.',
        inhouse=True, art='epoxy',
        title='Epoxy Garage Floor Coating in Dubuque, IA | GBG Dubuque',
@@ -186,10 +200,13 @@ KNOW = {
     'Application rules and licensing apply to lawn treatments, and we explain what is planned for your yard before the first visit. Pair it with [driveway sealing](/driveway-sealing/) or [trash can cleaning](/trash-can-cleaning/) and one team covers the curb to the lawn.']),
   'trash-can-cleaning': ('Why a recurring trash can cleaning makes sense', [
     'Bins pick up odor and residue after every pickup, and a quick rinse at home rarely gets it all. A recurring clean takes the chore off your list and keeps the curb tidy.',
-    'It is a small service, so it pairs well with [yard spraying](/yard-spraying/) and the rest of our exterior work. One schedule, one team.']),
+    'It is a small service, so it pairs well with [power washing](/power-washing/), [yard spraying](/yard-spraying/) and the rest of our exterior work. One schedule, one team.']),
   'junk-removal': ('What we do not take', [
     'We are not set up for hoarder cleanouts, biohazard situations such as animal waste, rot or mold, or hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. Commercial and construction debris is quote only: send photos and we will price it.',
     'If a job turns out to be one of these, we will say so up front and point you to someone equipped for it. Planning a bigger project? See our [service areas](/service-areas/) or ask about [trash can cleaning](/trash-can-cleaning/) for the curb.']),
+  'power-washing': ('Getting the most out of a power wash', [
+    'Power washing is the first step for a lot of exterior work. A clean driveway takes [driveway sealing](/driveway-sealing/) better, and a clean garage slab is where an [epoxy floor](/epoxy-coating/) starts.',
+    'It pairs well with [trash can cleaning](/trash-can-cleaning/) too, since one visit can cover the curb and the concrete.']),
   'epoxy-coating': ('What decides how an epoxy floor turns out', [
     'Prep decides the result. The slab has to be clean, sound and ready to bond before any coating goes on, which is why we inspect your garage floor first and tell you what it needs.',
     'Cure time and finish options are worth asking about before you commit, and we cover both in your estimate. If you want the garage and the driveway to match, ask about [driveway sealing](/driveway-sealing/) in the same visit.']),
@@ -443,7 +460,7 @@ def business_ld(full=False):
          "address": {"@type": "PostalAddress", "addressLocality": "Dubuque", "addressRegion": "IA", "addressCountry": "US"},
          "geo": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]},
          "areaServed": [{"@type": "GeoCircle", "geoMidpoint": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]}, "geoRadius": RADIUS_M}] + all_cities(),
-         "knowsAbout": ["Permanent lighting", "Driveway sealing", "Yard spraying", "Epoxy coating"]}
+         "knowsAbout": ["Permanent lighting", "Driveway sealing", "Junk removal", "Power washing", "Yard spraying", "Epoxy coating"]}
     if SOCIAL:
         d["sameAs"] = list(SOCIAL.values())
     if full:
@@ -668,11 +685,14 @@ def write(path, content):
 def more_services_grid(r, exclude=()):
     out = '<div class="grid6">'
     n = 0
-    order = ['permanent-lights', 'driveway-sealing', 'junk-removal', 'trash-can-cleaning', 'epoxy-coating', 'painting', 'landscaping', 'tree-service', 'yard-spraying']
+    order = ['permanent-lights', 'driveway-sealing', 'junk-removal', 'power-washing', 'epoxy-coating', 'painting', 'landscaping', 'tree-service', 'yard-spraying']
+    # Power washing and trash cans share one card (same gear, same visit), keeping the grid at 3 rows of 3.
+    shared = {'power-washing': ('Power Washing and Trash Cans', 'Driveways, walks, patios and garage floors, plus recurring trash can cleaning.')}
     for s in sorted(SERVICES, key=lambda x: order.index(x['slug']) if x['slug'] in order else len(order)):
-        if s['slug'] in exclude: continue
+        if s['slug'] in exclude or s['slug'] == 'trash-can-cleaning': continue
         tag = '<span class="pill in">In-house</span>' if s['inhouse'] else '<span class="pill pt">Trusted partner</span>'
-        out += f'<a class="mini rv d{n%3}" href="{r}{s["slug"]}/">{tag}<h3>{esc(s["name"])}</h3><p>{esc(s["short"])}</p><span class="go">Learn more &rarr;</span></a>'
+        nm, sh = shared.get(s['slug'], (s['name'], s['short']))
+        out += f'<a class="mini rv d{n%3}" href="{r}{s["slug"]}/">{tag}<h3>{esc(nm)}</h3><p>{esc(sh)}</p><span class="go">Learn more &rarr;</span></a>'
         n += 1
     return out + '</div>'
 
