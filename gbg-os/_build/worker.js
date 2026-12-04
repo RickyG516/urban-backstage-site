@@ -71,20 +71,94 @@ async function sendCallAlert(env, { name, phone, city, svc, notes }) {
 }
 
 /* ---------- inbound lead (Netlify form webhook) ---------- */
+// Owners' emails for website lead alerts: USER_EMAILS (ricky, doug, kevin), falling back to ALERT_TO.
+function teamEmails(env) {
+  let e = {}; try { e = JSON.parse(env.USER_EMAILS || '{}'); } catch (x) { }
+  const list = USERS.map(u => e[u]).filter(Boolean);
+  return [...new Set((list.length ? list : ALERT_TO).map(v => String(v).toLowerCase()))];
+}
+async function sendAll(env, tos, subject, text) {
+  if (!env.EMAIL) return [];
+  const sent = [];
+  for (const to of tos) {
+    try { await env.EMAIL.send({ to, from: ALERT_FROM, subject, text }); sent.push(to); }
+    catch (e) { /* email failure never blocks the CRM write */ }
+  }
+  return sent;
+}
+const fileUrl = v => !v ? null : typeof v === 'string' ? v : (v.url || null);
+
 async function inbound(req, env, url) {
   if (!env.FORM_TOKEN || !same(url.searchParams.get('token') || '', env.FORM_TOKEN)) return json(req, { ok: false, error: 'forbidden' }, 403);
   const b = await body(req);
   const d = b.data || b;
+  const form = s(b.form_name || d['form-name']) || 'website';
+  const isQuote = form === 'quote';
   const name = s(d.name || [d.first_name, d.last_name].filter(Boolean).join(' ')) || 'Website lead';
   const svc = s(d.service || d.services);
-  const notes = [s(d.message), d.address ? 'Address: ' + d.address : null, b.form_name ? 'Form: ' + b.form_name : null].filter(Boolean).join('\n');
-  const c = await env.DB.prepare('INSERT INTO contacts (name,phone,email,address,source,notes) VALUES (?,?,?,?,?,?)')
-    .bind(name, s(d.phone), s(d.email), s(d.address), 'form', notes || null).run();
+  const price = s(d.quote_price);
+  const priority = d.priority === 'yes';
+  const photo = fileUrl(d.photo);
+  const email = s(d.email);
+  const notes = [
+    isQuote && price ? 'QUOTE: ' + price + (priority ? ' (Priority Scheduling)' : '') : null,
+    s(d.message), s(d.notes) ? 'Customer notes: ' + s(d.notes) : null,
+    d.address ? 'Address: ' + d.address : null, d.town ? 'Town: ' + d.town : null,
+    photo ? 'Photo: ' + photo : null,
+    isQuote && d.quote_details ? '\n' + String(d.quote_details).slice(0, 1800) : null,
+    'Form: ' + form
+  ].filter(Boolean).join('\n');
+  const c = await env.DB.prepare('INSERT INTO contacts (name,phone,email,address,neighborhood,source,notes) VALUES (?,?,?,?,?,?,?)')
+    .bind(name, s(d.phone), email, s(d.address), s(d.town), 'form', notes || null).run();
   const cid = c.meta.last_row_id;
   const j = await env.DB.prepare("INSERT INTO jobs (contact_id,service,stage,notes) VALUES (?,?,'lead',?)").bind(cid, svc, notes || null).run();
-  await env.DB.prepare("INSERT INTO tasks (title,owner,due,area,source,job_id) VALUES (?,?,?,?,?,?)")
-    .bind('Respond to new website lead: ' + name, 'both', today(), 'sales', 'Website form', j.meta.last_row_id).run();
-  await log(env, 'website', 'lead', 'job', j.meta.last_row_id, name + (svc ? ' (' + svc + ')' : ''));
+  const jid = j.meta.last_row_id;
+  const label = name + (svc ? ' (' + svc + ')' : '');
+  const task = (title, due) => env.DB.prepare("INSERT INTO tasks (title,owner,due,area,source,job_id) VALUES (?,?,?,?,?,?)")
+    .bind(title, 'both', due, 'sales', isQuote ? 'Website quote' : 'Website form', jid);
+  if (isQuote) {
+    const t = today();
+    await env.DB.batch([
+      task((priority ? 'PRIORITY: ' : '') + 'Call to confirm quote: ' + label + (price ? ', ' + price : ''), t),
+      task('Follow up on quote (day 2): ' + label, addDays(t, 2)),
+      task('Last touch on quote (day 5), then mark lost if no answer: ' + label, addDays(t, 5))
+    ]);
+  } else {
+    await task('Respond to new website lead: ' + name, today()).run();
+  }
+  await log(env, 'website', isQuote ? 'quote' : 'lead', 'job', jid, label + (price ? ', ' + price : ''));
+
+  // email every owner a copy of what they entered and the price they saw
+  const subject = (isQuote ? 'GBG quote: ' : 'GBG website lead: ') + name + (price ? ', ' + price : '') + (svc ? ' (' + svc + ')' : '') + (priority ? ' PRIORITY' : '');
+  const teamText = [
+    isQuote && d.quote_details ? String(d.quote_details) : ['Name: ' + name, d.phone ? 'Phone: ' + d.phone : null, email ? 'Email: ' + email : null,
+      d.address ? 'Address: ' + d.address : null, d.town ? 'Town: ' + d.town : null, svc ? 'Service: ' + svc : null, d.message ? '\n' + d.message : null].filter(Boolean).join('\n'),
+    photo ? '\nPhoto: ' + photo : null,
+    '\nFollow-up tasks are in the OS: https://urbanbackstage.com/gbg-os/tasks/'
+  ].filter(Boolean).join('\n');
+  const teamSent = await sendAll(env, teamEmails(env), subject, teamText);
+
+  // the customer gets their own copy of the number
+  let customerSent = false;
+  if (isQuote && email && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+    const pick = k => { const m = String(d.quote_details || '').match(new RegExp('^' + k + ': (.+)$', 'm')); return m ? m[1] : null; };
+    // customer copy leaves out our internal math (trailer percent, cubic yards)
+    const what = pick('What is going'), size = (pick('Load size') || '').replace(/\s*\(.*\)\s*$/, '') || null, sched = pick('Scheduling');
+    const first = name.split(' ')[0];
+    const text = [
+      'Hi ' + first + ',', '',
+      'Thanks for your ' + (svc ? svc.toLowerCase() : 'GBG') + ' request. Here is the quote you got on our site:', '',
+      'Price: ' + (price || 'we will quote from your photos'),
+      what ? 'What is going: ' + what : null,
+      size ? 'Load size: ' + size : null,
+      sched ? 'Scheduling: ' + sched : null, '',
+      'Next, we look at what you sent and text or call you to confirm the price and a pickup time. We confirm the price before we load anything, and nothing is booked until you say yes.', '',
+      'Questions? Call or text (563) 500-2494.', '',
+      'GBG Dubuque', 'https://gbgdubuque.com/junk-removal/'
+    ].filter(v => v !== null).join('\n');
+    customerSent = (await sendAll(env, [email], 'Your GBG Dubuque quote: ' + (price || 'received'), text)).length === 1;
+  }
+  await log(env, 'website', 'lead_email', 'job', jid, 'team ' + teamSent.length + (isQuote && email ? ', customer ' + (customerSent ? 'sent' : 'failed') : ''));
   return json(req, { ok: true });
 }
 

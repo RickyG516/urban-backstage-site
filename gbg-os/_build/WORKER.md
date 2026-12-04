@@ -4,7 +4,7 @@
 - Database: D1 `gbg-os` (id 71288793-c6e3-4999-9683-d224f1ae08a6), schema in `schema.sql`
 - Source: `worker.js` in this folder. No secrets in it.
 - Secrets (set on the Worker, never in a file or repo): PIN_RICKY, PIN_DOUG, PIN_KEVIN, TOKEN_SECRET, FORM_TOKEN, RETELL_TOKEN, USER_EMAILS (JSON of each owner's email for the Monday email)
-- Email binding: EMAIL (send_email), used for phone-call alerts
+- Email binding: EMAIL (send_email), used for phone-call alerts, website lead alerts and customer quote copies
 - ALWAYS pull the live code before editing (another session edits this Worker too). The repo copy can lag.
 - Pages call it from `gbg-os/assets/api.js`. CORS only allows urbanbackstage.com.
 
@@ -20,8 +20,12 @@ After a deploy, test: /pin with a real PIN, then /contacts with the key.
 Set a new secret_text value for PIN_RICKY, PIN_DOUG or PIN_KEVIN. Changing TOKEN_SECRET logs every device out.
 
 ## Website leads
-POST /inbound?token=FORM_TOKEN with the Netlify form payload. Creates a contact, a Lead job,
-and a "Respond to new website lead" task due today.
+POST /inbound?token=FORM_TOKEN with the Netlify form payload (Netlify outgoing webhook, any form).
+Creates a contact and a Lead job. The website "quote" form (instant price calculator) also stores the
+price, breakdown, priority flag and photo link, and creates three tasks: call to confirm today, follow up
+day 2, last touch day 5. Other forms get one "Respond to new website lead" task due today.
+Every website lead emails all three owners (USER_EMAILS). A quote with an email also sends the customer
+their copy of the price. Email failures never block the CRM write; the activity log records the counts.
 
 ## Endpoints
 GET /summary, GET/POST /tasks, PATCH /tasks/:id, GET/POST /contacts, GET/PATCH /contacts/:id,

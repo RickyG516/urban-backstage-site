@@ -89,15 +89,15 @@ SERVICES = [
              ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
        kw='trash can cleaning Dubuque, bin cleaning Dubuque Iowa, recurring trash can cleaning'),
   dict(slug='junk-removal', name='Junk Removal', short='Furniture, appliances and accessible cleanouts, quoted from photos before we load.',
-       inhouse=True, art='trash',
+       inhouse=True, art='junk',
        title='Junk Removal in Dubuque, IA | GBG Dubuque',
        desc='Junk and furniture removal in Dubuque, Iowa and nearby towns. Single items, appliances and accessible cleanouts. We quote from photos before we load.',
        h1a='Junk removal,', h1b='gone in one trip.',
        lead='The couch nobody wants to carry. The appliance in the garage. The pile in the basement. We load it, haul it and leave the space clear.',
        bullets=['Furniture, appliances, mattresses and single-item pickups','Garage, basement, shed and attic cleanouts where items are reachable','Move-out and estate loads of household goods','Priced by how much space it takes in the trailer, quoted before we load','Reusable items go to donation and metal goes to scrap where we can','Serving Dubuque and communities within about 30 miles'],
        steps=[('Send photos','Text or upload a few shots of the pile. We quote from what we can see.'),('Agree the price','You get the number before anyone shows up. No surprises on the day.'),('We load and go','We carry it out, sweep the space and haul it away.')],
-       faqs=[('How do you price junk removal?','By how much space the load takes in the trailer, not by the hour. We quote from photos first so you know the number before we arrive. Very heavy material like concrete or soil is priced separately because disposal is charged by weight.'),
-             ('What will you not take?','Hoarder cleanouts, biohazard situations such as animal waste, rot or mold, and hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. We also do not handle construction and demolition debris. We will tell you before booking rather than on the day.'),
+       faqs=[('How much does junk removal cost?','It depends on how much of the trailer your load fills: $75 for a single item, $150 for a quarter trailer, $250 for a half, $325 for three quarters and $400 for a full trailer. Fridges, freezers and AC units add $25 each for the freon. Concrete, dirt, rock and commercial or construction debris are quoted from photos. Use the calculator on this page for your number, and we confirm it before we load anything.'),
+             ('What will you not take?','Hoarder cleanouts, biohazard situations such as animal waste, rot or mold, and hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. We will tell you before booking rather than on the day.'),
              ('Do I need to move everything outside first?','No. We carry it out. We only ask that the items are reachable and that we are not working around a space that needs a specialist.'),
              ('Does any of it get donated?','Where an item is in usable shape we try to route it to donation, and metal goes to scrap. Not everything qualifies, but it keeps loads out of the landfill where we can.'),
              ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
@@ -151,6 +151,9 @@ SERVICES = [
              ('What areas do you serve?','Dubuque and communities within about 30 miles across Iowa, Illinois and Wisconsin.')],
        kw='tree service Dubuque, tree trimming Dubuque Iowa, tree removal Dubuque'),
 ]
+# Featured services lead the menu, the home page and the sitemap. Junk removal joined them 2026-12-03.
+FEATURED = 3
+SERVICES.insert(2, SERVICES.pop([s['slug'] for s in SERVICES].index('junk-removal')))
 SVC = {s['slug']: s for s in SERVICES}
 
 EXTRA_FAQ = {
@@ -185,7 +188,7 @@ KNOW = {
     'Bins pick up odor and residue after every pickup, and a quick rinse at home rarely gets it all. A recurring clean takes the chore off your list and keeps the curb tidy.',
     'It is a small service, so it pairs well with [yard spraying](/yard-spraying/) and the rest of our exterior work. One schedule, one team.']),
   'junk-removal': ('What we do not take', [
-    'We are not set up for hoarder cleanouts, biohazard situations such as animal waste, rot or mold, or hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. We also do not take construction and demolition debris.',
+    'We are not set up for hoarder cleanouts, biohazard situations such as animal waste, rot or mold, or hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. Commercial and construction debris is quote only: send photos and we will price it.',
     'If a job turns out to be one of these, we will say so up front and point you to someone equipped for it. Planning a bigger project? See our [service areas](/service-areas/) or ask about [trash can cleaning](/trash-can-cleaning/) for the curb.']),
   'epoxy-coating': ('What decides how an epoxy floor turns out', [
     'Prep decides the result. The slab has to be clean, sound and ready to bond before any coating goes on, which is why we inspect your garage floor first and tell you what it needs.',
@@ -281,7 +284,7 @@ def head(page, r):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{r}assets/site.css?v=3">
+<link rel="stylesheet" href="{r}assets/site.css?v=4">
 {ld}</head>
 <body>
 <script>document.documentElement.classList.add('js');window.GBG={{email:{json.dumps(EMAIL)}}}</script>
@@ -289,10 +292,10 @@ def head(page, r):
 
 def nav(r):
     feat = ''
-    for i, s in enumerate(SERVICES[:2]):
+    for i, s in enumerate(SERVICES[:FEATURED]):
         feat += f'<a class="big" href="{r}{s["slug"]}/" style="--i:{i}"><b>{esc(s["name"])}</b><span>{esc(s["short"])}</span></a>'
     more = ''
-    for i, s in enumerate(SERVICES[2:]):
+    for i, s in enumerate(SERVICES[FEATURED:]):
         tag = 'In-house' if s['inhouse'] else 'Trusted partner'
         more += f'<a class="sm" href="{r}{s["slug"]}/" style="--i:{i}">{esc(s["name"])}<i>{tag}</i></a>'
     return f'''<a class="skip" href="#main">Skip to content</a>
@@ -357,7 +360,7 @@ def footer(r):
     <div class="legal"><span>&copy; {datetime.date.today().year} GBG Dubuque &middot; Dubuque, Iowa</span><span>Trusted-partner services are coordinated by GBG and performed by independent local businesses.</span></div>
   </div>
 </footer>
-<script src="{r}assets/site.js?v=3" defer></script>
+<script src="{r}assets/site.js?v=4" defer></script>
 </body>
 </html>
 '''
@@ -496,6 +499,39 @@ def art_trash():
 </g>
 <g fill="#fff">{''.join(f'<path d="M{x} {y} l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.6;.7;.85;1" dur="{dur}" begin="{i*0.15:.2f}s" repeatCount="indefinite"/></path>' for i, (x, y) in enumerate([(300, 180), (500, 250), (470, 160), (340, 330)]))}</g>'''
     return art_wrap(inner, 'Animation of a trash can being washed clean', 'Recurring cleaning')
+
+def art_junk():
+    dur = '8s'
+    # Items drop onto the trailer one by one, the trailer pulls away, sparkles mark a clean spot, then it loops.
+    def drop(body, start, end):
+        kt = f'0;{start};{end};1'
+        return (f'<g>{body}<animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" '
+                f'keyTimes="{kt}" dur="{dur}" repeatCount="indefinite"/>'
+                f'<animate attributeName="opacity" values="0;0;1;1" keyTimes="{kt}" dur="{dur}" repeatCount="indefinite"/></g>')
+    couch = ('<g fill="#4a4034" stroke="#2a241c" stroke-width="2"><rect x="318" y="236" width="150" height="30" rx="8"/>'
+             '<rect x="318" y="262" width="150" height="38" rx="6"/><rect x="306" y="250" width="22" height="50" rx="7"/>'
+             '<rect x="458" y="250" width="22" height="50" rx="7"/></g>')
+    box = lambda x, y, w, h: (f'<g fill="#6b5236" stroke="#3a2c1d" stroke-width="2"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3"/>'
+                              f'<path d="M{x} {y + 10} h{w}" opacity=".5"/><path d="M{x + w / 2} {y} v10" opacity=".7"/></g>')
+    chair = ('<g fill="#3b4250" stroke="#262b35" stroke-width="2"><rect x="560" y="214" width="16" height="48" rx="4"/>'
+             '<rect x="560" y="252" width="52" height="14" rx="4"/><path d="M566 266 v34 M606 266 v34" stroke-width="5" stroke-linecap="round"/></g>')
+    trailer = ('<g stroke="#9a968f" stroke-width="4" fill="none" stroke-linecap="round"><path d="M290 300 h340"/>'
+               '<path d="M290 300 v-58 M630 300 v-58 M290 242 h340 M290 271 h340 M403 242 v58 M516 242 v58" opacity=".55"/>'
+               '<path d="M630 300 l70 22"/></g><rect x="286" y="300" width="348" height="12" rx="3" fill="#2a2b30"/>'
+               '<g fill="#0d1016" stroke="#9a968f" stroke-width="4"><circle cx="400" cy="340" r="26"/><circle cx="470" cy="340" r="26"/></g>'
+               '<g fill="#9a968f"><circle cx="400" cy="340" r="6"/><circle cx="470" cy="340" r="6"/><circle cx="702" cy="322" r="6"/></g>')
+    drive = (f'<animateTransform attributeName="transform" type="translate" values="0 0;0 0;560 0;560 0" '
+             f'keyTimes="0;.66;.86;1" dur="{dur}" repeatCount="indefinite"/>')
+    sparkles = ''.join(
+        f'<path d="M{x} {y} l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" '
+        f'values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="{dur}" begin="{i * 0.12:.2f}s" repeatCount="indefinite"/></path>'
+        for i, (x, y) in enumerate([(360, 330), (450, 350), (540, 325), (610, 345)]))
+    inner = (f'<rect width="800" height="450" fill="#0d1016"/><rect y="366" width="800" height="84" fill="#15161b"/>'
+             f'<path d="M0 366 h800" stroke="#24252b" stroke-width="2"/>'
+             f'<g>{trailer}{drop(couch, ".06", ".18")}{drop(box(492, 262, 52, 38), ".24", ".32")}'
+             f'{drop(box(500, 222, 40, 40), ".34", ".42")}{drop(chair, ".46", ".56")}{drive}</g>'
+             f'<g fill="#fff">{sparkles}</g>')
+    return art_wrap(inner, 'Animation of a couch, boxes and a chair loaded onto a trailer and hauled away', 'Loaded and gone')
 
 def art_epoxy():
     dur = '8s'
@@ -674,7 +710,7 @@ def build_home():
 <header class="hero" id="top">
   <div class="stars" data-stars="70"></div>
   <div class="hero-top wrap">
-    <div class="eyebrow rv">Dubuque, Iowa &middot; Permanent Lighting &middot; Driveway Sealing</div>
+    <div class="eyebrow rv">Dubuque, Iowa &middot; Lighting &middot; Driveways &middot; Junk Removal</div>
     <h1 class="rv d1">Your home,<br><em>lit like it deserves.</em></h1>
   </div>
   <div class="hero-house"><svg class="house" id="heroHouse" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Illustration of an estate with permanent lights cycling through colors and patterns"></svg></div>
@@ -688,11 +724,12 @@ def build_home():
 <section class="sec" id="services">
   <div class="wrap">
     <div class="eyebrow rv">What we do best</div>
-    <h2 class="rv d1">Two things. Perfected.</h2>
-    <p class="lead rv d2">We handle most exterior work directly, but these are the two we would put our name on first.</p>
-    <div class="two">
+    <h2 class="rv d1">Three things. Done right.</h2>
+    <p class="lead rv d2">We handle most exterior work directly, but these are the three we would put our name on first.</p>
+    <div class="two three">
       <a href="permanent-lights/" class="card c1 rv"><div class="dots" aria-hidden="true"></div><span class="num">01</span><h3>Permanent Lights</h3><p>Custom-fit architectural lighting that traces your roofline. Installed once, on every night of the year.</p><span class="more">Explore &rarr;</span></a>
       <a href="driveway-sealing/" class="card c2 rv d1"><div class="seal-line" aria-hidden="true"><i></i></div><span class="num">02</span><h3>Driveway Sealing</h3><p>Cleaned, repaired and sealed to a deep, even finish that protects your driveway and frames your home.</p><span class="more">Explore &rarr;</span></a>
+      <a href="junk-removal/" class="card c3 rv d2"><div class="haul" aria-hidden="true"><i></i><i></i><i></i></div><span class="num">03</span><h3>Junk Removal</h3><p>Furniture, appliances and cleanouts. Priced before we load, carried out and gone in one trip.</p><span class="more">Explore &rarr;</span></a>
     </div>
   </div>
 </section>
@@ -732,7 +769,24 @@ def build_home():
   </div>
 </section>
 
-<section class="sec alt" id="more">
+<section class="sec alt" id="junk">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow rv">03 &middot; Junk Removal</div>
+      <h2 class="rv d1">Gone in one trip.</h2>
+      <p class="lead rv d2">The couch nobody wants to carry. The old fridge in the garage. The basement you have been meaning to clear. Send a few photos, get the price, and we load it, haul it and leave the space swept.</p>
+      <div class="steps rv d2">
+        <div class="step"><b>Send photos</b><span>Text or upload a few shots. We quote from what we can see.</span></div>
+        <div class="step"><b>Agree the price</b><span>You get the number before anyone shows up.</span></div>
+        <div class="step"><b>We load and go</b><span>We carry it out, sweep up and haul it away.</span></div>
+      </div>
+      <div class="cta-row rv d3"><a href="junk-removal/" class="btn btn-ghost">Junk removal details</a><a href="junk-removal/#quote" class="btn btn-primary">Get a junk removal price</a></div>
+    </div>
+    <div class="rv d1">{art_junk()}</div>
+  </div>
+</section>
+
+<section class="sec" id="more">
   <div class="wrap">
     <div class="eyebrow rv">One call covers it all</div>
     <h2 class="rv d1">Everything exterior, handled.</h2>
@@ -741,7 +795,7 @@ def build_home():
   </div>
 </section>
 
-<section class="sec" id="areas">
+<section class="sec alt" id="areas">
   <div class="wrap">
     <div class="eyebrow rv">Service area</div>
     <h2 class="rv d1">Dubuque and everywhere within 30 miles.</h2>
@@ -751,7 +805,7 @@ def build_home():
   </div>
 </section>
 
-<section class="sec alt">
+<section class="sec">
   <div class="wrap">
     <div class="eyebrow rv">The GBG standard</div>
     <h2 class="rv d1">Locally owned. Built in North Dubuque.</h2>
@@ -763,20 +817,139 @@ def build_home():
   </div>
 </section>
 
-<section class="sec">
+<section class="sec alt">
   <div class="wrap"><div style="text-align:center"><div class="eyebrow rv">Questions</div><h2 class="rv d1">Good to know.</h2></div>{faq_html(HOME_FAQ)}</div>
 </section>
 
-{blog_strip('blog/', alt=True, heading='Plain advice for Dubuque homeowners.')}
+{blog_strip('blog/', alt=False, heading='Plain advice for Dubuque homeowners.')}
 {contact_section()}
 </main>
 ''' + sticky(r) + footer(r)
     write('index.html', h)
 
+# Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
+QUOTE_SERVICES = ['junk-removal']
+QUOTE_V = '2'
+
+def quote_head(r):
+    return (f'<link rel="stylesheet" href="{r}assets/quote.css?v={QUOTE_V}">'
+            f'<script src="{r}assets/quote.js?v={QUOTE_V}" defer></script>')
+
+def quote_html(s):
+    """Static markup for the calculator. The form lives in the HTML so Netlify Forms detects it (form name: quote)."""
+    return f"""<section class="sec q-sec" id="quote">
+  <div class="wrap" style="text-align:center">
+    <div class="eyebrow rv">Instant price</div>
+    <h2 class="rv d1">Your {esc(s['name'].lower())} price, in about a minute.</h2>
+    <p class="lead rv d2" style="margin:0 auto">Tell us what is going. You see your price now, and we confirm it before we load anything.</p>
+    <div class="q-box" id="gbgQuote" data-service="{s['slug']}">
+      <div class="q-progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+
+      <div id="q1">
+        <div class="q-step-tag">Step 1 of 3</div>
+        <div class="q-h">What is going?</div>
+        <p class="q-sub">Count the items, or pick how big the pile is. Rough is fine.</p>
+        <div class="q-tabs" role="tablist">
+          <button type="button" class="q-tab on" data-mode="items" role="tab" aria-selected="true">Pick items<small>A few pieces of furniture or appliances</small></button>
+          <button type="button" class="q-tab" data-mode="load" role="tab" aria-selected="false">Pick a load size<small>Garage, basement or full cleanout</small></button>
+        </div>
+        <div id="qItems"></div>
+        <div id="qLoadMode" class="q-hidden">
+          <label class="q-label" for="qArea">Where is it?</label>
+          <select id="qArea"><option>Garage</option><option>Basement</option><option>Shed or barn</option><option>Attic</option><option>Rooms in the house</option><option>Yard or curb pile</option><option>Whole house or move out</option></select>
+          <label class="q-label">About how much? <i>Picture it piled in a trailer</i></label>
+          <div class="q-loads" id="qLoads"></div>
+        </div>
+        <div class="q-meter"><div id="qMeterSvg" style="width:140px;flex-shrink:0"></div><span><b id="qMeterT">Nothing added yet</b><span id="qMeterS"></span></span></div>
+        <details class="q-more">
+          <summary>Commercial job, or concrete, dirt or rock?</summary>
+          <div class="q-checks">
+            <label class="q-chk"><input type="checkbox" id="qCommercial"><span>Commercial or construction debris<small>Quote only. We price it from your photos.</small></span></label>
+            <label class="q-chk"><input type="checkbox" id="qHeavy"><span>Concrete, brick, dirt or rock<small>Priced by weight, so we quote it from photos.</small></span></label>
+          </div>
+        </details>
+        <details class="q-more">
+          <summary>Things we cannot take</summary>
+          <div class="q-checks" id="qNo"></div>
+        </details>
+        <div class="q-note bad q-hidden" id="qNoNote"></div>
+        <div class="q-btns"><button type="button" class="q-btn" id="qTo2" disabled>Next: where is it</button></div>
+      </div>
+
+      <div id="q2" class="q-hidden">
+        <div class="q-step-tag">Step 2 of 3</div>
+        <div class="q-h">Where is it?</div>
+        <p class="q-sub">So the crew knows what to expect.</p>
+        <label class="q-label" for="qWhere">Where will we pick it up?</label>
+        <select id="qWhere"><option>At the curb or in the driveway</option><option selected>In the garage</option><option>Inside, ground floor</option><option>Inside, upstairs</option><option>Inside, basement</option><option>A mix of places</option></select>
+        <div class="q-row">
+          <div><label class="q-label" for="qFlights">Flights of stairs</label><select id="qFlights"><option value="0">None</option><option value="1">1 flight</option><option value="2">2 flights</option><option value="3">3 or more</option></select></div>
+          <div><label class="q-label" for="qTown">Town</label><select id="qTown"></select></div>
+        </div>
+        <div class="q-checks" style="margin-top:12px">
+          <label class="q-chk"><input type="checkbox" id="qCarry"><span>Long carry<small>Truck cannot park within about 50 feet</small></span></label>
+          <label class="q-chk"><input type="checkbox" id="qApart"><span>Something needs taking apart<small>Swing set, trampoline, bed frame</small></span></label>
+        </div>
+        <div class="q-note warn q-hidden" id="qTownNote">That may be outside our usual area. Send it anyway and we will confirm we can make the trip.</div>
+        <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack1">Back</button><button type="button" class="q-btn" id="qTo3">See my price</button></div>
+      </div>
+
+      <div id="q3" class="q-hidden">
+        <div class="q-step-tag">Step 3 of 3</div>
+        <div class="q-price"><div class="n" id="qPriceN"></div><div class="s" id="qPriceS"></div></div>
+        <div class="q-lines" id="qLines"></div>
+        <div id="qBatch" class="q-hidden">
+          <div class="q-note warn" id="qBatchCopy"></div>
+          <label class="q-chk" style="margin-top:10px"><input type="checkbox" id="qPriority"><span>Add Priority Scheduling<small>$250 flat for any load under a half trailer</small></span></label>
+        </div>
+        <div class="q-note info">We confirm the exact price from your photos or on site <b>before we load anything</b>. If it would come in higher, we tell you first and you decide.</div>
+        <div class="q-h" style="margin-top:20px">Lock it in</div>
+        <p class="q-sub">Send it to us and we will text or call to confirm and schedule.</p>
+        <form id="qForm" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
+          <input type="hidden" name="form-name" value="quote">
+          <p class="q-hidden"><label>Leave this empty <input name="bot-field"></label></p>
+          <input type="hidden" name="service" value="{esc(s['name'])}">
+          <input type="hidden" name="quote_price" id="qFPrice">
+          <input type="hidden" name="priority" id="qFPriority">
+          <input type="hidden" name="town" id="qFTown">
+          <input type="hidden" name="quote_details" id="qFDetails">
+          <div class="q-row">
+            <div><label class="q-label" for="qName">Name</label><input type="text" name="name" id="qName" autocomplete="name"></div>
+            <div><label class="q-label" for="qPhone">Phone</label><input type="tel" name="phone" id="qPhone" autocomplete="tel"></div>
+          </div>
+          <div class="q-row">
+            <div><label class="q-label" for="qEmail">Email <i>(optional)</i></label><input type="email" name="email" id="qEmail" autocomplete="email"></div>
+            <div><label class="q-label" for="qAddr">Pickup address <i>(optional)</i></label><input type="text" name="address" id="qAddr" autocomplete="street-address"></div>
+          </div>
+          <label class="q-label" for="qPhoto">A photo of the pile <i>(optional, gets you a confirmed price fastest)</i></label>
+          <input type="file" name="photo" id="qPhoto" accept="image/*">
+          <label class="q-label" for="qNotes">Anything we should know? <i>(optional)</i></label>
+          <textarea name="notes" id="qNotes" placeholder="Gate code, dog in the yard, the couch is a sleeper"></textarea>
+          <label class="q-chk on" style="margin-top:12px"><input type="checkbox" id="qText" name="ok_to_text" value="yes" checked><span>OK to text me about this quote</span></label>
+          <div class="q-err q-hidden" id="qErr"></div>
+          <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack2">Back</button><button type="submit" class="q-btn" id="qSend">Send my quote</button></div>
+          <div class="q-fine">No spam. Your info is only used for this job. More photos? Text them to {PHONE_DISPLAY}.</div>
+        </form>
+      </div>
+
+      <div id="q4" class="q-hidden">
+        <div class="q-step-tag">Sent</div>
+        <div class="q-h">Got it, <span id="qDoneName"></span>.</div>
+        <div class="q-price"><div class="n" id="qDonePrice"></div><div class="s">Your quoted price</div></div>
+        <div class="q-note info">Next, we look at what you sent and text or call you to confirm the price and a pickup time. Nothing is booked until you say yes.</div>
+        <div id="qDonePreview"></div>
+        <div class="q-btns"><button type="button" class="q-btn ghost" id="qRestart">Start a new quote</button></div>
+      </div>
+    </div>
+  </div>
+</section>"""
+
 def build_service(s):
     r = '../'
     others = [x for x in SERVICES if x['slug'] != s['slug']]
+    has_quote = s['slug'] in QUOTE_SERVICES
     page = dict(title=s['title'], desc=s['desc'], path=s['slug'] + '/', main=url(s['slug'] + '/') + '#service',
+        extra_head=quote_head(r) if has_quote else '',
         schema=[business_ld(False), service_ld(s), faq_ld(s['faqs']),
                 crumbs_ld([('Home', url()), (s['name'], url(s['slug'] + '/'))])])
     if s['art'] == 'lights':
@@ -801,11 +974,12 @@ def build_service(s):
       <div class="eyebrow rv">{tag} &middot; Dubuque, Iowa</div>
       <h1 class="rv d1">{esc(s['h1a'])}<br><em>{esc(s['h1b'])}</em></h1>
       <p class="lead rv d2">{esc(s['lead'])}</p>
-      <div class="cta rv d3"><a class="btn btn-primary" href="#contact" data-service="{esc(s['name'])}">Get a free estimate</a><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
+      <div class="cta rv d3">{'<a class="btn btn-primary" href="#quote">Get my price</a>' if has_quote else f'<a class="btn btn-primary" href="#contact" data-service="{esc(s["name"])}">Get a free estimate</a>'}<a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
     </div>
     {art_block}
   </div>
 </header>
+{quote_html(s) if has_quote else ''}
 
 <section class="sec alt">
   <div class="wrap split">
@@ -1087,7 +1261,7 @@ def build_404():
 def build_files():
     write('assets/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90"><rect width="90" height="90" rx="16" fill="#1a1a1a"/><g fill="#e36b1e"><rect x="8" y="58" width="22" height="22" rx="2"/><rect x="34" y="58" width="22" height="22" rx="2"/><rect x="60" y="58" width="22" height="22" rx="2"/><rect x="21" y="33" width="22" height="22" rx="2"/><rect x="47" y="33" width="22" height="22" rx="2"/><rect x="34" y="8" width="22" height="22" rx="2"/></g></svg>')
     posts = load_posts()
-    pages = [('', '1.0', None)] + [(s['slug'] + '/', '0.9' if i < 2 else '0.7', None) for i, s in enumerate(SERVICES)] + [('service-areas/', '0.8', None), ('blog/', '0.6', posts[0]['date'] if posts else None)] + [('blog/%s/' % p['slug'], '0.6', p['date']) for p in posts] + [('careers/', '0.4', None)]
+    pages = [('', '1.0', None)] + [(s['slug'] + '/', '0.9' if i < FEATURED else '0.7', None) for i, s in enumerate(SERVICES)] + [('service-areas/', '0.8', None), ('blog/', '0.6', posts[0]['date'] if posts else None)] + [('blog/%s/' % p['slug'], '0.6', p['date']) for p in posts] + [('careers/', '0.4', None)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for p, pr, lm in pages:
         stamp = f'<lastmod>{lm}</lastmod>' if lm else ''
