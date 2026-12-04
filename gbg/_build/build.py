@@ -304,7 +304,7 @@ def nav(r):
     <a href="{r or './'}" class="brand" aria-label="GBG Dubuque home">{LOGO}<div><b>GBG</b><span>DUBUQUE</span></div></a>
     <div class="nav-r">
       <a class="tel" href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>
-      <a class="btn btn-primary" href="{r}#contact">Private Estimate</a>
+      <a class="btn btn-primary" href="{r}quote/">Get a Price</a>
       <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -327,7 +327,7 @@ def nav(r):
 '''
 
 def sticky(r):
-    return f'<div class="sticky"><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call</a><a class="btn btn-primary" href="{r}#contact">Free estimate</a></div>\n'
+    return f'<div class="sticky"><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call</a><a class="btn btn-primary" href="{r}quote/">Get a price</a></div>\n'
 
 def social_html():
     if not SOCIAL: return ''
@@ -764,7 +764,7 @@ def build_home():
         <div class="step"><b>Repair</b><span>Cracks filled before anything is sealed.</span></div>
         <div class="step"><b>Seal</b><span>Even coat, clean edges, no missed corners.</span></div>
       </div>
-      <div class="cta-row rv d3"><a href="driveway-sealing/" class="btn btn-ghost">Driveway sealing details</a><a href="#contact" class="btn btn-primary" data-service="Driveway Sealing">Get a sealing estimate</a></div>
+      <div class="cta-row rv d3"><a href="driveway-sealing/" class="btn btn-ghost">Driveway sealing details</a><a href="driveway-sealing/#quote" class="btn btn-primary">Get a sealing price</a></div>
     </div>
   </div>
 </section>
@@ -828,87 +828,61 @@ def build_home():
     write('index.html', h)
 
 # Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
-QUOTE_SERVICES = ['junk-removal']
-QUOTE_V = '2'
+QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'permanent-lights']  # sealing and lights added 2026-12-03
+QUOTE_V = '3'
 
 def quote_head(r):
     return (f'<link rel="stylesheet" href="{r}assets/quote.css?v={QUOTE_V}">'
             f'<script src="{r}assets/quote.js?v={QUOTE_V}" defer></script>')
 
-def quote_html(s):
-    """Static markup for the calculator. The form lives in the HTML so Netlify Forms detects it (form name: quote)."""
+def quote_html(s=None, heading=None):
+    """Static markup for the calculator. The form lives in the HTML so Netlify Forms detects it (form name: quote).
+    assets/quote.js fills in each service's questions; the picker lets a visitor switch services."""
+    slug = s['slug'] if s else QUOTE_SERVICES[0]
+    h2 = heading or ('Your ' + s['name'].lower() + ' price, in about a minute.' if s else 'Your price, in about a minute.')
+    opts = ''.join(f'<option value="{q}"{" selected" if q == slug else ""}>{esc(SVC[q]["name"])}</option>' for q in QUOTE_SERVICES)
     return f"""<section class="sec q-sec" id="quote">
   <div class="wrap" style="text-align:center">
     <div class="eyebrow rv">Instant price</div>
-    <h2 class="rv d1">Your {esc(s['name'].lower())} price, in about a minute.</h2>
-    <p class="lead rv d2" style="margin:0 auto">Tell us what is going. You see your price now, and we confirm it before we load anything.</p>
-    <div class="q-box" id="gbgQuote" data-service="{s['slug']}">
+    <h2 class="rv d1">{esc(h2)}</h2>
+    <p class="lead rv d2" style="margin:0 auto">Answer a few quick questions. You see your price now, and we confirm it before any work starts.</p>
+    <div class="q-box" id="gbgQuote" data-service="{slug}">
       <div class="q-progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-
+      <div class="q-svc" id="qSvcRow">
+        <label for="qSvc">What do you need priced?</label>
+        <select id="qSvc" autocomplete="off">{opts}</select>
+      </div>
       <div id="q1">
         <div class="q-step-tag">Step 1 of 3</div>
-        <div class="q-h">What is going?</div>
-        <p class="q-sub">Count the items, or pick how big the pile is. Rough is fine.</p>
-        <div class="q-tabs" role="tablist">
-          <button type="button" class="q-tab on" data-mode="items" role="tab" aria-selected="true">Pick items<small>A few pieces of furniture or appliances</small></button>
-          <button type="button" class="q-tab" data-mode="load" role="tab" aria-selected="false">Pick a load size<small>Garage, basement or full cleanout</small></button>
-        </div>
-        <div id="qItems"></div>
-        <div id="qLoadMode" class="q-hidden">
-          <label class="q-label" for="qArea">Where is it?</label>
-          <select id="qArea"><option>Garage</option><option>Basement</option><option>Shed or barn</option><option>Attic</option><option>Rooms in the house</option><option>Yard or curb pile</option><option>Whole house or move out</option></select>
-          <label class="q-label">About how much? <i>Picture it piled in a trailer</i></label>
-          <div class="q-loads" id="qLoads"></div>
-        </div>
-        <div class="q-meter"><div id="qMeterSvg" style="width:140px;flex-shrink:0"></div><span><b id="qMeterT">Nothing added yet</b><span id="qMeterS"></span></span></div>
-        <details class="q-more">
-          <summary>Commercial job, or concrete, dirt or rock?</summary>
-          <div class="q-checks">
-            <label class="q-chk"><input type="checkbox" id="qCommercial"><span>Commercial or construction debris<small>Quote only. We price it from your photos.</small></span></label>
-            <label class="q-chk"><input type="checkbox" id="qHeavy"><span>Concrete, brick, dirt or rock<small>Priced by weight, so we quote it from photos.</small></span></label>
-          </div>
-        </details>
-        <details class="q-more">
-          <summary>Things we cannot take</summary>
-          <div class="q-checks" id="qNo"></div>
-        </details>
-        <div class="q-note bad q-hidden" id="qNoNote"></div>
-        <div class="q-btns"><button type="button" class="q-btn" id="qTo2" disabled>Next: where is it</button></div>
+        <div class="q-h" id="q1h"></div>
+        <p class="q-sub" id="q1s"></p>
+        <div id="q1body"></div>
+        <div class="q-meter"><div id="qMeterSvg" style="width:140px;flex-shrink:0"></div><span><b id="qMeterT"></b><span id="qMeterS"></span></span></div>
+        <div class="q-note bad q-hidden" id="qNote1"></div>
+        <div class="q-btns"><button type="button" class="q-btn" id="qTo2" disabled>Next</button></div>
       </div>
-
       <div id="q2" class="q-hidden">
         <div class="q-step-tag">Step 2 of 3</div>
-        <div class="q-h">Where is it?</div>
-        <p class="q-sub">So the crew knows what to expect.</p>
-        <label class="q-label" for="qWhere">Where will we pick it up?</label>
-        <select id="qWhere"><option>At the curb or in the driveway</option><option selected>In the garage</option><option>Inside, ground floor</option><option>Inside, upstairs</option><option>Inside, basement</option><option>A mix of places</option></select>
-        <div class="q-row">
-          <div><label class="q-label" for="qFlights">Flights of stairs</label><select id="qFlights"><option value="0">None</option><option value="1">1 flight</option><option value="2">2 flights</option><option value="3">3 or more</option></select></div>
-          <div><label class="q-label" for="qTown">Town</label><select id="qTown"></select></div>
-        </div>
-        <div class="q-checks" style="margin-top:12px">
-          <label class="q-chk"><input type="checkbox" id="qCarry"><span>Long carry<small>Truck cannot park within about 50 feet</small></span></label>
-          <label class="q-chk"><input type="checkbox" id="qApart"><span>Something needs taking apart<small>Swing set, trampoline, bed frame</small></span></label>
-        </div>
+        <div class="q-h" id="q2h"></div>
+        <p class="q-sub" id="q2s"></p>
+        <div id="q2body"></div>
+        <label class="q-label" for="qTown">Town</label>
+        <select id="qTown"></select>
         <div class="q-note warn q-hidden" id="qTownNote">That may be outside our usual area. Send it anyway and we will confirm we can make the trip.</div>
         <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack1">Back</button><button type="button" class="q-btn" id="qTo3">See my price</button></div>
       </div>
-
       <div id="q3" class="q-hidden">
         <div class="q-step-tag">Step 3 of 3</div>
         <div class="q-price"><div class="n" id="qPriceN"></div><div class="s" id="qPriceS"></div></div>
         <div class="q-lines" id="qLines"></div>
-        <div id="qBatch" class="q-hidden">
-          <div class="q-note warn" id="qBatchCopy"></div>
-          <label class="q-chk" style="margin-top:10px"><input type="checkbox" id="qPriority"><span>Add Priority Scheduling<small>$250 flat for any load under a half trailer</small></span></label>
-        </div>
-        <div class="q-note info">We confirm the exact price from your photos or on site <b>before we load anything</b>. If it would come in higher, we tell you first and you decide.</div>
+        <div id="qExtra"></div>
+        <div class="q-note info" id="qPromise"></div>
         <div class="q-h" style="margin-top:20px">Lock it in</div>
         <p class="q-sub">Send it to us and we will text or call to confirm and schedule.</p>
         <form id="qForm" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
           <input type="hidden" name="form-name" value="quote">
           <p class="q-hidden"><label>Leave this empty <input name="bot-field"></label></p>
-          <input type="hidden" name="service" value="{esc(s['name'])}">
+          <input type="hidden" name="service" id="qFService" value="{esc(SVC[slug]['name'])}">
           <input type="hidden" name="quote_price" id="qFPrice">
           <input type="hidden" name="priority" id="qFPriority">
           <input type="hidden" name="town" id="qFTown">
@@ -919,30 +893,49 @@ def quote_html(s):
           </div>
           <div class="q-row">
             <div><label class="q-label" for="qEmail">Email <i>(optional)</i></label><input type="email" name="email" id="qEmail" autocomplete="email"></div>
-            <div><label class="q-label" for="qAddr">Pickup address <i>(optional)</i></label><input type="text" name="address" id="qAddr" autocomplete="street-address"></div>
+            <div><label class="q-label" for="qAddr">Address <i>(optional)</i></label><input type="text" name="address" id="qAddr" autocomplete="street-address"></div>
           </div>
-          <label class="q-label" for="qPhoto">A photo of the pile <i>(optional, gets you a confirmed price fastest)</i></label>
+          <label class="q-label" for="qPhoto" id="qPhotoLabel">A photo <i>(optional, gets you a confirmed price fastest)</i></label>
           <input type="file" name="photo" id="qPhoto" accept="image/*">
           <label class="q-label" for="qNotes">Anything we should know? <i>(optional)</i></label>
-          <textarea name="notes" id="qNotes" placeholder="Gate code, dog in the yard, the couch is a sleeper"></textarea>
+          <textarea name="notes" id="qNotes"></textarea>
           <label class="q-chk on" style="margin-top:12px"><input type="checkbox" id="qText" name="ok_to_text" value="yes" checked><span>OK to text me about this quote</span></label>
           <div class="q-err q-hidden" id="qErr"></div>
           <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack2">Back</button><button type="submit" class="q-btn" id="qSend">Send my quote</button></div>
           <div class="q-fine">No spam. Your info is only used for this job. More photos? Text them to {PHONE_DISPLAY}.</div>
         </form>
       </div>
-
       <div id="q4" class="q-hidden">
         <div class="q-step-tag">Sent</div>
         <div class="q-h">Got it, <span id="qDoneName"></span>.</div>
         <div class="q-price"><div class="n" id="qDonePrice"></div><div class="s">Your quoted price</div></div>
-        <div class="q-note info">Next, we look at what you sent and text or call you to confirm the price and a pickup time. Nothing is booked until you say yes.</div>
+        <div class="q-note info">Next, we look at what you sent and text or call you to confirm the price and a time. Nothing is booked until you say yes.</div>
         <div id="qDonePreview"></div>
         <div class="q-btns"><button type="button" class="q-btn ghost" id="qRestart">Start a new quote</button></div>
       </div>
     </div>
   </div>
 </section>"""
+
+def build_quote():
+    """One page with the calculator and the service picker. The site's main call to action points here."""
+    r = '../'
+    page = dict(title='Get an Instant Price | GBG Dubuque', desc='Instant prices for junk removal, driveway sealing and permanent lights in Dubuque, Iowa and nearby towns. See your number now, confirmed before any work starts.',
+                path='quote/', schema=[business_ld(False)], noindex=True, extra_head=quote_head(r))
+    others = ', '.join(esc(SVC[x]['name'].lower()) for x in [s['slug'] for s in SERVICES] if x not in QUOTE_SERVICES)
+    h = head(page, r) + svg_defs() + nav(r)
+    h += f'''<main id="main">
+{quote_html(None, 'Pick a service. See your price.')}
+<section class="sec alt"><div class="wrap" style="text-align:center">
+  <div class="eyebrow rv">Something else?</div>
+  <h2 class="rv d1">Need {others}?</h2>
+  <p class="lead rv d2" style="margin:0 auto">Those are priced after a quick look. Send a request and we will set up a free estimate.</p>
+  <p class="rv d3" style="margin-top:1.4rem"><a class="btn btn-primary" href="#contact">Request an estimate</a> <a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></p>
+</div></section>
+{contact_section('Not sure yet')}
+</main>
+''' + footer(r)
+    write('quote/index.html', h)
 
 def build_service(s):
     r = '../'
@@ -1283,5 +1276,6 @@ if __name__ == '__main__':
     build_careers()
     build_blog()
     build_404()
+    build_quote()
     build_files()
     print('built', 'PRODUCTION' if PROD else 'STAGING', '->', OUT)
