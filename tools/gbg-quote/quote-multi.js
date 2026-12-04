@@ -208,6 +208,7 @@ var LIGHTS = {
   // Locked 2026-12-03: Govee Prism (plug-in, -22F, screw mount). GBG buys the kits on Govee.com and passes them
   // through at list price (sales become margin). Shown to the customer as one all-in price.
   installPerFoot: 20, installMinimum: 1500,
+  longRunAfter: 150, longRunPerFoot: 15, // past the first 150 ft, install drops to $15/ft (Ricky 2026-12-03)
   kitFeet: 200, kitPrice: 860,         // one Prism 200 ft kit (list) per 200 ft of roofline; sets cannot be joined
   liftFee: 600, liftStyles: ['2'],     // one-day boom lift with delivery and waiver, two story homes
   pad: 1.1,                            // lean high: estimated feet run 10% long
@@ -229,7 +230,8 @@ var lights = (function(){
   function lift(){ return LIGHTS.liftStyles.indexOf(st.style) >= 0 ? LIGHTS.liftFee : 0; }
   function priceFor(f){
     var kits = Math.max(1, Math.ceil(f / LIGHTS.kitFeet));
-    var install = Math.max(LIGHTS.installMinimum, f * LIGHTS.installPerFoot);
+    var install = Math.max(LIGHTS.installMinimum,
+      Math.min(f, LIGHTS.longRunAfter) * LIGHTS.installPerFoot + Math.max(0, f - LIGHTS.longRunAfter) * LIGHTS.longRunPerFoot);
     return { kits: kits, install: install, lights: kits * LIGHTS.kitPrice, lift: lift(), total: install + kits * LIGHTS.kitPrice + lift() };
   }
   function range(f){ var a = priceFor(f), b = priceFor(round(f * LIGHTS.rangeTop, 5)); return { a: a, lo: round(a.total, 10), hi: round(b.total, 10) }; }
