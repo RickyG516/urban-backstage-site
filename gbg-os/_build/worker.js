@@ -155,7 +155,7 @@ async function inbound(req, env, url) {
       sched ? 'Scheduling: ' + sched : null, '',
       'Next, we look at what you sent and text or call you to confirm the price and a time. We confirm the price before any work starts, and nothing is booked until you say yes.', '',
       'Questions? Call or text (563) 500-2494.', '',
-      'GBG Dubuque', 'https://gbgdubuque.com/' + ({ 'junk removal': 'junk-removal/', 'driveway sealing': 'driveway-sealing/', 'permanent lights': 'permanent-lights/' }[String(svc || '').toLowerCase()] || '')
+      'GBG Dubuque', 'https://gbgdubuque.com/' + ({ 'junk removal': 'junk-removal/', 'driveway sealing': 'driveway-sealing/', 'permanent lights': 'permanent-lights/', 'power washing': 'power-washing/' }[String(svc || '').toLowerCase()] || '')
     ].filter(v => v !== null).join('\n');
     customerSent = (await sendAll(env, [email], 'Your GBG Dubuque quote: ' + (price || 'received'), text)).length === 1;
   }
