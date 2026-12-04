@@ -103,7 +103,7 @@ SERVICES = [
              ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
        kw='junk removal Dubuque, furniture removal Dubuque Iowa, appliance removal, garage cleanout Dubuque'),
   dict(slug='power-washing', name='Power Washing', short='Driveways, walks, patios and garage floors cleaned to an even, bright finish.',
-       inhouse=True, art='trash',
+       inhouse=True, art='wash',
        title='Power Washing in Dubuque, IA | GBG Dubuque',
        desc='Power washing for driveways, sidewalks, patios and garage floors in Dubuque, Iowa and nearby towns. Pairs with driveway sealing, epoxy floors and trash can cleaning.',
        h1a='Power washing,', h1b='concrete that looks new again.',
@@ -550,6 +550,42 @@ def art_junk():
              f'{drop(box(500, 222, 40, 40), ".34", ".42")}{drop(chair, ".46", ".56")}{drive}</g>'
              f'<g fill="#fff">{sparkles}</g>')
     return art_wrap(inner, 'Animation of a couch, boxes and a chair loaded onto a trailer and hauled away', 'Loaded and gone')
+
+def art_wash():
+    dur = '9s'
+    # A dirty concrete walkway; a surface cleaner sweeps it in two passes (left to right, then back),
+    # the clean band follows it, sparkles mark the finished slab, then it loops.
+    x0, w, y1, y2, h = 110, 580, 120, 238, 118
+    joints = ''.join(f'<path d="M{x0 + i * 145} {y1} v{h * 2}" stroke="#2a2925" stroke-width="3"/>' for i in range(1, 4))
+    stains = ''.join(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#24231f" opacity=".55"/>'
+                     for cx, cy, rx, ry in [(190, 170, 34, 16), (330, 290, 46, 20), (470, 160, 28, 12), (600, 300, 38, 18), (560, 200, 20, 10), (250, 300, 22, 10)])
+    slab = f'<rect x="{x0}" y="{y1}" width="{w}" height="{h * 2}" rx="4"/>'
+    k1, k2 = '0;.42;1', '0;.47;.88;1'
+    clip = (f'<clipPath id="clW"><rect x="{x0}" y="{y1}" height="{h}" width="0"><animate attributeName="width" values="0;{w};{w}" keyTimes="{k1}" dur="{dur}" repeatCount="indefinite"/></rect>'
+            f'<rect y="{y2}" height="{h}" x="{x0 + w}" width="0"><animate attributeName="x" values="{x0 + w};{x0 + w};{x0};{x0}" keyTimes="{k2}" dur="{dur}" repeatCount="indefinite"/>'
+            f'<animate attributeName="width" values="0;0;{w};{w}" keyTimes="{k2}" dur="{dur}" repeatCount="indefinite"/></rect></clipPath>')
+    cy1, cy2 = y1 + h / 2, y2 + h / 2
+    move = (f'<animateTransform attributeName="transform" type="translate" '
+            f'values="{x0} {cy1};{x0 + w} {cy1};{x0 + w} {cy2};{x0} {cy2};{x0} {cy2}" keyTimes="0;.42;.47;.88;1" dur="{dur}" repeatCount="indefinite"/>')
+    fade = '<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.88;.92;1" dur="' + dur + '" repeatCount="indefinite"/>'
+    cleaner = (f'<g>{move}{fade}'
+               '<circle r="62" fill="#9fd8ff" opacity=".10"><animate attributeName="r" values="58;66;58" dur="0.6s" repeatCount="indefinite"/></circle>'
+               '<circle r="50" fill="#2a2b30" stroke="#9a968f" stroke-width="4"/>'
+               '<g stroke="#e36b1e" stroke-width="5" stroke-linecap="round"><path d="M-36 0 H36"/><path d="M0 -36 V36"/>'
+               '<animateTransform attributeName="transform" type="rotate" values="0;360" dur="0.35s" repeatCount="indefinite"/></g>'
+               '<circle r="9" fill="#9a968f"/>'
+               '<path d="M30 -38 L120 -150" stroke="#9a968f" stroke-width="6" stroke-linecap="round"/>'
+               '<path d="M104 -150 H138" stroke="#9a968f" stroke-width="7" stroke-linecap="round"/></g>')
+    sparkles = ''.join(
+        f'<path d="M{x} {y} l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" '
+        f'values="0;0;1;0;0" keyTimes="0;.88;.93;.98;1" dur="{dur}" begin="{i * 0.1:.2f}s" repeatCount="indefinite"/></path>'
+        for i, (x, y) in enumerate([(200, 170), (330, 300), (470, 165), (600, 290), (420, 230)]))
+    inner = (f'<rect width="800" height="450" fill="#0d1016"/><rect y="372" width="800" height="78" fill="#15161b"/>'
+             f'<defs>{clip}</defs>'
+             f'<g fill="#3d3b36">{slab}</g>{stains}{joints}'
+             f'<g clip-path="url(#clW)"><g fill="#9b968c">{slab}</g>{joints.replace("#2a2925", "#7d786f")}</g>'
+             f'{cleaner}<g fill="#fff">{sparkles}</g>')
+    return art_wrap(inner, 'Animation of a surface cleaner washing a stained concrete walkway clean', 'Clean and even')
 
 def art_epoxy():
     dur = '8s'
