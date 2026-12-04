@@ -345,8 +345,95 @@ var sealing = (function(){
   };
 })();
 
+/* =============================== POWER WASHING (locked 2026-12-03) =============================== */
+var WASH = {
+  perSqFt: 0.50, minimum: 349,          // concrete: driveways, walks, patios; pretreat and rinse included
+  bundleOff: 0.10,                      // 10% off when two or more of driveway, walk, patio
+  garageAddOn: 199, garagePerSqFt: 0.75, // garage floor: flat add-on with other work, or per sq ft on its own
+  oil: 75, rust: 125,                   // per oil stain, per rust area
+  pad: 1.1, rangeTop: 1.15,
+  drive: { none: 0, one: 400, two: 720, long: 1100, big: 1600 },
+  walk: { none: 0, short: 100, long: 250 },
+  patio: { none: 0, s: 150, m: 300, l: 500 },
+  garage: { none: 0, one: 250, two: 450, three: 650 }
+};
+var washing = (function(){
+  var st = { drive: 'two', len: '', wid: '', walk: 'short', patio: 'none', garage: 'none', oil: '0', rust: '0' };
+  var DRIVE = [['none', 'No driveway', ''], ['one', 'One car', 'About 10 x 40 ft'], ['two', 'Standard two car', 'About 24 x 30 ft'], ['long', 'Long two car', 'About 20 x 55 ft'], ['big', 'Three car or big pad', '1,600 sq ft or more'], ['know', 'I know the size', 'Length and width']];
+  var WALK = [['none', 'No walks'], ['short', 'Front walk', 'About 100 sq ft'], ['long', 'Walks around the house', 'About 250 sq ft']];
+  var PATIO = [['none', 'No patio'], ['s', 'Small patio', 'About 150 sq ft'], ['m', 'Medium patio', 'About 300 sq ft'], ['l', 'Large patio', '500 sq ft or more']];
+  var GARAGE = [['none', 'No garage floor'], ['one', 'One car garage', 'About 250 sq ft'], ['two', 'Two car garage', 'About 450 sq ft'], ['three', 'Three car garage', 'About 650 sq ft']];
+  var OIL = [['0', 'None'], ['1', '1'], ['2', '2'], ['3', '3'], ['4', '4 or more']];
+  var RUST = [['0', 'None'], ['1', '1'], ['2', '2'], ['3', '3 or more']];
+  function label(k, list){ return list.filter(function(x){ return x[0] === k; })[0][1]; }
+  function driveArea(){ if (st.drive === 'know') { var a = (+st.len || 0) * (+st.wid || 0); return a > 0 ? a : 0; } return WASH.drive[st.drive]; }
+  function calc(mult){
+    mult = mult || 1;
+    var d = driveArea() * WASH.pad * mult, w = WASH.walk[st.walk] * WASH.pad * mult, p = WASH.patio[st.patio] * WASH.pad * mult, g = WASH.garage[st.garage] * WASH.pad * mult;
+    var parts = [d, w, p].filter(function(x){ return x > 0; }).length;
+    var flat = (d + w + p) * WASH.perSqFt;
+    var bundle = parts >= 2 ? flat * WASH.bundleOff : 0;
+    var garage = g ? (parts ? WASH.garageAddOn : g * WASH.garagePerSqFt) : 0;
+    var wash = flat - bundle + garage;
+    if (!wash) return null;
+    var stains = (+st.oil) * WASH.oil + (+st.rust) * WASH.rust;
+    return { area: Math.round(d + w + p + g), parts: parts, bundle: bundle, garage: garage, stains: stains, total: Math.max(WASH.minimum, wash) + stains };
+  }
+  function what(){
+    var a = [];
+    if (st.drive !== 'none') a.push(st.drive === 'know' ? 'driveway ' + st.len + ' x ' + st.wid + ' ft' : label(st.drive, DRIVE).toLowerCase() + ' driveway');
+    if (st.walk !== 'none') a.push(label(st.walk, WALK).toLowerCase());
+    if (st.patio !== 'none') a.push(label(st.patio, PATIO).toLowerCase());
+    if (st.garage !== 'none') a.push(label(st.garage, GARAGE).toLowerCase() + ' floor');
+    if (+st.oil) a.push(label(st.oil, OIL) + ' oil stain' + (st.oil === '1' ? '' : 's'));
+    if (+st.rust) a.push(label(st.rust, RUST) + ' rust area' + (st.rust === '1' ? '' : 's'));
+    return a.join(', ');
+  }
+  return {
+    name: 'Power Washing', slug: 'power-washing',
+    h1: 'What should we wash?', s1: 'Pick what applies. Rough sizes are fine; we measure on site.',
+    h2: 'Where is it?', s2: 'We wash when it is above freezing, so most jobs book spring through fall.',
+    body1: function(){
+      return '<label class="q-label">Driveway</label>' + chips('drive', DRIVE, st.drive) +
+        '<div id="qwKnow"' + (st.drive === 'know' ? '' : ' class="q-hidden"') + '><div class="q-row"><div><label class="q-label" for="qwLen">Length (ft)</label><input type="text" inputmode="numeric" id="qwLen" value="' + esc(st.len) + '"></div><div><label class="q-label" for="qwWid">Width (ft)</label><input type="text" inputmode="numeric" id="qwWid" value="' + esc(st.wid) + '"></div></div></div>' +
+        '<label class="q-label">Sidewalks</label>' + chips('walk', WALK, st.walk) +
+        '<label class="q-label">Patio</label>' + chips('patio', PATIO, st.patio) +
+        '<label class="q-label">Garage floor</label>' + chips('garage', GARAGE, st.garage) +
+        '<label class="q-label">Oil stains to treat <i>($' + WASH.oil + ' each)</i></label>' + chips('oil', OIL, st.oil) +
+        '<label class="q-label">Rust spots to treat <i>($' + WASH.rust + ' per area)</i></label>' + chips('rust', RUST, st.rust);
+    },
+    bind1: function(root, refresh){
+      bindChips(root, function(k, v){ st[k] = v; if (k === 'drive') $('qwKnow').classList.toggle('q-hidden', v !== 'know'); refresh(); });
+      root.addEventListener('input', function(e){ if (e.target.id === 'qwLen') st.len = e.target.value.replace(/[^\d.]/g, ''); if (e.target.id === 'qwWid') st.wid = e.target.value.replace(/[^\d.]/g, ''); refresh(); });
+    },
+    meter: function(){
+      var a = calc(), b = calc(WASH.rangeTop);
+      if (!a) return { ready: false, t: 'Pick what to wash', s: 'Driveway, walks, patio or garage floor.' };
+      var lo = round(a.total, 5), hi = round(b.total, 5);
+      return { ready: true, t: 'About ' + a.area.toLocaleString('en-US') + ' sq ft: ' + money(lo) + (hi > lo ? ' to ' + money(hi) : ''),
+        s: a.parts >= 2 ? 'Bundle savings of 10% included.' : 'Pretreat, surface cleaner and rinse included.' };
+    },
+    body2: function(){
+      return '<label class="q-label" for="qwSpigot">We hook up to your outdoor water spigot. Is there one we can use?</label><select id="qwSpigot"><option>Yes</option><option>No</option><option>Not sure</option></select>';
+    },
+    compute: function(){
+      var a = calc(), b = calc(WASH.rangeTop), r = {};
+      r.low = round(a.total, 5); r.high = round(b.total, 5);
+      r.sub = a.parts >= 2 ? 'Includes 10% off for doing more than one area' : 'Pretreat, surface cleaner and rinse included';
+      r.lines = [['Washing', what()], ['Area', 'About ' + a.area.toLocaleString('en-US') + ' sq ft']];
+      if (a.stains) r.lines.push(['Stain treatment', money(a.stains) + ' included']);
+      r.details = ['Details: power washing, ' + what(), 'Size: about ' + a.area + ' sq ft',
+        'Breakdown (low end): concrete ' + money(a.total - a.stains - a.garage + a.bundle) + (a.bundle ? ', bundle -' + money(a.bundle) : '') + (a.garage ? ', garage ' + money(a.garage) : '') + (a.stains ? ', stains ' + money(a.stains) : '') + ' (minimum ' + money(WASH.minimum) + ')',
+        'Water spigot: ' + sel('qwSpigot')];
+      return r;
+    },
+    promise: 'We check the surface on site and confirm the exact price <b>before we start</b>. If it would come in higher, we tell you first and you decide.',
+    photoLabel: 'A photo of the area to wash'
+  };
+})();
+
 /* =============================== SHELL =============================== */
-var SERVICES = { 'junk-removal': junk, 'permanent-lights': lights, 'driveway-sealing': sealing };
+var SERVICES = { 'junk-removal': junk, 'permanent-lights': lights, 'driveway-sealing': sealing, 'power-washing': washing };
 var cur = SERVICES[box.getAttribute('data-service')] || junk;
 var last = null;
 

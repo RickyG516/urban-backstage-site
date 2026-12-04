@@ -114,6 +114,7 @@ SERVICES = [
              ('Will power washing damage my concrete?','Too much pressure held close can etch concrete. A flat surface cleaner spreads the pressure evenly, and we adjust for older or softer surfaces.'),
              ('Can you get oil stains out?','We pretreat oil and rust spots, which often lightens them a lot. Deep stains may not come out completely, and we will tell you before we start.'),
              ('Can you combine it with other work?','Yes. A driveway gets cleaned before sealing anyway, a garage floor gets cleaned before an epoxy coating, and trash cans can be done on the same visit.'),
+             ('Do you need my water?','Yes. We connect to an outdoor spigot at your home, so please make sure one is working and turned on. Let us know if you do not have one.'),
              ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
        kw='power washing Dubuque, pressure washing Dubuque Iowa, driveway cleaning Dubuque, concrete cleaning Dubuque'),
   dict(slug='epoxy-coating', name='Epoxy Coating', short='Durable, polished floors for garages and more.',
@@ -848,8 +849,8 @@ def build_home():
     write('index.html', h)
 
 # Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
-QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'permanent-lights']  # sealing and lights added 2026-12-03
-QUOTE_V = '4'
+QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'power-washing', 'permanent-lights']  # sealing, lights, power washing added 2026-12-03
+QUOTE_V = '5'
 
 def quote_head(r):
     return (f'<link rel="stylesheet" href="{r}assets/quote.css?v={QUOTE_V}">'
