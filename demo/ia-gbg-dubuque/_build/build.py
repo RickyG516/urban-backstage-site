@@ -60,7 +60,7 @@ SERVICES = [
        bullets=['Deep clean to remove dirt, oil and growth','Cracks repaired before anything is sealed','Even coat with clean edges and no missed corners','Helps protect against water, salt and freeze-thaw wear'],
        steps=[('Clean','Deep clean to remove dirt, oil and growth.'),('Repair','Cracks filled before anything is sealed.'),('Seal','Even coat, clean edges, no missed corners.')],
        faqs=[('When is the best time to seal a driveway in Iowa?','Sealing works best in warm, dry weather, typically late spring through early fall. We will recommend timing when we see your driveway.'),
-             ('How long until I can drive on a sealed driveway?','Most driveways need roughly 24 to 48 hours to cure depending on weather. We will tell you exactly when yours is ready.'),
+             ('How long until I can drive on a sealed driveway?','It depends on the sealer and the weather. We tell you exactly when it is safe to drive on, and we block the driveway off until then.'),
              ('How often should a driveway be sealed?','It depends on the surface, traffic and exposure. During your estimate we will assess the condition and tell you whether it needs sealing now or can wait.'),
              ('Do you seal driveways outside Dubuque?','Yes. We serve Dubuque and communities within roughly 30 miles across Iowa, Illinois and Wisconsin.')],
        kw='driveway sealing Dubuque, driveway sealcoating Dubuque Iowa, asphalt driveway sealing, crack repair Dubuque'),
@@ -226,7 +226,7 @@ HOME_FAQ = [
   ('Do permanent lights have to come down each season?','No. Permanent lights are installed once along your roofline and stay up all year, designed to blend into the trim by day.'),
   ('Can I change the colors?','Yes. Colors, patterns and schedules are controlled from your phone, so you can go from warm white to holiday colors in seconds.'),
   ('When is the best time to seal a driveway in Iowa?','Warm, dry weather works best, typically late spring through early fall. We will recommend timing once we have seen your driveway.'),
-  ('How long until I can drive on a sealed driveway?','Most driveways need roughly 24 to 48 hours to cure depending on weather. We will tell you exactly when yours is ready.'),
+  ('How long until I can drive on a sealed driveway?','It depends on the sealer and the weather. We tell you exactly when it is safe to drive on, and we block the driveway off until then.'),
   ('What areas do you serve?','Dubuque and communities within roughly 30 miles, including parts of Iowa, Illinois and Wisconsin. See our service areas page or call to confirm your address.'),
   ('What is the difference between permanent and seasonal lights?','Seasonal lights go up and come down every year. Permanent lights are installed once and stay on the house, so there is no yearly hanging or takedown.'),
   ('Do you do painting, landscaping and tree work?','Yes, through trusted local partners that we coordinate for you, so you deal with one team from estimate to finish. Permanent lights, driveway sealing, yard spraying, trash can cleaning and epoxy coating are our in-house services.'),
@@ -375,7 +375,7 @@ def footer(r):
       <div><h4>Areas</h4><ul>{towns}<li><a href="{r}service-areas/">All service areas</a></li></ul></div>
       <div><h4>Company</h4><ul><li><a href="{r}blog/">Blog</a></li><li><a href="{r}careers/">Careers</a></li><li><a href="{r}#contact">Request an estimate</a></li><li><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></li></ul></div>
     </div>
-    <div class="legal"><span>&copy; {datetime.date.today().year} GBG Dubuque &middot; Dubuque, Iowa</span><span>Trusted-partner services are coordinated by GBG and performed by independent local businesses.</span></div>
+    <div class="legal"><span>&copy; {datetime.date.today().year} GBG Dubuque &middot; Dubuque, Iowa &middot; <a href="{r}privacy/">Privacy and terms</a></span><span>Trusted-partner services are coordinated by GBG and performed by independent local businesses.</span></div>
   </div>
 </footer>
 <script src="{r}assets/site.js?v=4" defer></script>
@@ -996,6 +996,51 @@ def quote_html(s=None, heading=None):
   </div>
 </section>"""
 
+def build_privacy():
+    """Privacy policy and terms. Plain language; to be reviewed by the lawyer before launch (task #19)."""
+    r = '../'
+    page = dict(title='Privacy and Terms | GBG Dubuque', desc='How GBG Dubuque handles the information you send us, and the terms for our quotes and website.',
+                path='privacy/', schema=[business_ld(False)])
+    sec = lambda h, ps: f'<h2>{h}</h2>' + ''.join(f'<p>{x}</p>' for x in ps)
+    body = (
+        sec('What we collect', [
+            'When you use our price calculator, estimate form or careers form, you send us what you type in: your name, phone number, email, address or town, the details of the job, any notes, and any photo you attach.',
+            'When you call our business line, our phone system may record a summary of the call so we can call you back.',
+            'Our website does not use advertising trackers or sell anything about your visit. Our hosting providers keep standard technical logs, such as the pages requested and the time.']) +
+        sec('How we use it', [
+            'We use your information to answer your request: to confirm a price, schedule work, call or text you about the job, and follow up on a quote. If you check the box that it is OK to text you, we text you about that quote.',
+            'If you give us an email, we send you a copy of your quote. We do not add you to a marketing list without asking.']) +
+        sec('Who else handles it', [
+            'We use a few services to run the business: our website host and form service (Netlify), our cloud and email provider (Cloudflare), and the email and document tools our team uses. They store or deliver your information for us and are not allowed to use it for anything else.',
+            'If you ask about painting, landscaping or tree work, we may share your name, contact details and job details with the trusted local partner who does that work, so they can reach you.',
+            'We do not sell or rent your information to anyone.']) +
+        sec('How long we keep it', [
+            'We keep job and contact records as long as we need them to serve you, handle warranties and keep basic business records. Ask us and we will delete your information unless we need to keep it for a job in progress or the law requires it.']) +
+        sec('Your choices', [
+            f'Ask us what we have, correct it, or have it deleted by calling or texting <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>. Reply STOP to any text to stop texts.']) +
+        sec('Quotes and pricing', [
+            'Prices from our calculator and website are estimates based on what you enter. We confirm the exact price from your photos or on site before any work starts. If the job would cost more than the estimate, we tell you first and you decide. Nothing is booked until you say yes.',
+            'Scheduling depends on weather and safety. Some services, like sealing and power washing, can only be done in suitable weather.']) +
+        sec('Partner services', [
+            'Painting, landscaping and tree work are performed by independent local businesses. GBG coordinates those jobs, but the partner is responsible for their own work, pricing and guarantees.']) +
+        sec('Website use', [
+            'The content and designs on this site belong to GBG Dubuque. Please do not copy them for commercial use. We work to keep the site accurate, but details can change, and the price we confirm with you is the one that counts.']) +
+        sec('Changes and contact', [
+            f'We may update this page as the business grows. The date below shows the latest version. Questions? Call or text <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>.',
+            'Last updated December 2026.']))
+    h = head(page, r) + svg_defs() + nav(r)
+    h += f'''<main id="main">
+<header class="phero"><div class="wrap">
+  <div class="crumbs rv"><a href="../">Home</a><span>/</span>Privacy and terms</div>
+  <div class="eyebrow rv">The fine print, in plain words</div>
+  <h1 class="rv d1">Privacy<br><em>and terms.</em></h1>
+  <p class="lead rv d2">What happens to the information you send us, and how our quotes work.</p>
+</div></header>
+<section class="sec"><div class="wrap"><div class="prose post-body">{body}</div></div></section>
+</main>
+''' + footer(r)
+    write('privacy/index.html', h)
+
 def build_quote():
     """One page with the calculator and the service picker. The site's main call to action points here."""
     r = '../'
@@ -1333,7 +1378,7 @@ def build_404():
 def build_files():
     write('assets/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90"><rect width="90" height="90" rx="16" fill="#1a1a1a"/><g fill="#e36b1e"><rect x="8" y="58" width="22" height="22" rx="2"/><rect x="34" y="58" width="22" height="22" rx="2"/><rect x="60" y="58" width="22" height="22" rx="2"/><rect x="21" y="33" width="22" height="22" rx="2"/><rect x="47" y="33" width="22" height="22" rx="2"/><rect x="34" y="8" width="22" height="22" rx="2"/></g></svg>')
     posts = load_posts()
-    pages = [('', '1.0', None)] + [(s['slug'] + '/', '0.9' if i < FEATURED else '0.7', None) for i, s in enumerate(SERVICES)] + [('service-areas/', '0.8', None), ('blog/', '0.6', posts[0]['date'] if posts else None)] + [('blog/%s/' % p['slug'], '0.6', p['date']) for p in posts] + [('careers/', '0.4', None)]
+    pages = [('', '1.0', None)] + [(s['slug'] + '/', '0.9' if i < FEATURED else '0.7', None) for i, s in enumerate(SERVICES)] + [('service-areas/', '0.8', None), ('privacy/', '0.2', None), ('blog/', '0.6', posts[0]['date'] if posts else None)] + [('blog/%s/' % p['slug'], '0.6', p['date']) for p in posts] + [('careers/', '0.4', None)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for p, pr, lm in pages:
         stamp = f'<lastmod>{lm}</lastmod>' if lm else ''
@@ -1356,5 +1401,6 @@ if __name__ == '__main__':
     build_blog()
     build_404()
     build_quote()
+    build_privacy()
     build_files()
     print('built', 'PRODUCTION' if PROD else 'STAGING', '->', OUT)
