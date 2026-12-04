@@ -205,7 +205,11 @@ var junk = (function(){
 
 /* =============================== PERMANENT LIGHTS (locked 2026-12-03) =============================== */
 var LIGHTS = {
-  perFoot: 30, minimum: 1500,          // controller included in the per-foot price
+  // Locked 2026-12-03: Govee Prism (plug-in, -22F, screw mount). GBG buys the kits on Govee.com and passes them
+  // through at list price (sales become margin). Shown to the customer as one all-in price.
+  installPerFoot: 20, installMinimum: 1500,
+  kitFeet: 200, kitPrice: 860,         // one Prism 200 ft kit (list) per 200 ft of roofline; sets cannot be joined
+  liftFee: 600, liftStyles: ['2'],     // one-day boom lift with delivery and waiver, two story homes
   pad: 1.1,                            // lean high: estimated feet run 10% long
   rangeTop: 1.15,                      // top of the range is 15% over the estimate
   width: { s: 40, m: 55, l: 70 },      // typical front width in feet
@@ -222,6 +226,13 @@ var lights = (function(){
     var f = w * LIGHTS.coverage[st.cov] + LIGHTS.peakFeet[st.peaks] * LIGHTS.storyPeak[st.style];
     return round(f * LIGHTS.pad, 5);
   }
+  function lift(){ return LIGHTS.liftStyles.indexOf(st.style) >= 0 ? LIGHTS.liftFee : 0; }
+  function priceFor(f){
+    var kits = Math.max(1, Math.ceil(f / LIGHTS.kitFeet));
+    var install = Math.max(LIGHTS.installMinimum, f * LIGHTS.installPerFoot);
+    return { kits: kits, install: install, lights: kits * LIGHTS.kitPrice, lift: lift(), total: install + kits * LIGHTS.kitPrice + lift() };
+  }
+  function range(f){ var a = priceFor(f), b = priceFor(round(f * LIGHTS.rangeTop, 5)); return { a: a, lo: round(a.total, 10), hi: round(b.total, 10) }; }
   function label(k, list){ return list.filter(function(x){ return x[0] === k; })[0][1]; }
   var STYLES = [['1', 'Ranch', 'One story'], ['15', '1.5 story', 'Cape or bungalow'], ['2', 'Two story', ''], ['split', 'Split level', '']];
   var COVS = [['front', 'Front only', 'Street side roofline'], ['garage', 'Front and garage', 'Garage roofline too'], ['sides', 'Front and sides', 'Wraps the corners'], ['whole', 'Whole house', 'All the way around']];
@@ -245,8 +256,8 @@ var lights = (function(){
     meter: function(){
       var f = feet();
       if (!f) return { ready: false, t: 'Enter your roofline feet', s: 'Or pick a house size to estimate it.' };
-      var lo = Math.max(LIGHTS.minimum, f * LIGHTS.perFoot), hi = Math.max(LIGHTS.minimum, round(f * LIGHTS.rangeTop * LIGHTS.perFoot, 50));
-      return { ready: true, t: 'About ' + f + ' ft: ' + money(lo) + (hi > lo ? ' to ' + money(hi) : ''), s: 'Controller included. $' + LIGHTS.perFoot + ' a foot installed.' };
+      var r = range(f);
+      return { ready: true, t: 'About ' + f + ' ft: ' + money(r.lo) + (r.hi > r.lo ? ' to ' + money(r.hi) : ''), s: 'Lights, controller and install included' + (r.a.lift ? ', plus the lift for a two story home.' : '.') };
     },
     body2: function(){
       return '<label class="q-label" for="qlPower">Is there an outdoor outlet near the garage or eaves?</label><select id="qlPower"><option>Yes</option><option>No</option><option>Not sure</option></select>' +
@@ -254,12 +265,13 @@ var lights = (function(){
     },
     compute: function(){
       var f = feet(), r = {};
-      r.low = Math.max(LIGHTS.minimum, f * LIGHTS.perFoot);
-      r.high = Math.max(LIGHTS.minimum, round(f * LIGHTS.rangeTop * LIGHTS.perFoot, 50));
-      r.sub = f * LIGHTS.perFoot < LIGHTS.minimum ? 'Our minimum install covers this one' : 'Controller and install included';
+      var g = range(f), p = g.a;
+      r.low = g.lo; r.high = g.hi;
+      r.sub = 'Lights, controller and install included';
       var what = label(st.style, STYLES) + ', ' + label(st.cov, COVS).toLowerCase() + (st.size === 'know' ? '' : ', ' + label(st.size, SIZES).toLowerCase()) + ', ' + label(st.peaks, PEAKS).toLowerCase();
-      r.lines = [['Home', what], ['Roofline', 'About ' + f + ' ft' + (st.size === 'know' ? ' (your measurement)' : ' (estimated)')], ['Included', 'Lights, controller and install'], ['Timing', sel('qlWhen')]];
+      r.lines = [['Home', what], ['Roofline', 'About ' + f + ' ft' + (st.size === 'know' ? ' (your measurement)' : ' (estimated)')], ['Included', 'Lights, controller and install' + (p.lift ? ', plus lift' : '')], ['Timing', sel('qlWhen')]];
       r.details = ['What is going: permanent lights, ' + what, 'Load size: about ' + f + ' ft of roofline' + (st.size === 'know' ? ' (customer measured)' : ' (estimated from house size)'),
+        'Breakdown (low end): install ' + money(p.install) + ', lights ' + p.kits + ' Govee Prism 200 ft kit' + (p.kits > 1 ? 's' : '') + ' ' + money(p.lights) + ' at list' + (p.lift ? ', lift ' + money(p.lift) : ''),
         'Scheduling: ' + sel('qlWhen'), 'Outdoor outlet nearby: ' + sel('qlPower')];
       return r;
     },
