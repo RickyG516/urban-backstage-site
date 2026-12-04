@@ -107,11 +107,11 @@ SERVICES = [
        title='Power Washing in Dubuque, IA | GBG Dubuque',
        desc='Power washing for driveways, sidewalks, patios and garage floors in Dubuque, Iowa and nearby towns. Pairs with driveway sealing, epoxy floors and trash can cleaning.',
        h1a='Power washing,', h1b='concrete that looks new again.',
-       lead='Driveways, walks, patios and garage floors collect dirt, tire marks and grime. We clean them with a flat surface cleaner, so the finish comes out even instead of striped.',
-       bullets=['Driveways, sidewalks, patios and garage floors','Even, stripe-free finish with a flat surface cleaner','Oil and rust spots pretreated before washing','Pairs with driveway sealing, epoxy floors and trash can cleaning'],
-       steps=[('Look','We check the surface and any stains first.'),('Wash','Flat surface cleaner for an even finish, then edges by hand.'),('Rinse','Everything rinsed clean so it dries evenly.')],
+       lead='Driveways, walks, patios and garage floors collect dirt, tire marks and grime. We clean them in even, overlapping passes, so the whole surface comes out clean and consistent.',
+       bullets=['Driveways, sidewalks, patios and garage floors','Even, overlapping passes and edges done by hand','Oil and rust spots pretreated before washing','Pairs with driveway sealing, epoxy floors and trash can cleaning'],
+       steps=[('Look','We check the surface and any stains first.'),('Wash','Even, overlapping passes, then edges by hand.'),('Rinse','Everything rinsed clean so it dries evenly.')],
        faqs=[('How often should a driveway be power washed?','It depends on shade, trees and traffic. Many homeowners do it each spring, and it is always worth doing before a driveway is sealed.'),
-             ('Will power washing damage my concrete?','Too much pressure held close can etch concrete. A flat surface cleaner spreads the pressure evenly, and we adjust for older or softer surfaces.'),
+             ('Will power washing damage my concrete?','Too much pressure held close can etch concrete. We keep the tip moving at a safe distance and adjust for older or softer surfaces.'),
              ('Can you get oil stains out?','We pretreat oil and rust spots, which often lightens them a lot. Deep stains may not come out completely, and we will tell you before we start.'),
              ('Can you combine it with other work?','Yes. A driveway gets cleaned before sealing anyway, a garage floor gets cleaned before an epoxy coating, and trash cans can be done on the same visit.'),
              ('Do you need my water?','Yes. We connect to an outdoor spigot at your home, so please make sure one is working and turned on. Let us know if you do not have one.'),
@@ -552,40 +552,62 @@ def art_junk():
     return art_wrap(inner, 'Animation of a couch, boxes and a chair loaded onto a trailer and hauled away', 'Loaded and gone')
 
 def art_wash():
-    dur = '9s'
-    # A dirty concrete walkway; a surface cleaner sweeps it in two passes (left to right, then back),
-    # the clean band follows it, sparkles mark the finished slab, then it loops.
-    x0, w, y1, y2, h = 110, 580, 120, 238, 118
-    joints = ''.join(f'<path d="M{x0 + i * 145} {y1} v{h * 2}" stroke="#2a2925" stroke-width="3"/>' for i in range(1, 4))
+    dur = '10s'
+    # A stained concrete walkway cleaned with a wand and fan tip in three even passes
+    # (left to right, back, then left to right again); the clean stripe follows the spray, then it loops.
+    x0, w, y0, rows = 110, 580, 118, 3
+    h = 78
+    joints = ''.join(f'<path d="M{x0 + i * 145} {y0} v{h * rows}" stroke="#2a2925" stroke-width="3"/>' for i in range(1, 4))
     stains = ''.join(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#24231f" opacity=".55"/>'
-                     for cx, cy, rx, ry in [(190, 170, 34, 16), (330, 290, 46, 20), (470, 160, 28, 12), (600, 300, 38, 18), (560, 200, 20, 10), (250, 300, 22, 10)])
-    slab = f'<rect x="{x0}" y="{y1}" width="{w}" height="{h * 2}" rx="4"/>'
-    k1, k2 = '0;.42;1', '0;.47;.88;1'
-    clip = (f'<clipPath id="clW"><rect x="{x0}" y="{y1}" height="{h}" width="0"><animate attributeName="width" values="0;{w};{w}" keyTimes="{k1}" dur="{dur}" repeatCount="indefinite"/></rect>'
-            f'<rect y="{y2}" height="{h}" x="{x0 + w}" width="0"><animate attributeName="x" values="{x0 + w};{x0 + w};{x0};{x0}" keyTimes="{k2}" dur="{dur}" repeatCount="indefinite"/>'
-            f'<animate attributeName="width" values="0;0;{w};{w}" keyTimes="{k2}" dur="{dur}" repeatCount="indefinite"/></rect></clipPath>')
-    cy1, cy2 = y1 + h / 2, y2 + h / 2
-    move = (f'<animateTransform attributeName="transform" type="translate" '
-            f'values="{x0} {cy1};{x0 + w} {cy1};{x0 + w} {cy2};{x0} {cy2};{x0} {cy2}" keyTimes="0;.42;.47;.88;1" dur="{dur}" repeatCount="indefinite"/>')
-    fade = '<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.88;.92;1" dur="' + dur + '" repeatCount="indefinite"/>'
-    cleaner = (f'<g>{move}{fade}'
-               '<circle r="62" fill="#9fd8ff" opacity=".10"><animate attributeName="r" values="58;66;58" dur="0.6s" repeatCount="indefinite"/></circle>'
-               '<circle r="50" fill="#2a2b30" stroke="#9a968f" stroke-width="4"/>'
-               '<g stroke="#e36b1e" stroke-width="5" stroke-linecap="round"><path d="M-36 0 H36"/><path d="M0 -36 V36"/>'
-               '<animateTransform attributeName="transform" type="rotate" values="0;360" dur="0.35s" repeatCount="indefinite"/></g>'
-               '<circle r="9" fill="#9a968f"/>'
-               '<path d="M30 -38 L120 -150" stroke="#9a968f" stroke-width="6" stroke-linecap="round"/>'
-               '<path d="M104 -150 H138" stroke="#9a968f" stroke-width="7" stroke-linecap="round"/></g>')
+                     for cx, cy, rx, ry in [(190, 160, 34, 14), (330, 280, 46, 18), (470, 150, 28, 11), (600, 300, 38, 16), (560, 220, 22, 9), (250, 230, 24, 10)])
+    slab = f'<rect x="{x0}" y="{y0}" width="{w}" height="{h * rows}" rx="4"/>'
+    # three passes share the timeline: [start, end] of each pass
+    passes = [(0.00, 0.28, 1), (0.31, 0.59, -1), (0.62, 0.90, 1)]
+    clip = '<clipPath id="clW">'
+    for i, (a, b, d) in enumerate(passes):
+        y = y0 + i * h
+        kt = f'0;{a};{b};1'
+        if d > 0:
+            clip += (f'<rect x="{x0}" y="{y}" height="{h}" width="0"><animate attributeName="width" values="0;0;{w};{w}" keyTimes="{kt}" dur="{dur}" repeatCount="indefinite"/></rect>')
+        else:
+            clip += (f'<rect y="{y}" height="{h}" x="{x0 + w}" width="0"><animate attributeName="x" values="{x0 + w};{x0 + w};{x0};{x0}" keyTimes="{kt}" dur="{dur}" repeatCount="indefinite"/>'
+                     f'<animate attributeName="width" values="0;0;{w};{w}" keyTimes="{kt}" dur="{dur}" repeatCount="indefinite"/></rect>')
+    clip += '</clipPath>'
+    # the spray point travels along each stripe; the wand comes in from the lower right
+    pts, kts = [], []
+    for i, (a, b, d) in enumerate(passes):
+        cy = y0 + i * h + h / 2
+        sx, ex = (x0, x0 + w) if d > 0 else (x0 + w, x0)
+        pts += [f'{sx} {cy}', f'{ex} {cy}']
+        kts += [a, b]
+    pts.append(pts[-1]); kts.append(1)
+    if kts[0] != 0:
+        pts.insert(0, pts[0]); kts.insert(0, 0)
+    move = (f'<animateTransform attributeName="transform" type="translate" values="{";".join(pts)}" '
+            f'keyTimes="{";".join(f"{k:g}" for k in kts)}" dur="{dur}" repeatCount="indefinite"/>')
+    fade = f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.90;.93;1" dur="{dur}" repeatCount="indefinite"/>'
+    wand = (f'<g>{move}{fade}'
+            # fan of water hitting the slab
+            '<path d="M14 -46 L-34 4 L34 4 Z" fill="#9fd8ff" opacity=".28"><animate attributeName="opacity" values=".18;.38;.18" dur="0.4s" repeatCount="indefinite"/></path>'
+            '<g stroke="#cdeeff" stroke-width="2" stroke-linecap="round" opacity=".7">'
+            '<path d="M14 -46 L-22 2" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="0;-24" dur="0.4s" repeatCount="indefinite"/></path>'
+            '<path d="M14 -46 L4 3" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="0;-24" dur="0.4s" repeatCount="indefinite"/></path>'
+            '<path d="M14 -46 L26 2" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="0;-24" dur="0.4s" repeatCount="indefinite"/></path></g>'
+            # spray tip, wand, trigger grip and hose
+            '<rect x="8" y="-58" width="12" height="14" rx="2" fill="#e36b1e"/>'
+            '<path d="M14 -58 L150 -170" stroke="#9a968f" stroke-width="6" stroke-linecap="round"/>'
+            '<path d="M150 -170 L178 -150 L166 -128" stroke="#2a2b30" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
+            '<path d="M172 -140 C 220 -100, 260 -40, 300 40" stroke="#4a4f5c" stroke-width="5" fill="none" stroke-linecap="round"/></g>')
     sparkles = ''.join(
         f'<path d="M{x} {y} l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" '
-        f'values="0;0;1;0;0" keyTimes="0;.88;.93;.98;1" dur="{dur}" begin="{i * 0.1:.2f}s" repeatCount="indefinite"/></path>'
-        for i, (x, y) in enumerate([(200, 170), (330, 300), (470, 165), (600, 290), (420, 230)]))
+        f'values="0;0;1;0;0" keyTimes="0;.90;.94;.98;1" dur="{dur}" begin="{i * 0.1:.2f}s" repeatCount="indefinite"/></path>'
+        for i, (x, y) in enumerate([(200, 160), (330, 280), (470, 150), (600, 300), (420, 220)]))
     inner = (f'<rect width="800" height="450" fill="#0d1016"/><rect y="372" width="800" height="78" fill="#15161b"/>'
              f'<defs>{clip}</defs>'
              f'<g fill="#3d3b36">{slab}</g>{stains}{joints}'
              f'<g clip-path="url(#clW)"><g fill="#9b968c">{slab}</g>{joints.replace("#2a2925", "#7d786f")}</g>'
-             f'{cleaner}<g fill="#fff">{sparkles}</g>')
-    return art_wrap(inner, 'Animation of a surface cleaner washing a stained concrete walkway clean', 'Clean and even')
+             f'{wand}<g fill="#fff">{sparkles}</g>')
+    return art_wrap(inner, 'Animation of a pressure washer wand cleaning a stained concrete walkway in even passes', 'Clean and even')
 
 def art_epoxy():
     dur = '8s'
@@ -886,7 +908,7 @@ def build_home():
 
 # Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
 QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'power-washing', 'permanent-lights']  # sealing, lights, power washing added 2026-12-03
-QUOTE_V = '5'
+QUOTE_V = '6'
 
 def quote_head(r):
     return (f'<link rel="stylesheet" href="{r}assets/quote.css?v={QUOTE_V}">'
