@@ -142,7 +142,8 @@ async function inbound(req, env, url) {
   let customerSent = false;
   if (isQuote && email && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
     const pick = k => { const m = String(d.quote_details || '').match(new RegExp('^' + k + ': (.+)$', 'm')); return m ? m[1] : null; };
-    const what = pick('What is going'), size = pick('Load size'), sched = pick('Scheduling');
+    // customer copy leaves out our internal math (trailer percent, cubic yards)
+    const what = pick('What is going'), size = (pick('Load size') || '').replace(/\s*\(.*\)\s*$/, '') || null, sched = pick('Scheduling');
     const first = name.split(' ')[0];
     const text = [
       'Hi ' + first + ',', '',
