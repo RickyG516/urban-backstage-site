@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GBG Instant Quote (draft) | Urban Backstage</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../gbg/assets/quote.css?v=3">
+<style>
+  :root{--ink:#0c0c0e;--panel:#141416;--line:rgba(255,255,255,.09);--text:#e9e6e1;--mute:#9a968f;--accent:#e36b1e;--accent-hi:#ff8a3d;
+    --serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter','Segoe UI',system-ui,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ink);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.55}
+  .wrap{max-width:820px;margin:0 auto;padding:24px 16px 64px;text-align:center}
+  .draft{border:1px dashed rgba(242,180,90,.5);color:#f2b45a;background:rgba(242,180,90,.06);border-radius:12px;padding:10px 14px;font-size:12.5px;margin-bottom:18px;text-align:left}
+  .draft b{color:#ffd28a}
+  .eyebrow{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-hi);font-weight:600}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.1rem,6vw,3rem);line-height:1.05;margin:.4rem 0 .5rem}
+  h1 em{color:var(--accent-hi)}
+  .lead{color:#cfcac2;max-width:34rem;margin:0 auto}
+  .q-svc{display:flex;gap:10px;align-items:center;margin:0 0 16px;flex-wrap:wrap}
+  .q-svc label{font-weight:600;font-size:.9rem}
+  .q-svc select{flex:1;min-width:220px}
+  .q-chips{grid-template-columns:repeat(2,1fr)}
+  @media(min-width:620px){.q-chips{grid-template-columns:repeat(4,1fr)}}
+  .q-chips .q-load{padding:11px 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="draft"><b>Backstage draft, not on the live site.</b> Junk removal and permanent lights use locked prices. Driveway sealing numbers are placeholders until the market research is in. Submitting here sends nothing; it shows what GBG would receive.</div>
+
+  <div class="eyebrow">GBG Dubuque &middot; Instant price</div>
+  <h1>Your price, <em>in about a minute.</em></h1>
+  <p class="lead">Pick the service and answer a few quick questions. You see your price now, and we confirm it before any work starts.</p>
+
+  <div class="q-box" id="gbgQuote" data-service="junk-removal">
+    <div class="q-progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+
+    <div class="q-svc" id="qSvcRow">
+      <label for="qSvc">What do you need priced?</label>
+      <select id="qSvc" autocomplete="off">
+        <option value="junk-removal">Junk Removal</option>
+        <option value="driveway-sealing">Driveway Sealing</option>
+        <option value="permanent-lights">Permanent Lights</option>
+      </select>
+    </div>
+
+    <div id="q1">
+      <div class="q-step-tag">Step 1 of 3</div>
+      <div class="q-h" id="q1h"></div>
+      <p class="q-sub" id="q1s"></p>
+      <div id="q1body"></div>
+      <div class="q-meter"><div id="qMeterSvg" style="width:140px;flex-shrink:0"></div><span><b id="qMeterT"></b><span id="qMeterS"></span></span></div>
+      <div class="q-note bad q-hidden" id="qNote1"></div>
+      <div class="q-btns"><button type="button" class="q-btn" id="qTo2" disabled>Next</button></div>
+    </div>
+
+    <div id="q2" class="q-hidden">
+      <div class="q-step-tag">Step 2 of 3</div>
+      <div class="q-h" id="q2h"></div>
+      <p class="q-sub" id="q2s"></p>
+      <div id="q2body"></div>
+      <label class="q-label" for="qTown">Town</label>
+      <select id="qTown"></select>
+      <div class="q-note warn q-hidden" id="qTownNote">That may be outside our usual area. Send it anyway and we will confirm we can make the trip.</div>
+      <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack1">Back</button><button type="button" class="q-btn" id="qTo3">See my price</button></div>
+    </div>
+
+    <div id="q3" class="q-hidden">
+      <div class="q-step-tag">Step 3 of 3</div>
+      <div class="q-price"><div class="n" id="qPriceN"></div><div class="s" id="qPriceS"></div></div>
+      <div class="q-lines" id="qLines"></div>
+      <div id="qExtra"></div>
+      <div class="q-note info" id="qPromise"></div>
+      <div class="q-h" style="margin-top:20px">Lock it in</div>
+      <p class="q-sub">Send it to us and we will text or call to confirm and schedule.</p>
+      <form id="qForm" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
+        <input type="hidden" name="form-name" value="quote">
+        <p class="q-hidden"><label>Leave this empty <input name="bot-field"></label></p>
+        <input type="hidden" name="service" id="qFService">
+        <input type="hidden" name="quote_price" id="qFPrice">
+        <input type="hidden" name="priority" id="qFPriority">
+        <input type="hidden" name="town" id="qFTown">
+        <input type="hidden" name="quote_details" id="qFDetails">
+        <div class="q-row">
+          <div><label class="q-label" for="qName">Name</label><input type="text" name="name" id="qName" autocomplete="name"></div>
+          <div><label class="q-label" for="qPhone">Phone</label><input type="tel" name="phone" id="qPhone" autocomplete="tel"></div>
+        </div>
+        <div class="q-row">
+          <div><label class="q-label" for="qEmail">Email <i>(optional)</i></label><input type="email" name="email" id="qEmail" autocomplete="email"></div>
+          <div><label class="q-label" for="qAddr">Address <i>(optional)</i></label><input type="text" name="address" id="qAddr" autocomplete="street-address"></div>
+        </div>
+        <label class="q-label" for="qPhoto" id="qPhotoLabel">A photo <i>(optional, gets you a confirmed price fastest)</i></label>
+        <input type="file" name="photo" id="qPhoto" accept="image/*">
+        <label class="q-label" for="qNotes">Anything we should know? <i>(optional)</i></label>
+        <textarea name="notes" id="qNotes"></textarea>
+        <label class="q-chk on" style="margin-top:12px"><input type="checkbox" id="qText" name="ok_to_text" value="yes" checked><span>OK to text me about this quote</span></label>
+        <div class="q-err q-hidden" id="qErr"></div>
+        <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack2">Back</button><button type="submit" class="q-btn" id="qSend">Send my quote</button></div>
+        <div class="q-fine">No spam. Your info is only used for this job. More photos? Text them to (563) 500-2494.</div>
+      </form>
+    </div>
+
+    <div id="q4" class="q-hidden">
+      <div class="q-step-tag">Sent</div>
+      <div class="q-h">Got it, <span id="qDoneName"></span>.</div>
+      <div class="q-price"><div class="n" id="qDonePrice"></div><div class="s">Your quoted price</div></div>
+      <div class="q-note info">Next, we look at what you sent and text or call you to confirm the price and a time. Nothing is booked until you say yes.</div>
+      <div id="qDonePreview"></div>
+      <div class="q-btns"><button type="button" class="q-btn ghost" id="qRestart">Start a new quote</button></div>
+    </div>
+  </div>
+</div>
+<script src="quote-multi.js?v=1"></script>
+</body>
+</html>
