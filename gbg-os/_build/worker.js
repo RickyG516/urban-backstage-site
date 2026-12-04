@@ -143,14 +143,15 @@ async function inbound(req, env, url) {
   if (isQuote && email && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
     const pick = k => { const m = String(d.quote_details || '').match(new RegExp('^' + k + ': (.+)$', 'm')); return m ? m[1] : null; };
     // customer copy leaves out our internal math (trailer percent, cubic yards)
-    const what = pick('What is going'), size = (pick('Load size') || '').replace(/\s*\(.*\)\s*$/, '') || null, sched = pick('Scheduling');
+    // accepts the current labels (Details, Size) and the older ones (What is going, Load size)
+    const what = pick('Details') || pick('What is going'), size = (pick('Size') || pick('Load size') || '').replace(/\s*\(.*\)\s*$/, '') || null, sched = pick('Scheduling');
     const first = name.split(' ')[0];
     const text = [
       'Hi ' + first + ',', '',
       'Thanks for your ' + (svc ? svc.toLowerCase() : 'GBG') + ' request. Here is the quote you got on our site:', '',
       'Price: ' + (price || 'we will quote from your photos'),
-      what ? 'What is going: ' + what : null,
-      size ? 'Load size: ' + size : null,
+      what ? 'Details: ' + what : null,
+      size ? 'Size: ' + size : null,
       sched ? 'Scheduling: ' + sched : null, '',
       'Next, we look at what you sent and text or call you to confirm the price and a time. We confirm the price before any work starts, and nothing is booked until you say yes.', '',
       'Questions? Call or text (563) 500-2494.', '',

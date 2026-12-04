@@ -829,7 +829,7 @@ def build_home():
 
 # Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
 QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'permanent-lights']  # sealing and lights added 2026-12-03
-QUOTE_V = '3'
+QUOTE_V = '4'
 
 def quote_head(r):
     return (f'<link rel="stylesheet" href="{r}assets/quote.css?v={QUOTE_V}">'

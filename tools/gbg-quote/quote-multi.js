@@ -188,8 +188,8 @@ var junk = (function(){
       if (v.freon) r.lines.push(['Freon appliances', v.freon + ' x ' + money(JUNK.freon) + ' included']);
       r.lines.push(['Scheduling', pri ? 'Priority, within 2 to 3 business days' : p && p.tier.batched ? 'Batched with nearby pickups' : 'Standard queue']);
       r.lines.push(['Pickup', sel('qjWhere') + (+$('qjFlights').value ? ', ' + sel('qjFlights').toLowerCase() + ' of stairs' : '')]);
-      r.details = ['What is going: ' + (v.list.join(', ') || 'see quote-only items')];
-      if (p) r.details.push('Load size: ' + p.label + (st.mode === 'items' ? ' (about ' + Math.round(v.share * 100) + '% of a trailer, ' + (Math.round(v.yards * 10) / 10) + ' cu yd)' : ''));
+      r.details = ['Details: ' + (v.list.join(', ') || 'see quote-only items')];
+      if (p) r.details.push('Size: ' + p.label + (st.mode === 'items' ? ' (about ' + Math.round(v.share * 100) + '% of a trailer, ' + (Math.round(v.yards * 10) / 10) + ' cu yd)' : ''));
       if (v.freon) r.details.push('Freon appliances: ' + v.freon);
       if (qo.length) r.details.push('QUOTE FROM PHOTOS: ' + qo.join(', '));
       r.details.push('Scheduling: ' + (pri ? 'Priority Scheduling, $250 flat' : p && p.tier.batched ? 'Batched with nearby pickups' : 'Standard queue'));
@@ -272,7 +272,7 @@ var lights = (function(){
       r.sub = 'Lights, controller and install included';
       var what = label(st.style, STYLES) + ', ' + label(st.cov, COVS).toLowerCase() + (st.size === 'know' ? '' : ', ' + label(st.size, SIZES).toLowerCase()) + ', ' + label(st.peaks, PEAKS).toLowerCase();
       r.lines = [['Home', what], ['Roofline', 'About ' + f + ' ft' + (st.size === 'know' ? ' (your measurement)' : ' (estimated)')], ['Included', 'Lights, controller and install' + (p.lift ? ', plus lift' : '')], ['Timing', sel('qlWhen')]];
-      r.details = ['What is going: permanent lights, ' + what, 'Load size: about ' + f + ' ft of roofline' + (st.size === 'know' ? ' (customer measured)' : ' (estimated from house size)'),
+      r.details = ['Details: permanent lights, ' + what, 'Size: about ' + f + ' ft of roofline' + (st.size === 'know' ? ' (customer measured)' : ' (estimated from house size)'),
         'Breakdown (low end): install ' + money(p.install) + ', lights ' + p.kits + ' Govee Prism 200 ft kit' + (p.kits > 1 ? 's' : '') + ' ' + money(p.lights) + ' at list' + (p.lift ? ', lift ' + money(p.lift) : ''),
         'Scheduling: ' + sel('qlWhen'), 'Outdoor outlet nearby: ' + sel('qlPower')];
       return r;
@@ -337,7 +337,7 @@ var sealing = (function(){
       r.lines = [['Driveway', what]];
       if (c && !photoOnly()) r.lines.push(['Area', 'About ' + c.a.toLocaleString('en-US') + ' sq ft']);
       r.lines.push(['Last sealed', sel('qsLast')]);
-      r.details = ['What is going: driveway sealing, ' + what, c && !photoOnly() ? 'Load size: about ' + c.a + ' sq ft' : 'QUOTE FROM PHOTOS: ' + (st.cond === 'crumbling' ? 'crumbling or potholes' : st.cond === 'lots' ? 'heavy cracking' : 'concrete or unsure surface'), 'Last sealed: ' + sel('qsLast')];
+      r.details = ['Details: driveway sealing, ' + what, c && !photoOnly() ? 'Size: about ' + c.a + ' sq ft' : 'QUOTE FROM PHOTOS: ' + (st.cond === 'crumbling' ? 'crumbling or potholes' : st.cond === 'lots' ? 'heavy cracking' : 'concrete or unsure surface'), 'Last sealed: ' + sel('qsLast')];
       return r;
     },
     promise: 'We measure on site and confirm the exact price <b>before we start</b>. If it would come in higher, we tell you first and you decide.',
