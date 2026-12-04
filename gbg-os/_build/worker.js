@@ -152,9 +152,9 @@ async function inbound(req, env, url) {
       what ? 'What is going: ' + what : null,
       size ? 'Load size: ' + size : null,
       sched ? 'Scheduling: ' + sched : null, '',
-      'Next, we look at what you sent and text or call you to confirm the price and a pickup time. We confirm the price before we load anything, and nothing is booked until you say yes.', '',
+      'Next, we look at what you sent and text or call you to confirm the price and a time. We confirm the price before any work starts, and nothing is booked until you say yes.', '',
       'Questions? Call or text (563) 500-2494.', '',
-      'GBG Dubuque', 'https://gbgdubuque.com/junk-removal/'
+      'GBG Dubuque', 'https://gbgdubuque.com/' + ({ 'junk removal': 'junk-removal/', 'driveway sealing': 'driveway-sealing/', 'permanent lights': 'permanent-lights/' }[String(svc || '').toLowerCase()] || '')
     ].filter(v => v !== null).join('\n');
     customerSent = (await sendAll(env, [email], 'Your GBG Dubuque quote: ' + (price || 'received'), text)).length === 1;
   }
