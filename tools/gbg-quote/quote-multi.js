@@ -2,7 +2,7 @@
    One calculator, a service picker, and one booking form shared by every service.
    Junk removal: locked by Ricky 2026-12-03 (same math as the live junk page).
    Permanent lights: locked by Ricky 2026-12-03 ($30/ft installed, controller included, $1,500 minimum).
-   Driveway sealing: PLACEHOLDER numbers until the market research is in. Do not ship these to the live site. */
+   Driveway sealing: locked by Ricky 2026-12-03 ($0.80/sq ft, $500 minimum, heavy cracking quoted from photos). */
 (function(){
 'use strict';
 var box = document.getElementById('gbgQuote');
@@ -268,12 +268,11 @@ var lights = (function(){
   };
 })();
 
-/* =============================== DRIVEWAY SEALING (PLACEHOLDERS, research pending) =============================== */
+/* =============================== DRIVEWAY SEALING (locked 2026-12-03) =============================== */
 var SEAL = {
-  // PLACEHOLDER: replace with researched, locked numbers before this goes near the live site.
-  perSqFt: 0.45, minimum: 500, pad: 1.1, rangeTop: 1.15,
-  cracks: { none: 0, some: 75, lots: 175 },
-  oil: 50,
+  // Premium package: cleaning, edging, oil spot treatment, normal crack filling, two coats.
+  // Top of what wealthy-market contractors publish; heavy cracking and crumbling drives are quoted from photos.
+  perSqFt: 0.80, minimum: 500, pad: 1.1, rangeTop: 1.15,
   sizes: { one: 400, two: 720, long: 1100, big: 1600 }
 };
 var sealing = (function(){
@@ -286,10 +285,10 @@ var sealing = (function(){
     return round(SEAL.sizes[st.size] * SEAL.pad, 10);
   }
   function label(k, list){ return list.filter(function(x){ return x[0] === k; })[0][1]; }
-  function photoOnly(){ return st.surface !== 'asphalt' || st.cond === 'crumbling'; }
+  function photoOnly(){ return st.surface !== 'asphalt' || st.cond === 'crumbling' || st.cond === 'lots'; }
   function calc(){
     var a = area(); if (!a) return null;
-    var base = Math.max(SEAL.minimum, a * SEAL.perSqFt) + (SEAL.cracks[st.cond] || 0) + (st.oil ? SEAL.oil : 0);
+    var base = Math.max(SEAL.minimum, a * SEAL.perSqFt);
     return { a: a, low: round(base, 5), high: round(base * SEAL.rangeTop, 5) };
   }
   return {
@@ -309,22 +308,22 @@ var sealing = (function(){
       root.addEventListener('change', function(e){ if (e.target.id === 'qsOil') { st.oil = e.target.checked; e.target.closest('.q-chk').classList.toggle('on', st.oil); refresh(); } });
     },
     meter: function(){
-      if (photoOnly()) return { ready: true, t: 'Quote from photos', s: st.cond === 'crumbling' ? 'Crumbling drives need repair before sealing. We look first.' : 'Concrete takes a different product. We quote it from photos.' };
+      if (photoOnly()) return { ready: true, t: 'Quote from photos', s: st.cond === 'crumbling' ? 'Crumbling drives need repair before sealing. We look first.' : st.cond === 'lots' ? 'Heavy cracking gets priced after we see it. Send a photo.' : 'Concrete takes a different product. We quote it from photos.' };
       var c = calc();
       if (!c) return { ready: false, t: 'Enter the size', s: 'Or pick the closest driveway size.' };
-      return { ready: true, t: 'About ' + c.a.toLocaleString('en-US') + ' sq ft: ' + money(c.low) + ' to ' + money(c.high), s: 'Cleaning, crack filling and sealing included.' };
+      return { ready: true, t: 'About ' + c.a.toLocaleString('en-US') + ' sq ft: ' + money(c.low) + ' to ' + money(c.high), s: 'Cleaning, edging, oil spots, crack filling and two coats included.' };
     },
     body2: function(){
       return '<label class="q-label" for="qsLast">When was it last sealed?</label><select id="qsLast"><option>In the last 2 years</option><option>3 to 5 years ago</option><option>More than 5 years ago</option><option>Never or not sure</option></select>';
     },
     compute: function(){
       var r = {}, c = calc(), what = (st.size === 'know' ? (st.len + ' x ' + st.wid + ' ft') : label(st.size, SIZES)) + ', ' + label(st.surface, SURF).toLowerCase() + ', ' + label(st.cond, COND).toLowerCase() + (st.oil ? ', oil stains' : '');
-      if (!photoOnly() && c) { r.low = c.low; r.high = c.high; r.sub = 'Cleaning, crack filling and sealing included'; }
+      if (!photoOnly() && c) { r.low = c.low; r.high = c.high; r.sub = 'Cleaning, edging, oil spots, crack filling and two coats included'; }
       else r.sub = 'We price this from your photos';
       r.lines = [['Driveway', what]];
       if (c && !photoOnly()) r.lines.push(['Area', 'About ' + c.a.toLocaleString('en-US') + ' sq ft']);
       r.lines.push(['Last sealed', sel('qsLast')]);
-      r.details = ['What is going: driveway sealing, ' + what, c && !photoOnly() ? 'Load size: about ' + c.a + ' sq ft' : 'QUOTE FROM PHOTOS: ' + (st.cond === 'crumbling' ? 'crumbling or potholes' : 'concrete or unsure surface'), 'Last sealed: ' + sel('qsLast')];
+      r.details = ['What is going: driveway sealing, ' + what, c && !photoOnly() ? 'Load size: about ' + c.a + ' sq ft' : 'QUOTE FROM PHOTOS: ' + (st.cond === 'crumbling' ? 'crumbling or potholes' : st.cond === 'lots' ? 'heavy cracking' : 'concrete or unsure surface'), 'Last sealed: ' + sel('qsLast')];
       return r;
     },
     promise: 'We measure on site and confirm the exact price <b>before we start</b>. If it would come in higher, we tell you first and you decide.',
