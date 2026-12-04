@@ -66,3 +66,10 @@
 .q-line span:last-child{font-weight:600;text-align:right}
 .q-err{color:#ef7a6a;font-size:.86rem;margin-top:8px}
 .q-fine{color:var(--mute,#9a968f);font-size:.76rem;text-align:center;margin-top:10px}
+/* service picker and option chips (multi-service, 2026-12-03) */
+.q-svc{display:flex;gap:10px;align-items:center;margin:0 0 16px;flex-wrap:wrap}
+.q-svc label{font-weight:600;font-size:.9rem}
+.q-svc select{flex:1;min-width:220px}
+.q-chips{grid-template-columns:repeat(2,1fr)}
+@media(min-width:620px){.q-chips{grid-template-columns:repeat(4,1fr)}}
+.q-chips .q-load{padding:11px 8px}

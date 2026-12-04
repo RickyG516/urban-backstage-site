@@ -84,6 +84,9 @@ def main():
         return
     slug = sys.argv[sys.argv.index('--slug') + 1] if '--slug' in sys.argv else None
 
+    hold = os.path.join(ROOT, 'gbg', '_build', 'HOLD_LIVE')
+    if os.path.exists(hold):
+        raise SystemExit('FAIL live publishing is on hold: ' + open(hold, encoding='utf-8').read().strip())
     if not os.path.isdir(os.path.join(LIVE, '.git')):
         raise SystemExit(f'FAIL live repo not found at {LIVE}')
     if git('branch', '--show-current').strip() != 'main':
