@@ -2814,7 +2814,8 @@
    "t1_sent": "2026-12-02",
    "t1_variant": "A",
    "replied": "2026-12-02",
-   "reply_note": "5:17 PM: 'I'm interested. Try selling it too me why I'm listening' (after variant A video). Ricky's storm-season pitch sent ~5:30 PM (Kutsch 50 leads, start Dec for June storms), asked for a 10-min call this week."
+   "reply_note": "5:17 PM: 'I'm interested. Try selling it too me why I'm listening' (after variant A video). Ricky's storm-season pitch sent ~5:30 PM (Kutsch 50 leads, start Dec for June storms), asked for a 10-min call this week.",
+   "status": "warm"
   }
  },
  "il-kaskaskia-outdoor-specialties-tuscola": {
@@ -2970,7 +2971,8 @@
   "enrich_level": "GOLD",
   "fb_dm": {
    "staged": "2026-12-01",
-   "variant": "B"
+   "variant": "B",
+   "sent": "2026-12-01"
   }
  },
  "il-affordable-stump-removal-moline": {
@@ -2989,7 +2991,13 @@
   "ready": true,
   "stage": "none",
   "enrich_level": "GOLD",
-  "note": "in HubSpot (company 375957028540, contact 610831118058 'Nick Solum', both created 2026-12-02; owner name and title from his own business card in the Google gallery) | SOURCE: tools/leads/list-2026-11-26 (Tier C, 5.0 from 9). Built 2026-12-02 as a spec mockup, GOLD. IDENTITY: Google listing 'Solum's Tree Service', service-area listing centred on La Crosse WI, (608) 386-9737, no Website button; Facebook facebook.com/SolumsTreeService, same name and phone (161 followers); the business card photo in the listing reads 'Solum's Tree Service, Nick Solum - Owner, (608)386-9737, Fully Insured', and the Genie TZ-50 lift in the hero photo is lettered 'Solum's Tree Service 608-386-9737'. Google search on the name finds only Yelp, HomeAdvisor, Mapquest, directories and the FB page: no website. REAL: logo (green sTs oval) cropped from the business-card photo (it is a photo of a screen, so slight moire); 9 job photos from the listing viewer (all 10 tiles labelled 'Photo N' looked at; 3 were sideways and were rotated, 1 phone screenshot cropped to remove the status bars; the card itself is used only for the logo); 3 verbatim Google reviews (Matthew Bauer, Jennifer Dehning, Arial Kann). Brand colours from the logo green. Services, 'free estimates' and 'fully insured' are from his card. Generated asset: tree motion.svg in the gallery. Service-area chips (Onalaska, Holmen, West Salem, French Island, La Crescent) are an assumption labelled 'call to check your address'. Facebook checked: page exists, no photo downloaded from it. DO NOT SAY: years in business, licensed, certified arborist, 24-hour service."
+  "note": "in HubSpot (company 375957028540, contact 610831118058 'Nick Solum', both created 2026-12-02; owner name and title from his own business card in the Google gallery) | SOURCE: tools/leads/list-2026-11-26 (Tier C, 5.0 from 9). Built 2026-12-02 as a spec mockup, GOLD. IDENTITY: Google listing 'Solum's Tree Service', service-area listing centred on La Crosse WI, (608) 386-9737, no Website button; Facebook facebook.com/SolumsTreeService, same name and phone (161 followers); the business card photo in the listing reads 'Solum's Tree Service, Nick Solum - Owner, (608)386-9737, Fully Insured', and the Genie TZ-50 lift in the hero photo is lettered 'Solum's Tree Service 608-386-9737'. Google search on the name finds only Yelp, HomeAdvisor, Mapquest, directories and the FB page: no website. REAL: logo (green sTs oval) cropped from the business-card photo (it is a photo of a screen, so slight moire); 9 job photos from the listing viewer (all 10 tiles labelled 'Photo N' looked at; 3 were sideways and were rotated, 1 phone screenshot cropped to remove the status bars; the card itself is used only for the logo); 3 verbatim Google reviews (Matthew Bauer, Jennifer Dehning, Arial Kann). Brand colours from the logo green. Services, 'free estimates' and 'fully insured' are from his card. Generated asset: tree motion.svg in the gallery. Service-area chips (Onalaska, Holmen, West Salem, French Island, La Crescent) are an assumption labelled 'call to check your address'. Facebook checked: page exists, no photo downloaded from it. DO NOT SAY: years in business, licensed, certified arborist, 24-hour service. | FB-DM 2026-12-04: not staged, thread not empty (first touch already sent 2026-12-03); logged as fb_dm.sent",
+  "fb_dm": {
+   "sent": "2026-12-03",
+   "manual": true,
+   "variant": "C",
+   "t1_note": "found already sent in Messenger on the 2026-12-04 nightly run (Thu 5:16 PM, question-first shape); not staged by the pipeline, never logged before"
+  }
  },
  "ia-supreme-fencing-mount-pleasant": {
   "channel": "phone",
@@ -3007,7 +3015,13 @@
   "ready": true,
   "stage": "none",
   "enrich_level": "GOLD",
-  "note": "in HubSpot (company 376379992769, contact 610830389950 'Maria', both created 2026-12-02; the first name comes from a Google review that thanks 'Maria and Leo' of the family business, so CONFIRM the name on the call) | SOURCE: tools/leads/list-2026-11-26 (Tier C, 4.6 from 11). Built 2026-12-02 as a spec mockup, GOLD. IDENTITY: Google listing 'JRS Landscaping & Lawncare Inc', 3028 Gladstone Ave, Rockford IL, (815) 914-6508, no Website button; Facebook page 'JRS Landscaping', Rockford IL, same phone, 172 followers; a logo tile in the listing gallery prints 'JR's Landscaping & Lawn Care Inc. 815-914-6508'. A quoted Google search on the name and phone finds Facebook, Yelp and Instagram only: no website. REAL: logo from that gallery tile; 11 of 60 listing photos (45 tiles had images, all looked at; skipped crew close-ups with faces, two dark phone screenshots and duplicates); 3 verbatim Google reviews (Cynthia Ann Parra, James Thompson, Brian Hamann). Brand colours from the logo (leaf green on near-black). Fencing service is from their own Facebook post ('We do wood and chainlink fencing'). Area chips beyond Rockford are an assumption labelled 'call to check'. DO NOT SAY: years in business, licensed, insured, prices."
+  "note": "in HubSpot (company 376379992769, contact 610830389950 'Maria', both created 2026-12-02; the first name comes from a Google review that thanks 'Maria and Leo' of the family business, so CONFIRM the name on the call) | SOURCE: tools/leads/list-2026-11-26 (Tier C, 4.6 from 11). Built 2026-12-02 as a spec mockup, GOLD. IDENTITY: Google listing 'JRS Landscaping & Lawncare Inc', 3028 Gladstone Ave, Rockford IL, (815) 914-6508, no Website button; Facebook page 'JRS Landscaping', Rockford IL, same phone, 172 followers; a logo tile in the listing gallery prints 'JR's Landscaping & Lawn Care Inc. 815-914-6508'. A quoted Google search on the name and phone finds Facebook, Yelp and Instagram only: no website. REAL: logo from that gallery tile; 11 of 60 listing photos (45 tiles had images, all looked at; skipped crew close-ups with faces, two dark phone screenshots and duplicates); 3 verbatim Google reviews (Cynthia Ann Parra, James Thompson, Brian Hamann). Brand colours from the logo (leaf green on near-black). Fencing service is from their own Facebook post ('We do wood and chainlink fencing'). Area chips beyond Rockford are an assumption labelled 'call to check'. DO NOT SAY: years in business, licensed, insured, prices. | FB-DM 2026-12-04: not staged, thread not empty (first touch already sent 2026-12-02); logged as fb_dm.sent",
+  "fb_dm": {
+   "sent": "2026-12-02",
+   "manual": true,
+   "variant": "C",
+   "t1_note": "found already sent in Messenger on the 2026-12-04 nightly run (Wed 11:00 PM, question-first shape); not staged by the pipeline, never logged before"
+  }
  },
  "ia-cadillac-cutz-barbershop-dubuque": {
   "channel": "FB",
@@ -3870,7 +3884,7 @@
   "enrich_level": "GOLD",
   "enriched": "2026-12-02",
   "fb": "https://www.facebook.com/profile.php?id=61590083667084",
-  "note": "in HubSpot 2026-12-03 (company 376515669730, contact 612592292561 Kyle Cashman) | sourced 2026-12-02: running FB ads, Ricky has mutual friends with owner Kyle Cashman | carpenter, Bryant neighborhood Dubuque IA, 292 followers, 5.0 rating 3 reviews | no website anywhere (confirmed via web search, FB only) | built 2026-12-02: 4 real job photos (deck/stair builds on hillside lots) + real logo pulled from FB profile photo, all identity-gate checked (name+city+phone match) | 3 real reviews used verbatim (Kelley Donovan, Layla Vondal, John Vondal) | style-pack P08, GC trade, charcoal+blueprint-blue variant | NOT yet sent to prospect - mockup built and pushed live only, Ricky holding outreach for now, possible trade-for-services angle (Airbnb/greenhouse work) under consideration",
+  "note": "in HubSpot 2026-12-03 (company 376515669730, contact 612592292561 Kyle Cashman) | sourced 2026-12-02: running FB ads, Ricky has mutual friends with owner Kyle Cashman | carpenter, Bryant neighborhood Dubuque IA, 292 followers, 5.0 rating 3 reviews | no website anywhere (confirmed via web search, FB only) | built 2026-12-02: 4 real job photos (deck/stair builds on hillside lots) + real logo pulled from FB profile photo, all identity-gate checked (name+city+phone match) | 3 real reviews used verbatim (Kelley Donovan, Layla Vondal, John Vondal) | style-pack P08, GC trade, charcoal+blueprint-blue variant | NOT yet sent to prospect - mockup built and pushed live only, Ricky holding outreach for now, possible trade-for-services angle (Airbnb/greenhouse work) under consideration | FB-DM 2026-12-04: not staged, outreach on HOLD per Ricky (queue ai_hook and HubSpot note); also mutual friends with owner",
   "photos": "real",
   "ready": true,
   "stage": "none"
