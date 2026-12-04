@@ -411,7 +411,7 @@ var washing = (function(){
       if (!a) return { ready: false, t: 'Pick what to wash', s: 'Driveway, walks, patio or garage floor.' };
       var lo = round(a.total, 5), hi = round(b.total, 5);
       return { ready: true, t: 'About ' + a.area.toLocaleString('en-US') + ' sq ft: ' + money(lo) + (hi > lo ? ' to ' + money(hi) : ''),
-        s: a.parts >= 2 ? 'Bundle savings of 10% included.' : 'Pretreat, surface cleaner and rinse included.' };
+        s: a.parts >= 2 ? 'Bundle savings of 10% included.' : 'Pretreat, wash and rinse included.' };
     },
     body2: function(){
       return '<label class="q-label" for="qwSpigot">We hook up to your outdoor water spigot. Is there one we can use?</label><select id="qwSpigot"><option>Yes</option><option>No</option><option>Not sure</option></select>';
@@ -419,7 +419,7 @@ var washing = (function(){
     compute: function(){
       var a = calc(), b = calc(WASH.rangeTop), r = {};
       r.low = round(a.total, 5); r.high = round(b.total, 5);
-      r.sub = a.parts >= 2 ? 'Includes 10% off for doing more than one area' : 'Pretreat, surface cleaner and rinse included';
+      r.sub = a.parts >= 2 ? 'Includes 10% off for doing more than one area' : 'Pretreat, wash and rinse included';
       r.lines = [['Washing', what()], ['Area', 'About ' + a.area.toLocaleString('en-US') + ' sq ft']];
       if (a.stains) r.lines.push(['Stain treatment', money(a.stains) + ' included']);
       r.details = ['Details: power washing, ' + what(), 'Size: about ' + a.area + ' sq ft',
