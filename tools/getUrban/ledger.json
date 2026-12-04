@@ -902,5 +902,77 @@
     "date": "2026-12-02",
     "site": "no site",
     "hubspot": 376515498691
+  },
+  "5635560601": {
+    "name": "Dalsing/Timmerman Chiropractic",
+    "slug": "ia-dalsing-timmerman-chiropractic-dubuque",
+    "vertical": "chiropractors/wellness",
+    "date": "2026-12-03",
+    "site": "no site",
+    "hubspot": 376517080816
+  },
+  "5635811503": {
+    "name": "Randall Chiropractic and Wellness, LLC",
+    "slug": "ia-randall-chiropractic-wellness-dubuque",
+    "vertical": "chiropractors/wellness",
+    "date": "2026-12-03",
+    "site": "no site",
+    "hubspot": 376514978508
+  },
+  "5635423756": {
+    "name": "Emily McKeon, LMT",
+    "slug": "ia-emily-mckeon-lmt-dubuque",
+    "vertical": "massage therapist",
+    "date": "2026-12-03",
+    "site": "bad site",
+    "hubspot": 376515698382
+  },
+  "5635564555": {
+    "name": "Master's Pride Dog Grooming Boutique",
+    "slug": "ia-masters-pride-dog-grooming-dubuque",
+    "vertical": "pet groomer",
+    "date": "2026-12-03",
+    "site": "no site",
+    "hubspot": 376568908533
+  },
+  "5635800588": {
+    "name": "My Favorite Place Dog Grooming",
+    "slug": "ia-my-favorite-place-dog-grooming-dubuque",
+    "vertical": "pet groomer",
+    "date": "2026-12-03",
+    "site": "no site",
+    "hubspot": 376884241133
+  },
+  "5635813687": {
+    "name": "TMR Enterprises",
+    "slug": "ia-tmr-enterprises-dubuque",
+    "vertical": "auto detailing",
+    "date": "2026-12-03",
+    "site": "no site",
+    "hubspot": 376515698383
+  },
+  "5635802991": {
+    "name": "Ride & Shine Auto Detailing LLC",
+    "slug": "ia-ride-shine-auto-detailing-asbury",
+    "vertical": "auto detailing",
+    "date": "2026-12-03",
+    "site": "no site",
+    "hubspot": 376517853933
+  },
+  "5636908709": {
+    "name": "Ballistech Paint Correction and Ceramic Coatings",
+    "slug": "ia-ballistech-detailing-dubuque",
+    "vertical": "auto detailing",
+    "date": "2026-12-03",
+    "site": "no site",
+    "hubspot": 376517853934
+  },
+  "5635571131": {
+    "name": "Auto Ranch",
+    "slug": "ia-auto-ranch-dubuque",
+    "vertical": "car dealerships",
+    "date": "2026-12-03",
+    "site": "bad site",
+    "hubspot": 376568908534
   }
 }

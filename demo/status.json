@@ -3946,5 +3946,77 @@
   "stage": "none",
   "photos": "generated",
   "ready": false
+ },
+ "ia-dalsing-timmerman-chiropractic-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100045712911899",
+  "note": "GET URBAN PROSPECT 2026-12-03 | chiropractors/wellness | no site: no website on Google listing (54 reviews, 5.0) | IG none | email none | HubSpot 376517080816",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-randall-chiropractic-wellness-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/randallchiropracticandwellness",
+  "note": "GET URBAN PROSPECT 2026-12-03 | chiropractors/wellness | no site: no website on Google listing (10 reviews, 5.0) | IG none | email none | HubSpot 376514978508",
+  "stage": "none",
+  "photos": "real",
+  "ready": false
+ },
+ "ia-emily-mckeon-lmt-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100064324531088",
+  "note": "GET URBAN PROSPECT 2026-12-03 | massage therapist | bad site: Google listing website is a massagebook.com booking page only | IG none | email none | HubSpot 376515698382",
+  "stage": "none",
+  "photos": "real",
+  "ready": false
+ },
+ "ia-masters-pride-dog-grooming-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-03 | pet groomer | no site: no website on Google listing; no Facebook page found | IG none | email none | HubSpot 376568908533",
+  "stage": "none",
+  "photos": "real",
+  "ready": false
+ },
+ "ia-my-favorite-place-dog-grooming-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100063716252915",
+  "note": "GET URBAN PROSPECT 2026-12-03 | pet groomer | no site: no website on Google listing (17 reviews, 4.9) | IG none | email none | HubSpot 376884241133",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-tmr-enterprises-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/kryptonitebytmr",
+  "note": "GET URBAN PROSPECT 2026-12-03 | auto detailing | no site: no website on Google listing (16 reviews, 5.0); FB page is listed as Metal Fabricator at 923 Peru Rd | IG none | email none | HubSpot 376515698383",
+  "stage": "none",
+  "photos": "real",
+  "ready": false
+ },
+ "ia-ride-shine-auto-detailing-asbury": {
+  "channel": "email",
+  "fb": "https://www.facebook.com/rideshineautodetail",
+  "note": "GET URBAN PROSPECT 2026-12-03 | auto detailing | no site: no website on Google listing; email and second line 563-580-6605 read from the business card photo on their listing | IG none | email rideshineauto@gmail.com | HubSpot 376517853933",
+  "stage": "none",
+  "photos": "real",
+  "ready": false
+ },
+ "ia-ballistech-detailing-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100046841782103",
+  "note": "GET URBAN PROSPECT 2026-12-03 | auto detailing | no site: no website on Google listing; shop sign reads Ballistech Detailing Services LLC | IG none | email none | HubSpot 376517853934",
+  "stage": "none",
+  "photos": "real",
+  "ready": false
+ },
+ "ia-auto-ranch-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-03 | car dealerships | bad site: Google listing website is an auto-generated keeq.io directory page with a stock photo and a coupon-extension ad; no Facebook page found | IG none | email none | HubSpot 376568908534",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
  }
 }
