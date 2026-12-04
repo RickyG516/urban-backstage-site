@@ -21,6 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 LIVE = os.path.abspath(os.path.join(ROOT, '..', 'gbg-dubuque-site'))
 PRESERVE = ['assets/site.css', 'assets/site.js', 'assets/og.png', 'assets/favicon.svg', 'netlify.toml']
+NOINDEX_OK = {'quote/index.html'}  # the price picker page is kept out of search on purpose
 ALLOWED = re.compile(r'.*\.(html|xml)$|^site\.webmanifest$|^assets/quote\.(css|js)$')
 
 
@@ -54,7 +55,7 @@ def check_pages():
             p = os.path.join(dp, f)
             rel = os.path.relpath(p, LIVE).replace(os.sep, '/')
             t = open(p, encoding='utf-8').read()
-            if 'noindex' in t:
+            if 'noindex' in t and rel not in NOINDEX_OK:
                 problems.append(f'{rel}: noindex')
             m = re.search(r'rel="canonical" href="([^"]+)"', t)
             if not m or not m.group(1).startswith('https://gbgdubuque.com/'):
