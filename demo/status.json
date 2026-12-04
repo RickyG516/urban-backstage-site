@@ -4018,5 +4018,23 @@
   "stage": "none",
   "photos": "none",
   "ready": false
+ },
+ "wi-plummer-construction-holcombe": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/plummerconstruction/",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target",
+  "enrich_level": "GOLD",
+  "note": "REBUILD PITCH, current domain plummerconst.com | in HubSpot (company 376517862090, created 2026-12-04; not in the dial queue) | SOURCE A: Facebook Ad Library search 'roofing Wisconsin', active ad seen 2026-12-04 (Book now button, no landing link). Built 2026-12-04, GOLD. IDENTITY: Facebook page 'Plummer Construction Inc' (Meta verified, 2.9K followers), Holcombe WI 54745, (715) 312-0173, links plummerconst.com; the site shows the same phone and ben@plummerconst.com and says Holcombe WI; Google listing 'Plummer Construction Inc', W9620 County Rd D, Holcombe, same phone and domain; one of their own site photos shows their 'PLUMMER CONST' trailer with the 715 number. WHY REBUILD (seen 2026-12-04): Wix site; the red logo block in the header crops the word 'Inc'; the Gallery/Recent Projects page renders as a pile of overlapping photos; the home page is about 900 characters with 3 images; no reviews anywhere on the site; no copyright line; a 'Web Store' page in the menu. CALL HOOK: their Google listing is marked 'Permanently closed' while they are running Facebook ads (seen 2026-12-04) - worth telling them. IMPROVED: phone in the header and sticky call button, services laid out as cards, a clean 13-photo work grid, real recommendations, FAQ, service area. REAL: logo (their red block logo from their own site, 1600px); 13 of 106 photos from their own site gallery (all 106 looked at; all are their own garages, homes, decks, framing and slabs; no other company's branding); 3 verbatim Facebook recommendations (Lori Pease, JF McNaughton, Jenn Engaldo) of 22 at 100% recommend. Brand colours sampled from the logo (red #f70708 -> accent #ff2a2a on dark #121212). Owner first name Ben from the site email. Third-generation family-owned and licensed and insured are their own site's claims. DO NOT SAY: years in business, warranty terms, prices, crew size; do not claim they are closed."
+ },
+ "wi-homestead-stump-grinding-black-creek": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/61559220490416/",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target",
+  "enrich_level": "GOLD",
+  "note": "REBUILD PITCH, current domain homesteadstumpgrindingandexcavating.com | in HubSpot (company 376517862091, created 2026-12-04; not in the dial queue) | SOURCE A: Facebook Ad Library search 'excavating Wisconsin', active ad seen 2026-12-04 (landing link fb.me). Built 2026-12-04, GOLD. IDENTITY: Google listing 'Homestead Stump Grinding and Excavating', W5520 Schnable Rd, Black Creek WI 54106, (920) 540-8070, Website button = their domain; the site shows the same (920) 540-8070 and homesteadstumpgrindingandexc@gmail.com; Facebook page (61559220490416) links the same domain and email, but lists (920) 504-2725 as its phone (second number, recorded, not used on the page). Their own banner photo on the site reads the business name and 920-540-8070. WHY REBUILD (seen 2026-12-04): GoDaddy Website Builder; the service list has visible spelling errors ('Gringing', 'vegitation', 'hicking', 'cite preporation', 'aditional', 'Racking of chips'); the 'Don't just take our word for it...' block shows no reviews; the site never names their town; hours read 'By Appointment' all week; the home page is about 2,700 characters. IMPROVED: corrected copy, town and service area, phone in the header and sticky call, real reviews, package FAQ, an 11-photo work grid. REAL: logo (Facebook profile picture, 200px, black and white saw-blade mark; the one Facebook download of the night); 11 of 29 photos from their own site gallery (all 29 looked at; rejected two frames showing an unidentified green truck and a teal pickup, and their text banner); 3 verbatim Google reviews (Amy Metts, George, Mary Jo Plamann) of 3, 5.0. Colours matched to their own site (near-black, tan #c9ae80). Owner first name Cory (reviews spell it Cory and Corey). Veteran-owned is their own site's claim. DO NOT SAY: years in business, insured, prices, crew size."
  }
 }
