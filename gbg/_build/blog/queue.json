@@ -97,7 +97,7 @@
     },
     {
       "slug": "what-junk-removal-will-and-wont-haul",
-      "status": "todo",
+      "status": "drafted",
       "title": "What a junk removal crew will and will not haul",
       "service_page": "/junk-removal/",
       "target_keyword": "junk removal Dubuque",
@@ -107,7 +107,9 @@
         1,
         2,
         3
-      ]
+      ],
+      "draft": "2026-12-07-what-junk-removal-will-and-wont-haul.md",
+      "drafted_on": "2026-12-07"
     },
     {
       "slug": "protect-driveway-from-salt-plows-shovels",
