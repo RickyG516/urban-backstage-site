@@ -4170,5 +4170,32 @@
   "stage": "none",
   "photos": "google",
   "ready": false
+ },
+ "wi-wildwood-tree-service-prairie-du-chien": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/p/Wildwood-Tree-Service-LLC-100083019144334/",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD",
+  "note": "in HubSpot (company 377937588946, contact 614894875359 'Kyle', both created 2026-12-08; first name from Google reviews, last name unknown: confirm on the call) | SOURCE: Google Maps no-website scan 'tree service near Eau Claire, WI' run 2026-12-08 (listing has no Website button). Built 2026-12-08 as a spec mockup, GOLD. IDENTITY: Google listing 'Wildwood Tree Service LLC.', 61988 Wildwood Dr, Prairie du Chien WI 53821, (608) 778-6683, 5.0 from 54, 'Add website' (none); their bucket truck in the listing photos is lettered 'Wildwood Tree Service, LLC, Prairie du Chien, WI 608.778.6683, US DOT 3178528' and 'Tree Trimming / Tree Removal / Stump Grinding'. A Google search on the phone and name finds only Facebook (facebook.com/p/Wildwood-Tree-Service-LLC-100083019144334), Yelp, Mapquest, Birdeye and directories: no website. Facebook page found by search, not opened for photos (Chrome was logged out of Facebook tonight). REAL: logo = the tree mark cropped from the truck door (small, about 40x80 px source, so soft); 20 listing photos harvested (all 54 tiles labelled 'Photo N'; the run captured the first 20), all looked at; 10 gallery photos + 1 hero (the lettered truck, cropped wide); 3 verbatim Google reviews (Mickey, Anders Kronberg, Michael Kehl). Brand colours from the truck's dark green stripe. Services from the truck lettering; written estimates, cleanup and dirt/seed from reviews. Area chips beyond Prairie du Chien and Bagley are an assumption labelled 'call to check'. Generated asset: tree motion.svg in the gallery. DO NOT SAY: years in business, licensed, insured, certified arborist, 24-hour service, prices."
+ },
+ "wi-wellner-arboriculture-boyd": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/p/Wellner-Arboriculture-100057151732198/",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD",
+  "note": "in HubSpot (company 377938304737, contact 613706026719 'Travis', both created 2026-12-08; first name from Google reviews, a review also names 'Josh' on a crew: confirm who owns it) | SOURCE: Google Maps no-website scan 'tree service near Eau Claire, WI' run 2026-12-08 (listing has no Website button). Built 2026-12-08 as a spec mockup, GOLD. IDENTITY: Google listing 'Wellner Arboriculture', 32031 Co Hwy X, Boyd WI 54726, (715) 313-0550, 5.0 from 34, 'Add website' (none); trucks in the listing photos are lettered 'Wellner Arboriculture 715-313-0550' with services 'Tree removal, Stump grinding, Tree and shrub pruning, Insect & disease management, Tree risk assessment & consulting'. Search results show an OLD domain, wellnerarboriculture.com (blog URLs indexed), which does NOT resolve tonight (no DNS answer, curl fails on http and https, www and bare): treated as no website. CALL HOOK: their old site has lapsed but Google still lists blog pages from it. REAL: logo = the 400x400 Wellner logo tile in their own Google gallery (dark green tree with climber, 'WELLNER ARBORICULTURE'); 50 of 53 listing photos harvested and all looked at; 10 gallery photos + hero (fleet line-up in the yard). Skipped: a fleet photo whose lift carries an equipment dealer's URL decal, a customer posing with a carved stump, a phone screenshot and a 'before view' graphic with text. 3 verbatim Google reviews (Milli, Ross C., Bethany Berg). Brand colours from the logo green. Area chips beyond Boyd are an assumption labelled 'call to check'. DO NOT SAY: ISA certified, years in business, licensed, insured, prices."
+ },
+ "wi-funks-tree-services-platteville": {
+  "channel": "phone",
+  "fb": "",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD",
+  "note": "in HubSpot (company 378236952265, contact 615319360191 'Cory', both created 2026-12-08; first name from Google reviews, last name unknown) | SOURCE: Google Maps no-website scan 'tree service near Eau Claire, WI' run 2026-12-08 (listing has no Website button). Built 2026-12-08 as a spec mockup, GOLD. IDENTITY: Google listing 'Funks tree services & landscaping', 1100 Hathaway St, Platteville WI 53818, (608) 504-1527, 4.8 from 39, 'Add website' (none); their pickup in the listing photos is lettered 'Funk's Tree Services & Landscaping 608-504-1527'. Google search on the phone and name finds Birdeye, Yelp, snowlawn.net and local Facebook group posts only: no website. Facebook: no business page found in the search results (fb left blank). REAL: logo = the tree-and-chainsaws mark cropped from the pickup door (small source, soft); 62 of 268 listing photos harvested and all looked at; 10 gallery photos + hero. Rejected: a car-wash sign, a gas station canopy, a car dealership lot, a dumpster with another company's name, and flower-bed close-ups. 3 verbatim Google reviews (Timothy Huber, Jacki Thomas, Lorie Rule). Colours: ash-mist grey palette (their door mark is black, so nothing to sample). Area chips beyond Platteville are an assumption labelled 'call to check'. DO NOT SAY: years in business, licensed, insured, prices, landscaping specifics beyond 'landscaping'."
  }
 }
