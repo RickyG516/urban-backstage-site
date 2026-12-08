@@ -4114,5 +4114,61 @@
   "stage": "none",
   "photos": "none",
   "ready": false
+ },
+ "ia-demaios-repair-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | auto repair | no site: Google listing has no website, 5.0 from 25 reviews; window lists automotive, trailer repair, welding and fabrication; door shows a second number 563-451-2183; Facebook search did not load this run | IG none | email none | HubSpot 377937578703",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-herbst-upholstery-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | upholstery | no site: Google listing has no website and no hours posted, 4.6 from 32 reviews; Facebook search did not load this run | IG none | email none | HubSpot 378237654762",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-beidler-towing-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | towing | no site: Google listing has no website, 4.8 from 310 reviews, 24/7; trucks lettered Beidler Service since 1950; Facebook search did not load this run | IG none | email none | HubSpot 377938294492",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-wenzel-family-towing-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | towing | bad site: wenzelfamilytowing.com is lettered on their trucks but redirects to a parked /lander page; Google listing has no website, 4.5 from 71 reviews; a review notes a second Wenzel listing exists; Facebook search did not load this run | IG none | email none | HubSpot 377939724007",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "il-sedbrooks-auto-care-east-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | auto repair | no site: Google listing has no website and no photos, 4.9 from 56 reviews; typographic page; Facebook search did not load this run | IG none | email none | HubSpot 378183516865",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "il-slaats-auto-repair-east-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | auto repair | no site: Google listing has no website, 5.0 from 36 reviews; only photo is a business card; typographic page; Facebook search did not load this run | IG none | email none | HubSpot 377938294493",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-loving-all-breeds-grooming-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | pet groomer | no site: Google listing has no website, 4.6 from 9 reviews; Facebook search did not load this run | IG none | email none | HubSpot 378222284510",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
  }
 }

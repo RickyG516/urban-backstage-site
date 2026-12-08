@@ -1038,5 +1038,61 @@
     "date": "2026-12-07",
     "site": "no site",
     "hubspot": 378183506622
+  },
+  "5632271280": {
+    "name": "DeMaio's Repair",
+    "slug": "ia-demaios-repair-dubuque",
+    "vertical": "auto repair",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 377937578703
+  },
+  "5635821620": {
+    "name": "Herbst Upholstery & Auto Finishing",
+    "slug": "ia-herbst-upholstery-dubuque",
+    "vertical": "upholstery",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 378237654762
+  },
+  "5635839900": {
+    "name": "Beidler Towing",
+    "slug": "ia-beidler-towing-dubuque",
+    "vertical": "towing",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 377938294492
+  },
+  "5635560005": {
+    "name": "Wenzel Family Towing",
+    "slug": "ia-wenzel-family-towing-dubuque",
+    "vertical": "towing",
+    "date": "2026-12-07",
+    "site": "bad site",
+    "hubspot": 377939724007
+  },
+  "8157472110": {
+    "name": "Sedbrook's Auto Care",
+    "slug": "il-sedbrooks-auto-care-east-dubuque",
+    "vertical": "auto repair",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 378183516865
+  },
+  "8157479181": {
+    "name": "Slaats Auto Repair",
+    "slug": "il-slaats-auto-repair-east-dubuque",
+    "vertical": "auto repair",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 377938294493
+  },
+  "5635807726": {
+    "name": "Loving all Breeds Grooming",
+    "slug": "ia-loving-all-breeds-grooming-dubuque",
+    "vertical": "pet groomer",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 378222284510
   }
 }
