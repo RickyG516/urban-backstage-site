@@ -974,5 +974,69 @@
     "date": "2026-12-03",
     "site": "bad site",
     "hubspot": 376568908534
+  },
+  "5635520123": {
+    "name": "Lalo's 2 Mexican Bar & Grill",
+    "slug": "ia-lalos-2-mexican-bar-grill-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 377939002065
+  },
+  "5632355381": {
+    "name": "Exotico Bar & Grill",
+    "slug": "ia-exotico-bar-grill-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 378222272237
+  },
+  "5635431940": {
+    "name": "King Kutz",
+    "slug": "ia-king-kutz-dubuque",
+    "vertical": "salons/barbers",
+    "date": "2026-12-07",
+    "site": "bad site",
+    "hubspot": 377937565370
+  },
+  "6412420554": {
+    "name": "Gibby's Chop Shop",
+    "slug": "ia-gibbys-chop-shop-dubuque",
+    "vertical": "salons/barbers",
+    "date": "2026-12-07",
+    "site": "bad site",
+    "hubspot": 377937565371
+  },
+  "6084150138": {
+    "name": "wRight Cuts",
+    "slug": "ia-wright-cuts-dubuque",
+    "vertical": "salons/barbers",
+    "date": "2026-12-07",
+    "site": "bad site",
+    "hubspot": 377938282190
+  },
+  "5635032759": {
+    "name": "Cornerstonekutz Barbershop",
+    "slug": "ia-cornerstonekutz-barbershop-dubuque",
+    "vertical": "salons/barbers",
+    "date": "2026-12-07",
+    "site": "bad site",
+    "hubspot": 377939002066
+  },
+  "5635578953": {
+    "name": "The Hairport Salon",
+    "slug": "ia-the-hairport-salon-dubuque",
+    "vertical": "salons/barbers",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 378222272238
+  },
+  "5635564022": {
+    "name": "Westside Studio Hair Designs",
+    "slug": "ia-westside-studio-hair-designs-dubuque",
+    "vertical": "salons/barbers",
+    "date": "2026-12-07",
+    "site": "no site",
+    "hubspot": 378183506622
   }
 }

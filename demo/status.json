@@ -4050,5 +4050,69 @@
   "stage": "rebuild-target",
   "enrich_level": "GOLD",
   "note": "REBUILD PITCH, current domain homesteadstumpgrindingandexcavating.com | in HubSpot (company 376517862091, created 2026-12-04; not in the dial queue) | SOURCE A: Facebook Ad Library search 'excavating Wisconsin', active ad seen 2026-12-04 (landing link fb.me). Built 2026-12-04, GOLD. IDENTITY: Google listing 'Homestead Stump Grinding and Excavating', W5520 Schnable Rd, Black Creek WI 54106, (920) 540-8070, Website button = their domain; the site shows the same (920) 540-8070 and homesteadstumpgrindingandexc@gmail.com; Facebook page (61559220490416) links the same domain and email, but lists (920) 504-2725 as its phone (second number, recorded, not used on the page). Their own banner photo on the site reads the business name and 920-540-8070. WHY REBUILD (seen 2026-12-04): GoDaddy Website Builder; the service list has visible spelling errors ('Gringing', 'vegitation', 'hicking', 'cite preporation', 'aditional', 'Racking of chips'); the 'Don't just take our word for it...' block shows no reviews; the site never names their town; hours read 'By Appointment' all week; the home page is about 2,700 characters. IMPROVED: corrected copy, town and service area, phone in the header and sticky call, real reviews, package FAQ, an 11-photo work grid. REAL: logo (Facebook profile picture, 200px, black and white saw-blade mark; the one Facebook download of the night); 11 of 29 photos from their own site gallery (all 29 looked at; rejected two frames showing an unidentified green truck and a teal pickup, and their text banner); 3 verbatim Google reviews (Amy Metts, George, Mary Jo Plamann) of 3, 5.0. Colours matched to their own site (near-black, tan #c9ae80). Owner first name Cory (reviews spell it Cory and Corey). Veteran-owned is their own site's claim. DO NOT SAY: years in business, insured, prices, crew size."
+ },
+ "ia-lalos-2-mexican-bar-grill-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | restaurants/cafes/bars | no site: Google listing has no website (Add website prompt), 4.8 from 358 reviews; no Facebook page confirmed (Facebook search did not load this run) | IG none | email none | HubSpot 377939002065",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-exotico-bar-grill-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | restaurants/cafes/bars | no site: Google listing has no website, 4.7 from 65 reviews; no Facebook page confirmed (Facebook search did not load this run) | IG none | email none | HubSpot 378222272237",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-king-kutz-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | salons/barbers | bad site: Google Website link is a Booksy booking page only (kingkutzbyana.booksy.com); no Facebook page confirmed (Facebook search did not load this run) | IG none | email none | HubSpot 377937565370",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-gibbys-chop-shop-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | salons/barbers | bad site: Google Website link is a Booksy booking page only (gibbyschopshop.booksy.com); no Facebook page confirmed (Facebook search did not load this run) | IG none | email none | HubSpot 377937565371",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-wright-cuts-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | salons/barbers | bad site: Google Website link points to an unrelated u77a.top directory page, not the shop's own site; no Facebook page confirmed (Facebook search did not load this run) | IG none | email none | HubSpot 377938282190",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-cornerstonekutz-barbershop-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | salons/barbers | bad site: Google Website link is a Square booking link only (square.link); no Facebook page confirmed (Facebook search did not load this run) | IG none | email none | HubSpot 377939002066",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-the-hairport-salon-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | salons/barbers | no site: Google listing has no website; no Facebook page confirmed (Facebook search did not load this run) | IG none | email none | HubSpot 378222272238",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-westside-studio-hair-designs-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-07 | salons/barbers | no site: Google listing has no website or hours; no Facebook page confirmed (Facebook search did not load this run) | IG none | email none | HubSpot 378183506622",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
  }
 }
