@@ -4170,5 +4170,13 @@
   "stage": "none",
   "photos": "google",
   "ready": false
+ },
+ "ia-stus-home-improvement-outlet-dubuque": {
+  "channel": "walk-in",
+  "fb": "",
+  "note": "WEBSITE REBUILD PROSPECT | Stu's Home Improvement Outlet, discount appliance and furniture outlet, 9396 Bellevue Heights Rd, Dubuque IA 52003 | savewithstu.com is live on Shopify (Ecomus theme, demo leftovers, stale Opening May 2025 ticker) | Ricky walked the floor 2026-12-08, all photos shot in store by Ricky | prices on the flip cards are tag prices from 2026-12-08 | retail, not a trade contractor, not in HubSpot",
+  "photos": 16,
+  "ready": true,
+  "stage": "rebuild-target"
  }
 }
