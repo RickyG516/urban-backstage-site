@@ -213,7 +213,7 @@ function start() {
   const TIER = [[.03, .72, .62, .08, .75]];   // r0, y0, r1, y1, lift
   const fountainL = new THREE.PointLight(0x7fd4ff, 0, 10, 1.5); fountainL.position.set(FX, .9, FZ); scene.add(fountainL);
 
-  flat(new THREE.PlaneGeometry(1.4, 5.6), tiled(1.4, 5.6, 1.4, 5.6), -5.23, .026, 9.82, -.89);
+  flat(new THREE.PlaneGeometry(1.4, 4), tiled(1.4, 4, 1.4, 4), -5.7, .026, 10.2, -.89);
   // flowers: one instanced mesh, thousands of petals would be overkill, a few hundred reads as full beds
   const FLOWERS = [], petal = [0xffffff, 0xf6a6c8, 0xb388eb, 0xffd166, 0xff6b6b, 0xffffff];
   const bed = (n, fn) => { for (let i = 0; i < n; i++) { const [x, z] = fn(i / n, i); FLOWERS.push([x + (Math.random() - .5) * .3, .16 + Math.random() * .16, z + (Math.random() - .5) * .3, petal[(i * 7 + (i >> 2)) % petal.length]]); } };
