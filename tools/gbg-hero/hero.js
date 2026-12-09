@@ -8,7 +8,7 @@ const smooth = t => t * t * (3 - 2 * t);
 const lerp = (a, b, t) => a + (b - a) * t;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const film = $('#film'), stage = $('.stage'), canvas = $('#scene');
+const film = $('#film'), stage = $('.fstage'), canvas = $('#scene');
 const shots = [...document.querySelectorAll('.shot')];
 const SHOW = [[-1, .085], [.15, .375], [.42, .605], [.665, .905], [.945, 2]];   // scroll windows for each text panel
 const CHAPTER = [[.12, .40], [.40, .63], [.63, .93]];
@@ -572,7 +572,7 @@ function start() {
     crew.forEach((P, w) => {
       P.g.visible = loading || sealing; if (!P.g.visible) { P.set = false; return; }
       if (sealing) { const z = Math.min(sz + [1.15, 2.7, 3.8][w], 23.2), x = [DX, DX - DW / 2 + .55, DX + DW / 2 - .7][w]; P.ph = sz * 5 + w * 2;
-        P.pos.set(x, 0, z); P.set = true; P.g.position.copy(P.pos); P.g.rotation.y = Math.PI; pose(P, seal > .001 && seal < .999 ? .6 : 0, w < 2); if (w === 2) P.aL.rotation.x = 0; return; }
+        P.pos.set(x, 0, z); P.set = true; P.g.position.copy(P.pos); P.g.rotation.y = Math.PI; const busy = seal > .001 && seal < .999; pose(P, busy ? .6 : 0, w < 2 && busy); if (w === 2) P.aL.rotation.x = 0; brush.visible = bucket.visible = busy; return; }
       let tx = TX - 1.6 + w * 1.6, tz = TZ - 2.5, carry = false, rate = 5;
       const mine = items.filter((_, i) => i % 3 === w), cur = mine.find(it => it.e > 0 && it.e < 1), next = mine.find(it => it.e === 0);
       if (cur) { const u = Math.min(cur.e, .8); tx = lerp(cur.start[0], cur.slot[0], u); tz = lerp(cur.start[2], cur.slot[2], u) - .45; carry = true; rate = 12; }

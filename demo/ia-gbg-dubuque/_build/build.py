@@ -129,39 +129,39 @@ SERVICES = [
              ('Can epoxy be applied to any garage floor?','Most garage slabs can be coated once properly prepared. We will inspect yours during the estimate and tell you what it needs.'),
              ('How long before I can park on it?','Cure time depends on the product and conditions. We will give you a clear timeline before we start.')],
        kw='epoxy garage floor Dubuque, epoxy coating Dubuque Iowa, garage floor coating'),
-  dict(slug='painting', name='Painting', short='Exterior painting by a vetted local pro, coordinated by us.',
+  dict(slug='painting', name='Painting', short='Exterior painting by a vetted local pro we introduce you to.',
        inhouse=False, art='paint',
        title='Exterior Painting in Dubuque, IA | GBG Dubuque',
-       desc='Exterior painting in Dubuque, Iowa coordinated by GBG with a trusted local painting partner. One point of contact from estimate to finished walls.',
-       h1a='Exterior painting,', h1b='coordinated by people you already trust.',
-       lead='We do not paint in-house, and we would rather tell you that than pretend otherwise. When you need exterior painting, we bring in a vetted local painting partner and coordinate the whole job so you only deal with GBG.',
-       bullets=['A vetted local painting partner, not a random sub','One point of contact from estimate to finish','We coordinate scheduling so it fits around your other exterior work'],
-       steps=[('Request','Tell us about the project.'),('Coordinate','We connect you with our trusted painting partner.'),('Finish','We keep the job on track through completion.')],
-       faqs=[('Does GBG paint in-house?','No. Painting is handled by a trusted local partner that we coordinate for you. You get one point of contact and we stay involved from estimate to finish.'),
+       desc='Exterior painting in Dubuque, Iowa by a trusted local painting partner. GBG makes the introduction and walks the finished job with you.',
+       h1a='Exterior painting,', h1b='by a painter we already trust.',
+       lead='We do not paint in-house, and we would rather tell you that than pretend otherwise. When you need exterior painting, we introduce you to a vetted local painting partner. They quote and do the work, and we walk the finished job with you.',
+       bullets=['A vetted local painting partner, not a random sub','We make the introduction so you skip the search','A walkthrough with us when the job is finished'],
+       steps=[('Request','Tell us about the project.'),('Introduce','We connect you with our trusted painting partner.'),('Walkthrough','We walk the finished job with you.')],
+       faqs=[('Does GBG paint in-house?','No. Painting is done by a trusted local partner. We make the introduction, they quote and do the work, and we walk the finished job with you.'),
              ('Who do I pay?','We will confirm exactly how billing works when we set up your project so there are no surprises.'),
              ('Can painting be bundled with other exterior work?','Yes. We can sequence painting alongside driveway sealing, lighting or other work so everything fits together.')],
        kw='exterior painting Dubuque, house painters Dubuque Iowa, exterior house painting'),
   dict(slug='landscaping', name='Landscaping', short='Design and installation from an established Dubuque team.',
        inhouse=False, art='land',
        title='Landscaping in Dubuque, IA | GBG Dubuque',
-       desc='Landscape design and installation in Dubuque, Iowa coordinated by GBG with an established local landscaping partner. One point of contact.',
+       desc='Landscape design and installation in Dubuque, Iowa by an established local landscaping partner. GBG makes the introduction and walks the finished job with you.',
        h1a='Landscaping,', h1b='designed to match the house.',
-       lead='Great exterior work works together. For landscape design and installation we coordinate with an established local landscaping team, so your beds, plantings and hardscape fit the rest of the property.',
-       bullets=['An established local landscaping partner','One point of contact from concept to completion','Coordinated with lighting, sealing and other exterior work'],
-       steps=[('Vision','Share what you want the property to feel like.'),('Coordinate','We connect you with our landscaping partner.'),('Install','We keep the project moving to the finish.')],
-       faqs=[('Does GBG do landscaping in-house?','No. Landscaping is delivered by a trusted local partner that we coordinate for you, with GBG as your single point of contact.'),
-             ('Can landscaping be planned around permanent lighting?','Yes, and it is a good idea. Coordinating them means plantings and lighting complement each other.'),
+       lead='Great exterior work works together. For landscape design and installation we introduce you to an established local landscaping team, so your beds, plantings and hardscape fit the rest of the property.',
+       bullets=['An established local landscaping partner','We make the introduction so you skip the search','A walkthrough with us when the job is finished'],
+       steps=[('Vision','Share what you want the property to feel like.'),('Introduce','We connect you with our landscaping partner.'),('Walkthrough','We walk the finished job with you.')],
+       faqs=[('Does GBG do landscaping in-house?','No. Landscaping is done by a trusted local partner. We make the introduction, they design, quote and install, and we walk the finished job with you.'),
+             ('Can landscaping be planned around permanent lighting?','Yes, and it is a good idea. Planning them together means plantings and lighting complement each other.'),
              ('What areas do you serve?','Dubuque and communities within about 30 miles across Iowa, Illinois and Wisconsin.')],
        kw='landscaping Dubuque, landscape design Dubuque Iowa, landscapers near Dubuque'),
   dict(slug='tree-service', name='Tree Service', short='Trimming and removal by experienced local arborists.',
        inhouse=False, art='tree',
        title='Tree Service in Dubuque, IA | GBG Dubuque',
-       desc='Tree trimming and removal in Dubuque, Iowa coordinated by GBG with an experienced local tree service partner. One point of contact.',
+       desc='Tree trimming and removal in Dubuque, Iowa by an experienced local tree service partner. GBG makes the introduction and walks the finished job with you.',
        h1a='Tree service,', h1b='handled by experienced hands.',
-       lead='Trees are not a DIY job. For trimming and removal we coordinate with an experienced local tree service so the work is done safely, cleanly and on your schedule, with GBG as your single point of contact.',
-       bullets=['An experienced local tree service partner','One point of contact from estimate to cleanup','Coordinated with the rest of your exterior work'],
-       steps=[('Request','Tell us which trees and what you need.'),('Coordinate','We connect you with our tree service partner.'),('Cleanup','We make sure the job is finished properly.')],
-       faqs=[('Does GBG remove trees itself?','No. Tree service is delivered by a trusted local partner that we coordinate for you. GBG stays your single point of contact.'),
+       lead='Trees are not a DIY job. For trimming and removal we introduce you to an experienced local tree service, so the work is done safely and cleanly by people who do it every day.',
+       bullets=['An experienced local tree service partner','We make the introduction so you skip the search','A walkthrough with us when the job is finished'],
+       steps=[('Request','Tell us which trees and what you need.'),('Introduce','We connect you with our tree service partner.'),('Walkthrough','We walk the finished job with you.')],
+       faqs=[('Does GBG remove trees itself?','No. Tree work is done by a trusted local partner. We make the introduction, they quote and do the work, and we walk the finished job with you.'),
              ('Can tree work be scheduled around other exterior projects?','Yes. We sequence it so trimming happens before lighting, sealing or landscaping where that makes sense.'),
              ('What areas do you serve?','Dubuque and communities within about 30 miles across Iowa, Illinois and Wisconsin.')],
        kw='tree service Dubuque, tree trimming Dubuque Iowa, tree removal Dubuque'),
@@ -185,9 +185,9 @@ EXTRA_FAQ = {
                          ('How do I sign up for trash can cleaning?', 'Request an estimate or call us. We confirm your pickup day and set a schedule that fits.')],
   'epoxy-coating': [('Do I need to empty my garage first?', 'We will tell you what needs to be cleared before the day, so the floor is ready for prep.'),
                     ('How do I get an epoxy estimate?', 'Request a private estimate or call us. We inspect your garage floor and talk through finish options before quoting the job.')],
-  'painting': [('Why go through GBG instead of hiring a painter directly?', 'You get one point of contact, scheduling that fits around your other exterior work, and a team that stays involved until the job is finished.')],
-  'landscaping': [('Why go through GBG instead of hiring a landscaper directly?', 'You get one point of contact, scheduling that fits around your other exterior work, and a team that stays involved until the job is finished.')],
-  'tree-service': [('Why go through GBG instead of hiring a tree service directly?', 'You get one point of contact, scheduling that fits around your other exterior work, and a team that stays involved until the job is finished.')],
+  'painting': [('Why go through GBG instead of hiring a painter directly?', 'You skip the search. We only introduce partners we would hire for our own homes, and we walk the finished job with you. The partner quotes, schedules and does the work, and you deal with them directly while it happens.')],
+  'landscaping': [('Why go through GBG instead of hiring a landscaper directly?', 'You skip the search. We only introduce partners we would hire for our own homes, and we walk the finished job with you. The partner quotes, schedules and does the work, and you deal with them directly while it happens.')],
+  'tree-service': [('Why go through GBG instead of hiring a tree service directly?', 'You skip the search. We only introduce partners we would hire for our own homes, and we walk the finished job with you. The partner quotes, schedules and does the work, and you deal with them directly while it happens.')],
 }
 for _slug, _qs in EXTRA_FAQ.items():
     SVC[_slug]['faqs'] = SVC[_slug]['faqs'] + _qs
@@ -214,14 +214,14 @@ KNOW = {
   'epoxy-coating': ('What decides how an epoxy floor turns out', [
     'Prep decides the result. The slab has to be clean, sound and ready to bond before any coating goes on, which is why we inspect your garage floor first and tell you what it needs.',
     'Cure time and finish options are worth asking about before you commit, and we cover both in your estimate. If you want the garage and the driveway to match, ask about [driveway sealing](/driveway-sealing/) in the same visit.']),
-  'painting': ('How we coordinate exterior painting', [
-    'We do not paint in-house. We bring in a vetted local partner, walk the job with them, and stay involved until the walls are done, so you have one number to call.',
+  'painting': ('How exterior painting works with our partner', [
+    'We do not paint in-house. We introduce you to a vetted local partner who quotes and does the work, then we walk the finished walls with you.',
     'Painting often comes before or after other exterior work, so we help sequence it with [permanent lights](/permanent-lights/), [driveway sealing](/driveway-sealing/) and anything else on your list.']),
   'landscaping': ('Planning landscaping around the rest of the exterior', [
-    'Plantings, beds and hardscape look best when they are planned alongside the house, the driveway and the lighting. We coordinate with an established local landscaping partner and keep the project moving.',
+    'Plantings, beds and hardscape look best when they are planned alongside the house, the driveway and the lighting. We introduce you to an established local landscaping partner who designs and installs it.',
     'If you are adding [permanent lights](/permanent-lights/), tell us early. Knowing where the lights will run helps the landscape plan work with them.']),
   'tree-service': ('Why tree work usually comes first', [
-    'Branches near the roofline get in the way of lighting, painting and sealing, so trimming and removal usually go first. We coordinate with an experienced local tree service partner and sequence the work.',
+    'Branches near the roofline get in the way of lighting, painting and sealing, so trimming and removal usually go first. We introduce you to an experienced local tree service partner, and we plan our own work around theirs.',
     'Tree work near a house is not a DIY job. Tell us what you need and we will set up an estimate with our partner.']),
 }
 
@@ -234,7 +234,7 @@ HOME_FAQ = [
   ('How long until I can drive on a sealed driveway?','It depends on the sealer and the weather. We tell you exactly when it is safe to drive on, and we block the driveway off until then.'),
   ('What areas do you serve?','Dubuque and communities within roughly 30 miles, including parts of Iowa, Illinois and Wisconsin. See our service areas page or call to confirm your address.'),
   ('What is the difference between permanent and seasonal lights?','Seasonal lights go up and come down every year. Permanent lights are installed once and stay on the house, so there is no yearly hanging or takedown.'),
-  ('Do you do painting, landscaping and tree work?','Yes, through trusted local partners that we coordinate for you, so you deal with one team from estimate to finish. Permanent lights, driveway sealing, junk removal and power washing are our in-house services.'),
+  ('Do you do painting, landscaping and tree work?','Yes, through trusted local partners. We make the introduction, they quote and do the work, and we walk the finished job with you. Permanent lights, driveway sealing, junk removal and power washing are our in-house services.'),
   ('How do I get a private estimate?',f'Use the form on this page or call {PHONE_DISPLAY}. We follow up personally to schedule a visit to your home.'),
 ]
 
@@ -380,7 +380,7 @@ def footer(r):
       <div><h4>Areas</h4><ul>{towns}<li><a href="{r}service-areas/">All service areas</a></li></ul></div>
       <div><h4>Company</h4><ul><li><a href="{r}blog/">Blog</a></li><li><a href="{r}careers/">Careers</a></li><li><a href="{r}#contact">Request an estimate</a></li><li><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></li></ul></div>
     </div>
-    <div class="legal"><span>&copy; {datetime.date.today().year} GBG Dubuque &middot; Dubuque, Iowa &middot; <a href="{r}privacy/">Privacy and terms</a></span><span>Trusted-partner services are coordinated by GBG and performed by independent local businesses.</span></div>
+    <div class="legal"><span>&copy; {datetime.date.today().year} GBG Dubuque &middot; Dubuque, Iowa &middot; <a href="{r}privacy/">Privacy and terms</a></span><span>Trusted-partner services are introduced by GBG and performed by independent local businesses.</span></div>
   </div>
 </footer>
 <script src="{r}assets/site.js?v=4" defer></script>
@@ -785,26 +785,61 @@ def build_home():
     r = ''
     page = dict(title='Junk Removal, Driveway Sealing & Lights in Dubuque, IA | GBG',
         desc='Junk removal, driveway sealing and permanent roofline lights in Dubuque, Iowa and within 30 miles. See your price online in about a minute.',
-        path='', schema=[business_ld(True),
+        path='', extra_head='<link rel="stylesheet" href="assets/hero.css?v=2">\n<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" crossorigin>', schema=[business_ld(True),
             {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "GBG Dubuque", "publisher": {"@id": BASE + "/#business"}},
             faq_ld(HOME_FAQ),
             {"@context": "https://schema.org", "@type": "ItemList", "name": "GBG Dubuque services",
              "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": sv['name'], "url": url(sv['slug'] + '/')} for i, sv in enumerate(SERVICES)]}])
     h = head(page, r) + svg_defs() + nav(r)
     h += f'''<main id="main">
-<header class="hero" id="top">
-  <div class="stars" data-stars="70"></div>
-  <div class="hero-top wrap">
-    <div class="eyebrow rv">Dubuque, Iowa &middot; Lighting &middot; Driveways &middot; Junk Removal</div>
-    <h1 class="rv d1">Your home,<br><em>lit like it deserves.</em></h1>
+<section class="film" id="film" aria-label="What GBG does, in one day at one house">
+  <div class="fstage" id="top">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="veil" id="veil" aria-hidden="true"></div>
+    <div class="bars" aria-hidden="true"><i></i><i></i></div>
+    <div class="shot s0 on" data-shot="0">
+      <div class="eyebrow">Dubuque, Iowa and 30 miles around</div>
+      <h1>Clear it.<br>Seal it.<br><em>Light it.</em></h1>
+      <p class="sub">Junk removal, driveway sealing and permanent lights for Dubuque homes. One house, one day. Scroll and watch it happen.</p>
+      <div class="cta"><a class="btn btn-primary" href="quote/">Get a price in about a minute</a><a class="btn btn-ghost" href="#film" data-tour>Watch the day</a></div>
+    </div>
+    <div class="shot s1" data-shot="1">
+      <div class="eyebrow"><b>01</b> Junk Removal</div>
+      <h2>Gone in <em>one trip.</em></h2>
+      <p class="sub">Furniture, appliances, garage and basement cleanouts. You get the price before we load anything, then we carry it out and haul it away.</p>
+      <div class="cta"><a class="btn btn-primary" href="junk-removal/#quote">Price my junk removal</a></div>
+    </div>
+    <div class="shot s2" data-shot="2">
+      <div class="eyebrow"><b>02</b> Driveway Sealing</div>
+      <h2>The finish that <em>frames the house.</em></h2>
+      <p class="sub">Cleaned, edged, cracks filled, then two coats to a deep, even black. It protects the asphalt through an Iowa winter and makes the whole front of the house look new.</p>
+      <div class="cta"><a class="btn btn-primary" href="driveway-sealing/#quote">Price my driveway</a></div>
+    </div>
+    <div class="shot s3" data-shot="3">
+      <div class="eyebrow"><b>03</b> Permanent Lights</div>
+      <h2>Any color. <em>Any night.</em></h2>
+      <p class="sub">A clean line of light along the roofline that disappears by day. Run it from your phone. Try a look:</p>
+      <div class="chips" id="chips" role="group" aria-label="Light colors"></div>
+      <div class="cta"><a class="btn btn-primary" href="permanent-lights/#quote">Price my lights</a></div>
+    </div>
+    <div class="shot s4" data-shot="4">
+      <div class="eyebrow">That is the whole day</div>
+      <h2>Your place <em>is next.</em></h2>
+      <p class="sub">Pick a service, answer a few questions and see your price range right on the page. No phone call needed to get a number.</p>
+      <p class="note">Like the pond, the fire pit and the beds? Landscaping, painting and tree work are done by trusted local partners. We make the introduction and walk the finished job with you. <a href="landscaping/">See landscaping</a></p>
+      <div class="cta"><a class="btn btn-primary" href="quote/">Get my price</a><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
+    </div>
+    <ol class="rail" id="rail" aria-label="Chapters">
+      <li><button data-go="0.25"><i></i><span>Clear it</span></button></li>
+      <li><button data-go="0.5"><i></i><span>Seal it</span></button></li>
+      <li><button data-go="0.8"><i></i><span>Light it</span></button></li>
+    </ol>
+    <div class="clock" aria-hidden="true"><span id="clock">9:00 AM</span></div>
+    <div class="cue" id="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
   </div>
-  <div class="hero-house"><svg class="house" id="heroHouse" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Illustration of an estate with permanent lights cycling through colors and patterns"></svg></div>
-  <div class="hero-bottom wrap">
-    <p class="sub rv d2">Permanent lighting and flawless driveway sealing for Dubuque and communities within 30 miles. Plus junk removal, power washing and more. Done once. Done right.</p>
-    <div class="cta rv d3"><a href="#contact" class="btn btn-primary">Request a private estimate</a><a href="#lights" class="btn btn-ghost">Design your lights</a></div>
-  </div>
-  <div class="now"><span>Now showing&nbsp;<b id="heroNow"></b></span><a href="#lights">Customize it &rarr;</a></div>
-</header>
+</section>
+<script type="module" src="assets/hero.js?v=1"></script>
 
 <section class="sec" id="services">
   <div class="wrap">
@@ -875,7 +910,7 @@ def build_home():
   <div class="wrap">
     <div class="eyebrow rv">One call covers it all</div>
     <h2 class="rv d1">Everything exterior, handled.</h2>
-    <p class="lead rv d2">We handle most work directly. For specialized jobs, we coordinate with trusted local partners so you only ever deal with one team.</p>
+    <p class="lead rv d2">We handle most work directly. For specialized jobs, we introduce you to trusted local partners and walk the finished job with you.</p>
     {more_services_grid(r)}
   </div>
 </section>
@@ -895,7 +930,7 @@ def build_home():
     <div class="eyebrow rv">The GBG standard</div>
     <h2 class="rv d1">Locally owned. Built in North Dubuque.</h2>
     <div class="trio">
-      <div class="rv"><div class="k">I</div><h3>One point of contact</h3><p>You talk to the same people from the first call to the last day, not a call center. Coordinating the whole job is our job.</p></div>
+      <div class="rv"><div class="k">I</div><h3>One point of contact</h3><p>On the work we do ourselves, you talk to the same people from the first call to the last day, not a call center.</p></div>
       <div class="rv d1"><div class="k">II</div><h3>Quality first</h3><p>We would rather do fewer jobs beautifully than many jobs quickly. Your home is not a volume game.</p></div>
       <div class="rv d2"><div class="k">III</div><h3>Plain quotes</h3><p>Clear scope, clear price, no pressure. If we are not the right fit, we will say so.</p></div>
     </div>
@@ -1029,7 +1064,7 @@ def build_privacy():
             'Prices from our calculator and website are estimates based on what you enter. We confirm the exact price from your photos or on site before any work starts. If the job would cost more than the estimate, we tell you first and you decide. Nothing is booked until you say yes.',
             'Scheduling depends on weather and safety. Some services, like sealing and power washing, can only be done in suitable weather.']) +
         sec('Partner services', [
-            'Painting, landscaping and tree work are performed by independent local businesses. GBG coordinates those jobs, but the partner is responsible for their own work, pricing and guarantees.']) +
+            'Painting, landscaping and tree work are performed by independent local businesses. GBG makes the introduction, and the partner is responsible for their own work, scheduling, pricing and guarantees.']) +
         sec('Website use', [
             'The content and designs on this site belong to GBG Dubuque. Please do not copy them for commercial use. We work to keep the site accurate, but details can change, and the price we confirm with you is the one that counts.']) +
         sec('Changes and contact', [

@@ -27,7 +27,7 @@ nav.top{position:fixed;inset:0 0 auto 0;z-index:50;padding:18px 0}
 
 /* the film: a tall scroll track with a pinned stage */
 .film{position:relative;height:720vh}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:linear-gradient(#3f6ea8,#f3b27a)}
+.fstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:linear-gradient(#3f6ea8,#f3b27a)}
 #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
 .scrim{position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(90deg,rgba(8,8,10,.55) 0%,rgba(8,8,10,.26) 30%,rgba(8,8,10,0) 55%),linear-gradient(0deg,rgba(8,8,10,.5) 0%,rgba(8,8,10,0) 26%),linear-gradient(180deg,rgba(8,8,10,.42) 0%,rgba(8,8,10,0) 18%)}
