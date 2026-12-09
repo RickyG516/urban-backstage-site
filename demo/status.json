@@ -4178,5 +4178,93 @@
   "photos": 16,
   "ready": true,
   "stage": "rebuild-target"
+ },
+ "ia-meyer-clinic-of-chiropractic-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/MeyerClinicofchiropractic",
+  "note": "GET URBAN PROSPECT 2026-12-08 | chiropractors/wellness | no site: Google listing has no website, 5.0 from 14 reviews, Facebook page found | IG none | email none | HubSpot 377939891924",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-sullivan-chiropractic-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-08 | chiropractors/wellness | no site: Google listing has no website, 4.8 from 13 reviews, no owner photos on listing, no Facebook page found | IG none | email none | HubSpot 378237113040",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-dolezal-chiropractic-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-08 | chiropractors/wellness | no site: Google listing has no website, 5.0 from 8 reviews, no Facebook page found | IG none | email none | HubSpot 378238550735",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-fountain-chiropractic-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/FountainChiropracticClinic",
+  "note": "GET URBAN PROSPECT 2026-12-08 | chiropractors/wellness | no site: Google listing has no website and no hours, 5.0 from 5 reviews | IG none | email none | HubSpot 378237113041",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-abc-learning-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100063764455404",
+  "note": "GET URBAN PROSPECT 2026-12-08 | daycares | no site: Google listing has no website, 4.0 from 8 reviews, no owner photos (typographic page) | IG none | email none | HubSpot 378241284816",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-willows-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/WillowsDubuque",
+  "note": "GET URBAN PROSPECT 2026-12-08 | antique store | no site: Google listing has no website, 4.7 from 21 reviews | IG none | email none | HubSpot 378241284817",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-byzanteaum-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-08 | tea shop | bad site: Google listing links to a free Nicepage builder subpage on another studio subdomain (katholikonstudio.nicepage.io); byzanteaum.com printed on bags not checked; no Facebook page found | IG none | email none | HubSpot 378237113042",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-respa-beauty-wellness-dyersville": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/respadyersvilleia/",
+  "note": "GET URBAN PROSPECT 2026-12-08 | day spa | bad site: Google listing website is the Facebook page; everythingrelaxing.com on their sign fails to load | IG none | email none | HubSpot 377937768181",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-the-headquarters-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-08 | content creators/recording studio | no site: Google listing has no website, 5.0 from 13 reviews, no Facebook page found | IG none | email none | HubSpot 378241284818",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-fagan-photography-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-08 | photographers | no site: Google listing has no website or photos, 5.0 from 5 reviews (typographic page) | IG none | email none | HubSpot 378241284819",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-dubuque-pet-care-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/DubuquePetCare",
+  "note": "GET URBAN PROSPECT 2026-12-08 | pet sitter | no site: Google listing has no website, 5.0 from 9 reviews, no owner photos (typographic page) | IG none | email none | HubSpot 378241284821",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
  }
 }
