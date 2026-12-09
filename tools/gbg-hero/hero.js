@@ -122,7 +122,7 @@ function start() {
   [[-36, -2, 1.25], [24, 9, 1.1], [-33, 16, 1.3], [-26, -24, 1.4], [38, -8, 1.3]].forEach(a => oak(...a));
   const bushM = [SM(0x3f6b3a), SM(0x35603a), SM(0x4a7740)], mulch = SM(0x3a2c22);
   function shrub(x, z, r, i) { [[0, 0, 1], [r * .75, .05, .72], [-r * .7, -.05, .78]].forEach(([dx, dz, k], j) => { const b = new THREE.Mesh(blob(r * k, i * 5 + j * 2), bushM[(i + j) % 3]); b.position.set(x + dx, r * k * .62, z + dz); b.scale.y = .8; add(b); }); }
-  [[-6.9, 4.3, .62], [-.1, 4.3, .6], [1.9, 4.3, .66], [-9, 1.4, .75], [-9, -2.5, .8]].forEach(([x, z, r], i) => shrub(x, z, r, i));
+  [[-6.9, 4.3, .62], [-.1, 4.3, .6], [1.9, 4.3, .66], [-8.9, -4, .75], [-8.9, 3, .6]].forEach(([x, z, r], i) => shrub(x, z, r, i));
   [[-6.6, 4.7, 3.8, 1.7], [1.2, 4.7, 5.2, 1.7]].forEach(([x, z, w, d]) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), mulch); m.rotation.x = -Math.PI / 2; m.position.set(x, .025, z); add(m, scene, false); });
 
   /* ---------------------------------------------------------------- house */
@@ -193,30 +193,30 @@ function start() {
   const tiled = (w, d, rx, rz) => { const tx = paverTex.clone(); tx.needsUpdate = true; tx.repeat.set(rx, rz); return new THREE.MeshStandardMaterial({ map: tx, roughness: .9 }); };
   walk.material = tiled(1.5, 6.6, 1.5, 6.6); walk2.material = tiled(1.5, 1.4, 1.5, 1.4);
 
-  // fountain court in the front lawn
-  const FX = -10.5, FZ = 13.5, stone = SM(0xb9b2a2, { roughness: .8 }), stoneD = SM(0x9a9384, { roughness: .85 });
-  const ringTex = paverTex.clone(); ringTex.needsUpdate = true; ringTex.repeat.set(9, 9);
-  flat(new THREE.CircleGeometry(4.6, 48), new THREE.MeshStandardMaterial({ map: ringTex, roughness: .9 }), FX, .03, FZ);
-  flat(new THREE.RingGeometry(4.6, 5.7, 48), mulch, FX, .028, FZ);
-  flat(new THREE.PlaneGeometry(1.6, 6.6), tiled(1.6, 6.6, 1.6, 6.6), -6.2, .026, 9.6, -.92);
-  const lathe = (pts, mat, y = 0) => { const m = new THREE.Mesh(new THREE.LatheGeometry(pts.map(([r, h]) => new THREE.Vector2(r, h)), 40), mat); m.position.set(FX, y, FZ); m.material.side = THREE.DoubleSide; return add(m); };
-  lathe([[2.5, 0], [2.6, .08], [2.6, .62], [2.48, .7], [2.3, .7], [2.24, .62], [2.24, .12]], stone);
-  const waterM = new THREE.MeshStandardMaterial({ color: 0x2f6f8f, roughness: .06, metalness: .5, envMap: envTex, transparent: true, opacity: .9, emissive: 0x3aa6d8, emissiveIntensity: 0 }); envMats.push(waterM);
-  flat(new THREE.CircleGeometry(2.26, 40), waterM, FX, .5, FZ);
-  lathe([[.42, .1], [.3, .5], [.2, 1.1], [.26, 1.25], [1.15, 1.5], [1.2, 1.62], [1.08, 1.62], [.3, 1.42], [.18, 1.6], [.14, 2.1], [.2, 2.2], [.66, 2.38], [.7, 2.48], [.6, 2.48], [.16, 2.36], [.1, 2.75], [.16, 2.82], [0, 2.9]], stoneD);
-  flat(new THREE.CircleGeometry(1.08, 32), waterM, FX, 1.58, FZ); flat(new THREE.CircleGeometry(.6, 24), waterM, FX, 2.45, FZ);
-  // falling water: droplets arc from each bowl to the one below
-  const DROPS = 240, dPos = new Float32Array(DROPS * 3), dropGeo = new THREE.BufferGeometry(); dropGeo.setAttribute('position', new THREE.BufferAttribute(dPos, 3));
-  const drops = new THREE.Points(dropGeo, new THREE.PointsMaterial({ color: 0xdff3ff, size: .2, map: glowTex, transparent: true, opacity: .75, depthWrite: false }));
+  // a small pond with a bubbler, rock edge and lily pads
+  const FX = -10.5, FZ = 13.5, PA = 2.7, PB = 1.8, PR = .5, stoneD = SM(0x8f897b, { roughness: .85 });
+  const pondXZ = (a, k = 1) => { const x = Math.cos(a) * PA * k, z = Math.sin(a) * PB * k; return [FX + x * Math.cos(PR) - z * Math.sin(PR), FZ + x * Math.sin(PR) + z * Math.cos(PR)]; };
+  const oval = (geo, mat, y, k = 1) => { const m = flat(geo, mat, FX, y, FZ, -PR); m.scale.set(PA * k, PB * k, 1); return m; };
+  oval(new THREE.RingGeometry(1, 1.42, 56), mulch, .028);
+  const waterM = new THREE.MeshStandardMaterial({ color: 0x1f5a72, roughness: .05, metalness: .55, envMap: envTex, emissive: 0x2f8fc0, emissiveIntensity: 0 }); envMats.push(waterM);
+  oval(new THREE.CircleGeometry(1, 56), waterM, .05);
+  const rockM = [SM(0x8d887c, { roughness: .9 }), SM(0x77736a, { roughness: .9 }), SM(0xa39d8f, { roughness: .9 })];
+  for (let k = 0; k < 34; k++) { const a = k / 34 * Math.PI * 2 + Math.sin(k * 3) * .05, r = .22 + (k * 7 % 5) * .06, [x, z] = pondXZ(a, 1.03 + Math.sin(k * 5) * .03); const m = new THREE.Mesh(blob(r, k * 1.7, 10), rockM[k % 3]); m.position.set(x, r * .35, z); m.scale.y = .6; m.rotation.y = k; add(m); }
+  [[.35, 2.2, .34], [.55, 2.6, .26], [.7, 4.1, .3], [.4, 5.2, .24], [.62, .6, .28], [.3, 3.6, .2]].forEach(([k, a, r]) => { const [x, z] = pondXZ(a, k); flat(new THREE.CircleGeometry(r, 14, .5, 5.6), SM(0x3f7a3c), x, .062, z, a); });
+  const [bx, bz] = pondXZ(.4, .28);
+  const urn = new THREE.Mesh(new THREE.LatheGeometry([[.34, 0], [.4, .12], [.3, .32], [.2, .5], [.26, .62], [.2, .68], [0, .68]].map(([r, h]) => new THREE.Vector2(r, h)), 28), stoneD); urn.position.set(bx, .04, bz); add(urn);
+  // the bubbler: droplets rise from the urn and fall back into the pond
+  const DROPS = 110, dPos = new Float32Array(DROPS * 3), dropGeo = new THREE.BufferGeometry(); dropGeo.setAttribute('position', new THREE.BufferAttribute(dPos, 3));
+  const drops = new THREE.Points(dropGeo, new THREE.PointsMaterial({ color: 0xdff3ff, size: .12, map: glowTex, transparent: true, opacity: .75, depthWrite: false }));
   drops.frustumCulled = false; scene.add(drops);
-  const dSeed = [...Array(DROPS)].map((_, i) => ({ a: i * 2.399, ph: Math.random(), tier: i % 3 }));
-  const TIER = [[.12, 2.86, .5, 2.47, .5], [.66, 2.45, 1.02, 1.6, .25], [1.16, 1.58, 1.75, .52, .2]];   // r0, y0, r1, y1, lift
-  const fountainL = new THREE.PointLight(0x7fd4ff, 0, 14, 1.5); fountainL.position.set(FX, 1.2, FZ); scene.add(fountainL);
+  const dSeed = [...Array(DROPS)].map((_, i) => ({ a: i * 2.399, ph: Math.random(), tier: 0 }));
+  const TIER = [[.03, .72, .62, .08, .75]];   // r0, y0, r1, y1, lift
+  const fountainL = new THREE.PointLight(0x7fd4ff, 0, 10, 1.5); fountainL.position.set(FX, .9, FZ); scene.add(fountainL);
 
   // flowers: one instanced mesh, thousands of petals would be overkill, a few hundred reads as full beds
   const FLOWERS = [], petal = [0xffffff, 0xf6a6c8, 0xb388eb, 0xffd166, 0xff6b6b, 0xffffff];
   const bed = (n, fn) => { for (let i = 0; i < n; i++) { const [x, z] = fn(i / n, i); FLOWERS.push([x + (Math.random() - .5) * .3, .16 + Math.random() * .16, z + (Math.random() - .5) * .3, petal[(i * 7 + (i >> 2)) % petal.length]]); } };
-  bed(150, (u) => { const a = u * Math.PI * 2, r = 4.85 + Math.random() * .6; return [FX + Math.cos(a) * r, FZ + Math.sin(a) * r]; });
+  bed(120, (u) => { const a = u * Math.PI * 2, k = 1.2 + Math.random() * .17; return pondXZ(a, k); });
   bed(60, (u) => [-8.3 + u * 3.3, 5.05 + Math.random() * .25]); bed(80, (u) => [-1.2 + u * 4.8, 5.05 + Math.random() * .25]);
   bed(70, (u) => [-2 + u * 6.2, 8.35 + Math.random() * .2]); bed(50, (u) => [13.9 + Math.random() * .5, -3 + u * 7.5]);
   const stemI = new THREE.InstancedMesh(blob(.2, 3, 8), SM(0x3d6d38), FLOWERS.length), petI = new THREE.InstancedMesh(new THREE.SphereGeometry(.1, 8, 6), new THREE.MeshStandardMaterial({ roughness: .7 }), FLOWERS.length);
@@ -233,14 +233,43 @@ function start() {
   [[-8.9, 4.7, 1.1], [3.4, 4.6, 1], [13.7, 4.7, 1.05], [-5.4, 7.2, .8], [-.6, 7.2, .8]].forEach(a => cedar(...a));
   const maple = (x, z, s = 1) => { const g = new THREE.Group(); const tr = new THREE.Mesh(new THREE.CylinderGeometry(.12 * s, .2 * s, 2 * s, 8), trunkM); tr.position.y = s; tr.rotation.z = .08; add(tr, g);
     [[0, 2.6, 0, 1.3], [.9, 2.3, .3, 1], [-.9, 2.35, -.2, 1.05], [.1, 2.2, .9, .95], [0, 3.3, -.2, .9]].forEach(([a, b, c, r], i) => { const m = new THREE.Mesh(blob(r * s, i * 4 + x, 14), mapleM[i % 3]); m.position.set(a * s, b * s, c * s); m.scale.y = .78; add(m, g); }); g.position.set(x, 0, z); scene.add(g); };
-  maple(16.2, 11.5, 1.15); maple(-14, 6.5, 1);
-  flat(new THREE.CircleGeometry(1.5, 32), mulch, 16.2, .024, 11.5); flat(new THREE.CircleGeometry(1.3, 32), mulch, -14, .024, 6.5);
-  [[15.1, 12.4, .5], [17.4, 12.1, .45], [16.3, 10.2, .48], [-13, 7.6, .45], [-15, 7.3, .42]].forEach(([x, z, r], i) => { const b = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 14), hedgeM); b.position.set(x, r * .8, z); add(b); });
+  maple(16.2, 11.5, 1.15); maple(-14.6, -3.4, 1);
+  flat(new THREE.CircleGeometry(1.5, 32), mulch, 16.2, .024, 11.5); flat(new THREE.CircleGeometry(1.3, 32), mulch, -14.6, .024, -3.4);
+  [[15.1, 12.4, .5], [17.4, 12.1, .45], [16.3, 10.2, .48], [-13.2, 17.6, .45], [-14.8, 16.6, .4]].forEach(([x, z, r], i) => { const b = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 14), hedgeM); b.position.set(x, r * .8, z); add(b); });
+
+  // a cedar swing facing the fountain
+  const woodM = SM(0x8a5a36, { roughness: .75 }), swingG = new THREE.Group(); swingG.position.set(-14.6, 0, 10.4); swingG.rotation.y = Math.atan2(FX + 14.6, FZ - 10.4); scene.add(swingG);
+  flat(new THREE.PlaneGeometry(3.6, 2.4), tiled(3.6, 2.4, 3.6, 2.4), -14.6, .027, 10.4, -swingG.rotation.y);
+  [-1.45, 1.45].forEach(x => [-1, 1].forEach(s => { const leg = box(.12, 2.5, .12, woodM, x, 1.18, s * .52, swingG); leg.rotation.x = -s * .42; }));
+  [-1.45, 1.45].forEach(x => box(.1, .1, 1.1, woodM, x, .8, 0, swingG));
+  box(3.2, .14, .14, woodM, 0, 2.32, 0, swingG);
+  const seat = new THREE.Group(); seat.position.y = 2.3; swingG.add(seat);
+  [-1, 1].forEach(s => { box(.03, 1.45, .03, steelL, s * .95, -.74, .12, seat); box(.03, 1.05, .03, steelL, s * .95, -.56, -.3, seat); });
+  for (let i = 0; i < 5; i++) box(2.1, .04, .1, woodM, 0, -1.5, -.22 + i * .12, seat);
+  for (let i = 0; i < 4; i++) { const b = box(2.1, .1, .04, woodM, 0, -1.38 + i * .15, -.3 - i * .025, seat); b.rotation.x = -.16; }
+  [-1, 1].forEach(s => { box(.07, .07, .62, woodM, s * 1.02, -1.22, 0, seat); box(.07, .3, .07, woodM, s * 1.02, -1.37, .26, seat); });
+
+  // fire pit patio in the side yard, close to the house
+  const PX = -12.7, PZ = 1.6, patioTex = paverTex.clone(); patioTex.needsUpdate = true; patioTex.repeat.set(6, 6);
+  flat(new THREE.CircleGeometry(3, 48), new THREE.MeshStandardMaterial({ map: patioTex, roughness: .9 }), PX, .03, PZ);
+  flat(new THREE.PlaneGeometry(1.3, 5), tiled(1.3, 5, 1.3, 5), -12.4, .026, 6.4, .12);
+  const pit = new THREE.Mesh(new THREE.LatheGeometry([[.78, 0], [.82, .06], [.82, .46], [.74, .52], [.6, .52], [.56, .44], [.56, .1]].map(([r, h]) => new THREE.Vector2(r, h)), 28), stoneD); pit.position.set(PX, .03, PZ); add(pit);
+  [0, 1, 2].forEach(k => { const lg = new THREE.Mesh(new THREE.CylinderGeometry(.07, .08, .85, 8), SM(0x3b2a1d)); lg.position.set(PX, .42, PZ); lg.rotation.set(Math.PI / 2 - .5, k * 2.1, 0); add(lg); });
+  const flameM = [0xff7a1a, 0xffb000, 0xffe08a].map((c, k) => new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: .9 - k * .12, depthWrite: false, fog: false }));
+  const flames = [[.34, 1, 0], [.24, .85, 1], [.14, .6, 2], [.2, .7, 0], [.16, .62, 1]].map(([r, h, k], n2) => { const f = new THREE.Mesh(new THREE.ConeGeometry(r, h, 10, 1, true), flameM[k]); f.position.set(PX + Math.cos(n2 * 2.4) * .16 * (n2 > 2), .5 + h / 2, PZ + Math.sin(n2 * 2.4) * .16 * (n2 > 2)); f.userData.h = h; scene.add(f); return f; });
+  const fireL = new THREE.PointLight(0xff8a3a, 0, 16, 1.4); fireL.position.set(PX, 1.3, PZ); scene.add(fireL);
+  const fireGlow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, color: 0xff9a4a, blending: THREE.AdditiveBlending, depthWrite: false, opacity: .5, fog: false })); fireGlow.position.set(PX, 1, PZ); fireGlow.scale.set(3.4, 3.4, 1); scene.add(fireGlow);
+  const EMB = 26, ePos = new Float32Array(EMB * 3), eGeo = new THREE.BufferGeometry(); eGeo.setAttribute('position', new THREE.BufferAttribute(ePos, 3));
+  const embers = new THREE.Points(eGeo, new THREE.PointsMaterial({ color: 0xffb060, size: .09, map: glowTex, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, fog: false })); embers.frustumCulled = false; scene.add(embers);
+  const chairM = SM(0x9a6a40, { roughness: .75 });
+  [.5, 1.75, 3.0, 4.25, 5.5].forEach(a => { const c = new THREE.Group(); c.position.set(PX + Math.cos(a) * 2.05, 0, PZ + Math.sin(a) * 2.05); c.rotation.y = -a - Math.PI / 2; scene.add(c);
+    const st = box(.62, .06, .6, chairM, 0, .36, 0, c); st.rotation.x = -.12; const bk = box(.62, .95, .06, chairM, 0, .82, -.36, c); bk.rotation.x = -.3;
+    [-1, 1].forEach(s => { box(.07, .42, .07, chairM, s * .3, .2, .24, c); box(.07, .3, .07, chairM, s * .3, .15, -.24, c); box(.1, .05, .72, chairM, s * .36, .58, -.02, c); }); });
 
   // entry pillars at the street and low lights along the drive and the walk
   const pathPts = [];
   [[DXP - 5, 19.4], [DXP + 5, 19.4]].forEach(([x, z]) => { box(.95, 1.2, .95, stoneM, x, .6, z); box(1.15, .14, 1.15, trimM, x, 1.27, z); box(.34, .44, .34, lampM, x, 1.56, z); box(.44, .06, .44, steelL, x, 1.81, z); pathPts.push([x, 1.56, z]); });
-  [[4, 16], [4, 12.5], [4, 9.2], [13, 16], [13, 12.5], [13, 9.2], [-.6, 8.4], [-2.2, 6.6], [-3.8, 8.3], [-7.2, 10.6], [-5.5, 11.6], [FX + 4.3, FZ - 3.2], [FX - 4.6, FZ + 3], [FX + 3.2, FZ + 4.4], [FX - 3.4, FZ - 4.4]].forEach(([x, z]) => { box(.05, .42, .05, steelL, x, .21, z); box(.2, .05, .2, steelL, x, .45, z); box(.1, .08, .1, lampM, x, .39, z); pathPts.push([x, .36, z]); });
+  [[4, 16], [4, 12.5], [4, 9.2], [13, 16], [13, 12.5], [13, 9.2], [-.6, 8.4], [-2.2, 6.6], [-3.8, 8.3], [-7.2, 10.6], [-5.5, 11.6], [FX + 3.6, FZ - .6], [FX - 3.4, FZ + 1.4], [FX + 1.2, FZ + 3.4], [-15.3, 3.9], [-10, -.9]].forEach(([x, z]) => { box(.05, .42, .05, steelL, x, .21, z); box(.2, .05, .2, steelL, x, .45, z); box(.1, .08, .1, lampM, x, .39, z); pathPts.push([x, .36, z]); });
   [[-4.1, 2.3, 5.9], [-1.9, 2.3, 5.9], [8.5, 2.9, 4.2]].forEach(a => pathPts.push(a));
   const pGeo = new THREE.BufferGeometry(); pGeo.setAttribute('position', new THREE.Float32BufferAttribute(pathPts.flat(), 3));
   const pathGlow = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xffd9a0, size: 2.4, map: glowTex, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false }));
@@ -251,7 +280,7 @@ function start() {
   [[-7.55, 4.5, 3.56], [-5.65, 4.5, 3.56], [-7.55, 1.7, 3.56], [-5.65, 1.7, 3.56], [-4.1, 4.5, 5.76], [-1.9, 4.5, 5.76]].forEach(([x, y, z]) => box(.36, 1.95, .06, shutterM, x, y, z, house));
   box(3.6, .2, 1.7, trimM, -3, 3.02, 6.5, house); box(3.8, .1, 1.9, roofM, -3, 3.17, 6.5, house);
   [-4.5, -1.5].forEach(x => { const c = new THREE.Mesh(new THREE.CylinderGeometry(.13, .15, 2.72, 16), trimM); c.position.set(x, 1.56, 7.15); add(c, house); box(.4, .12, .4, trimM, x, .26, 7.15, house); box(.4, .1, .4, trimM, x, 2.9, 7.15, house); });
-  box(12.2, 1.1, .12, stoneM, -2, .8, 3.52, house); box(9.05, .9, .1, stoneM, 8.5, .45, -4.02, house);
+  box(12.2, .2, .12, stoneM, -2, .58, 3.52, house); box(9.05, .9, .1, stoneM, 8.5, .45, -4.02, house);
 
   /* ---------------------------------------------------------------- driveway: tired, then sealed */
   const DX = 8.5, DZ0 = 4.1, DZ1 = 20.6, DW = 8.4, DL = DZ1 - DZ0;
@@ -465,8 +494,14 @@ function start() {
     moon.material.opacity = smooth(range(.6, 1, n));
     stars.material.opacity = smooth(range(.55, 1, n)) * .95; town.material.opacity = smooth(range(.35, 1, n)) * .9;
     for (let i = 0; i < DROPS; i++) { const d = dSeed[i], [r0, y0, r1, y1, lift] = TIER[d.tier], u = (T * (.9 + d.tier * .15) + d.ph) % 1, r = lerp(r0, r1, u);
-      dPos[i * 3] = FX + Math.cos(d.a) * r; dPos[i * 3 + 1] = lerp(y0, y1, u * u) + Math.sin(Math.PI * u) * lift; dPos[i * 3 + 2] = FZ + Math.sin(d.a) * r; }
+      dPos[i * 3] = bx + Math.cos(d.a) * r; dPos[i * 3 + 1] = lerp(y0, y1, u * u) + Math.sin(Math.PI * u) * lift; dPos[i * 3 + 2] = bz + Math.sin(d.a) * r; }
     dropGeo.attributes.position.needsUpdate = true;
+    if (!reduced) seat.rotation.x = Math.sin(T * 1.3) * .07;
+    const flick = reduced ? 1 : .8 + .2 * Math.sin(T * 11) * Math.sin(T * 7.3);
+    flames.forEach((f, k) => { const s = reduced ? 1 : 1 + .16 * Math.sin(T * (9 + k * 2.3) + k); f.scale.set(1, s, 1); f.position.y = .5 + f.userData.h * s / 2; f.rotation.y = T * (1 + k * .3); });
+    fireL.intensity = (4 + n * 22) * flick; fireGlow.material.opacity = (.3 + n * .45) * flick;
+    for (let k = 0; k < EMB; k++) { const u = (T * .32 + k / EMB) % 1; ePos[k * 3] = PX + Math.sin(k * 5 + u * 4) * (.12 + u * .4); ePos[k * 3 + 1] = .9 + u * 2.6; ePos[k * 3 + 2] = PZ + Math.cos(k * 3 + u * 3) * (.12 + u * .4); }
+    eGeo.attributes.position.needsUpdate = true; embers.material.opacity = .9;
     const dusk = smooth(range(.3, .8, n)); pathGlow.material.opacity = dusk * .95; fountainL.intensity = dusk * 9; waterM.emissiveIntensity = dusk * .55;
     lampM.emissiveIntensity = smooth(range(.3, .8, n)) * 2.2; envMats.forEach(m => { m.envMapIntensity = lerp(1, .1, n); });
     glassM.emissiveIntensity = .02 + smooth(range(.3, .9, n)) * 1.5;
