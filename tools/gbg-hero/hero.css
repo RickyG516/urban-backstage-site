@@ -85,3 +85,4 @@ h1 em,h2 em{font-style:italic;font-weight:500;color:var(--accent-hi)}
 
 .note{margin-top:.9rem;font-size:.9rem;color:#cfcac1;max-width:30rem;text-shadow:0 1px 14px rgba(0,0,0,.6)}
 .note a{color:var(--accent-hi);border-bottom:1px solid currentColor;white-space:nowrap}
+html.touring{scroll-behavior:auto!important}

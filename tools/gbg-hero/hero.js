@@ -604,6 +604,20 @@ function start() {
 }
 
 function ui() {
+  // "Watch the day": plays the film as a slow scroll, quicker through the sunset, and hands control back on any input
+  let tour = 0;
+  const stopTour = () => { if (tour) { cancelAnimationFrame(tour); tour = 0; document.documentElement.classList.remove('touring'); } };
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(ev => addEventListener(ev, stopTour, { passive: true }));
+  document.querySelectorAll('[data-tour]').forEach(b => b.addEventListener('click', e => {
+    e.preventDefault(); e.stopImmediatePropagation(); stopTour(); if (reduced) return;
+    const top = film.getBoundingClientRect().top + scrollY, span = film.offsetHeight - innerHeight; let q = clamp((scrollY - top) / span), last = performance.now();
+    document.documentElement.classList.add('touring');
+    const step = now => { const dt = Math.min((now - last) / 1000, .05); last = now;
+      const v = q < .13 ? .03 : q > .575 && q < .69 ? .034 : q > .93 ? .03 : .0135;   // share of the film per second
+      q += v * dt; scrollTo({ top: top + Math.min(q, 1) * span, behavior: 'instant' });
+      tour = q < 1 ? requestAnimationFrame(step) : 0; if (!tour) document.documentElement.classList.remove('touring'); };
+    tour = requestAnimationFrame(step);
+  }));
   document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', e => {
     e.preventDefault();
     const top = film.getBoundingClientRect().top + scrollY, y = top + (+b.dataset.go) * (film.offsetHeight - innerHeight);
