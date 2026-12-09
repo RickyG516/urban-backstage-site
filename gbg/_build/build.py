@@ -105,15 +105,15 @@ SERVICES = [
   dict(slug='power-washing', name='Power Washing', short='Driveways, walks, patios and garage floors cleaned to an even, bright finish.',
        inhouse=True, art='wash',
        title='Power Washing in Dubuque, IA | GBG Dubuque',
-       desc='Power washing for driveways, sidewalks, patios and garage floors in Dubuque, Iowa and nearby towns. Pairs with driveway sealing, epoxy floors and trash can cleaning.',
+       desc='Power washing for driveways, sidewalks, patios and garage floors in Dubuque, Iowa and nearby towns. Pairs with driveway sealing.',
        h1a='Power washing,', h1b='concrete that looks new again.',
        lead='Driveways, walks, patios and garage floors collect dirt, tire marks and grime. We clean them in even, overlapping passes, so the whole surface comes out clean and consistent.',
-       bullets=['Driveways, sidewalks, patios and garage floors','Even, overlapping passes and edges done by hand','Oil and rust spots pretreated before washing','Pairs with driveway sealing, epoxy floors and trash can cleaning'],
+       bullets=['Driveways, sidewalks, patios and garage floors','Even, overlapping passes and edges done by hand','Oil and rust spots pretreated before washing','Pairs with driveway sealing before a fresh coat of sealer'],
        steps=[('Look','We check the surface and any stains first.'),('Wash','Even, overlapping passes, then edges by hand.'),('Rinse','Everything rinsed clean so it dries evenly.')],
        faqs=[('How often should a driveway be power washed?','It depends on shade, trees and traffic. Many homeowners do it each spring, and it is always worth doing before a driveway is sealed.'),
              ('Will power washing damage my concrete?','Too much pressure held close can etch concrete. We keep the tip moving at a safe distance and adjust for older or softer surfaces.'),
              ('Can you get oil stains out?','We pretreat oil and rust spots, which often lightens them a lot. Deep stains may not come out completely, and we will tell you before we start.'),
-             ('Can you combine it with other work?','Yes. A driveway gets cleaned before sealing anyway, a garage floor gets cleaned before an epoxy coating, and trash cans can be done on the same visit.'),
+             ('Can you combine it with other work?','Yes. A driveway gets cleaned before sealing anyway, so many homeowners book both in the same visit.'),
              ('Do you need my water?','Yes. We connect to an outdoor spigot at your home, so please make sure one is working and turned on. Let us know if you do not have one.'),
              ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
        kw='power washing Dubuque, pressure washing Dubuque Iowa, driveway cleaning Dubuque, concrete cleaning Dubuque'),
@@ -170,6 +170,10 @@ SERVICES = [
 FEATURED = 3
 SERVICES.insert(2, SERVICES.pop([s['slug'] for s in SERVICES].index('junk-removal')))
 SVC = {s['slug']: s for s in SERVICES}
+# Pulled off promotion 2026-12-07: pages stay reachable but are noindex and unlinked everywhere.
+RETIRED = {'yard-spraying', 'trash-can-cleaning', 'epoxy-coating'}
+ALL_SERVICES = SERVICES
+SERVICES = [s for s in ALL_SERVICES if s['slug'] not in RETIRED]
 
 EXTRA_FAQ = {
   'permanent-lights': [('What is the difference between permanent and seasonal lights?', 'Seasonal lights go up and come down every year. Permanent lights are installed once and stay on the house, so there is no yearly hanging or takedown.'),
@@ -204,10 +208,9 @@ KNOW = {
     'It is a small service, so it pairs well with [power washing](/power-washing/), [yard spraying](/yard-spraying/) and the rest of our exterior work. One schedule, one team.']),
   'junk-removal': ('What we do not take', [
     'We are not set up for hoarder cleanouts, biohazard situations such as animal waste, rot or mold, or hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. Commercial and construction debris is quote only: send photos and we will price it.',
-    'If a job turns out to be one of these, we will say so up front and point you to someone equipped for it. Planning a bigger project? See our [service areas](/service-areas/) or ask about [trash can cleaning](/trash-can-cleaning/) for the curb.']),
+    'If a job turns out to be one of these, we will say so up front and point you to someone equipped for it. Planning a bigger project? See our [service areas](/service-areas/) or ask about [power washing](/power-washing/) for the driveway.']),
   'power-washing': ('Getting the most out of a power wash', [
-    'Power washing is the first step for a lot of exterior work. A clean driveway takes [driveway sealing](/driveway-sealing/) better, and a clean garage slab is where an [epoxy floor](/epoxy-coating/) starts.',
-    'It pairs well with [trash can cleaning](/trash-can-cleaning/) too, since one visit can cover the curb and the concrete.']),
+    'Power washing is the first step for a lot of exterior work. A clean driveway takes [driveway sealing](/driveway-sealing/) better and holds it longer.']),
   'epoxy-coating': ('What decides how an epoxy floor turns out', [
     'Prep decides the result. The slab has to be clean, sound and ready to bond before any coating goes on, which is why we inspect your garage floor first and tell you what it needs.',
     'Cure time and finish options are worth asking about before you commit, and we cover both in your estimate. If you want the garage and the driveway to match, ask about [driveway sealing](/driveway-sealing/) in the same visit.']),
@@ -229,7 +232,7 @@ HOME_FAQ = [
   ('How long until I can drive on a sealed driveway?','It depends on the sealer and the weather. We tell you exactly when it is safe to drive on, and we block the driveway off until then.'),
   ('What areas do you serve?','Dubuque and communities within roughly 30 miles, including parts of Iowa, Illinois and Wisconsin. See our service areas page or call to confirm your address.'),
   ('What is the difference between permanent and seasonal lights?','Seasonal lights go up and come down every year. Permanent lights are installed once and stay on the house, so there is no yearly hanging or takedown.'),
-  ('Do you do painting, landscaping and tree work?','Yes, through trusted local partners that we coordinate for you, so you deal with one team from estimate to finish. Permanent lights, driveway sealing, yard spraying, trash can cleaning and epoxy coating are our in-house services.'),
+  ('Do you do painting, landscaping and tree work?','Yes, through trusted local partners that we coordinate for you, so you deal with one team from estimate to finish. Permanent lights, driveway sealing, junk removal and power washing are our in-house services.'),
   ('How do I get a private estimate?',f'Use the form on this page or call {PHONE_DISPLAY}. We follow up personally to schedule a visit to your home.'),
 ]
 
@@ -457,11 +460,11 @@ def business_ld(full=False):
          "slogan": "Permanent lighting and driveway sealing in Dubuque, Iowa",
          "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": PHONE_TEL, "email": EMAIL,
                           "areaServed": "US", "availableLanguage": "English"},
-         "description": "Permanent lighting and driveway sealing for Dubuque, Iowa and communities within about 30 miles. Also yard spraying, trash can cleaning and epoxy coating, with trusted partners for painting, landscaping and tree service.",
+         "description": "Permanent lighting and driveway sealing for Dubuque, Iowa and communities within about 30 miles. Also junk removal and power washing, with trusted partners for painting, landscaping and tree service.",
          "address": {"@type": "PostalAddress", "addressLocality": "Dubuque", "addressRegion": "IA", "addressCountry": "US"},
          "geo": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]},
          "areaServed": [{"@type": "GeoCircle", "geoMidpoint": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]}, "geoRadius": RADIUS_M}] + all_cities(),
-         "knowsAbout": ["Permanent lighting", "Driveway sealing", "Junk removal", "Power washing", "Yard spraying", "Epoxy coating"]}
+         "knowsAbout": ["Permanent lighting", "Driveway sealing", "Junk removal", "Power washing"]}
     if SOCIAL:
         d["sameAs"] = list(SOCIAL.values())
     if full:
@@ -744,11 +747,10 @@ def write(path, content):
 def more_services_grid(r, exclude=()):
     out = '<div class="grid6">'
     n = 0
-    order = ['permanent-lights', 'driveway-sealing', 'junk-removal', 'power-washing', 'epoxy-coating', 'painting', 'landscaping', 'tree-service', 'yard-spraying']
-    # Power washing and trash cans share one card (same gear, same visit), keeping the grid at 3 rows of 3.
-    shared = {'power-washing': ('Power Washing and Trash Cans', 'Driveways, walks, patios and garage floors, plus recurring trash can cleaning.')}
+    order = ['permanent-lights', 'driveway-sealing', 'junk-removal', 'power-washing', 'painting', 'landscaping', 'tree-service']
+    shared = {}
     for s in sorted(SERVICES, key=lambda x: order.index(x['slug']) if x['slug'] in order else len(order)):
-        if s['slug'] in exclude or s['slug'] == 'trash-can-cleaning': continue
+        if s['slug'] in exclude: continue
         tag = '<span class="pill in">In-house</span>' if s['inhouse'] else '<span class="pill pt">Trusted partner</span>'
         nm, sh = shared.get(s['slug'], (s['name'], s['short']))
         out += f'<a class="mini rv d{n%3}" href="{r}{s["slug"]}/">{tag}<h3>{esc(nm)}</h3><p>{esc(sh)}</p><span class="go">Learn more &rarr;</span></a>'
@@ -767,6 +769,8 @@ def post_card(p, prefix, i=0):
 def blog_strip(prefix, service=None, exclude=None, limit=3, alt=False, heading='From the blog'):
     """Internal links to posts. With service set, only posts for that service are shown."""
     posts = [p for p in load_posts() if p['slug'] != exclude]
+    if service not in RETIRED:  # strips on active pages skip posts about retired services
+        posts = [p for p in posts if p['service_page'].strip('/') not in RETIRED]
     if service:
         posts = [p for p in posts if p['service_page'].strip('/') == service]
     posts = posts[:limit]
@@ -794,7 +798,7 @@ def build_home():
   </div>
   <div class="hero-house"><svg class="house" id="heroHouse" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Illustration of an estate with permanent lights cycling through colors and patterns"></svg></div>
   <div class="hero-bottom wrap">
-    <p class="sub rv d2">Permanent lighting and flawless driveway sealing for Dubuque and communities within 30 miles. Plus junk removal, epoxy and more. Done once. Done right.</p>
+    <p class="sub rv d2">Permanent lighting and flawless driveway sealing for Dubuque and communities within 30 miles. Plus junk removal, power washing and more. Done once. Done right.</p>
     <div class="cta rv d3"><a href="#contact" class="btn btn-primary">Request a private estimate</a><a href="#lights" class="btn btn-ghost">Design your lights</a></div>
   </div>
   <div class="now"><span>Now showing&nbsp;<b id="heroNow"></b></span><a href="#lights">Customize it &rarr;</a></div>
@@ -1066,6 +1070,7 @@ def build_service(s):
     others = [x for x in SERVICES if x['slug'] != s['slug']]
     has_quote = s['slug'] in QUOTE_SERVICES
     page = dict(title=s['title'], desc=s['desc'], path=s['slug'] + '/', main=url(s['slug'] + '/') + '#service',
+        noindex=s['slug'] in RETIRED,
         extra_head=quote_head(r) if has_quote else '',
         schema=[business_ld(False), service_ld(s), faq_ld(s['faqs']),
                 crumbs_ld([('Home', url()), (s['name'], url(s['slug'] + '/'))])])
@@ -1395,7 +1400,7 @@ def build_files():
 
 if __name__ == '__main__':
     build_home()
-    for s in SERVICES: build_service(s)
+    for s in ALL_SERVICES: build_service(s)
     build_areas()
     build_careers()
     build_blog()
