@@ -32,7 +32,8 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
 <meta name="application-name" content="GBG Dubuque">
-<link rel="stylesheet" href="../assets/quote.css?v=6"><script src="../assets/quote.js?v=6" defer></script>
+<link rel="stylesheet" href="../assets/hero.css?v=6">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" crossorigin><link rel="stylesheet" href="../assets/quote.css?v=6"><script src="../assets/quote.js?v=6" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -73,55 +74,25 @@
   </div>
 </div>
 <main id="main">
-<header class="phero">
-  <div class="wrap grid">
-    <div>
-      <div class="crumbs rv"><a href="../">Home</a><span>/</span>Driveway Sealing</div>
-      <div class="eyebrow rv">In-house service &middot; Dubuque, Iowa</div>
-      <h1 class="rv d1">Driveway sealing,<br><em>the finish that frames the house.</em></h1>
-      <p class="lead rv d2">A driveway is the first thing people see. We clean it, repair the cracks and seal it to a deep, uniform finish that protects the surface through Iowa freeze-thaw cycles and sharpens the whole property. For homes in Dubuque and within about 30 miles.</p>
-      <div class="cta rv d3"><a class="btn btn-primary" href="#quote">Get my price</a><a class="btn btn-ghost" href="tel:+15635002494">Call (563) 500-2494</a></div>
+<section class="film" id="film" data-act="seal" aria-label="Driveway Sealing in Dubuque, shown at one house">
+  <div class="fstage" id="top">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="veil" id="veil" aria-hidden="true"></div>
+    <div class="bars" aria-hidden="true"><i></i><i></i></div>
+    <div class="shot s0 on" data-shot="0">
+      <div class="crumbs"><a href="../">Home</a><span>/</span>Driveway Sealing</div>
+      <div class="eyebrow">In-house service &middot; Dubuque, Iowa</div>
+      <h1>Driveway sealing,<br><em>the finish that frames the house.</em></h1>
+      <p class="sub">A driveway is the first thing people see. We clean it, repair the cracks and seal it to a deep, uniform finish that protects the surface through Iowa freeze-thaw cycles and sharpens the whole property. For homes in Dubuque and within about 30 miles.</p>
+      
+      <div class="cta"><a class="btn btn-primary" href="#quote">Get my price</a><a class="btn btn-ghost" href="#film" data-tour>Watch it happen</a></div>
     </div>
-    <div class="rv d1"><div class="art seal" id="seal">
-        <div class="cap" id="sealStage">Before</div>
-        <svg viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Animation of a driveway being cleaned, repaired and sealed">
-          <defs>
-            <clipPath id="cpDrive"><polygon points="380,120 620,120 720,520 280,520"/></clipPath>
-            <clipPath id="cpClean"><rect x="0" y="120" width="1000" height="0"/></clipPath>
-            <clipPath id="cpRepair"><rect x="0" y="120" width="1000" height="0"/></clipPath>
-            <clipPath id="cpSeal"><rect x="0" y="120" width="1000" height="0"/></clipPath>
-            <linearGradient id="sheenS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".12"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
-          </defs>
-          <rect width="1000" height="560" fill="#0d1610"/>
-          <g stroke="#2c5a32" stroke-width="1.6" fill="none" stroke-linecap="round"><path d="M238 69 q1 -5 1 -10"/><path d="M626 26 q2 -3 3 -6"/><path d="M259 41 q-0 -8 -0 -16"/><path d="M836 63 q-2 -6 -3 -12"/><path d="M635 98 q1 -6 2 -11"/><path d="M671 26 q0 -7 1 -14"/><path d="M301 23 q-0 -7 -0 -15"/><path d="M719 99 q2 -7 4 -13"/><path d="M395 92 q2 -5 4 -10"/><path d="M879 29 q-1 -4 -3 -7"/><path d="M965 59 q-1 -6 -2 -12"/><path d="M507 55 q0 -5 1 -10"/><path d="M584 101 q2 -6 4 -13"/><path d="M856 109 q-2 -6 -3 -13"/><path d="M861 107 q0 -8 1 -15"/><path d="M714 39 q0 -7 1 -14"/><path d="M285 26 q2 -7 5 -15"/><path d="M89 92 q-2 -5 -3 -10"/><path d="M294 89 q-2 -7 -5 -15"/><path d="M615 24 q-1 -7 -2 -13"/><path d="M881 108 q2 -6 5 -11"/><path d="M310 27 q-2 -6 -5 -12"/><path d="M197 57 q-2 -6 -3 -12"/><path d="M42 98 q2 -5 5 -9"/><path d="M897 54 q0 -5 0 -11"/><path d="M644 74 q1 -6 1 -12"/><path d="M941 66 q1 -5 2 -10"/><path d="M238 47 q0 -8 0 -16"/><path d="M548 21 q0 -5 1 -10"/><path d="M20 75 q-2 -6 -4 -12"/><path d="M627 62 q-1 -6 -1 -13"/><path d="M707 86 q-2 -3 -4 -6"/><path d="M676 107 q-0 -4 -0 -9"/><path d="M593 49 q-1 -5 -2 -10"/><path d="M369 74 q-1 -5 -1 -9"/><path d="M772 22 q1 -6 2 -12"/><path d="M310 40 q-1 -7 -3 -14"/><path d="M187 59 q-2 -6 -4 -13"/><path d="M322 50 q-0 -7 -1 -14"/><path d="M856 35 q1 -5 2 -9"/><path d="M885 61 q-2 -4 -4 -8"/><path d="M530 37 q2 -7 3 -14"/><path d="M184 45 q1 -7 1 -14"/><path d="M806 51 q-1 -4 -2 -7"/><path d="M794 44 q-0 -5 -1 -9"/><path d="M420 57 q-2 -8 -3 -15"/><path d="M5 105 q2 -7 5 -15"/><path d="M434 106 q-1 -8 -3 -15"/><path d="M746 95 q0 -6 0 -13"/><path d="M289 51 q-2 -4 -4 -8"/><path d="M589 46 q-2 -7 -5 -14"/><path d="M904 82 q2 -8 4 -15"/><path d="M900 72 q1 -3 2 -6"/><path d="M172 47 q0 -6 0 -13"/><path d="M414 105 q-1 -6 -2 -12"/><path d="M252 98 q1 -5 3 -11"/><path d="M352 38 q2 -6 3 -11"/><path d="M171 91 q2 -8 3 -15"/><path d="M823 21 q2 -6 4 -12"/><path d="M50 44 q0 -4 0 -9"/><path d="M423 63 q-2 -7 -5 -14"/><path d="M55 31 q-2 -4 -4 -7"/><path d="M975 97 q0 -3 0 -7"/><path d="M316 48 q1 -5 1 -10"/><path d="M587 52 q-1 -4 -2 -8"/><path d="M124 70 q-1 -7 -1 -13"/><path d="M80 36 q1 -5 1 -10"/><path d="M783 54 q1 -7 1 -14"/><path d="M432 54 q1 -5 2 -11"/><path d="M421 82 q-1 -5 -3 -11"/><path d="M536 83 q-0 -3 -1 -7"/><path d="M426 99 q-1 -8 -1 -15"/><path d="M898 91 q-0 -4 -0 -9"/><path d="M123 93 q2 -6 4 -13"/><path d="M792 80 q0 -7 1 -13"/><path d="M103 73 q-2 -3 -4 -6"/><path d="M774 24 q-2 -3 -4 -7"/><path d="M880 36 q2 -3 3 -6"/><path d="M121 96 q2 -6 3 -13"/><path d="M952 72 q-2 -7 -5 -14"/><path d="M767 66 q-2 -7 -4 -13"/><path d="M749 104 q-1 -3 -2 -7"/><path d="M564 95 q-2 -4 -3 -8"/><path d="M250 75 q-1 -7 -1 -14"/><path d="M367 56 q-0 -5 -1 -10"/><path d="M83 65 q-0 -8 -1 -16"/><path d="M747 34 q1 -6 3 -13"/><path d="M674 67 q1 -5 1 -11"/><path d="M897 33 q1 -3 2 -7"/><path d="M917 67 q1 -5 2 -10"/></g>
-          <rect x="0" y="0" width="1000" height="120" fill="#16211a" opacity=".55"/>
-          <g fill="#101014" stroke="#2b2b31" stroke-width="2"><rect x="290" y="0" width="420" height="120"/></g>
-          <g stroke="#2b2b31" stroke-width="2" fill="none"><rect x="320" y="30" width="170" height="90"/><rect x="510" y="30" width="170" height="90"/><line x1="376" y1="30" x2="376" y2="120"/><line x1="433" y1="30" x2="433" y2="120"/><line x1="566" y1="30" x2="566" y2="120"/><line x1="623" y1="30" x2="623" y2="120"/></g>
-          <g clip-path="url(#cpDrive)">
-            <rect x="0" y="120" width="1000" height="400" fill="#66666c"/>
-            <ellipse cx="470" cy="350" rx="60" ry="30" fill="#2a2a2e" opacity=".55"/><ellipse cx="560" cy="250" rx="40" ry="18" fill="#2a2a2e" opacity=".4"/><ellipse cx="420" cy="180" rx="30" ry="14" fill="#333338" opacity=".4"/>
-            <g stroke="#1e1e21" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M410 150 l18 60 l-14 40 l32 70 l-8 60 l30 70 M560 140 l-16 70 l22 50 l-12 80 l30 60 M330 330 l60 -14 l40 18 M600 400 l-70 10"/></g>
-            <g stroke="#4f8a3a" stroke-width="2" fill="none" stroke-linecap="round"><path d="M428 210 q3 -10 0 -16 M428 210 q-5 -8 -8 -12 M428 210 q6 -8 9 -13"/><path d="M414 250 q3 -10 0 -16 M414 250 q-5 -8 -8 -12 M414 250 q6 -8 9 -13"/><path d="M546 210 q3 -10 0 -16 M546 210 q-5 -8 -8 -12 M546 210 q6 -8 9 -13"/><path d="M534 260 q3 -10 0 -16 M534 260 q-5 -8 -8 -12 M534 260 q6 -8 9 -13"/><path d="M390 316 q3 -10 0 -16 M390 316 q-5 -8 -8 -12 M390 316 q6 -8 9 -13"/><path d="M600 396 q3 -10 0 -16 M600 396 q-5 -8 -8 -12 M600 396 q6 -8 9 -13"/></g>
-            <g clip-path="url(#cpClean)"><rect x="0" y="120" width="1000" height="400" fill="#8b8b93"/><g stroke="#3a3a40" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M410 150 l18 60 l-14 40 l32 70 l-8 60 l30 70 M560 140 l-16 70 l22 50 l-12 80 l30 60 M330 330 l60 -14 l40 18 M600 400 l-70 10"/></g></g>
-            <g clip-path="url(#cpRepair)"><rect x="0" y="120" width="1000" height="400" fill="#7f7f87"/><g stroke="#9c9ca5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"><path d="M410 150 l18 60 l-14 40 l32 70 l-8 60 l30 70 M560 140 l-16 70 l22 50 l-12 80 l30 60 M330 330 l60 -14 l40 18 M600 400 l-70 10"/></g></g>
-            <g clip-path="url(#cpSeal)"><rect x="0" y="120" width="1000" height="400" fill="#0b0b0d"/><rect x="0" y="120" width="1000" height="400" fill="url(#sheenS)"/></g>
-            <g id="barClean" opacity="0"><rect x="0" y="0" width="1000" height="8" fill="#7fd0ff" opacity=".9"/><rect x="0" y="-6" width="1000" height="20" fill="#7fd0ff" opacity=".18"/></g>
-            <g id="barRepair" opacity="0"><rect x="0" y="0" width="1000" height="8" fill="#ffd9a0" opacity=".9"/><rect x="0" y="-6" width="1000" height="20" fill="#ffd9a0" opacity=".18"/></g>
-            <g id="barSeal" opacity="0"><rect x="0" y="0" width="1000" height="8" fill="#e36b1e"/><rect x="0" y="-8" width="1000" height="24" fill="#e36b1e" opacity=".25"/></g>
-          </g>
-          <polygon points="380,120 620,120 720,520 280,520" fill="none" stroke="#2f2f36" stroke-width="2"/>
-          <rect x="0" y="520" width="1000" height="40" fill="#16161a"/><rect x="0" y="518" width="1000" height="4" fill="#3a3a42"/>
-          <g stroke="#3a3a42" stroke-width="3" stroke-dasharray="26 22">
-            <line x1="0" y1="540" x2="1000" y2="540"/></g>
-        </svg>
-      </div>
-      <div class="scrub">
-        <input type="range" id="sealRange" min="0" max="100" value="0" aria-label="Scrub through the sealing process">
-        <div class="stepchips"><button class="chip" type="button" aria-pressed="false">1 &middot; Clean</button><button class="chip" type="button" aria-pressed="false">2 &middot; Repair</button><button class="chip" type="button" aria-pressed="false">3 &middot; Seal</button></div>
-        <p class="hint">Illustration for preview. Drag to scrub through the process.</p>
-      </div></div>
+    <div class="clock" aria-hidden="true"><span id="clock"></span></div>
+    <div class="cue" id="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
   </div>
-</header>
+</section>
+<script type="module" src="../assets/hero.js?v=6"></script>
 <section class="sec q-sec" id="quote">
   <div class="wrap" style="text-align:center">
     <div class="eyebrow rv">Instant price</div>

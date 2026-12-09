@@ -12,6 +12,9 @@ const film = $('#film'), stage = $('.fstage'), canvas = $('#scene');
 const shots = [...document.querySelectorAll('.shot')];
 const SHOW = [[-1, .085], [.15, .375], [.42, .605], [.665, .905], [.945, 2]];   // scroll windows for each text panel
 const CHAPTER = [[.12, .40], [.40, .63], [.63, .93]];
+// service pages show one act of the film: data-act on #film maps the page scroll onto that stretch
+const ACTS = { junk: [.14, .385], seal: [.405, .605], lights: [.63, .86] }, ACT = ACTS[film.dataset.act];
+const actMap = v => ACT ? ACT[0] + (ACT[1] - ACT[0]) * v : v;
 
 /* ------------------------------------------------------------------ renderer */
 let renderer;
@@ -331,12 +334,12 @@ function start() {
       const k = h / 100, logo = (ox, s) => { g.fillStyle = '#e36b1e'; [[4, 60], [33, 60], [62, 60], [18.5, 32], [47.5, 32], [33, 4]].forEach(([x, y]) => g.fillRect(ox + x * s, (h - 90 * s) / 2 + y * s, 24 * s, 24 * s)); };
       g.textBaseline = 'middle';
       if (wide) { logo(10 * k, .9 * k); g.fillStyle = '#fff'; g.font = `700 ${62 * k}px "Cormorant Garamond", Georgia, serif`; g.fillText('GBG', 108 * k, 34 * k);
-        g.font = `600 ${17 * k}px Inter, Arial, sans-serif`; g.fillStyle = '#e9e6e1'; g.fillText('J U N K   R E M O V A L   ·   D U B U Q U E', 110 * k, 78 * k);
+        g.font = `600 ${17 * k}px Inter, Arial, sans-serif`; g.fillStyle = '#e9e6e1'; g.fillText('gbgdubuque.com', 110 * k, 80 * k);
         g.textAlign = 'right'; g.fillStyle = '#ff8a3d'; g.font = `600 ${54 * k}px Inter, Arial, sans-serif`; g.fillText('(563) 500-2494', w - 14 * k, 38 * k);
-        g.fillStyle = '#e9e6e1'; g.font = `500 ${17 * k}px Inter, Arial, sans-serif`; g.fillText('gbgdubuque.com', w - 16 * k, 78 * k); g.textAlign = 'left';
+        g.fillStyle = '#e9e6e1'; g.font = `600 ${17 * k}px Inter, Arial, sans-serif`; g.fillText('JUNK REMOVAL  ·  DUBUQUE', w - 16 * k, 80 * k); g.textAlign = 'left';
       } else { logo(4 * k, .62 * k); g.fillStyle = '#fff'; g.font = `700 ${50 * k}px "Cormorant Garamond", Georgia, serif`; g.fillText('GBG', 68 * k, 30 * k);
         g.font = `600 ${12 * k}px Inter, Arial, sans-serif`; g.fillStyle = '#e9e6e1'; g.fillText('D U B U Q U E', 70 * k, 60 * k);
-        g.fillStyle = '#ff8a3d'; g.font = `600 ${21 * k}px Inter, Arial, sans-serif`; g.fillText('(563) 500-2494', 68 * k, 84 * k); }
+        g.fillStyle = '#ff8a3d'; g.font = `600 ${17.5 * k}px Inter, Arial, sans-serif`; g.fillText('(563) 500-2494', 68 * k, 84 * k); }
       tx.needsUpdate = true; };
     draw(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
     return new THREE.MeshStandardMaterial({ map: tx, transparent: true, roughness: .5, side: THREE.DoubleSide });
@@ -374,7 +377,7 @@ function start() {
   const headM = new THREE.MeshStandardMaterial({ color: 0xfff4dc, emissive: 0xfff0cc, emissiveIntensity: .6 }), tailM = new THREE.MeshStandardMaterial({ color: 0x661111, emissive: 0xff2a1a, emissiveIntensity: .6 });
   [1, -1].forEach(s => { box(.06, .2, .34, headM, 2.83, 1.06, s * .82, truck); box(.06, .3, .16, tailM, -2.8, 1.06, s * .92, truck); });
   const doorBrand = brand(512, 256, false);
-  decal(doorBrand, 1.3, .65, .46, .9, 1.05, truck); decal(doorBrand, 1.3, .65, .46, .9, -1.05, truck, true);
+  decal(doorBrand, 1.24, .62, .42, .93, 1.05, truck); decal(doorBrand, 1.24, .62, .42, .93, -1.05, truck, true);
   [[-1.7, -1], [-1.7, 1], [1.75, -1], [1.75, 1]].forEach(([dx, dz]) => wheel(dx, dz, truck, .46));
 
   const items = [];
@@ -413,7 +416,7 @@ function start() {
     ['Ice blue', ['#7dd3fc', '#e0f2fe']]
   ];
   let look = LOOKS[0][1].map(c => new THREE.Color(c)), userPicked = false;
-  const chips = $('#chips');
+  const chips = $('#chips') || document.createElement('div');
   LOOKS.forEach(([name, cols], i) => {
     const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-pressed', i === 0);
     b.innerHTML = '<i>' + cols.map(c => `<u style="color:${c}"></u>`).join('') + '</i>' + name;
@@ -482,8 +485,8 @@ function start() {
   const mix3 = (out, arr, n) => n < .5 ? out.lerpColors(arr[0], arr[1], n * 2) : out.lerpColors(arr[1], arr[2], (n - .5) * 2);
 
   /* ---------------------------------------------------------------- scroll, pointer, loop */
-  let target = 0, p = 0, mx = 0, my = 0, smx = 0, smy = 0, visible = true, W = 0, H = 0;
-  const readScroll = () => { const r = film.getBoundingClientRect(); target = clamp(-r.top / (r.height - innerHeight)); };
+  let target = actMap(0), p = target, mx = 0, my = 0, smx = 0, smy = 0, visible = true, W = 0, H = 0;
+  const readScroll = () => { const r = film.getBoundingClientRect(); target = actMap(clamp(-r.top / (r.height - innerHeight))); };
   addEventListener('scroll', readScroll, { passive: true });
   addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; }, { passive: true });
   new IntersectionObserver(e => { visible = e[0].isIntersecting; }).observe(stage);
@@ -592,13 +595,13 @@ function start() {
     if (first) { first = false; $('#veil').classList.add('gone'); }
 
     // copy, rail, clock, letterbox
-    let s = -1; SHOW.forEach(([a, b2], i) => { if (p >= a && p < b2) s = i; });
+    let s = -1; SHOW.forEach(([a, b2], i) => { if (p >= a && p < b2) s = i; }); if (ACT) s = 0;
     if (s !== lastShot) { lastShot = s; shots.forEach((el, i) => el.classList.toggle('on', i === s)); stage.style.setProperty('--bar', s > 0 && s < 4 ? (W < H ? '0px' : '5.5vh') : '0px'); }
-    [...$('#rail').children].forEach((li, i) => li.classList.toggle('on', p >= CHAPTER[i][0] && p < CHAPTER[i][1]));
+    [...($('#rail') || { children: [] }).children].forEach((li, i) => li.classList.toggle('on', p >= CHAPTER[i][0] && p < CHAPTER[i][1]));
     let ci = 0; while (ci < CLOCK.length - 2 && p > CLOCK[ci + 1][0]) ci++;
     const mins = Math.round(lerp(CLOCK[ci][1], CLOCK[ci + 1][1], range(CLOCK[ci][0], CLOCK[ci + 1][0], p)) / 5) * 5, hh = Math.floor(mins / 60) % 12 || 12;
     $('#clock').textContent = hh + ':' + String(mins % 60).padStart(2, '0') + (mins < 720 ? ' AM' : ' PM');
-    $('#cue').classList.toggle('off', p > .03);
+    $('#cue').classList.toggle('off', p > actMap(0) + (ACT ? .012 : .03));
   }
   frame();
 }
@@ -613,7 +616,7 @@ function ui() {
     const top = film.getBoundingClientRect().top + scrollY, span = film.offsetHeight - innerHeight; let q = clamp((scrollY - top) / span), last = performance.now();
     document.documentElement.classList.add('touring');
     const step = now => { const dt = Math.min((now - last) / 1000, .05); last = now;
-      const v = q < .13 ? .03 : q > .575 && q < .69 ? .034 : q > .93 ? .03 : .0135;   // share of the film per second
+      const v = ACT ? .075 : q < .13 ? .03 : q > .575 && q < .69 ? .034 : q > .93 ? .03 : .0135;   // share of the film per second
       q += v * dt; scrollTo({ top: top + Math.min(q, 1) * span, behavior: 'instant' });
       tour = q < 1 ? requestAnimationFrame(step) : 0; if (!tour) document.documentElement.classList.remove('touring'); };
     tour = requestAnimationFrame(step);

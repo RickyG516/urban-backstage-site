@@ -785,7 +785,7 @@ def build_home():
     r = ''
     page = dict(title='Junk Removal, Driveway Sealing & Lights in Dubuque, IA | GBG',
         desc='Junk removal, driveway sealing and permanent roofline lights in Dubuque, Iowa and within 30 miles. See your price online in about a minute.',
-        path='', extra_head='<link rel="stylesheet" href="assets/hero.css?v=2">\n<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" crossorigin>', schema=[business_ld(True),
+        path='', extra_head=hero_head(r) + quote_head(r), schema=[business_ld(True),
             {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "GBG Dubuque", "publisher": {"@id": BASE + "/#business"}},
             faq_ld(HOME_FAQ),
             {"@context": "https://schema.org", "@type": "ItemList", "name": "GBG Dubuque services",
@@ -802,7 +802,7 @@ def build_home():
       <div class="eyebrow">Dubuque, Iowa and 30 miles around</div>
       <h1>Clear it.<br>Seal it.<br><em>Light it.</em></h1>
       <p class="sub">Junk removal, driveway sealing and permanent lights for Dubuque homes. One house, one day. Scroll and watch it happen.</p>
-      <div class="cta"><a class="btn btn-primary" href="quote/">Get a price in about a minute</a><a class="btn btn-ghost" href="#film" data-tour>Watch the day</a></div>
+      <div class="cta"><a class="btn btn-primary" href="#quote">Get a price in about a minute</a><a class="btn btn-ghost" href="#film" data-tour>Watch the day</a></div>
     </div>
     <div class="shot s1" data-shot="1">
       <div class="eyebrow"><b>01</b> Junk Removal</div>
@@ -828,7 +828,7 @@ def build_home():
       <h2>Your place <em>is next.</em></h2>
       <p class="sub">Pick a service, answer a few questions and see your price range right on the page. No phone call needed to get a number.</p>
       <p class="note">Like the pond, the fire pit and the beds? Landscaping, painting and tree work are done by trusted local partners. We make the introduction and walk the finished job with you. <a href="landscaping/">See landscaping</a></p>
-      <div class="cta"><a class="btn btn-primary" href="quote/">Get my price</a><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
+      <div class="cta"><a class="btn btn-primary" href="#quote">Get my price</a><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
     </div>
     <ol class="rail" id="rail" aria-label="Chapters">
       <li><button data-go="0.25"><i></i><span>Clear it</span></button></li>
@@ -839,36 +839,36 @@ def build_home():
     <div class="cue" id="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
   </div>
 </section>
-<script type="module" src="assets/hero.js?v=1"></script>
+<script type="module" src="assets/hero.js?v={HERO_V}"></script>
+{quote_html(None, 'Your price, in about a minute.')}
 
 <section class="sec" id="services">
   <div class="wrap">
     <div class="eyebrow rv">What we do best</div>
     <h2 class="rv d1">Three things. Done right.</h2>
-    <p class="lead rv d2">We handle most exterior work directly, but these are the three we would put our name on first.</p>
+    <p class="lead rv d2">Junk removal, driveway sealing and permanent lights are the work we do ourselves, start to finish.</p>
     <div class="two three">
-      <a href="permanent-lights/" class="card c1 rv"><div class="dots" aria-hidden="true"></div><span class="num">01</span><h3>Permanent Lights</h3><p>Custom-fit architectural lighting that traces your roofline. Installed once, on every night of the year.</p><span class="more">Explore &rarr;</span></a>
-      <a href="driveway-sealing/" class="card c2 rv d1"><div class="seal-line" aria-hidden="true"><i></i></div><span class="num">02</span><h3>Driveway Sealing</h3><p>Cleaned, repaired and sealed to a deep, even finish that protects your driveway and frames your home.</p><span class="more">Explore &rarr;</span></a>
-      <a href="junk-removal/" class="card c3 rv d2"><div class="haul" aria-hidden="true"><i></i><i></i><i></i></div><span class="num">03</span><h3>Junk Removal</h3><p>Furniture, appliances and cleanouts. Priced before we load, carried out and gone in one trip.</p><span class="more">Explore &rarr;</span></a>
+      <a href="junk-removal/" class="card c3 rv"><div class="haul" aria-hidden="true"><i></i><i></i><i></i></div><span class="num">01</span><h3>Junk Removal</h3><p>Furniture, appliances and cleanouts. Priced before we load, carried out and gone in one trip.</p><span class="more">See junk removal &rarr;</span></a>
+      <a href="driveway-sealing/" class="card c2 rv d1"><div class="seal-line" aria-hidden="true"><i></i></div><span class="num">02</span><h3>Driveway Sealing</h3><p>Cleaned, repaired and sealed to a deep, even finish that protects your driveway and frames your home.</p><span class="more">See driveway sealing &rarr;</span></a>
+      <a href="permanent-lights/" class="card c1 rv d2"><div class="dots" aria-hidden="true"></div><span class="num">03</span><h3>Permanent Lights</h3><p>Custom-fit architectural lighting that traces your roofline. Installed once, on every night of the year.</p><span class="more">See permanent lights &rarr;</span></a>
     </div>
   </div>
 </section>
 
-<section class="sec alt" id="lights">
+<section class="sec alt" id="junk">
   <div class="wrap split">
     <div>
-      <div class="eyebrow rv">01 &middot; Permanent Lights</div>
-      <h2 class="rv d1">Any color. Any pattern. Any night.</h2>
-      <p class="lead rv d2">A clean line of light along your eaves and gables that disappears by day. Then it goes to work: warm white on a quiet Tuesday, holiday colors in December, your team’s colors on game day.</p>
-      <ul class="ticks rv d2">
-        <li>Custom-fit to your home’s exact roofline</li>
-        <li>Themes, patterns, speed and colors, controlled from your phone</li>
-        <li>Blends into the trim during the day</li>
-        <li>One install replaces every seasonal light job</li>
-      </ul>
-      <p class="rv d3"><a href="permanent-lights/" class="btn btn-ghost">Permanent lighting details</a></p>
+      <div class="eyebrow rv">01 &middot; Junk Removal</div>
+      <h2 class="rv d1">Gone in one trip.</h2>
+      <p class="lead rv d2">The couch nobody wants to carry. The old fridge in the garage. The basement you have been meaning to clear. Send a few photos, get the price, and we load it, haul it and leave the space swept.</p>
+      <div class="steps rv d2">
+        <div class="step"><b>Send photos</b><span>Text or upload a few shots. We quote from what we can see.</span></div>
+        <div class="step"><b>Agree the price</b><span>You get the number before anyone shows up.</span></div>
+        <div class="step"><b>We load and go</b><span>We carry it out, sweep up and haul it away.</span></div>
+      </div>
+      <div class="cta-row rv d3"><a href="junk-removal/" class="btn btn-ghost">Junk removal details</a><a href="junk-removal/#quote" class="btn btn-primary">Get a junk removal price</a></div>
     </div>
-    <div class="rv d1">{studio_html()}</div>
+    <div class="rv d1">{art_junk()}</div>
   </div>
 </section>
 
@@ -889,28 +889,29 @@ def build_home():
   </div>
 </section>
 
-<section class="sec alt" id="junk">
+<section class="sec alt" id="lights">
   <div class="wrap split">
     <div>
-      <div class="eyebrow rv">03 &middot; Junk Removal</div>
-      <h2 class="rv d1">Gone in one trip.</h2>
-      <p class="lead rv d2">The couch nobody wants to carry. The old fridge in the garage. The basement you have been meaning to clear. Send a few photos, get the price, and we load it, haul it and leave the space swept.</p>
-      <div class="steps rv d2">
-        <div class="step"><b>Send photos</b><span>Text or upload a few shots. We quote from what we can see.</span></div>
-        <div class="step"><b>Agree the price</b><span>You get the number before anyone shows up.</span></div>
-        <div class="step"><b>We load and go</b><span>We carry it out, sweep up and haul it away.</span></div>
-      </div>
-      <div class="cta-row rv d3"><a href="junk-removal/" class="btn btn-ghost">Junk removal details</a><a href="junk-removal/#quote" class="btn btn-primary">Get a junk removal price</a></div>
+      <div class="eyebrow rv">03 &middot; Permanent Lights</div>
+      <h2 class="rv d1">Any color. Any pattern. Any night.</h2>
+      <p class="lead rv d2">A clean line of light along your eaves and gables that disappears by day. Then it goes to work: warm white on a quiet Tuesday, holiday colors in December, your team’s colors on game day.</p>
+      <ul class="ticks rv d2">
+        <li>Custom-fit to your home’s exact roofline</li>
+        <li>Themes, patterns, speed and colors, controlled from your phone</li>
+        <li>Blends into the trim during the day</li>
+        <li>One install replaces every seasonal light job</li>
+      </ul>
+      <p class="rv d3"><a href="permanent-lights/" class="btn btn-ghost">Permanent lighting details</a></p>
     </div>
-    <div class="rv d1">{art_junk()}</div>
+    <div class="rv d1">{studio_html()}</div>
   </div>
 </section>
 
 <section class="sec" id="more">
   <div class="wrap">
-    <div class="eyebrow rv">One call covers it all</div>
-    <h2 class="rv d1">Everything exterior, handled.</h2>
-    <p class="lead rv d2">We handle most work directly. For specialized jobs, we introduce you to trusted local partners and walk the finished job with you.</p>
+    <div class="eyebrow rv">Beyond the big three</div>
+    <h2 class="rv d1">The rest of the exterior.</h2>
+    <p class="lead rv d2">Power washing is ours too. For painting, landscaping and tree work, we introduce you to trusted local partners and walk the finished job with you.</p>
     {more_services_grid(r)}
   </div>
 </section>
@@ -950,6 +951,12 @@ def build_home():
 # Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
 QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'power-washing', 'permanent-lights']  # sealing, lights, power washing added 2026-12-03
 QUOTE_V = '6'
+HERO_V = '6'   # bump after running sync_hero.py
+HERO_ACT = {'junk-removal': 'junk', 'driveway-sealing': 'seal', 'permanent-lights': 'lights'}   # service pages that open on one act of the film
+
+def hero_head(r):
+    return (f'<link rel="stylesheet" href="{r}assets/hero.css?v={HERO_V}">\n'
+            '<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" crossorigin>')
 
 def quote_head(r):
     return (f'<link rel="stylesheet" href="{r}assets/quote.css?v={QUOTE_V}">'
@@ -1109,7 +1116,7 @@ def build_service(s):
     has_quote = s['slug'] in QUOTE_SERVICES
     page = dict(title=s['title'], desc=s['desc'], path=s['slug'] + '/', main=url(s['slug'] + '/') + '#service',
         noindex=s['slug'] in RETIRED,
-        extra_head=quote_head(r) if has_quote else '',
+        extra_head=(hero_head(r) if s['slug'] in HERO_ACT else '') + (quote_head(r) if has_quote else ''),
         schema=[business_ld(False), service_ld(s), faq_ld(s['faqs']),
                 crumbs_ld([('Home', url()), (s['name'], url(s['slug'] + '/'))])])
     if s['art'] == 'lights':
@@ -1125,9 +1132,44 @@ def build_service(s):
     related = ''.join(f'<a class="mini" href="../{o["slug"]}/"><span class="pill {"in" if o["inhouse"] else "pt"}">{"In-house" if o["inhouse"] else "Trusted partner"}</span><h3>{esc(o["name"])}</h3><p>{esc(o["short"])}</p><span class="go">Learn more &rarr;</span></a>' for o in others[:3])
     know = KNOW[s['slug']]
     area_line = ', '.join(f'{t}' for t in ['Dubuque', 'Asbury', 'Peosta', 'Epworth', 'East Dubuque', 'Galena', 'Dyersville', 'Cuba City', 'Platteville'])
-    h = head(page, r) + svg_defs() + nav(r)
-    h += f'''<main id="main">
-<header class="phero">
+
+    act = HERO_ACT.get(s['slug'])
+    cta = ('<a class="btn btn-primary" href="#quote">Get my price</a>' if has_quote else f'<a class="btn btn-primary" href="#contact" data-service="{esc(s["name"])}">Get a free estimate</a>')
+    if act:
+        chips = '<div class="chips" id="chips" role="group" aria-label="Light colors"></div>' if act == 'lights' else ''
+        hero_block = f'''<section class="film" id="film" data-act="{act}" aria-label="{esc(s['name'])} in Dubuque, shown at one house">
+  <div class="fstage" id="top">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="veil" id="veil" aria-hidden="true"></div>
+    <div class="bars" aria-hidden="true"><i></i><i></i></div>
+    <div class="shot s0 on" data-shot="0">
+      <div class="crumbs"><a href="../">Home</a><span>/</span>{esc(s['name'])}</div>
+      <div class="eyebrow">{tag} &middot; Dubuque, Iowa</div>
+      <h1>{esc(s['h1a'])}<br><em>{esc(s['h1b'])}</em></h1>
+      <p class="sub">{esc(s['lead'])}</p>
+      {chips}
+      <div class="cta">{cta}<a class="btn btn-ghost" href="#film" data-tour>Watch it happen</a></div>
+    </div>
+    <div class="clock" aria-hidden="true"><span id="clock"></span></div>
+    <div class="cue" id="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+  </div>
+</section>
+<script type="module" src="../assets/hero.js?v={HERO_V}"></script>'''
+        if act == 'lights':
+            hero_block += f'''
+<section class="sec alt" id="studio">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow rv">Design studio</div>
+      <h2 class="rv d1">Try your own colors.</h2>
+      <p class="lead rv d2">Pick a theme, change the pattern and speed, or build your own palette. This is the same control you get from your phone once the lights are up.</p>
+    </div>
+    {art_block}
+  </div>
+</section>'''
+    else:
+        hero_block = f'''<header class="phero">
   <div class="wrap grid">
     <div>
       <div class="crumbs rv"><a href="../">Home</a><span>/</span>{esc(s['name'])}</div>
@@ -1138,7 +1180,10 @@ def build_service(s):
     </div>
     {art_block}
   </div>
-</header>
+</header>'''
+    h = head(page, r) + svg_defs() + nav(r)
+    h += f'''<main id="main">
+{hero_block}
 {quote_html(s) if has_quote else ''}
 
 <section class="sec alt">

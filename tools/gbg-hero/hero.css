@@ -86,3 +86,11 @@ h1 em,h2 em{font-style:italic;font-weight:500;color:var(--accent-hi)}
 .note{margin-top:.9rem;font-size:.9rem;color:#cfcac1;max-width:30rem;text-shadow:0 1px 14px rgba(0,0,0,.6)}
 .note a{color:var(--accent-hi);border-bottom:1px solid currentColor;white-space:nowrap}
 html.touring{scroll-behavior:auto!important}
+.film[data-act]{height:300vh}
+.film[data-act] h1{font-size:clamp(2.5rem,5vw,4.3rem)}
+.film .crumbs{font-size:.78rem;color:#cfcac1;margin-bottom:.9rem;display:flex;gap:.5rem}
+.film .crumbs a{border-bottom:1px solid rgba(255,255,255,.35)}
+.film[data-act] .scrim{background:linear-gradient(90deg,rgba(8,8,10,.8) 0%,rgba(8,8,10,.58) 30%,rgba(8,8,10,0) 60%),linear-gradient(0deg,rgba(8,8,10,.5) 0%,rgba(8,8,10,0) 26%),linear-gradient(180deg,rgba(8,8,10,.42) 0%,rgba(8,8,10,0) 18%)}
+@media (max-width:760px){.film[data-act] .scrim{background:linear-gradient(0deg,rgba(8,8,10,.92) 0%,rgba(8,8,10,.72) 42%,rgba(8,8,10,0) 66%),linear-gradient(180deg,rgba(8,8,10,.45) 0%,rgba(8,8,10,0) 16%)}.film[data-act] .sub{font-size:.92rem}.film[data-act] .crumbs{display:none}}
+@media (max-width:760px){.film[data-act] .sub{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
+@media (max-width:760px){.film[data-act] .scrim{background:linear-gradient(0deg,rgba(8,8,10,.95) 0%,rgba(8,8,10,.82) 56%,rgba(8,8,10,0) 80%),linear-gradient(180deg,rgba(8,8,10,.45) 0%,rgba(8,8,10,0) 16%)}.film[data-act] h1{font-size:clamp(2rem,9vw,2.6rem);margin:.4rem 0 .7rem}.film[data-act] .eyebrow{display:none}}

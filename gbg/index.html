@@ -32,8 +32,8 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta name="application-name" content="GBG Dubuque">
-<link rel="stylesheet" href="assets/hero.css?v=2">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" crossorigin>
+<link rel="stylesheet" href="assets/hero.css?v=6">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js" crossorigin><link rel="stylesheet" href="assets/quote.css?v=6"><script src="assets/quote.js?v=6" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -83,7 +83,7 @@
       <div class="eyebrow">Dubuque, Iowa and 30 miles around</div>
       <h1>Clear it.<br>Seal it.<br><em>Light it.</em></h1>
       <p class="sub">Junk removal, driveway sealing and permanent lights for Dubuque homes. One house, one day. Scroll and watch it happen.</p>
-      <div class="cta"><a class="btn btn-primary" href="quote/">Get a price in about a minute</a><a class="btn btn-ghost" href="#film" data-tour>Watch the day</a></div>
+      <div class="cta"><a class="btn btn-primary" href="#quote">Get a price in about a minute</a><a class="btn btn-ghost" href="#film" data-tour>Watch the day</a></div>
     </div>
     <div class="shot s1" data-shot="1">
       <div class="eyebrow"><b>01</b> Junk Removal</div>
@@ -109,7 +109,7 @@
       <h2>Your place <em>is next.</em></h2>
       <p class="sub">Pick a service, answer a few questions and see your price range right on the page. No phone call needed to get a number.</p>
       <p class="note">Like the pond, the fire pit and the beds? Landscaping, painting and tree work are done by trusted local partners. We make the introduction and walk the finished job with you. <a href="landscaping/">See landscaping</a></p>
-      <div class="cta"><a class="btn btn-primary" href="quote/">Get my price</a><a class="btn btn-ghost" href="tel:+15635002494">Call (563) 500-2494</a></div>
+      <div class="cta"><a class="btn btn-primary" href="#quote">Get my price</a><a class="btn btn-ghost" href="tel:+15635002494">Call (563) 500-2494</a></div>
     </div>
     <ol class="rail" id="rail" aria-label="Chapters">
       <li><button data-go="0.25"><i></i><span>Clear it</span></button></li>
@@ -120,54 +120,110 @@
     <div class="cue" id="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
   </div>
 </section>
-<script type="module" src="assets/hero.js?v=1"></script>
+<script type="module" src="assets/hero.js?v=6"></script>
+<section class="sec q-sec" id="quote">
+  <div class="wrap" style="text-align:center">
+    <div class="eyebrow rv">Instant price</div>
+    <h2 class="rv d1">Your price, in about a minute.</h2>
+    <p class="lead rv d2" style="margin:0 auto">Answer a few quick questions. You see your price now, and we confirm it before any work starts.</p>
+    <div class="q-box" id="gbgQuote" data-service="junk-removal">
+      <div class="q-progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="q-svc" id="qSvcRow">
+        <label for="qSvc">What do you need priced?</label>
+        <select id="qSvc" autocomplete="off"><option value="junk-removal" selected>Junk Removal</option><option value="driveway-sealing">Driveway Sealing</option><option value="power-washing">Power Washing</option><option value="permanent-lights">Permanent Lights</option></select>
+      </div>
+      <div id="q1">
+        <div class="q-step-tag">Step 1 of 3</div>
+        <div class="q-h" id="q1h"></div>
+        <p class="q-sub" id="q1s"></p>
+        <div id="q1body"></div>
+        <div class="q-meter"><div id="qMeterSvg" style="width:140px;flex-shrink:0"></div><span><b id="qMeterT"></b><span id="qMeterS"></span></span></div>
+        <div class="q-note bad q-hidden" id="qNote1"></div>
+        <div class="q-btns"><button type="button" class="q-btn" id="qTo2" disabled>Next</button></div>
+      </div>
+      <div id="q2" class="q-hidden">
+        <div class="q-step-tag">Step 2 of 3</div>
+        <div class="q-h" id="q2h"></div>
+        <p class="q-sub" id="q2s"></p>
+        <div id="q2body"></div>
+        <label class="q-label" for="qTown">Town</label>
+        <select id="qTown"></select>
+        <div class="q-note warn q-hidden" id="qTownNote">That may be outside our usual area. Send it anyway and we will confirm we can make the trip.</div>
+        <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack1">Back</button><button type="button" class="q-btn" id="qTo3">See my price</button></div>
+      </div>
+      <div id="q3" class="q-hidden">
+        <div class="q-step-tag">Step 3 of 3</div>
+        <div class="q-price"><div class="n" id="qPriceN"></div><div class="s" id="qPriceS"></div></div>
+        <div class="q-lines" id="qLines"></div>
+        <div id="qExtra"></div>
+        <div class="q-note info" id="qPromise"></div>
+        <div class="q-h" style="margin-top:20px">Lock it in</div>
+        <p class="q-sub">Send it to us and we will text or call to confirm and schedule.</p>
+        <form id="qForm" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
+          <input type="hidden" name="form-name" value="quote">
+          <p class="q-hidden"><label>Leave this empty <input name="bot-field"></label></p>
+          <input type="hidden" name="service" id="qFService" value="Junk Removal">
+          <input type="hidden" name="quote_price" id="qFPrice">
+          <input type="hidden" name="priority" id="qFPriority">
+          <input type="hidden" name="town" id="qFTown">
+          <input type="hidden" name="quote_details" id="qFDetails">
+          <div class="q-row">
+            <div><label class="q-label" for="qName">Name</label><input type="text" name="name" id="qName" autocomplete="name"></div>
+            <div><label class="q-label" for="qPhone">Phone</label><input type="tel" name="phone" id="qPhone" autocomplete="tel"></div>
+          </div>
+          <div class="q-row">
+            <div><label class="q-label" for="qEmail">Email <i>(optional)</i></label><input type="email" name="email" id="qEmail" autocomplete="email"></div>
+            <div><label class="q-label" for="qAddr">Address <i>(optional)</i></label><input type="text" name="address" id="qAddr" autocomplete="street-address"></div>
+          </div>
+          <label class="q-label" for="qPhoto" id="qPhotoLabel">A photo <i>(optional, gets you a confirmed price fastest)</i></label>
+          <input type="file" name="photo" id="qPhoto" accept="image/*">
+          <label class="q-label" for="qNotes">Anything we should know? <i>(optional)</i></label>
+          <textarea name="notes" id="qNotes"></textarea>
+          <label class="q-chk on" style="margin-top:12px"><input type="checkbox" id="qText" name="ok_to_text" value="yes" checked><span>OK to text me about this quote</span></label>
+          <div class="q-err q-hidden" id="qErr"></div>
+          <div class="q-btns"><button type="button" class="q-btn ghost" id="qBack2">Back</button><button type="submit" class="q-btn" id="qSend">Send my quote</button></div>
+          <div class="q-fine">No spam. Your info is only used for this job. More photos? Text them to (563) 500-2494.</div>
+        </form>
+      </div>
+      <div id="q4" class="q-hidden">
+        <div class="q-step-tag">Sent</div>
+        <div class="q-h">Got it, <span id="qDoneName"></span>.</div>
+        <div class="q-price"><div class="n" id="qDonePrice"></div><div class="s">Your quoted price</div></div>
+        <div class="q-note info">Next, we look at what you sent and text or call you to confirm the price and a time. Nothing is booked until you say yes.</div>
+        <div id="qDonePreview"></div>
+        <div class="q-btns"><button type="button" class="q-btn ghost" id="qRestart">Start a new quote</button></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="sec" id="services">
   <div class="wrap">
     <div class="eyebrow rv">What we do best</div>
     <h2 class="rv d1">Three things. Done right.</h2>
-    <p class="lead rv d2">We handle most exterior work directly, but these are the three we would put our name on first.</p>
+    <p class="lead rv d2">Junk removal, driveway sealing and permanent lights are the work we do ourselves, start to finish.</p>
     <div class="two three">
-      <a href="permanent-lights/" class="card c1 rv"><div class="dots" aria-hidden="true"></div><span class="num">01</span><h3>Permanent Lights</h3><p>Custom-fit architectural lighting that traces your roofline. Installed once, on every night of the year.</p><span class="more">Explore &rarr;</span></a>
-      <a href="driveway-sealing/" class="card c2 rv d1"><div class="seal-line" aria-hidden="true"><i></i></div><span class="num">02</span><h3>Driveway Sealing</h3><p>Cleaned, repaired and sealed to a deep, even finish that protects your driveway and frames your home.</p><span class="more">Explore &rarr;</span></a>
-      <a href="junk-removal/" class="card c3 rv d2"><div class="haul" aria-hidden="true"><i></i><i></i><i></i></div><span class="num">03</span><h3>Junk Removal</h3><p>Furniture, appliances and cleanouts. Priced before we load, carried out and gone in one trip.</p><span class="more">Explore &rarr;</span></a>
+      <a href="junk-removal/" class="card c3 rv"><div class="haul" aria-hidden="true"><i></i><i></i><i></i></div><span class="num">01</span><h3>Junk Removal</h3><p>Furniture, appliances and cleanouts. Priced before we load, carried out and gone in one trip.</p><span class="more">See junk removal &rarr;</span></a>
+      <a href="driveway-sealing/" class="card c2 rv d1"><div class="seal-line" aria-hidden="true"><i></i></div><span class="num">02</span><h3>Driveway Sealing</h3><p>Cleaned, repaired and sealed to a deep, even finish that protects your driveway and frames your home.</p><span class="more">See driveway sealing &rarr;</span></a>
+      <a href="permanent-lights/" class="card c1 rv d2"><div class="dots" aria-hidden="true"></div><span class="num">03</span><h3>Permanent Lights</h3><p>Custom-fit architectural lighting that traces your roofline. Installed once, on every night of the year.</p><span class="more">See permanent lights &rarr;</span></a>
     </div>
   </div>
 </section>
 
-<section class="sec alt" id="lights">
+<section class="sec alt" id="junk">
   <div class="wrap split">
     <div>
-      <div class="eyebrow rv">01 &middot; Permanent Lights</div>
-      <h2 class="rv d1">Any color. Any pattern. Any night.</h2>
-      <p class="lead rv d2">A clean line of light along your eaves and gables that disappears by day. Then it goes to work: warm white on a quiet Tuesday, holiday colors in December, your team’s colors on game day.</p>
-      <ul class="ticks rv d2">
-        <li>Custom-fit to your home’s exact roofline</li>
-        <li>Themes, patterns, speed and colors, controlled from your phone</li>
-        <li>Blends into the trim during the day</li>
-        <li>One install replaces every seasonal light job</li>
-      </ul>
-      <p class="rv d3"><a href="permanent-lights/" class="btn btn-ghost">Permanent lighting details</a></p>
-    </div>
-    <div class="rv d1"><div class="stage" id="stage">
-        <div class="stars" data-stars="34"></div>
-        <svg class="house" id="demoHouse" role="img" aria-label="Interactive preview of permanent lights with customizable colors and patterns" preserveAspectRatio="xMidYMax meet"></svg>
-        <div class="now"><span>Now showing&nbsp;<b id="studioNow"></b></span></div>
+      <div class="eyebrow rv">01 &middot; Junk Removal</div>
+      <h2 class="rv d1">Gone in one trip.</h2>
+      <p class="lead rv d2">The couch nobody wants to carry. The old fridge in the garage. The basement you have been meaning to clear. Send a few photos, get the price, and we load it, haul it and leave the space swept.</p>
+      <div class="steps rv d2">
+        <div class="step"><b>Send photos</b><span>Text or upload a few shots. We quote from what we can see.</span></div>
+        <div class="step"><b>Agree the price</b><span>You get the number before anyone shows up.</span></div>
+        <div class="step"><b>We load and go</b><span>We carry it out, sweep up and haul it away.</span></div>
       </div>
-      <div class="studio">
-        <div><span class="lbl">Themes</span><div class="chips" id="themes" role="group" aria-label="Light themes"></div></div>
-        <div class="ctl-row">
-          <div><label class="lbl" for="pattern">Pattern</label><select id="pattern"></select></div>
-          <div><label class="lbl" for="speed">Cadence <span id="speedVal">1.0x</span></label><input type="range" id="speed" min="0.3" max="3" step="0.1" value="1"></div>
-        </div>
-        <div><span class="lbl">Colors</span><div class="swatches"><input type="color" id="c0" aria-label="Color 1" value="#ffd9a0"><input type="color" id="c1" aria-label="Color 2" value="#ffd9a0"><input type="color" id="c2" aria-label="Color 3" value="#ffd9a0"></div></div>
-        <div class="chips">
-          <button class="chip" id="showBtn" type="button" aria-pressed="false">Auto-cycle themes</button>
-          <button class="chip" id="dayBtn" type="button" aria-pressed="false">View by day</button>
-          <a class="btn btn-primary" id="bookLook" href="#contact" style="padding:.55rem 1.1rem;font-size:.82rem" data-service="Permanent Lights">Book this look</a>
-        </div>
-        <p class="hint">Illustration for preview. Your installation is designed around your actual home, and colors, patterns and schedules are controlled from your phone.</p>
-      </div></div>
+      <div class="cta-row rv d3"><a href="junk-removal/" class="btn btn-ghost">Junk removal details</a><a href="junk-removal/#quote" class="btn btn-primary">Get a junk removal price</a></div>
+    </div>
+    <div class="rv d1"><div class="art"><div class="cap">Loaded and gone</div><svg viewBox="0 0 800 450" role="img" aria-label="Animation of a couch, boxes and a chair loaded onto a trailer and hauled away" preserveAspectRatio="xMidYMid slice"><rect width="800" height="450" fill="#0d1016"/><rect y="366" width="800" height="84" fill="#15161b"/><path d="M0 366 h800" stroke="#24252b" stroke-width="2"/><g><g stroke="#9a968f" stroke-width="4" fill="none" stroke-linecap="round"><path d="M290 300 h340"/><path d="M290 300 v-58 M630 300 v-58 M290 242 h340 M290 271 h340 M403 242 v58 M516 242 v58" opacity=".55"/><path d="M630 300 l70 22"/></g><rect x="286" y="300" width="348" height="12" rx="3" fill="#2a2b30"/><g fill="#0d1016" stroke="#9a968f" stroke-width="4"><circle cx="400" cy="340" r="26"/><circle cx="470" cy="340" r="26"/></g><g fill="#9a968f"><circle cx="400" cy="340" r="6"/><circle cx="470" cy="340" r="6"/><circle cx="702" cy="322" r="6"/></g><g><g fill="#4a4034" stroke="#2a241c" stroke-width="2"><rect x="318" y="236" width="150" height="30" rx="8"/><rect x="318" y="262" width="150" height="38" rx="6"/><rect x="306" y="250" width="22" height="50" rx="7"/><rect x="458" y="250" width="22" height="50" rx="7"/></g><animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" keyTimes="0;.06;.18;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.06;.18;1" dur="8s" repeatCount="indefinite"/></g><g><g fill="#6b5236" stroke="#3a2c1d" stroke-width="2"><rect x="492" y="262" width="52" height="38" rx="3"/><path d="M492 272 h52" opacity=".5"/><path d="M518.0 262 v10" opacity=".7"/></g><animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" keyTimes="0;.24;.32;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.24;.32;1" dur="8s" repeatCount="indefinite"/></g><g><g fill="#6b5236" stroke="#3a2c1d" stroke-width="2"><rect x="500" y="222" width="40" height="40" rx="3"/><path d="M500 232 h40" opacity=".5"/><path d="M520.0 222 v10" opacity=".7"/></g><animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" keyTimes="0;.34;.42;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.34;.42;1" dur="8s" repeatCount="indefinite"/></g><g><g fill="#3b4250" stroke="#262b35" stroke-width="2"><rect x="560" y="214" width="16" height="48" rx="4"/><rect x="560" y="252" width="52" height="14" rx="4"/><path d="M566 266 v34 M606 266 v34" stroke-width="5" stroke-linecap="round"/></g><animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" keyTimes="0;.46;.56;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.46;.56;1" dur="8s" repeatCount="indefinite"/></g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;560 0;560 0" keyTimes="0;.66;.86;1" dur="8s" repeatCount="indefinite"/></g><g fill="#fff"><path d="M360 330 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="8s" begin="0.00s" repeatCount="indefinite"/></path><path d="M450 350 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="8s" begin="0.12s" repeatCount="indefinite"/></path><path d="M540 325 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="8s" begin="0.24s" repeatCount="indefinite"/></path><path d="M610 345 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="8s" begin="0.36s" repeatCount="indefinite"/></path></g></svg></div></div>
   </div>
 </section>
 
@@ -225,28 +281,47 @@
   </div>
 </section>
 
-<section class="sec alt" id="junk">
+<section class="sec alt" id="lights">
   <div class="wrap split">
     <div>
-      <div class="eyebrow rv">03 &middot; Junk Removal</div>
-      <h2 class="rv d1">Gone in one trip.</h2>
-      <p class="lead rv d2">The couch nobody wants to carry. The old fridge in the garage. The basement you have been meaning to clear. Send a few photos, get the price, and we load it, haul it and leave the space swept.</p>
-      <div class="steps rv d2">
-        <div class="step"><b>Send photos</b><span>Text or upload a few shots. We quote from what we can see.</span></div>
-        <div class="step"><b>Agree the price</b><span>You get the number before anyone shows up.</span></div>
-        <div class="step"><b>We load and go</b><span>We carry it out, sweep up and haul it away.</span></div>
-      </div>
-      <div class="cta-row rv d3"><a href="junk-removal/" class="btn btn-ghost">Junk removal details</a><a href="junk-removal/#quote" class="btn btn-primary">Get a junk removal price</a></div>
+      <div class="eyebrow rv">03 &middot; Permanent Lights</div>
+      <h2 class="rv d1">Any color. Any pattern. Any night.</h2>
+      <p class="lead rv d2">A clean line of light along your eaves and gables that disappears by day. Then it goes to work: warm white on a quiet Tuesday, holiday colors in December, your team’s colors on game day.</p>
+      <ul class="ticks rv d2">
+        <li>Custom-fit to your home’s exact roofline</li>
+        <li>Themes, patterns, speed and colors, controlled from your phone</li>
+        <li>Blends into the trim during the day</li>
+        <li>One install replaces every seasonal light job</li>
+      </ul>
+      <p class="rv d3"><a href="permanent-lights/" class="btn btn-ghost">Permanent lighting details</a></p>
     </div>
-    <div class="rv d1"><div class="art"><div class="cap">Loaded and gone</div><svg viewBox="0 0 800 450" role="img" aria-label="Animation of a couch, boxes and a chair loaded onto a trailer and hauled away" preserveAspectRatio="xMidYMid slice"><rect width="800" height="450" fill="#0d1016"/><rect y="366" width="800" height="84" fill="#15161b"/><path d="M0 366 h800" stroke="#24252b" stroke-width="2"/><g><g stroke="#9a968f" stroke-width="4" fill="none" stroke-linecap="round"><path d="M290 300 h340"/><path d="M290 300 v-58 M630 300 v-58 M290 242 h340 M290 271 h340 M403 242 v58 M516 242 v58" opacity=".55"/><path d="M630 300 l70 22"/></g><rect x="286" y="300" width="348" height="12" rx="3" fill="#2a2b30"/><g fill="#0d1016" stroke="#9a968f" stroke-width="4"><circle cx="400" cy="340" r="26"/><circle cx="470" cy="340" r="26"/></g><g fill="#9a968f"><circle cx="400" cy="340" r="6"/><circle cx="470" cy="340" r="6"/><circle cx="702" cy="322" r="6"/></g><g><g fill="#4a4034" stroke="#2a241c" stroke-width="2"><rect x="318" y="236" width="150" height="30" rx="8"/><rect x="318" y="262" width="150" height="38" rx="6"/><rect x="306" y="250" width="22" height="50" rx="7"/><rect x="458" y="250" width="22" height="50" rx="7"/></g><animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" keyTimes="0;.06;.18;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.06;.18;1" dur="8s" repeatCount="indefinite"/></g><g><g fill="#6b5236" stroke="#3a2c1d" stroke-width="2"><rect x="492" y="262" width="52" height="38" rx="3"/><path d="M492 272 h52" opacity=".5"/><path d="M518.0 262 v10" opacity=".7"/></g><animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" keyTimes="0;.24;.32;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.24;.32;1" dur="8s" repeatCount="indefinite"/></g><g><g fill="#6b5236" stroke="#3a2c1d" stroke-width="2"><rect x="500" y="222" width="40" height="40" rx="3"/><path d="M500 232 h40" opacity=".5"/><path d="M520.0 222 v10" opacity=".7"/></g><animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" keyTimes="0;.34;.42;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.34;.42;1" dur="8s" repeatCount="indefinite"/></g><g><g fill="#3b4250" stroke="#262b35" stroke-width="2"><rect x="560" y="214" width="16" height="48" rx="4"/><rect x="560" y="252" width="52" height="14" rx="4"/><path d="M566 266 v34 M606 266 v34" stroke-width="5" stroke-linecap="round"/></g><animateTransform attributeName="transform" type="translate" values="0 -240;0 -240;0 0;0 0" keyTimes="0;.46;.56;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.46;.56;1" dur="8s" repeatCount="indefinite"/></g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;560 0;560 0" keyTimes="0;.66;.86;1" dur="8s" repeatCount="indefinite"/></g><g fill="#fff"><path d="M360 330 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="8s" begin="0.00s" repeatCount="indefinite"/></path><path d="M450 350 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="8s" begin="0.12s" repeatCount="indefinite"/></path><path d="M540 325 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="8s" begin="0.24s" repeatCount="indefinite"/></path><path d="M610 345 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3z"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.84;.9;.97;1" dur="8s" begin="0.36s" repeatCount="indefinite"/></path></g></svg></div></div>
+    <div class="rv d1"><div class="stage" id="stage">
+        <div class="stars" data-stars="34"></div>
+        <svg class="house" id="demoHouse" role="img" aria-label="Interactive preview of permanent lights with customizable colors and patterns" preserveAspectRatio="xMidYMax meet"></svg>
+        <div class="now"><span>Now showing&nbsp;<b id="studioNow"></b></span></div>
+      </div>
+      <div class="studio">
+        <div><span class="lbl">Themes</span><div class="chips" id="themes" role="group" aria-label="Light themes"></div></div>
+        <div class="ctl-row">
+          <div><label class="lbl" for="pattern">Pattern</label><select id="pattern"></select></div>
+          <div><label class="lbl" for="speed">Cadence <span id="speedVal">1.0x</span></label><input type="range" id="speed" min="0.3" max="3" step="0.1" value="1"></div>
+        </div>
+        <div><span class="lbl">Colors</span><div class="swatches"><input type="color" id="c0" aria-label="Color 1" value="#ffd9a0"><input type="color" id="c1" aria-label="Color 2" value="#ffd9a0"><input type="color" id="c2" aria-label="Color 3" value="#ffd9a0"></div></div>
+        <div class="chips">
+          <button class="chip" id="showBtn" type="button" aria-pressed="false">Auto-cycle themes</button>
+          <button class="chip" id="dayBtn" type="button" aria-pressed="false">View by day</button>
+          <a class="btn btn-primary" id="bookLook" href="#contact" style="padding:.55rem 1.1rem;font-size:.82rem" data-service="Permanent Lights">Book this look</a>
+        </div>
+        <p class="hint">Illustration for preview. Your installation is designed around your actual home, and colors, patterns and schedules are controlled from your phone.</p>
+      </div></div>
   </div>
 </section>
 
 <section class="sec" id="more">
   <div class="wrap">
-    <div class="eyebrow rv">One call covers it all</div>
-    <h2 class="rv d1">Everything exterior, handled.</h2>
-    <p class="lead rv d2">We handle most work directly. For specialized jobs, we introduce you to trusted local partners and walk the finished job with you.</p>
+    <div class="eyebrow rv">Beyond the big three</div>
+    <h2 class="rv d1">The rest of the exterior.</h2>
+    <p class="lead rv d2">Power washing is ours too. For painting, landscaping and tree work, we introduce you to trusted local partners and walk the finished job with you.</p>
     <div class="grid6"><a class="mini rv d0" href="permanent-lights/"><span class="pill in">In-house</span><h3>Permanent Lights</h3><p>Custom-fit architectural lighting that traces your roofline. Installed once, on every night of the year.</p><span class="go">Learn more &rarr;</span></a><a class="mini rv d1" href="driveway-sealing/"><span class="pill in">In-house</span><h3>Driveway Sealing</h3><p>Cleaned, repaired and sealed to a deep, even finish that protects your driveway and frames your home.</p><span class="go">Learn more &rarr;</span></a><a class="mini rv d2" href="junk-removal/"><span class="pill in">In-house</span><h3>Junk Removal</h3><p>Furniture, appliances and accessible cleanouts, quoted from photos before we load.</p><span class="go">Learn more &rarr;</span></a><a class="mini rv d0" href="power-washing/"><span class="pill in">In-house</span><h3>Power Washing</h3><p>Driveways, walks, patios and garage floors cleaned to an even, bright finish.</p><span class="go">Learn more &rarr;</span></a><a class="mini rv d1" href="painting/"><span class="pill pt">Trusted partner</span><h3>Painting</h3><p>Exterior painting by a vetted local pro we introduce you to.</p><span class="go">Learn more &rarr;</span></a><a class="mini rv d2" href="landscaping/"><span class="pill pt">Trusted partner</span><h3>Landscaping</h3><p>Design and installation from an established Dubuque team.</p><span class="go">Learn more &rarr;</span></a><a class="mini rv d0" href="tree-service/"><span class="pill pt">Trusted partner</span><h3>Tree Service</h3><p>Trimming and removal by experienced local arborists.</p><span class="go">Learn more &rarr;</span></a></div>
   </div>
 </section>
