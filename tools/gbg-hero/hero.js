@@ -53,6 +53,7 @@ function start() {
   };
   const SM = (color, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color, roughness: .95 }, o));
   const envMats = [];
+  const DXP = 8.5, steelL = new THREE.MeshStandardMaterial({ color: 0x1d1e22, roughness: .55, metalness: .4 });
 
   /* ---------------------------------------------------------------- sky */
   const skyU = { top: { value: new THREE.Color() }, bottom: { value: new THREE.Color() } };
@@ -117,12 +118,12 @@ function start() {
   function oak(x, z, s = 1) { const g = new THREE.Group(); const tr = new THREE.Mesh(new THREE.CylinderGeometry(.24 * s, .42 * s, 3.2 * s, 10), trunkM); tr.position.y = 1.6 * s; add(tr, g);
     [[0, 4.6, 0, 2.3], [1.5, 4, .6, 1.7], [-1.4, 4.1, -.5, 1.8], [.2, 5.9, -.3, 1.6], [-.3, 4, 1.4, 1.5], [.6, 4.4, -1.5, 1.5]].forEach(([a, b, c, r], i) => { const m = new THREE.Mesh(blob(r * s, i * 3 + x), leafM[i % 3]); m.position.set(a * s, b * s, c * s); add(m, g); });
     g.position.set(x, 0, z); g.rotation.y = z; scene.add(g); }
-  [[-17, -6, 1.5], [-21, 4, 1.2], [-14, -15, 1.7], [-2, -17, 1.6], [8, -15, 1.4], [18, -12, 1.7], [22, -2, 1.3], [-30, -12, 1.9], [30, -16, 1.8], [-36, 6, 1.4], [36, 4, 1.5], [-9, -22, 1.5], [14, -24, 1.9], [-44, -22, 2], [46, -26, 2]].forEach(a => pine(...a));
+  [[-19, -8, 1.5], [-23, 4, 1.2], [-14, -15, 1.7], [-2, -17, 1.6], [8, -15, 1.4], [18, -12, 1.7], [22, -2, 1.3], [-30, -12, 1.9], [30, -16, 1.8], [-36, 6, 1.4], [36, 4, 1.5], [-9, -22, 1.5], [14, -24, 1.9], [-44, -22, 2], [46, -26, 2]].forEach(a => pine(...a));
   [[-36, -2, 1.25], [24, 9, 1.1], [-33, 16, 1.3], [-26, -24, 1.4], [38, -8, 1.3]].forEach(a => oak(...a));
   const bushM = [SM(0x3f6b3a), SM(0x35603a), SM(0x4a7740)], mulch = SM(0x3a2c22);
   function shrub(x, z, r, i) { [[0, 0, 1], [r * .75, .05, .72], [-r * .7, -.05, .78]].forEach(([dx, dz, k], j) => { const b = new THREE.Mesh(blob(r * k, i * 5 + j * 2), bushM[(i + j) % 3]); b.position.set(x + dx, r * k * .62, z + dz); b.scale.y = .8; add(b); }); }
-  [[-7.2, 4.5, .7], [-.2, 4.5, .68], [2.3, 4.4, .78], [-8.9, 1.6, .75], [-8.9, -2.5, .8]].forEach(([x, z, r], i) => shrub(x, z, r, i));
-  [[-6.6, 4.6, 3.6, 1.5], [1.2, 4.6, 5, 1.5]].forEach(([x, z, w, d]) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), mulch); m.rotation.x = -Math.PI / 2; m.position.set(x, .025, z); add(m, scene, false); });
+  [[-6.9, 4.3, .62], [-.1, 4.3, .6], [1.9, 4.3, .66], [-9, 1.4, .75], [-9, -2.5, .8]].forEach(([x, z, r], i) => shrub(x, z, r, i));
+  [[-6.6, 4.7, 3.8, 1.7], [1.2, 4.7, 5.2, 1.7]].forEach(([x, z, w, d]) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), mulch); m.rotation.x = -Math.PI / 2; m.position.set(x, .025, z); add(m, scene, false); });
 
   /* ---------------------------------------------------------------- house */
   const wallM = TM(paint(64, 64, (g, w, h) => { g.fillStyle = '#e9e3d7'; g.fillRect(0, 0, w, h); speck(g, w, h, 500, 190, 245, .25); for (let y = 0; y < h; y += 16) { g.fillStyle = 'rgba(60,50,40,.34)'; g.fillRect(0, y, w, 2); g.fillStyle = 'rgba(255,255,255,.5)'; g.fillRect(0, y + 2, w, 1.5); } }));
@@ -185,6 +186,72 @@ function start() {
   const walk2 = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.4), walk.material); walk2.rotation.x = -Math.PI / 2; walk2.position.set(-3, .02, 7.2); add(walk2, scene, false);
   // mailbox
   box(.14, 1.1, .14, trunkM, 3.2, .55, 20); box(.5, .32, .3, M(0x22242a), 3.2, 1.2, 20);
+
+  /* ---------------------------------------------------------------- landscaping: the part a trusted partner builds */
+  const paverTex = paint(64, 64, (g, w, h) => { g.fillStyle = '#7d776a'; g.fillRect(0, 0, w, h); for (let y = 0; y < h; y += 16) for (let x = -16; x < w; x += 32) { const v = 150 + Math.random() * 40; g.fillStyle = `rgb(${v},${v * .96},${v * .88})`; g.fillRect(x + (y / 16 % 2) * 16 + 1, y + 1, 30, 14); } speck(g, w, h, 400, 90, 170, .3); });
+  const flat = (geo, mat, x, y, z, ry = 0) => { const m = new THREE.Mesh(geo, mat); m.rotation.x = -Math.PI / 2; m.rotation.z = ry; m.position.set(x, y, z); add(m, scene, false); return m; };
+  const tiled = (w, d, rx, rz) => { const tx = paverTex.clone(); tx.needsUpdate = true; tx.repeat.set(rx, rz); return new THREE.MeshStandardMaterial({ map: tx, roughness: .9 }); };
+  walk.material = tiled(1.5, 6.6, 1.5, 6.6); walk2.material = tiled(1.5, 1.4, 1.5, 1.4);
+
+  // fountain court in the front lawn
+  const FX = -10.5, FZ = 13.5, stone = SM(0xb9b2a2, { roughness: .8 }), stoneD = SM(0x9a9384, { roughness: .85 });
+  const ringTex = paverTex.clone(); ringTex.needsUpdate = true; ringTex.repeat.set(9, 9);
+  flat(new THREE.CircleGeometry(4.6, 48), new THREE.MeshStandardMaterial({ map: ringTex, roughness: .9 }), FX, .03, FZ);
+  flat(new THREE.RingGeometry(4.6, 5.7, 48), mulch, FX, .028, FZ);
+  flat(new THREE.PlaneGeometry(1.6, 6.6), tiled(1.6, 6.6, 1.6, 6.6), -6.2, .026, 9.6, -.92);
+  const lathe = (pts, mat, y = 0) => { const m = new THREE.Mesh(new THREE.LatheGeometry(pts.map(([r, h]) => new THREE.Vector2(r, h)), 40), mat); m.position.set(FX, y, FZ); m.material.side = THREE.DoubleSide; return add(m); };
+  lathe([[2.5, 0], [2.6, .08], [2.6, .62], [2.48, .7], [2.3, .7], [2.24, .62], [2.24, .12]], stone);
+  const waterM = new THREE.MeshStandardMaterial({ color: 0x2f6f8f, roughness: .06, metalness: .5, envMap: envTex, transparent: true, opacity: .9, emissive: 0x3aa6d8, emissiveIntensity: 0 }); envMats.push(waterM);
+  flat(new THREE.CircleGeometry(2.26, 40), waterM, FX, .5, FZ);
+  lathe([[.42, .1], [.3, .5], [.2, 1.1], [.26, 1.25], [1.15, 1.5], [1.2, 1.62], [1.08, 1.62], [.3, 1.42], [.18, 1.6], [.14, 2.1], [.2, 2.2], [.66, 2.38], [.7, 2.48], [.6, 2.48], [.16, 2.36], [.1, 2.75], [.16, 2.82], [0, 2.9]], stoneD);
+  flat(new THREE.CircleGeometry(1.08, 32), waterM, FX, 1.58, FZ); flat(new THREE.CircleGeometry(.6, 24), waterM, FX, 2.45, FZ);
+  // falling water: droplets arc from each bowl to the one below
+  const DROPS = 240, dPos = new Float32Array(DROPS * 3), dropGeo = new THREE.BufferGeometry(); dropGeo.setAttribute('position', new THREE.BufferAttribute(dPos, 3));
+  const drops = new THREE.Points(dropGeo, new THREE.PointsMaterial({ color: 0xdff3ff, size: .2, map: glowTex, transparent: true, opacity: .75, depthWrite: false }));
+  drops.frustumCulled = false; scene.add(drops);
+  const dSeed = [...Array(DROPS)].map((_, i) => ({ a: i * 2.399, ph: Math.random(), tier: i % 3 }));
+  const TIER = [[.12, 2.86, .5, 2.47, .5], [.66, 2.45, 1.02, 1.6, .25], [1.16, 1.58, 1.75, .52, .2]];   // r0, y0, r1, y1, lift
+  const fountainL = new THREE.PointLight(0x7fd4ff, 0, 14, 1.5); fountainL.position.set(FX, 1.2, FZ); scene.add(fountainL);
+
+  // flowers: one instanced mesh, thousands of petals would be overkill, a few hundred reads as full beds
+  const FLOWERS = [], petal = [0xffffff, 0xf6a6c8, 0xb388eb, 0xffd166, 0xff6b6b, 0xffffff];
+  const bed = (n, fn) => { for (let i = 0; i < n; i++) { const [x, z] = fn(i / n, i); FLOWERS.push([x + (Math.random() - .5) * .3, .16 + Math.random() * .16, z + (Math.random() - .5) * .3, petal[(i * 7 + (i >> 2)) % petal.length]]); } };
+  bed(150, (u) => { const a = u * Math.PI * 2, r = 4.85 + Math.random() * .6; return [FX + Math.cos(a) * r, FZ + Math.sin(a) * r]; });
+  bed(60, (u) => [-8.3 + u * 3.3, 5.05 + Math.random() * .25]); bed(80, (u) => [-1.2 + u * 4.8, 5.05 + Math.random() * .25]);
+  bed(70, (u) => [-2 + u * 6.2, 8.35 + Math.random() * .2]); bed(50, (u) => [13.9 + Math.random() * .5, -3 + u * 7.5]);
+  const stemI = new THREE.InstancedMesh(blob(.2, 3, 8), SM(0x3d6d38), FLOWERS.length), petI = new THREE.InstancedMesh(new THREE.SphereGeometry(.1, 8, 6), new THREE.MeshStandardMaterial({ roughness: .7 }), FLOWERS.length);
+  const mtx = new THREE.Matrix4(), col = new THREE.Color();
+  FLOWERS.forEach(([x, y, z, c], i) => { mtx.makeTranslation(x, .1, z); stemI.setMatrixAt(i, mtx); mtx.makeTranslation(x, y + .12, z); petI.setMatrixAt(i, mtx); petI.setColorAt(i, col.set(c)); });
+  stemI.receiveShadow = petI.receiveShadow = true; scene.add(stemI, petI);
+  flat(new THREE.PlaneGeometry(6.6, .7), mulch, 1.1, .024, 8.4); flat(new THREE.PlaneGeometry(1, 8), mulch, 14.1, .024, .7);
+
+  // clipped hedges, columnar evergreens, a red maple and boxwood balls
+  const hedgeM = SM(0x2f5a33), cedarM = [SM(0x2d5a35), SM(0x275030)], mapleM = [SM(0x9b2f2a), SM(0xb23a2e), SM(0x7f2523)];
+  const hedge = (x0, z0, x1, z1, n, r = .62) => { for (let i = 0; i < n; i++) { const u = i / (n - 1), b = new THREE.Mesh(blob(r, i * 2.3, 12), hedgeM); b.position.set(lerp(x0, x1, u), r * .78, lerp(z0, z1, u)); b.scale.set(1.15, .95, 1.15); add(b); } };
+  hedge(-16.5, -4, -16.5, 20, 26); hedge(18.5, -4, 18.5, 17, 22); hedge(-16.5, 20, -1, 20, 17, .55);
+  const cedar = (x, z, s = 1) => { const m = new THREE.Mesh(blob(.8 * s, x + z, 14), cedarM[Math.abs(Math.round(x)) % 2]); m.scale.set(.62, 2.6, .62); m.position.set(x, 2 * s, z); add(m); const tr = new THREE.Mesh(new THREE.CylinderGeometry(.09, .12, .5, 8), trunkM); tr.position.set(x, .2, z); add(tr); };
+  [[-8.9, 4.7, 1.1], [3.4, 4.6, 1], [13.7, 4.7, 1.05], [-5.4, 7.2, .8], [-.6, 7.2, .8]].forEach(a => cedar(...a));
+  const maple = (x, z, s = 1) => { const g = new THREE.Group(); const tr = new THREE.Mesh(new THREE.CylinderGeometry(.12 * s, .2 * s, 2 * s, 8), trunkM); tr.position.y = s; tr.rotation.z = .08; add(tr, g);
+    [[0, 2.6, 0, 1.3], [.9, 2.3, .3, 1], [-.9, 2.35, -.2, 1.05], [.1, 2.2, .9, .95], [0, 3.3, -.2, .9]].forEach(([a, b, c, r], i) => { const m = new THREE.Mesh(blob(r * s, i * 4 + x, 14), mapleM[i % 3]); m.position.set(a * s, b * s, c * s); m.scale.y = .78; add(m, g); }); g.position.set(x, 0, z); scene.add(g); };
+  maple(16.2, 11.5, 1.15); maple(-14, 6.5, 1);
+  flat(new THREE.CircleGeometry(1.5, 32), mulch, 16.2, .024, 11.5); flat(new THREE.CircleGeometry(1.3, 32), mulch, -14, .024, 6.5);
+  [[15.1, 12.4, .5], [17.4, 12.1, .45], [16.3, 10.2, .48], [-13, 7.6, .45], [-15, 7.3, .42]].forEach(([x, z, r], i) => { const b = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 14), hedgeM); b.position.set(x, r * .8, z); add(b); });
+
+  // entry pillars at the street and low lights along the drive and the walk
+  const pathPts = [];
+  [[DXP - 5, 19.4], [DXP + 5, 19.4]].forEach(([x, z]) => { box(.95, 1.2, .95, stoneM, x, .6, z); box(1.15, .14, 1.15, trimM, x, 1.27, z); box(.34, .44, .34, lampM, x, 1.56, z); box(.44, .06, .44, steelL, x, 1.81, z); pathPts.push([x, 1.56, z]); });
+  [[4, 16], [4, 12.5], [4, 9.2], [13, 16], [13, 12.5], [13, 9.2], [-.6, 8.4], [-2.2, 6.6], [-3.8, 8.3], [-7.2, 10.6], [-5.5, 11.6], [FX + 4.3, FZ - 3.2], [FX - 4.6, FZ + 3], [FX + 3.2, FZ + 4.4], [FX - 3.4, FZ - 4.4]].forEach(([x, z]) => { box(.05, .42, .05, steelL, x, .21, z); box(.2, .05, .2, steelL, x, .45, z); box(.1, .08, .1, lampM, x, .39, z); pathPts.push([x, .36, z]); });
+  [[-4.1, 2.3, 5.9], [-1.9, 2.3, 5.9], [8.5, 2.9, 4.2]].forEach(a => pathPts.push(a));
+  const pGeo = new THREE.BufferGeometry(); pGeo.setAttribute('position', new THREE.Float32BufferAttribute(pathPts.flat(), 3));
+  const pathGlow = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xffd9a0, size: 2.4, map: glowTex, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false }));
+  pathGlow.frustumCulled = false; scene.add(pathGlow);
+
+  // a proper front porch, shutters and a stone skirt on the street side
+  const shutterM = M(0x23262c, { flatShading: false });
+  [[-7.55, 4.5, 3.56], [-5.65, 4.5, 3.56], [-7.55, 1.7, 3.56], [-5.65, 1.7, 3.56], [-4.1, 4.5, 5.76], [-1.9, 4.5, 5.76]].forEach(([x, y, z]) => box(.36, 1.95, .06, shutterM, x, y, z, house));
+  box(3.6, .2, 1.7, trimM, -3, 3.02, 6.5, house); box(3.8, .1, 1.9, roofM, -3, 3.17, 6.5, house);
+  [-4.5, -1.5].forEach(x => { const c = new THREE.Mesh(new THREE.CylinderGeometry(.13, .15, 2.72, 16), trimM); c.position.set(x, 1.56, 7.15); add(c, house); box(.4, .12, .4, trimM, x, .26, 7.15, house); box(.4, .1, .4, trimM, x, 2.9, 7.15, house); });
+  box(12.2, 1.1, .12, stoneM, -2, .8, 3.52, house); box(9.05, .9, .1, stoneM, 8.5, .45, -4.02, house);
 
   /* ---------------------------------------------------------------- driveway: tired, then sealed */
   const DX = 8.5, DZ0 = 4.1, DZ1 = 20.6, DW = 8.4, DL = DZ1 - DZ0;
@@ -334,7 +401,7 @@ function start() {
     [0.46, [8.5, 27, 21.5], [8.5, 0, 12]],
     [0.58, [18, 9.5, 30], [8, .6, 10.5]],
     [0.68, [-8, 4.4, 34], [1, 4.6, 0]],
-    [0.84, [8, 3.5, 32], [1.5, 5, 0]],
+    [0.84, [10.5, 3.8, 33], [2.5, 5, 0]],
     [0.93, [2, 7, 46], [1.5, 5.5, 0]],
     [1.00, [-4, 11, 66], [1.5, 9, 0]]
   ].map(([p, a, b]) => [p, new THREE.Vector3(...a), new THREE.Vector3(...b)]);
@@ -397,6 +464,10 @@ function start() {
     sun.position.set(-250, lerp(56, -40, n), -420); sun.material.opacity = 1 - smooth(range(.5, .9, n));
     moon.material.opacity = smooth(range(.6, 1, n));
     stars.material.opacity = smooth(range(.55, 1, n)) * .95; town.material.opacity = smooth(range(.35, 1, n)) * .9;
+    for (let i = 0; i < DROPS; i++) { const d = dSeed[i], [r0, y0, r1, y1, lift] = TIER[d.tier], u = (T * (.9 + d.tier * .15) + d.ph) % 1, r = lerp(r0, r1, u);
+      dPos[i * 3] = FX + Math.cos(d.a) * r; dPos[i * 3 + 1] = lerp(y0, y1, u * u) + Math.sin(Math.PI * u) * lift; dPos[i * 3 + 2] = FZ + Math.sin(d.a) * r; }
+    dropGeo.attributes.position.needsUpdate = true;
+    const dusk = smooth(range(.3, .8, n)); pathGlow.material.opacity = dusk * .95; fountainL.intensity = dusk * 9; waterM.emissiveIntensity = dusk * .55;
     lampM.emissiveIntensity = smooth(range(.3, .8, n)) * 2.2; envMats.forEach(m => { m.envMapIntensity = lerp(1, .1, n); });
     glassM.emissiveIntensity = .02 + smooth(range(.3, .9, n)) * 1.5;
 
