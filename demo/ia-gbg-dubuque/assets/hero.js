@@ -13,7 +13,7 @@ const shots = [...document.querySelectorAll('.shot')];
 const SHOW = [[-1, .085], [.15, .375], [.42, .605], [.665, .905], [.945, 2]];   // scroll windows for each text panel
 const CHAPTER = [[.12, .40], [.40, .63], [.63, .93]];
 // service pages show one act of the film: data-act on #film maps the page scroll onto that stretch
-const ACTS = { junk: [.14, .385], seal: [.405, .605], lights: [.63, .86] }, ACT = ACTS[film.dataset.act];
+const ACTS = { junk: [.165, .385], seal: [.405, .605], lights: [.63, .86] }, ACT = ACTS[film.dataset.act];
 const actMap = v => ACT ? ACT[0] + (ACT[1] - ACT[0]) * v : v;
 
 /* ------------------------------------------------------------------ renderer */
@@ -457,8 +457,9 @@ function start() {
 
   const KEYS = [
     [0.00, [-25, 12, 41], [2.5, 3.6, 4]],
-    [0.10, [-16, 8.5, 40], [3.5, 3.2, 6]],
-    [0.19, [19, 4.2, 33], [3.5, 1.7, 16]],
+    [0.07, [-17, 10.5, 42], [3, 3.3, 6]],
+    [0.14, [0, 7.5, 41], [3.4, 2.4, 11]],
+    [0.215, [19, 4.2, 33], [3.5, 1.7, 16]],
     [0.30, [21, 5, 34], [5, 1.7, 19]],
     [0.38, [30, 7.5, 37], [17, 1.6, 22]],
     [0.46, [8.5, 27, 21.5], [8.5, 0, 12]],
@@ -506,7 +507,7 @@ function start() {
     requestAnimationFrame(frame);
     if (!visible) return;
     const dt = Math.min(clock.getDelta(), .05), T = clock.elapsedTime;
-    p += (target - p) * (1 - Math.pow(.0012, dt));           // eased scroll, frame-rate independent
+    p += (target - p) * (1 - Math.pow(.006, dt));           // eased scroll, frame-rate independent
     smx += (mx - smx) * .05; smy += (my - smy) * .05;
 
     // camera
@@ -603,6 +604,7 @@ function start() {
     $('#clock').textContent = hh + ':' + String(mins % 60).padStart(2, '0') + (mins < 720 ? ' AM' : ' PM');
     $('#cue').classList.toggle('off', p > actMap(0) + (ACT ? .012 : .03));
   }
+  try { renderer.compile(scene, camera); } catch (e) {}   // build every shader up front so the first scroll does not hitch
   frame();
 }
 
