@@ -213,6 +213,7 @@ function start() {
   const TIER = [[.03, .72, .62, .08, .75]];   // r0, y0, r1, y1, lift
   const fountainL = new THREE.PointLight(0x7fd4ff, 0, 10, 1.5); fountainL.position.set(FX, .9, FZ); scene.add(fountainL);
 
+  flat(new THREE.PlaneGeometry(1.4, 5.6), tiled(1.4, 5.6, 1.4, 5.6), -5.23, .026, 9.82, -.89);
   // flowers: one instanced mesh, thousands of petals would be overkill, a few hundred reads as full beds
   const FLOWERS = [], petal = [0xffffff, 0xf6a6c8, 0xb388eb, 0xffd166, 0xff6b6b, 0xffffff];
   const bed = (n, fn) => { for (let i = 0; i < n; i++) { const [x, z] = fn(i / n, i); FLOWERS.push([x + (Math.random() - .5) * .3, .16 + Math.random() * .16, z + (Math.random() - .5) * .3, petal[(i * 7 + (i >> 2)) % petal.length]]); } };
@@ -269,7 +270,7 @@ function start() {
   // entry pillars at the street and low lights along the drive and the walk
   const pathPts = [];
   [[DXP - 5, 19.4], [DXP + 5, 19.4]].forEach(([x, z]) => { box(.95, 1.2, .95, stoneM, x, .6, z); box(1.15, .14, 1.15, trimM, x, 1.27, z); box(.34, .44, .34, lampM, x, 1.56, z); box(.44, .06, .44, steelL, x, 1.81, z); pathPts.push([x, 1.56, z]); });
-  [[4, 16], [4, 12.5], [4, 9.2], [13, 16], [13, 12.5], [13, 9.2], [-.6, 8.4], [-2.2, 6.6], [-3.8, 8.3], [-7.2, 10.6], [-5.5, 11.6], [FX + 3.6, FZ - .6], [FX - 3.4, FZ + 1.4], [FX + 1.2, FZ + 3.4], [-15.3, 3.9], [-10, -.9]].forEach(([x, z]) => { box(.05, .42, .05, steelL, x, .21, z); box(.2, .05, .2, steelL, x, .45, z); box(.1, .08, .1, lampM, x, .39, z); pathPts.push([x, .36, z]); });
+  [[4, 16], [4, 12.5], [4, 9.2], [13, 16], [13, 12.5], [13, 9.2], [-.6, 8.4], [-2.2, 6.6], [-3.4, 9.7], [-4.72, 8.06], [-5.74, 11.58], [-7.06, 9.94], [FX + 3.6, FZ - .6], [FX - 3.4, FZ + 1.4], [FX + 1.2, FZ + 3.4], [-15.3, 3.9], [-10, -.9]].forEach(([x, z]) => { box(.05, .42, .05, steelL, x, .21, z); box(.2, .05, .2, steelL, x, .45, z); box(.1, .08, .1, lampM, x, .39, z); pathPts.push([x, .36, z]); });
   [[-4.1, 2.3, 5.9], [-1.9, 2.3, 5.9], [8.5, 2.9, 4.2]].forEach(a => pathPts.push(a));
   const pGeo = new THREE.BufferGeometry(); pGeo.setAttribute('position', new THREE.Float32BufferAttribute(pathPts.flat(), 3));
   const pathGlow = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xffd9a0, size: 2.4, map: glowTex, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false }));
@@ -421,6 +422,36 @@ function start() {
   });
 
   /* ---------------------------------------------------------------- camera path */
+  /* ---------------------------------------------------------------- people: a three man crew by day, the owners by night */
+  const cap = (r, l) => new THREE.CapsuleGeometry(r, l, 4, 10), skinM = SM(0xd9a47c), shoeM = SM(0x1a1a1c);
+  const person = (shirt, pants, hat) => {
+    const g = new THREE.Group(); scene.add(g); const sM = SM(shirt), pM = SM(pants);
+    const part = (geo, mat, x, y, z, par = g) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); return add(m, par); };
+    part(cap(.17, .36), sM, 0, 1.16, 0).scale.z = .75; part(cap(.16, .08), pM, 0, .9, 0).scale.z = .8;
+    part(new THREE.SphereGeometry(.15, 16, 12), skinM, 0, 1.63, 0);
+    if (hat) { part(new THREE.CylinderGeometry(.155, .16, .1, 16), SM(hat), 0, 1.74, 0); part(new THREE.BoxGeometry(.22, .025, .16), SM(hat), 0, 1.7, .17); }
+    else part(new THREE.SphereGeometry(.158, 16, 12, 0, 6.3, 0, 1.5), SM(0x3a2a1e), 0, 1.65, -.01);
+    const leg = sx => { const th = new THREE.Group(); th.position.set(sx * .1, .86, 0); g.add(th); part(cap(.075, .3), pM, 0, -.21, 0, th);
+      const sh = new THREE.Group(); sh.position.y = -.43; th.add(sh); part(cap(.065, .3), pM, 0, -.2, 0, sh); part(new THREE.BoxGeometry(.12, .08, .25), shoeM, 0, -.4, .05, sh); return [th, sh]; };
+    const arm = sx => { const a = new THREE.Group(); a.position.set(sx * .24, 1.4, 0); g.add(a); part(cap(.055, .44), sM, 0, -.26, 0, a); part(new THREE.SphereGeometry(.062, 10, 8), skinM, 0, -.55, 0, a); return a; };
+    const [thL, shL] = leg(-1), [thR, shR] = leg(1);
+    return { g, thL, shL, thR, shR, aL: arm(-1), aR: arm(1), ph: 0, pos: new THREE.Vector3(), set: false };
+  };
+  const pose = (P, amp, carry) => { const s = Math.sin(P.ph) * .6 * amp; P.thL.rotation.x = s; P.thR.rotation.x = -s; P.shL.rotation.x = Math.max(0, s) * .9; P.shR.rotation.x = Math.max(0, -s) * .9;
+    P.aL.rotation.x = carry ? -1.15 : -s * .8; P.aR.rotation.x = carry ? -1.15 : s * .8; };
+  const sit = (P, x, z, ry) => { P.g.position.set(x, -.44, z); P.g.rotation.y = ry; P.thL.rotation.x = P.thR.rotation.x = -1.45; P.shL.rotation.x = P.shR.rotation.x = 1.4; P.aL.rotation.x = P.aR.rotation.x = -.7; };
+  const moveTo = (P, x, z, dt, rate, face) => { if (!P.set || Math.hypot(x - P.pos.x, z - P.pos.z) > 14) { P.pos.set(x, 0, z); P.set = true; }
+    const ox = P.pos.x, oz = P.pos.z, k = 1 - Math.exp(-dt * rate); P.pos.x += (x - ox) * k; P.pos.z += (z - oz) * k;
+    const vx = P.pos.x - ox, vz = P.pos.z - oz, d = Math.hypot(vx, vz); P.ph += d * 4.6; P.g.position.set(P.pos.x, 0, P.pos.z);
+    if (face !== undefined) P.g.rotation.y = face; else if (d > .004) P.g.rotation.y = Math.atan2(vx, vz); return clamp(d / Math.max(dt, .001) / 1.4); };
+  const crew = [0, 1, 2].map(() => person(0xe36b1e, 0x26282e, 0x17181b));
+  // tools for the sealing act: squeegee handle, edging brush, bucket
+  { const h = box(.05, .05, 1.42, steelL, 0, .62, .48, squeegee); h.rotation.x = -.835; }
+  const brush = new THREE.Group(); crew[1].g.add(brush); { const h = box(.04, 1.5, .04, steelL, 0, .78, .5, brush); h.rotation.x = .45; box(.34, .08, .1, shoeM, 0, .06, .83, brush); }
+  const bucket = new THREE.Mesh(new THREE.CylinderGeometry(.17, .14, .3, 14), SM(0x1b1d22)); bucket.position.set(.3, .72, .12); add(bucket, crew[2].g);
+  const owners = [person(0xe9e2d0, 0x3a4660), person(0x5b7fa6, 0x2b2d33)], walker = person(0x7c8a5c, 0x33353b);
+  const WALK = [[-3, 7.9], [-3.05, 8.5], [-7.2, 11.5], [-8.6, 10.9]], seg = WALK.slice(1).map((b, i) => Math.hypot(b[0] - WALK[i][0], b[1] - WALK[i][1])), walkLen = seg.reduce((a, b) => a + b, 0);
+
   const KEYS = [
     [0.00, [-25, 12, 41], [2.5, 3.6, 4]],
     [0.10, [-16, 8.5, 40], [3.5, 3.2, 6]],
@@ -446,6 +477,8 @@ function start() {
   const SKY = { top: [C(0x3f6ea8), C(0x2b2f6e), C(0x04060e)], bottom: [C(0xf3b27a), C(0xe26f5a), C(0x131a36)] };
   const SUNC = [C(0xffd2a0), C(0xff9a6a), C(0xff7a50)], HEMS = [C(0xbcd4ff), C(0x8f86c8), C(0x2a3560)], HEMG = [C(0x4a4030), C(0x3a2c34), C(0x0c0e16)];
   const tmp = new THREE.Color();
+  const DAYT = C(0x2f74c8), DAYB = C(0xbfe0f5), DAYC = C(0xfff4e2), DAYH = C(0xd6e6ff), DAYSUN = new THREE.Vector3(-30, 62, 34);
+  const CLOCK = [[0, 540], [.39, 630], [.43, 780], [.575, 870], [.64, 1050], [.74, 1230], [1, 1275]];
   const mix3 = (out, arr, n) => n < .5 ? out.lerpColors(arr[0], arr[1], n * 2) : out.lerpColors(arr[1], arr[2], (n - .5) * 2);
 
   /* ---------------------------------------------------------------- scroll, pointer, loop */
@@ -482,15 +515,15 @@ function start() {
     camera.position.copy(cp); camera.lookAt(ct);
 
     // time of day
-    const n = smooth(range(.555, .72, p));
-    mix3(skyU.top.value, SKY.top, n); mix3(skyU.bottom.value, SKY.bottom, n);
+    const n = smooth(range(.6, .74, p)), day = 1 - smooth(range(.55, .64, p));
+    mix3(skyU.top.value, SKY.top, n); mix3(skyU.bottom.value, SKY.bottom, n); skyU.top.value.lerp(DAYT, day); skyU.bottom.value.lerp(DAYB, day);
     scene.fog.color.copy(skyU.bottom.value);
-    sunL.position.set(lerp(-46, -70, n), lerp(24, -4, n), lerp(38, 10, n));
-    sunL.intensity = 3.4 * (1 - smooth(range(.1, .75, n))); mix3(sunL.color, SUNC, n);
+    sunL.position.set(lerp(-46, -70, n), lerp(24, -4, n), lerp(38, 10, n)).lerp(DAYSUN, day);
+    sunL.intensity = 3.4 * (1 - smooth(range(.1, .75, n))); mix3(sunL.color, SUNC, n); sunL.color.lerp(DAYC, day); sunL.intensity = lerp(sunL.intensity, 3.9, day);
     moonL.intensity = .9 * smooth(range(.5, 1, n));
-    hemi.intensity = lerp(1.5, .5, n); mix3(hemi.color, HEMS, n); mix3(hemi.groundColor, HEMG, n);
-    renderer.toneMappingExposure = lerp(1.3, 1.05, n);
-    sun.position.set(-250, lerp(56, -40, n), -420); sun.material.opacity = 1 - smooth(range(.5, .9, n));
+    hemi.intensity = lerp(1.5, .5, n); mix3(hemi.color, HEMS, n); mix3(hemi.groundColor, HEMG, n); hemi.color.lerp(DAYH, day);
+    renderer.toneMappingExposure = lerp(lerp(1.3, 1.05, n), 1.12, day);
+    sun.position.set(-250, lerp(56, -40, n) + day * 190, -420); sun.material.opacity = 1 - smooth(range(.5, .9, n));
     moon.material.opacity = smooth(range(.6, 1, n));
     stars.material.opacity = smooth(range(.55, 1, n)) * .95; town.material.opacity = smooth(range(.35, 1, n)) * .9;
     for (let i = 0; i < DROPS; i++) { const d = dSeed[i], [r0, y0, r1, y1, lift] = TIER[d.tier], u = (T * (.9 + d.tier * .15) + d.ph) % 1, r = lerp(r0, r1, u);
@@ -498,10 +531,11 @@ function start() {
     dropGeo.attributes.position.needsUpdate = true;
     if (!reduced) seat.rotation.x = Math.sin(T * 1.3) * .07;
     const flick = reduced ? 1 : .8 + .2 * Math.sin(T * 11) * Math.sin(T * 7.3);
-    flames.forEach((f, k) => { const s = reduced ? 1 : 1 + .16 * Math.sin(T * (9 + k * 2.3) + k); f.scale.set(1, s, 1); f.position.y = .5 + f.userData.h * s / 2; f.rotation.y = T * (1 + k * .3); });
-    fireL.intensity = (4 + n * 22) * flick; fireGlow.material.opacity = (.3 + n * .45) * flick;
+    const ember = smooth(range(.15, .7, n));
+    flames.forEach((f, k) => { const s = reduced ? 1 : 1 + .16 * Math.sin(T * (9 + k * 2.3) + k); const s2 = s * ember; f.visible = ember > .02; f.scale.set(ember, s2, ember); f.position.y = .5 + f.userData.h * s2 / 2; f.rotation.y = T * (1 + k * .3); });
+    fireL.intensity = ember * 34 * flick; fireGlow.material.opacity = ember * .8 * flick; fireGlow.scale.setScalar(4.4 + flick);
     for (let k = 0; k < EMB; k++) { const u = (T * .32 + k / EMB) % 1; ePos[k * 3] = PX + Math.sin(k * 5 + u * 4) * (.12 + u * .4); ePos[k * 3 + 1] = .9 + u * 2.6; ePos[k * 3 + 2] = PZ + Math.cos(k * 3 + u * 3) * (.12 + u * .4); }
-    eGeo.attributes.position.needsUpdate = true; embers.material.opacity = .9;
+    eGeo.attributes.position.needsUpdate = true; embers.material.opacity = ember * .95;
     const dusk = smooth(range(.3, .8, n)); pathGlow.material.opacity = dusk * .95; fountainL.intensity = dusk * 9; waterM.emissiveIntensity = dusk * .55;
     lampM.emissiveIntensity = smooth(range(.3, .8, n)) * 2.2; envMats.forEach(m => { m.envMapIntensity = lerp(1, .1, n); });
     glassM.emissiveIntensity = .02 + smooth(range(.3, .9, n)) * 1.5;
@@ -511,9 +545,9 @@ function start() {
     rig.position.x = dx; wheels.forEach(w => { w.rotation.z = -dx / .44; });
     const K = items.length;
     items.forEach((it, i) => {
-      const e = smooth(clamp((load - i / K * .72) / .28));
-      it.g.position.set(lerp(it.start[0], it.slot[0], e) + dx * (e >= 1 ? 1 : 0), lerp(it.start[1], it.slot[1], e) + Math.sin(Math.PI * e) * (2.6 + (i % 3) * .5), lerp(it.start[2], it.slot[2], e));
-      it.g.rotation.y = lerp(it.ry0, it.ry1, e); it.g.rotation.z = Math.sin(Math.PI * e) * (i % 2 ? .5 : -.4);
+      const e = smooth(clamp((load - i / K * .82) / .17)); it.e = e;
+      it.g.position.set(lerp(it.start[0], it.slot[0], e) + dx * (e >= 1 ? 1 : 0), lerp(it.start[1], it.slot[1], e) + Math.sin(Math.PI * e) * (1.05 + (i % 3) * .12) + Math.min(e * 6, 1 - e > .001 ? 1 : 0) * .0, lerp(it.start[2], it.slot[2], e));
+      it.g.rotation.y = lerp(it.ry0, it.ry1, e); it.g.rotation.z = Math.sin(Math.PI * e) * (i % 2 ? .14 : -.12);
     });
 
     // act two: the fresh coat runs down the drive
@@ -532,6 +566,28 @@ function start() {
     bGeo.attributes.color.needsUpdate = true;
     tmp.setRGB(r / N, g / N, b / N); wash.forEach(l => { l.color.copy(tmp); l.intensity = on * 26; });
 
+    // the crew: carry the pile, then seal the drive
+    const loading = leave < .04 && p < .4, sealing = p > .405 && p < .62;
+    brush.visible = bucket.visible = sealing;
+    crew.forEach((P, w) => {
+      P.g.visible = loading || sealing; if (!P.g.visible) { P.set = false; return; }
+      if (sealing) { const z = Math.min(sz + [1.15, 2.7, 3.8][w], 23.2), x = [DX, DX - DW / 2 + .55, DX + DW / 2 - .7][w]; P.ph = sz * 5 + w * 2;
+        P.pos.set(x, 0, z); P.set = true; P.g.position.copy(P.pos); P.g.rotation.y = Math.PI; pose(P, seal > .001 && seal < .999 ? .6 : 0, w < 2); if (w === 2) P.aL.rotation.x = 0; return; }
+      let tx = TX - 1.6 + w * 1.6, tz = TZ - 2.5, carry = false, rate = 5;
+      const mine = items.filter((_, i) => i % 3 === w), cur = mine.find(it => it.e > 0 && it.e < 1), next = mine.find(it => it.e === 0);
+      if (cur) { const u = Math.min(cur.e, .8); tx = lerp(cur.start[0], cur.slot[0], u); tz = lerp(cur.start[2], cur.slot[2], u) - .45; carry = true; rate = 12; }
+      else if (next) { tx = next.start[0] - .55; tz = next.start[2] - .35; }
+      pose(P, reduced ? 0 : moveTo(P, tx, tz, dt, rate), carry);
+    });
+    // the owners: two by the fire, one strolling out to the pond
+    const home = day < .5;
+    owners.forEach((P, k) => { P.g.visible = home; const a = [3.0, 5.5][k]; sit(P, PX + Math.cos(a) * 1.98, PZ + Math.sin(a) * 1.98, -a - Math.PI / 2); });
+    walker.g.visible = home;
+    if (home) { const cyc = reduced ? .8 : (T * .09) % 2, back = cyc > 1; let dd = (back ? 2 - cyc : cyc), u2 = smooth(clamp(dd * 1.25 - .125)) * walkLen, k = 0; walker.ph = u2 * 4.6; while (k < seg.length - 1 && u2 > seg[k]) { u2 -= seg[k]; k++; }
+      const f2 = clamp(u2 / seg[k]), ax = WALK[k], bxz = WALK[k + 1], moving = dd > .1 && dd < .9;
+      walker.g.position.set(lerp(ax[0], bxz[0], f2), 0, lerp(ax[1], bxz[1], f2)); walker.g.rotation.y = Math.atan2(bxz[0] - ax[0], bxz[1] - ax[1]) + (back ? Math.PI : 0);
+      pose(walker, moving ? .7 : 0, false); }
+
     renderer.render(scene, camera);
     if (first) { first = false; $('#veil').classList.add('gone'); }
 
@@ -539,8 +595,9 @@ function start() {
     let s = -1; SHOW.forEach(([a, b2], i) => { if (p >= a && p < b2) s = i; });
     if (s !== lastShot) { lastShot = s; shots.forEach((el, i) => el.classList.toggle('on', i === s)); stage.style.setProperty('--bar', s > 0 && s < 4 ? (W < H ? '0px' : '5.5vh') : '0px'); }
     [...$('#rail').children].forEach((li, i) => li.classList.toggle('on', p >= CHAPTER[i][0] && p < CHAPTER[i][1]));
-    const mins = Math.round((17 * 60 + 40 + p * 215) / 5) * 5, hh = Math.floor(mins / 60) % 12 || 12;
-    $('#clock').textContent = hh + ':' + String(mins % 60).padStart(2, '0') + ' PM';
+    let ci = 0; while (ci < CLOCK.length - 2 && p > CLOCK[ci + 1][0]) ci++;
+    const mins = Math.round(lerp(CLOCK[ci][1], CLOCK[ci + 1][1], range(CLOCK[ci][0], CLOCK[ci + 1][0], p)) / 5) * 5, hh = Math.floor(mins / 60) % 12 || 12;
+    $('#clock').textContent = hh + ':' + String(mins % 60).padStart(2, '0') + (mins < 720 ? ' AM' : ' PM');
     $('#cue').classList.toggle('off', p > .03);
   }
   frame();
