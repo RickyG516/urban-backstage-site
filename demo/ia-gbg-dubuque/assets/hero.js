@@ -337,9 +337,13 @@ function start() {
         g.font = `600 ${17 * k}px Inter, Arial, sans-serif`; g.fillStyle = '#e9e6e1'; g.fillText('gbgdubuque.com', 110 * k, 80 * k);
         g.textAlign = 'right'; g.fillStyle = '#ff8a3d'; g.font = `600 ${54 * k}px Inter, Arial, sans-serif`; g.fillText('(563) 500-2494', w - 14 * k, 38 * k);
         g.fillStyle = '#e9e6e1'; g.font = `600 ${17 * k}px Inter, Arial, sans-serif`; g.fillText('JUNK REMOVAL  ·  DUBUQUE', w - 16 * k, 80 * k); g.textAlign = 'left';
-      } else { logo(4 * k, .62 * k); g.fillStyle = '#fff'; g.font = `700 ${50 * k}px "Cormorant Garamond", Georgia, serif`; g.fillText('GBG', 68 * k, 30 * k);
-        g.font = `600 ${12 * k}px Inter, Arial, sans-serif`; g.fillStyle = '#e9e6e1'; g.fillText('D U B U Q U E', 70 * k, 60 * k);
-        g.fillStyle = '#ff8a3d'; g.font = `600 ${17.5 * k}px Inter, Arial, sans-serif`; g.fillText('(563) 500-2494', 68 * k, 84 * k); }
+      } else { g.fillStyle = '#e36b1e'; [[4, 60], [33, 60], [62, 60], [18.5, 32], [47.5, 32], [33, 4]].forEach(([x, y]) => g.fillRect((8 + x * .5) * k, (4 + y * .5) * k, 12 * k, 12 * k));
+        g.fillStyle = '#fff'; g.font = `700 ${46 * k}px "Cormorant Garamond", Georgia, serif`; g.fillText('GBG', 62 * k, 27 * k);
+        g.font = `600 ${10 * k}px Inter, Arial, sans-serif`; g.fillStyle = '#e9e6e1'; g.fillText('D U B U Q U E', 64 * k, 52 * k);
+        // the number gets its own full-width row and is measured, so it can never run off the door
+        let fs = 24 * k; g.font = `600 ${fs}px Inter, Arial, sans-serif`; const tw = g.measureText('(563) 500-2494').width, max = w - 20 * k;
+        if (tw > max) { fs *= max / tw; g.font = `600 ${fs}px Inter, Arial, sans-serif`; }
+        g.fillStyle = '#ff8a3d'; g.fillText('(563) 500-2494', 10 * k, 80 * k); }
       tx.needsUpdate = true; };
     draw(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
     return new THREE.MeshStandardMaterial({ map: tx, transparent: true, roughness: .5, side: THREE.DoubleSide });
