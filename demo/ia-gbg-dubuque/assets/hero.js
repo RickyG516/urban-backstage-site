@@ -521,6 +521,7 @@ function start() {
     right.crossVectors(upV, dir).normalize();
     if (!reduced) { cp.addScaledVector(right, smx * 2.6 + Math.sin(T * .17) * .7); cp.y += -smy * 1.6 + Math.sin(T * .23) * .25; }
     camera.position.copy(cp); camera.lookAt(ct);
+    if (W < H) camera.setViewOffset(W, H, 0, H * (.2 + .075 * smooth(range(.585, .64, p))), W, H);   // phones: lift the house clear of the copy for the night scenes
 
     // time of day
     const n = smooth(range(.6, .74, p)), day = 1 - smooth(range(.55, .64, p));
