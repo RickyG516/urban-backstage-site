@@ -21,7 +21,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 LIVE = os.path.abspath(os.path.join(ROOT, '..', 'gbg-dubuque-site'))
 PRESERVE = ['assets/site.css', 'assets/site.js', 'assets/og.png', 'assets/favicon.svg', 'netlify.toml']
-NOINDEX_OK = {'quote/index.html', 'yard-spraying/index.html', 'trash-can-cleaning/index.html', 'epoxy-coating/index.html'}  # the price picker page is kept out of search on purpose
+NOINDEX_OK = {'quote/index.html', 'yard-spraying/index.html', 'trash-can-cleaning/index.html', 'epoxy-coating/index.html',
+              'blog/get-your-garage-ready-for-epoxy/index.html', 'blog/epoxy-garage-floor-vs-paint/index.html'}  # the price picker page is kept out of search on purpose
 ALLOWED = re.compile(r'.*\.(html|xml)$|^site\.webmanifest$|^assets/quote\.(css|js)$')
 
 

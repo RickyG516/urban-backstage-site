@@ -55,7 +55,7 @@ Many junk removal companies can quote from pictures, which saves a visit and get
 
 ## Keep it from filling back up
 
-Once the space is clear, give it a job. Mark a parking spot, hang the bikes, and put shelves where the boxes were stacked. A garage with a clear purpose is harder to refill. If an empty floor has you thinking about a coating, our post on [getting your garage ready for epoxy](/blog/get-your-garage-ready-for-epoxy/) covers what comes next.
+Once the space is clear, give it a job. Mark a parking spot, hang the bikes, and put shelves where the boxes were stacked. A garage with a clear purpose is harder to refill.
 
 ## When you want a hand hauling it
 

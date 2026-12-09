@@ -43,7 +43,7 @@ SERVICES = [
        title='Permanent Lighting Installation in Dubuque, IA | GBG Dubuque',
        desc='Permanent roofline lighting in Dubuque, Iowa and the tri-state area. Custom-fit, phone-controlled, any color for any holiday. Get a private estimate.',
        h1a='Permanent lights,', h1b='designed around your home.',
-       lead='A clean, custom-fit line of light along your eaves and gables. Warm white for everyday elegance, then any color or pattern for every holiday, controlled from your phone. No ladders, no tangled strands, nothing to take down in January.',
+       lead='A clean, custom-fit line of light along your eaves and gables. Warm white for everyday elegance, then any color or pattern for every holiday, controlled from your phone. No ladders, no tangled strands, nothing to take down in January. Installed on homes in Dubuque and within about 30 miles.',
        bullets=['Custom-fit to your home’s exact roofline','Blends into the trim during the day','Change colors, patterns and speed from your phone','One install replaces every seasonal light job'],
        steps=[('Consult','We walk your property and talk through the look you want.'),('Design','We map your roofline and plan the layout.'),('Install','Clean, careful installation and a walkthrough of your controls.')],
        faqs=[('Do permanent lights have to come down each season?','No. Permanent lights are installed once along your roofline and stay up all year. They are designed to blend into the trim during the day.'),
@@ -56,7 +56,7 @@ SERVICES = [
        title='Driveway Sealing in Dubuque, IA | GBG Dubuque',
        desc='Professional driveway sealing in Dubuque, Iowa and the tri-state area. Deep clean, crack repair and an even sealed finish that protects your driveway.',
        h1a='Driveway sealing,', h1b='the finish that frames the house.',
-       lead='A driveway is the first thing people see. We clean it, repair the cracks and seal it to a deep, uniform finish that protects the surface through Iowa freeze-thaw cycles and sharpens the whole property.',
+       lead='A driveway is the first thing people see. We clean it, repair the cracks and seal it to a deep, uniform finish that protects the surface through Iowa freeze-thaw cycles and sharpens the whole property. For homes in Dubuque and within about 30 miles.',
        bullets=['Deep clean to remove dirt, oil and growth','Cracks repaired before anything is sealed','Even coat with clean edges and no missed corners','Helps protect against water, salt and freeze-thaw wear'],
        steps=[('Clean','Deep clean to remove dirt, oil and growth.'),('Repair','Cracks filled before anything is sealed.'),('Seal','Even coat, clean edges, no missed corners.')],
        faqs=[('When is the best time to seal a driveway in Iowa?','Sealing works best in warm, dry weather, typically late spring through early fall. We will recommend timing when we see your driveway.'),
@@ -93,7 +93,7 @@ SERVICES = [
        title='Junk Removal in Dubuque, IA | GBG Dubuque',
        desc='Junk and furniture removal in Dubuque, Iowa and nearby towns. Single items, appliances and accessible cleanouts. We quote from photos before we load.',
        h1a='Junk removal,', h1b='gone in one trip.',
-       lead='The couch nobody wants to carry. The appliance in the garage. The pile in the basement. We load it, haul it and leave the space clear.',
+       lead='The couch nobody wants to carry. The appliance in the garage. The pile in the basement. We load it, haul it and leave the space clear, in Dubuque and the towns around it.',
        bullets=['Furniture, appliances, mattresses and single-item pickups','Garage, basement, shed and attic cleanouts where items are reachable','Move-out and estate loads of household goods','Priced by how much space it takes in the trailer, quoted before we load','Reusable items go to donation and metal goes to scrap where we can','Serving Dubuque and communities within about 30 miles'],
        steps=[('Send photos','Text or upload a few shots of the pile. We quote from what we can see.'),('Agree the price','You get the number before anyone shows up. No surprises on the day.'),('We load and go','We carry it out, sweep the space and haul it away.')],
        faqs=[('How much does junk removal cost?','It depends on how much of the trailer your load fills: $75 for a single item, $150 for a quarter trailer, $250 for a half, $325 for three quarters and $400 for a full trailer. Fridges, freezers and AC units add $25 each for the freon. Concrete, dirt, rock and commercial or construction debris are quoted from photos. Use the calculator on this page for your number, and we confirm it before we load anything.'),
@@ -226,6 +226,8 @@ KNOW = {
 }
 
 HOME_FAQ = [
+  SVC['junk-removal']['faqs'][0],
+  SVC['junk-removal']['faqs'][2],
   ('Do permanent lights have to come down each season?','No. Permanent lights are installed once along your roofline and stay up all year, designed to blend into the trim by day.'),
   ('Can I change the colors?','Yes. Colors, patterns and schedules are controlled from your phone, so you can go from warm white to holiday colors in seconds.'),
   ('When is the best time to seal a driveway in Iowa?','Warm, dry weather works best, typically late spring through early fall. We will recommend timing once we have seen your driveway.'),
@@ -285,13 +287,13 @@ def head(page, r):
 <meta property="og:image" content="{BASE}/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="GBG Dubuque: permanent lighting and driveway sealing in Dubuque, Iowa">
+<meta property="og:image:alt" content="GBG Dubuque: junk removal, driveway sealing and permanent lights in Dubuque, Iowa">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(page['title'])}">
 <meta name="twitter:description" content="{esc(page['desc'])}">
 <meta name="twitter:image" content="{BASE}/assets/og.png">
-<meta name="twitter:image:alt" content="GBG Dubuque: permanent lighting and driveway sealing in Dubuque, Iowa">
+<meta name="twitter:image:alt" content="GBG Dubuque: junk removal, driveway sealing and permanent lights in Dubuque, Iowa">
 <meta name="geo.region" content="US-IA">
 <meta name="geo.placename" content="Dubuque">
 <meta name="geo.position" content="{GEO[0]};{GEO[1]}">
@@ -371,7 +373,7 @@ def footer(r):
     <div class="fgrid">
       <div>
         <a class="brand" href="{r or './'}">{LOGO}<div><b>GBG</b><span>DUBUQUE</span></div></a>
-        <p style="margin-top:1rem;max-width:22rem">Permanent lighting and driveway sealing for Dubuque, Iowa and communities within about 30 miles. Locally owned. Built in North Dubuque.</p>
+        <p style="margin-top:1rem;max-width:22rem">Junk removal, driveway sealing and permanent lighting for Dubuque, Iowa and communities within about 30 miles. Locally owned. Built in North Dubuque.</p>
         {social_html()}
       </div>
       <div><h4>Services</h4><ul>{svc}</ul></div>
@@ -457,10 +459,10 @@ def business_ld(full=False):
          "name": "GBG Dubuque", "url": BASE + "/", "telephone": PHONE_TEL, "email": EMAIL,
          "image": BASE + "/assets/og.png",
          "logo": {"@type": "ImageObject", "url": BASE + "/assets/logo-512.png", "width": 512, "height": 512},
-         "slogan": "Permanent lighting and driveway sealing in Dubuque, Iowa",
+         "slogan": "Junk removal, driveway sealing and permanent lighting in Dubuque, Iowa",
          "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": PHONE_TEL, "email": EMAIL,
                           "areaServed": "US", "availableLanguage": "English"},
-         "description": "Permanent lighting and driveway sealing for Dubuque, Iowa and communities within about 30 miles. Also junk removal and power washing, with trusted partners for painting, landscaping and tree service.",
+         "description": "Junk removal, driveway sealing and permanent lighting for Dubuque, Iowa and communities within about 30 miles. Also power washing, with trusted partners for painting, landscaping and tree service.",
          "address": {"@type": "PostalAddress", "addressLocality": "Dubuque", "addressRegion": "IA", "addressCountry": "US"},
          "geo": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]},
          "areaServed": [{"@type": "GeoCircle", "geoMidpoint": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]}, "geoRadius": RADIUS_M}] + all_cities(),
@@ -781,8 +783,8 @@ def blog_strip(prefix, service=None, exclude=None, limit=3, alt=False, heading='
 
 def build_home():
     r = ''
-    page = dict(title='Permanent Lights & Driveway Sealing in Dubuque, IA | GBG',
-        desc='Permanent roofline lighting and driveway sealing in Dubuque, Iowa and within 30 miles. Locally owned, custom colors and patterns. Get a private estimate.',
+    page = dict(title='Junk Removal, Driveway Sealing & Lights in Dubuque, IA | GBG',
+        desc='Junk removal, driveway sealing and permanent roofline lights in Dubuque, Iowa and within 30 miles. See your price online in about a minute.',
         path='', schema=[business_ld(True),
             {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "GBG Dubuque", "publisher": {"@id": BASE + "/#business"}},
             faq_ld(HOME_FAQ),
@@ -918,16 +920,17 @@ def quote_head(r):
     return (f'<link rel="stylesheet" href="{r}assets/quote.css?v={QUOTE_V}">'
             f'<script src="{r}assets/quote.js?v={QUOTE_V}" defer></script>')
 
-def quote_html(s=None, heading=None):
+def quote_html(s=None, heading=None, htag='h2'):
     """Static markup for the calculator. The form lives in the HTML so Netlify Forms detects it (form name: quote).
     assets/quote.js fills in each service's questions; the picker lets a visitor switch services."""
     slug = s['slug'] if s else QUOTE_SERVICES[0]
+    hstyle = ' style="font-size:clamp(2.3rem,5vw,4rem);margin:.5rem 0 1.1rem"' if htag == 'h1' else ''
     h2 = heading or ('Your ' + s['name'].lower() + ' price, in about a minute.' if s else 'Your price, in about a minute.')
     opts = ''.join(f'<option value="{q}"{" selected" if q == slug else ""}>{esc(SVC[q]["name"])}</option>' for q in QUOTE_SERVICES)
     return f"""<section class="sec q-sec" id="quote">
   <div class="wrap" style="text-align:center">
     <div class="eyebrow rv">Instant price</div>
-    <h2 class="rv d1">{esc(h2)}</h2>
+    <{htag} class="rv d1"{hstyle}>{esc(h2)}</{htag}>
     <p class="lead rv d2" style="margin:0 auto">Answer a few quick questions. You see your price now, and we confirm it before any work starts.</p>
     <div class="q-box" id="gbgQuote" data-service="{slug}">
       <div class="q-progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
@@ -1053,7 +1056,7 @@ def build_quote():
     others = ', '.join(esc(SVC[x]['name'].lower()) for x in [s['slug'] for s in SERVICES] if x not in QUOTE_SERVICES)
     h = head(page, r) + svg_defs() + nav(r)
     h += f'''<main id="main">
-{quote_html(None, 'Pick a service. See your price.')}
+{quote_html(None, 'Pick a service. See your price.', 'h1')}
 <section class="sec alt"><div class="wrap" style="text-align:center">
   <div class="eyebrow rv">Something else?</div>
   <h2 class="rv d1">Need {others}?</h2>
@@ -1168,7 +1171,7 @@ def build_areas():
 <section class="sec alt"><div class="wrap"><div class="areas-grid">{cards}</div></div></section>
 <section class="sec"><div class="wrap split">
   <div><div class="eyebrow rv">What we do in every one of these towns</div><h2 class="rv d1">The same standard, wherever you live.</h2>
-  <p class="lead rv d2">Permanent lighting and driveway sealing are our specialties, with recurring yard care and trusted partners for the rest of the exterior.</p></div>
+  <p class="lead rv d2">Junk removal, driveway sealing and permanent lighting are the work we do ourselves, with trusted partners for the rest of the exterior.</p></div>
   <ul class="ticks rv d1">{svcs}</ul>
 </div></section>
 {contact_section('Not sure yet', 'Tell us where you are.')}
@@ -1248,9 +1251,12 @@ def load_posts():
                 q = lines[0].strip().strip('*').strip()
                 a = ' '.join(l.strip() for l in lines[1:])
                 if q and a: faq.append((q, a))
-        meta.update(date=date, main=main, faq=faq)
+        meta.update(date=date, main=main, faq=faq, retired=meta.get('service_page', '').strip('/') in RETIRED)
         posts.append(meta)
     return posts
+
+def live_posts():
+    return [p for p in load_posts() if not p['retired']]
 
 def md_html(md, r):
     out, para, items = [], [], []
@@ -1277,7 +1283,7 @@ def fmt_date(d):
 
 def related_posts(p, prefix):
     """Up to 2 other posts, same service first."""
-    others = [o for o in load_posts() if o['slug'] != p['slug']]
+    others = [o for o in live_posts() if o['slug'] != p['slug']]
     others.sort(key=lambda o: o['service_page'] != p['service_page'])
     others = others[:2]
     if not others: return ''
@@ -1301,16 +1307,17 @@ def build_feed(posts):
         f'<item><title>{esc(q["title"])}</title><link>{url("blog/%s/" % q["slug"])}</link><guid isPermaLink="true">{url("blog/%s/" % q["slug"])}</guid>'
         f'<pubDate>{rfc(q["date"])}</pubDate><description>{esc(q["meta_description"])}</description></item>' for q in posts)
     write('blog/feed.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>GBG Dubuque blog</title>'
-          f'<link>{url("blog/")}</link><description>Plain advice on permanent lights, driveway sealing and exterior care for Dubuque homeowners.</description>'
+          f'<link>{url("blog/")}</link><description>Plain advice on junk removal, driveway sealing and permanent lights for Dubuque homeowners.</description>'
           f'<language>en-us</language>{items}</channel></rss>\n')
 
 def build_blog():
-    posts = load_posts()
+    all_posts = load_posts()
+    posts = live_posts()
     if not posts: return
     # index
     r = '../'
-    page = dict(title='Blog: Exterior Care Tips for Dubuque Homeowners | GBG Dubuque',
-                desc='Plain advice on permanent lights, driveway sealing and exterior care for homeowners in Dubuque, Iowa and the tri-state area.',
+    page = dict(title='Blog: Home Exterior Tips for Dubuque Homeowners | GBG',
+                desc='Plain advice on junk removal, driveway sealing and permanent lights for homeowners in Dubuque, Iowa and the tri-state area.',
                 path='blog/', page_type='CollectionPage', extra_head=RSS_LINK,
                 schema=[business_ld(False), blog_ld(posts), crumbs_ld([('Home', url()), ('Blog', url('blog/'))])])
     cards = ''.join(post_card(p, '', i) for i, p in enumerate(posts))
@@ -1320,7 +1327,7 @@ def build_blog():
   <div class="crumbs rv"><a href="../">Home</a><span>/</span>Blog</div>
   <div class="eyebrow rv">From the crew &middot; Dubuque, Iowa</div>
   <h1 class="rv d1">The blog,<br><em>plain advice for your home.</em></h1>
-  <p class="lead rv d2">Straight answers on lighting, driveways and the rest of the exterior, written for Dubuque homeowners.</p>
+  <p class="lead rv d2">Straight answers on cleanouts, driveways and lighting, written for Dubuque homeowners.</p>
 </div></header>
 <section class="sec alt"><div class="wrap"><div class="grid6 postlist">{cards}</div></div></section>
 {contact_section('Not sure yet', 'Questions about your home?')}
@@ -1330,7 +1337,7 @@ def build_blog():
     build_feed(posts)
     # posts
     r = '../../'
-    for p in posts:
+    for p in all_posts:
         sp = p['service_page'].strip('/')
         svc_name = SVC[sp]['name'] if sp in SVC else 'Not sure yet'
         ld_post = {"@context": "https://schema.org", "@type": "BlogPosting", "@id": url('blog/%s/' % p['slug']) + '#post', "headline": p['title'],
@@ -1344,7 +1351,7 @@ def build_blog():
         schema = [business_ld(False), ld_post, crumbs_ld([('Home', url()), ('Blog', url('blog/')), (p['title'], url('blog/%s/' % p['slug']))])]
         if p['faq']: schema.append(faq_ld(p['faq']))
         extra = RSS_LINK + (f'\n<meta property="article:published_time" content="{p["date"]}">\n<meta property="article:section" content="{esc(svc_name if sp in SVC else "Exterior care")}">')
-        page = dict(title=p['title'] + ' | GBG Dubuque', desc=p['meta_description'], path='blog/%s/' % p['slug'], schema=schema, og_type='article', extra_head=extra)
+        page = dict(title=p['title'] + (' | GBG Dubuque' if len(p['title']) <= 46 else ' | GBG'), desc=p['meta_description'], path='blog/%s/' % p['slug'], schema=schema, og_type='article', extra_head=extra, noindex=p['retired'])
         faq = ''
         if p['faq']:
             faq = f'<section class="sec alt"><div class="wrap"><div style="text-align:center"><div class="eyebrow rv">Questions</div><h2 class="rv d1">Quick answers.</h2></div>{faq_html(p["faq"])}</div></section>'
@@ -1380,9 +1387,9 @@ def build_404():
 ''' + footer(r)
     write('404.html', h)
 
-def build_files():
+def build_files():  # sitemap lists live posts only
     write('assets/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90"><rect width="90" height="90" rx="16" fill="#1a1a1a"/><g fill="#e36b1e"><rect x="8" y="58" width="22" height="22" rx="2"/><rect x="34" y="58" width="22" height="22" rx="2"/><rect x="60" y="58" width="22" height="22" rx="2"/><rect x="21" y="33" width="22" height="22" rx="2"/><rect x="47" y="33" width="22" height="22" rx="2"/><rect x="34" y="8" width="22" height="22" rx="2"/></g></svg>')
-    posts = load_posts()
+    posts = live_posts()
     pages = [('', '1.0', None)] + [(s['slug'] + '/', '0.9' if i < FEATURED else '0.7', None) for i, s in enumerate(SERVICES)] + [('service-areas/', '0.8', None), ('privacy/', '0.2', None), ('blog/', '0.6', posts[0]['date'] if posts else None)] + [('blog/%s/' % p['slug'], '0.6', p['date']) for p in posts] + [('careers/', '0.4', None)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for p, pr, lm in pages:
