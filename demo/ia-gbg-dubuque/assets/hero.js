@@ -106,7 +106,7 @@ function start() {
     g.fillStyle = '#17181c'; g.font = '800 104px Inter, "Segoe UI", Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('CALL US TODAY!', w / 2, h / 2 + 6, w - 60);
   }, false) }));
   banner.position.x = 21.5; flyer.add(banner);
-  let flyT = 0;
+  let flyT = 0, flyPass = -1, flyOn = false;
 
   /* ---------------------------------------------------------------- light */
   const hemi = new THREE.HemisphereLight(0xbcd4ff, 0x4a4030, .9); scene.add(hemi);
@@ -518,7 +518,7 @@ function start() {
   let target = actMap(0), p = target, mx = 0, my = 0, smx = 0, smy = 0, visible = true, W = 0, H = 0;
   // the film runs on its own clock and loops; the page scrolls past it like any other section
   let play = 0, wait = 2.6, hold = 0, loopAt = 0;
-  const FLY = [90, 12, 125, 14];   // banner plane, held just above the horizon ahead of the camera: half the run, height, distance, speed
+  const FLY = [110, 12, 125, 16];   // banner plane, held just above the horizon ahead of the camera: half the run, height, distance, speed
   seek = v => { play = clamp(v); wait = 0; hold = 0; loopAt = 0; veilEl.classList.add('gone'); };
   addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; }, { passive: true });
   new IntersectionObserver(e => { visible = e[0].isIntersecting; }).observe(stage);
@@ -540,7 +540,7 @@ function start() {
     if (!visible) return;
     const dt = Math.min(clock.getDelta(), .05), T = clock.elapsedTime;
     if (!first && !reduced) {
-      if (loopAt) { if (T >= loopAt) { loopAt = 0; play = 0; wait = 2.6; flyT = 0; p = actMap(0); veilEl.classList.add('gone'); } }
+      if (loopAt) { if (T >= loopAt) { loopAt = 0; play = 0; wait = 2.6; flyT = 0; flyPass = -1; p = actMap(0); veilEl.classList.add('gone'); } }
       else if (hold > 0) { hold -= dt; if (hold <= 0) { veilEl.classList.add('loop'); veilEl.classList.remove('gone'); loopAt = T + 1.3; } }
       else if (wait > 0) wait -= dt;
       else { play += (ACT ? .075 : play < .13 ? .03 : play > .575 && play < .69 ? .034 : play > .93 ? .03 : .023) * dt;   // share of the film per second
@@ -571,7 +571,8 @@ function start() {
     renderer.toneMappingExposure = lerp(lerp(1.3, 1.05, n), 1.12, day);
     sun.position.set(-250, lerp(56, -40, n) + day * 190, -420); sun.material.opacity = 1 - smooth(range(.5, .9, n));
     moon.material.opacity = smooth(range(.6, 1, n));
-    if (!first && !reduced) { flyT += dt; const u = flyT % 24; const sx = FLY[0] - FLY[3] * u, k = W < H ? .6 : 1; flyer.visible = day > .5 && sx > -FLY[0] && dir.y / dir.length() < .5;
+    if (!first && !reduced) { flyT += dt; const pass = Math.floor(flyT / 28), u = flyT % 28; if (pass !== flyPass) { flyPass = pass; flyOn = day > .5; }   // decided once per pass, so it never blinks out mid-flight
+      const sx = FLY[0] - FLY[3] * u, k = W < H ? .6 : 1; flyer.visible = flyOn && sx > -300;
       if (flyer.visible) { flyer.scale.setScalar(k); flyer.position.set(cp.x + right.z * FLY[2] + right.x * sx * k, cp.y + FLY[1] + Math.sin(T * .6) * .6, cp.z - right.x * FLY[2] + right.z * sx * k); flyer.rotation.y = Math.atan2(-right.z, right.x); propeller.rotation.x = T * 40;
         const q = bannerGeo.attributes.position; for (let i = 0; i < q.count; i++) { const x = bannerX[i * 3] + 13.5; q.setZ(i, Math.sin(x * .55 - T * 6) * .5 * (x / 27)); q.setY(i, bannerX[i * 3 + 1] + Math.sin(x * .4 - T * 5) * .22 * (x / 27)); } q.needsUpdate = true; } }
     stars.material.opacity = smooth(range(.55, 1, n)) * .95; town.material.opacity = smooth(range(.35, 1, n)) * .9;

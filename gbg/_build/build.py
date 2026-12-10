@@ -890,7 +890,7 @@ def build_home():
 # Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
 QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'power-washing', 'permanent-lights']  # sealing, lights, power washing added 2026-12-03
 QUOTE_V = '8'
-HERO_V = '16'   # bump after running sync_hero.py
+HERO_V = '17'   # bump after running sync_hero.py
 HERO_ACT = {'junk-removal': 'junk', 'driveway-sealing': 'seal', 'permanent-lights': 'lights'}   # service pages that open on one act of the film
 
 def hero_head(r):
