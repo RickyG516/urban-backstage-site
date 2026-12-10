@@ -4,7 +4,7 @@ Edit content here (checklists, statuses), rebuild. Bump V when os.css or os.js c
 import sys, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-V = "18"  # cache bust, bump on every os.css / os.js change
+V = "19"  # cache bust, bump on every os.css / os.js change
 
 def doc(i): return f"https://docs.google.com/document/d/{i}/edit"
 def fil(i): return f"https://drive.google.com/file/d/{i}/view"
@@ -268,7 +268,7 @@ page("gear", "gear", "Gear", "Gear", "What we <span>have</span>",
 
 # ---------- ROLES ----------
 roles = """  <div class="rprog" data-live="rprog"><p class="loading">Loading…</p></div>
-  <div class="note" style="margin-top:12px"><b>How this works.</b> Rate every role twice: how good you'd be at it, and how bad you want it. Then vote for who should own it. Be honest, nobody can see your scores or votes until Ricky, Doug and Kevin have all finished. Then everyone's scores show up, we talk it through, and Ricky makes the final call if we can't agree. Change a score any time by tapping a different number.</div>
+  <div class="note" style="margin-top:12px"><b>How this works.</b> Rate every role twice: how good you'd be at it, and how bad you want it. Then vote for who should own it. Be honest, nobody can see your scores or votes until everyone has finished. Then everyone's scores show up, we talk it through, and Ricky makes the final call if we can't agree. Change a score any time by tapping a different number.</div>
   <div data-live="roles"></div>
 """ + sh("Did we miss a role?") + """  <form class="card form" data-form="rolesug">
     <input name="name" placeholder="Role name" required class="wide">
@@ -316,15 +316,15 @@ start = sh("Logging in") + """  <div class="grid">
     <li><b>Sunday 8:30 PM check in:</b> 20 minutes. Last week, this week, anything stuck.</li>
   </ul></div>
 """ + sh("Every tool we use") + f"""  <div class="grid">
-    {tool("GBG OS", "/gbg-os/", "This site. Tasks, jobs, contacts, gear, everything.", "Ricky, Doug, Kevin")}
-    {tool("Phone line (563) 500-2494", "", "AI receptionist answers 24/7. Real calls become a lead in Jobs plus a Call back task, and email Ricky and Doug. Spam gets skipped.", "Set up by Ricky")}
+    {tool("GBG OS", "/gbg-os/", "This site. Tasks, jobs, contacts, gear, everything.", "Ricky, Kevin")}
+    {tool("Phone line (563) 500-2494", "", "AI receptionist answers 24/7. Real calls become a lead in Jobs plus a Call back task, and email the owners. Spam gets skipped.", "Set up by Ricky")}
     {tool("Website", "https://gbgdubuque.com/", "gbgdubuque.com. Changes go through Ricky.", "Ricky edits")}
-    {tool("Facebook page", "https://www.facebook.com/gbgdubuque", "Posts are scheduled through Feb. Like and share, answer messages.", "Ricky, Doug (accept the Meta invite)")}
+    {tool("Facebook page", "https://www.facebook.com/gbgdubuque", "Posts are scheduled through Feb. Like and share, answer messages.", "Ricky")}
     {tool("Instagram", "https://www.instagram.com/gbgdubuque/", "@gbgdubuque. Messages land in the Facebook inbox.", "Ricky")}
-    {tool("Meta Business Suite", "https://business.facebook.com/", "Where posts get scheduled and messages get answered.", "Ricky, Doug after the invite")}
+    {tool("Meta Business Suite", "https://business.facebook.com/", "Where posts get scheduled and messages get answered.", "Ricky")}
     {tool("Google Business Profile", "https://business.google.com/", "Created, not verified yet. Needs a short video of the truck, magnet and gear.", "Ricky")}
-    {tool("GBG Drive", D["root"], "SOPs, trackers, legal and money docs. Organized by department.", "Ricky, Doug")}
-    {tool("Marketing files", D["f_unc_client"], "Print files, social graphics, brand assets. Use the 2026-11-24 print files.", "Ricky, Doug")}
+    {tool("GBG Drive", D["root"], "SOPs, trackers, legal and money docs. Organized by department.", "Ricky, Kevin")}
+    {tool("Marketing files", D["f_unc_client"], "Print files, social graphics, brand assets. Use the 2026-11-24 print files.", "Ricky, Kevin")}
     {tool("Google Calendar", "https://calendar.google.com/", "Sunday 8:30 PM check in and the key dates.", "Ricky")}
   </div>
   <div class="note"><b>No passwords on this page or anywhere in the OS.</b> If you need into something, ask Ricky.</div>
@@ -336,13 +336,13 @@ page("start", "start", "Start here", "Start here", "Start <span>here</span>",
 tasks = """  <input class="search" data-tsearch placeholder="Search tasks: DIAL, insurance, Mark, sealer…">
   <div class="filters" data-filter>
     <button class="on" data-owner="mine">Mine</button><button data-owner="all">Everyone</button>
-    <button data-owner="ricky">Ricky</button><button data-owner="doug">Doug</button><button data-owner="kevin">Kevin</button>
+    <button data-owner="ricky">Ricky</button><button data-owner="kevin">Kevin</button>
     <span class="sep"></span><button data-status="open">Open</button><button data-status="done">Closed, last 30 days</button>
   </div>
   <div class="card"><div data-live="tasks" data-owner="mine" data-status="open"></div></div>
 """ + sh("Add a task") + """  <form class="card form" data-form="task">
     <input name="title" placeholder="What needs doing" required class="wide">
-    <select name="owner"><option value="ricky">Ricky</option><option value="doug">Doug</option><option value="kevin">Kevin</option><option value="both">All owners</option></select>
+    <select name="owner"><option value="ricky">Ricky</option><option value="kevin">Kevin</option><option value="both">All owners</option></select>
     <input name="due" type="date">
     <select name="area"><option value="">Area</option><option>compliance</option><option>legal</option><option>admin</option><option>finance</option><option>marketing</option><option>website</option><option>partners</option><option>ops</option><option>sales</option></select>
     <select name="repeat"><option value="">Does not repeat</option><option value="weekly">Repeats weekly</option><option value="monthly">Repeats monthly</option></select>

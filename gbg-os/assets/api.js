@@ -39,7 +39,6 @@
     el.innerHTML = '<form class="lock-card"><div class="lock-logo">GBG <span>OS</span></div>' +
       '<p>Pick your name and enter your PIN. This device stays unlocked after.</p>' +
       '<div class="who"><label><input type="radio" name="u" value="ricky"' + (who === 'ricky' ? ' checked' : '') + '> Ricky</label>' +
-      '<label><input type="radio" name="u" value="doug"' + (who === 'doug' ? ' checked' : '') + '> Doug</label>' +
       '<label><input type="radio" name="u" value="kevin"' + (who === 'kevin' ? ' checked' : '') + '> Kevin</label></div>' +
       '<input class="uname" name="username" type="text" autocomplete="username" value="' + who + '" tabindex="-1" aria-hidden="true">' +
       '<div class="pinwrap"><input class="pin" name="pin" type="password" autocomplete="current-password" placeholder="PIN" required>' +
@@ -72,7 +71,7 @@
     });
   }
 
-  var NAME = { ricky: 'Ricky', doug: 'Doug', kevin: 'Kevin', both: 'All owners', website: 'Website', 'gbg-receptionist': 'Phone line', system: 'System' };
+  var NAME = { ricky: 'Ricky', doug: 'Doug', kevin: 'Kevin', /* doug: old log rows only */ both: 'All owners', website: 'Website', 'gbg-receptionist': 'Phone line', system: 'System' };
   var STAGE = { lead: 'Lead', consult: 'Consult', estimate: 'Estimate sent', booked: 'Booked', done: 'Done', review: 'Review asked', lost: 'Lost' };
   function fmt(d) { if (!d) return 'No date'; var x = new Date(d + 'T12:00:00'); return x.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); }
   function daysBetween(a, b) { return Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 864e5); }
@@ -204,8 +203,8 @@
       var bd = document.querySelector('[data-live=scoreboard]');
       if (bd) {
         var bm = {}; (d.board || []).forEach(function (x) { bm[x.done_by] = x.n; });
-        var top = Math.max(1, Math.max.apply(null, ['ricky', 'doug', 'kevin'].map(function (u) { return bm[u] || 0; })));
-        bd.innerHTML = ['ricky', 'doug', 'kevin'].map(function (u) {
+        var top = Math.max(1, Math.max.apply(null, ['ricky', 'kevin'].map(function (u) { return bm[u] || 0; })));
+        bd.innerHTML = ['ricky', 'kevin'].map(function (u) {
           var n = bm[u] || 0;
           return '<div class="bp ' + u + (u === d.user ? ' me' : '') + '"><div class="bn">' + NAME[u] + '</div><div class="bv">' + n + '</div><div class="bar"><i style="width:' + Math.round(n / top * 100) + '%"></i></div><div class="bs">task' + (n === 1 ? '' : 's') + ' closed</div></div>';
         }).join('');
@@ -335,13 +334,13 @@
         '<form class="dform" data-f="job"><h3>Job</h3>' +
           fld('Stage', '<select name="stage">' + opt(['lead', 'consult', 'estimate', 'booked', 'done', 'review', 'lost'], j.stage, ['Lead', 'Consult', 'Estimate sent', 'Booked', 'Done', 'Review asked', 'Lost']) + '</select>') +
           fld('Service', '<select name="service"><option value="">Not set</option>' + opt(SERVICES, j.service) + '</select>') +
-          fld('Owner', '<select name="owner">' + opt(['ricky', 'doug', 'kevin'], j.owner, ['Ricky', 'Doug', 'Kevin']) + '</select>') +
+          fld('Owner', '<select name="owner">' + opt(['ricky', 'kevin'], j.owner, ['Ricky', 'Kevin']) + '</select>') +
           fld('Partner', '<select name="partner">' + opt(PARTNERS, j.partner) + '</select>') +
           fld('Scheduled for', inp('scheduled_for', j.scheduled_for, 'date')) +
           fld('Job notes', '<textarea name="notes" rows="3">' + esc(j.notes || '') + '</textarea>') +
           '<button class="save">Save changes</button></form>' +
         '<h3>Follow ups</h3><ul class="tasks">' + (d.tasks.length ? d.tasks.map(function (t) { TASKS[t.id] = t; return taskRow(t, new Date().toISOString().slice(0, 10)); }).join('') : '') + '</ul>' +
-        '<form class="dform inline" data-f="fu">' + inp('title', '') + '<input name="due" type="date"><select name="owner">' + opt(['ricky', 'doug', 'kevin', 'both'], j.owner || ls(LS_USER), ['Ricky', 'Doug', 'Kevin', 'All owners']) + '</select><button>Add follow up</button></form>' +
+        '<form class="dform inline" data-f="fu">' + inp('title', '') + '<input name="due" type="date"><select name="owner">' + opt(['ricky', 'kevin', 'both'], j.owner || ls(LS_USER), ['Ricky', 'Kevin', 'All owners']) + '</select><button>Add follow up</button></form>' +
         '<h3>History</h3>' + nb.html + timeline(d.activity);
       body.querySelector('[data-f=fu] input[name=title]').placeholder = 'Call back, send estimate…';
       nb.bind(body); bindTicks(body, function () { openJob(id); }); bindTaskOpen(body);
@@ -404,7 +403,7 @@
   function openTask(t) {
     var body = drawer('Task', '', function () { document.querySelectorAll('[data-live=tasks]').forEach(renderTasks); renderHub(); });
     body.innerHTML = '<form class="dform" data-f="t">' + fld('Task', '<textarea name="title" rows="2">' + esc(t.title) + '</textarea>') +
-      fld('Owner', '<select name="owner">' + opt(['ricky', 'doug', 'kevin', 'both'], t.owner, ['Ricky', 'Doug', 'Kevin', 'All owners']) + '</select>') +
+      fld('Owner', '<select name="owner">' + opt(['ricky', 'kevin', 'both'], t.owner, ['Ricky', 'Kevin', 'All owners']) + '</select>') +
       fld('Due', inp('due', t.due, 'date')) + fld('Repeats', '<select name="repeat">' + opt(['', 'weekly', 'monthly'], t.repeat || '', ['No', 'Weekly', 'Monthly']) + '</select>') + fld('Notes', '<textarea name="notes" rows="4" placeholder="Who you talked to, what they said…">' + esc(t.notes || '') + '</textarea>') +
       '<div class="meta">' + (t.source ? 'From: ' + esc(t.source) : '') + (t.gate ? ' &middot; Gate ' + esc(t.gate) : '') + (t.done_by ? ' &middot; Done by ' + esc(NAME[t.done_by] || t.done_by) : '') + '</div>' +
       '<div class="row"><button class="save">Save</button><button type="button" class="ghost" data-toggle>' + (t.status === 'done' ? 'Reopen' : 'Mark done') + '</button>' +
@@ -493,9 +492,9 @@
       var sx = document.querySelector('[data-live=cistats]');
       if (sx) sx.innerHTML = [['Closed last 7 days', d.closed.length], ['Overdue', d.overdue.length], ['Due next 7 days', d.due.length], ['New leads last 7 days', d.new_leads]].map(function (x, i) {
         return '<div class="stat"><div class="k">' + x[0] + '</div><div class="v' + (i === 1 && x[1] ? ' bad' : '') + '">' + x[1] + '</div></div>'; }).join('');
-      var people = ['ricky', 'doug', 'kevin', 'both'];
+      var people = ['ricky', 'kevin', 'both'];
       var cm = byU(d.closed, 'done_by');
-      root.innerHTML = ['ricky', 'doug', 'kevin'].map(function (u) {
+      root.innerHTML = ['ricky', 'kevin'].map(function (u) {
         var L = cm[u] || [];
         return '<div class="ci-p"><h4><span class="who ' + u + '">' + NAME[u] + '</span> <b>' + L.length + '</b></h4>' + (L.length ? '<ul class="mini">' + L.map(function (t) { return '<li>' + esc(t.title) + '</li>'; }).join('') + '</ul>' : '<p class="hint2">Nothing closed.</p>') + '</div>';
       }).join('');
@@ -510,7 +509,7 @@
       var rr = document.querySelector('[data-live=ci-roles]'), rm = {};
       d.roles.rated.forEach(function (x) { rm[x.user] = x.n; });
       rr.innerHTML = d.roles.revealed ? '<p>Scores are open. Go through them together and lock owners on the <a href="/gbg-os/roles/" class="lnk">Roles page</a>.</p>'
-        : '<p class="hint2">Scores open when all three finish.</p><ul class="mini">' + ['ricky', 'doug', 'kevin'].map(function (u) { return '<li><span>' + NAME[u] + '</span>' + (rm[u] || 0) + ' of ' + d.roles.total + ' rated</li>'; }).join('') + '</ul>';
+        : '<p class="hint2">Scores open when everyone finishes.</p><ul class="mini">' + ['ricky', 'kevin'].map(function (u) { return '<li><span>' + NAME[u] + '</span>' + (rm[u] || 0) + ' of ' + d.roles.total + ' rated</li>'; }).join('') + '</ul>';
       var wkl = document.querySelector('[data-live=ci-week]'); if (wkl) wkl.textContent = 'Check in for Sunday, ' + fmt(d.week);
       var f = document.querySelector('[data-form=cinotes]');
       var cur = d.notes.filter(function (n) { return n.week === d.week; })[0];
@@ -533,7 +532,7 @@
   }
 
   /* ---------- roles ---------- */
-  var RWHO = ['ricky', 'doug', 'kevin'];
+  var RWHO = ['ricky', 'kevin'];
   function scale(id, field, cur) {
     var h = '<div class="scale" data-r="' + id + '" data-k="' + field + '">';
     for (var i = 1; i <= 10; i++) h += '<button type="button" data-v="' + i + '"' + (cur === i ? ' class="on"' : '') + '>' + i + '</button>';
@@ -564,7 +563,7 @@
           res += '<div class="rvotes">Votes: ' + (vl || 'none') + '</div>';
           var ownerTxt = r.owner ? (r.owner === 'shared' ? 'Shared' : NAME[r.owner]) : 'Not decided';
           res += '<div class="rown">Owner: ' + (me === 'ricky'
-            ? '<select data-owner="' + r.id + '">' + opt(['', 'ricky', 'doug', 'kevin', 'shared'], r.owner, ['Not decided', 'Ricky', 'Doug', 'Kevin', 'Shared']) + '</select>'
+            ? '<select data-owner="' + r.id + '">' + opt(['', 'ricky', 'kevin', 'shared'], r.owner, ['Not decided', 'Ricky', 'Kevin', 'Shared']) + '</select>'
             : '<b>' + ownerTxt + '</b>') +
             (me === 'ricky' && r.tasks_unassigned && RWHO.indexOf(r.owner) > -1 ? ' <button class="assign" data-assign="' + r.id + '">Give ' + NAME[r.owner] + ' the ' + r.tasks_unassigned + ' task' + (r.tasks_unassigned === 1 ? '' : 's') + ' in this role</button>' : '') + '</div>';
         }

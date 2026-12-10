@@ -1,15 +1,15 @@
 /* gbg-os-api: GBG Dubuque CRM backend.
  * D1 binding: DB (gbg-os). Email Service binding: EMAIL (sends from gbg.urbanbackstage.com).
  * Secrets: PIN_RICKY, PIN_DOUG, PIN_KEVIN, PIN_PETRA, TOKEN_SECRET, FORM_TOKEN, RETELL_TOKEN,
- *   USER_EMAILS (JSON {ricky,doug,kevin} for the Monday email).
+ *   USER_EMAILS (JSON {ricky,kevin} for the Monday email; doug key ignored, he is off the OS).
  * Cron: Mondays 13:00 UTC (7 AM Central) sends each owner their week.
  * No secrets live in this file. Browser sends x-gbg-user + x-gbg-key (HMAC of user).
  * Deploy runbook: gbg-os/_build/WORKER.md */
 
 const ORIGINS = ['https://urbanbackstage.com', 'http://localhost:8765'];
-const USERS = ['ricky', 'doug', 'kevin'];
-const GUESTS = ['petra']; // full read + write, but deliberately NOT in USERS: that array drives the roles reveal, Monday digests and task ownership, which stay ricky/doug/kevin
-const OWNERS = ['ricky', 'doug', 'kevin', 'both']; // 'both' = all owners (label only, kept for old rows)
+const USERS = ['ricky', 'kevin']; // doug removed 2026-12-10: no login, no digest, no lead alerts, cannot own a task or role
+const GUESTS = ['petra']; // full read + write, but deliberately NOT in USERS: that array drives the roles reveal, Monday digests and task ownership
+const OWNERS = ['ricky', 'kevin', 'both']; // 'both' = all owners (label only, kept for old rows)
 const STAGES = ['lead', 'consult', 'estimate', 'booked', 'done', 'review', 'lost'];
 const LAUNCH = '2027-04-01';
 const ALERT_FROM = 'alerts@gbg.urbanbackstage.com';
@@ -71,7 +71,7 @@ async function sendCallAlert(env, { name, phone, city, svc, notes }) {
 }
 
 /* ---------- inbound lead (Netlify form webhook) ---------- */
-// Owners' emails for website lead alerts: USER_EMAILS (ricky, doug, kevin), falling back to ALERT_TO.
+// Owners' emails for website lead alerts: USER_EMAILS, keyed off USERS, falling back to ALERT_TO.
 function teamEmails(env) {
   let e = {}; try { e = JSON.parse(env.USER_EMAILS || '{}'); } catch (x) { }
   const list = USERS.map(u => e[u]).filter(Boolean);
@@ -213,7 +213,7 @@ async function digestFor(env, user) {
   const week = (await DB.prepare(`SELECT title,due,owner FROM tasks WHERE status='open' AND ${mine} AND due >= ? AND due <= ? ORDER BY due`).bind(user, t, wk).all()).results;
   const others = (await DB.prepare("SELECT title,done_by FROM tasks WHERE status='done' AND done_by IS NOT NULL AND done_by<>? AND substr(done_at,1,10) >= ? ORDER BY done_at DESC").bind(user, since).all()).results;
   const mineDone = (await DB.prepare("SELECT COUNT(*) n FROM tasks WHERE status='done' AND done_by=? AND substr(done_at,1,10) >= ?").bind(user, since).first()).n;
-  const nm = { ricky: 'Ricky', doug: 'Doug', kevin: 'Kevin', both: 'All owners' };
+  const nm = { ricky: 'Ricky', doug: 'Doug', kevin: 'Kevin', both: 'All owners' }; // doug kept for old log rows only
   const md = d => { const x = new Date(d + 'T12:00:00Z'); return x.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); };
   const line = r => '  - ' + r.title + (r.due ? ' (' + md(r.due) + (r.owner === 'both' ? ', all owners' : '') + ')' : '');
   const L = ['Morning ' + nm[user] + ',', '', 'Here is your GBG week. Open the OS to check things off: https://urbanbackstage.com/gbg-os/', ''];
@@ -281,7 +281,7 @@ export default {
       if (p === '/pin' && req.method === 'POST') {
         const b = await body(req);
         const u = String(b.user || '').toLowerCase();
-        const want = u === 'ricky' ? env.PIN_RICKY : u === 'doug' ? env.PIN_DOUG : u === 'kevin' ? env.PIN_KEVIN : u === 'petra' ? env.PIN_PETRA : null;
+        const want = u === 'ricky' ? env.PIN_RICKY : u === 'kevin' ? env.PIN_KEVIN : u === 'petra' ? env.PIN_PETRA : null;
         if (!want || !same(String(b.pin || ''), want)) {
           await new Promise(r => setTimeout(r, 1500));
           return json(req, { ok: false, error: 'wrong PIN' }, 401);
