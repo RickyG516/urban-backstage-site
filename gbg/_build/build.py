@@ -1208,7 +1208,7 @@ def build_faq():
         if qs: groups.append((s['name'], s['slug'], qs))
     page = dict(title='Questions and Answers | GBG Dubuque',
                 desc='Answers on junk removal pricing, driveway sealing timing, permanent lights and trusted-partner work from GBG Dubuque in Dubuque, Iowa.',
-                path='faq/', schema=[business_ld(False), faq_ld(HOME_FAQ), crumbs_ld([('Home', url()), ('Questions', url('faq/'))])])
+                path='faq/', schema=[business_ld(False), faq_ld([qa for _, _, qs in groups for qa in qs]), crumbs_ld([('Home', url()), ('Questions', url('faq/'))])])
     jump = ''.join(f'<a href="#g{i}"><span>{esc(n)}</span></a>' for i, (n, _, _) in enumerate(groups))
     body = ''
     for i, (n, slug, qs) in enumerate(groups):
