@@ -800,8 +800,8 @@ def build_home():
     <div class="shot s0 on" data-shot="0">
       <div class="eyebrow">Dubuque, Iowa and 30 miles around</div>
       <h1>Clear it.<br>Seal it.<br><em>Light it.</em></h1>
-      <p class="sub">Junk removal, driveway sealing and permanent lights for Dubuque homes. One house, one day. Scroll and watch it happen.</p>
-      <div class="cta"><a class="btn btn-primary" href="#quote">Get a price in about a minute</a><a class="btn btn-ghost" href="#film" data-tour>Watch the day</a></div>
+      <p class="sub">Junk removal, driveway sealing and permanent lights for Dubuque homes. One house, one day. Watch it happen.</p>
+      <div class="cta"><a class="btn btn-primary" href="#quote">Get a price in about a minute</a><a class="btn btn-ghost" href="#film" data-tour>Replay the day</a></div>
     </div>
     <div class="shot s1" data-shot="1">
       <div class="eyebrow"><b>01</b> Junk Removal</div>
@@ -889,7 +889,7 @@ def build_home():
 # Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
 QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'power-washing', 'permanent-lights']  # sealing, lights, power washing added 2026-12-03
 QUOTE_V = '7'
-HERO_V = '13'   # bump after running sync_hero.py
+HERO_V = '15'   # bump after running sync_hero.py
 HERO_ACT = {'junk-removal': 'junk', 'driveway-sealing': 'seal', 'permanent-lights': 'lights'}   # service pages that open on one act of the film
 
 def hero_head(r):
@@ -1087,7 +1087,7 @@ def build_service(s):
       <h1>{esc(s['h1a'])}<br><em>{esc(s['h1b'])}</em></h1>
       <p class="sub">{esc(s['lead'])}</p>
       {chips}
-      <div class="cta">{cta}<a class="btn btn-ghost" href="#film" data-tour>Watch it happen</a></div>
+      <div class="cta">{cta}<a class="btn btn-ghost" href="#film" data-tour>Replay</a></div>
     </div>
     <div class="clock" aria-hidden="true"><span id="clock"></span></div>
     <div class="cue" id="cue" aria-hidden="true"><span>Scroll</span><i></i></div>

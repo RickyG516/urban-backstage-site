@@ -26,7 +26,7 @@ nav.top{position:fixed;inset:0 0 auto 0;z-index:50;padding:18px 0}
 .btn-ghost:hover{border-color:#fff}
 
 /* the film: a tall scroll track with a pinned stage */
-.film{position:relative;height:720vh}
+.film{position:relative;height:100vh;height:100svh}
 .fstage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:linear-gradient(#3f6ea8,#f3b27a)}
 #scene{position:absolute;inset:0;width:100%;height:100%;display:block}
 .scrim{position:absolute;inset:0;pointer-events:none;
@@ -86,7 +86,7 @@ h1 em,h2 em{font-style:italic;font-weight:500;color:var(--accent-hi)}
 .note{margin-top:.9rem;font-size:.9rem;color:#cfcac1;max-width:30rem;text-shadow:0 1px 14px rgba(0,0,0,.6)}
 .note a{color:var(--accent-hi);border-bottom:1px solid currentColor;white-space:nowrap}
 html.touring{scroll-behavior:auto!important}
-.film[data-act]{height:300vh}
+.film[data-act]{height:100vh;height:100svh}
 .film[data-act] h1{font-size:clamp(2.5rem,5vw,4.3rem)}
 .film .crumbs{font-size:.78rem;color:#cfcac1;margin-bottom:.9rem;display:flex;gap:.5rem}
 .film .crumbs a{border-bottom:1px solid rgba(255,255,255,.35)}
@@ -111,3 +111,5 @@ html.touring .cue{opacity:0}
 @keyframes playDot{50%{opacity:.25}}
 @media (max-width:760px){.veil .intro{left:50%;top:22%;gap:12px}.veil .intro svg{width:56px;height:56px}.veil .intro b{font-size:1.45rem}.playing{bottom:auto;top:138px;left:20px;transform:translateY(-6px);font-size:.66rem;padding:.4rem .8rem}html.touring .playing{transform:none}}
 @media (prefers-reduced-motion:reduce){.veil .intro rect,.veil .intro b{animation:none;opacity:1;transform:none}.veil .intro i{display:none}}
+.veil.loop .intro{display:none}
+.playing{display:none}
