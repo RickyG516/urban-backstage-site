@@ -4274,5 +4274,77 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-locals-bar-epworth": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/LocalsBandC",
+  "note": "GET URBAN PROSPECT 2026-12-09 | restaurants/cafes/bars | no site: Google listing has no website link; Facebook page only (LocalsBandC) | IG none | email none | HubSpot 377940030159",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-311-fuel-and-food-peosta": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61593442109484",
+  "note": "GET URBAN PROSPECT 2026-12-09 | restaurants/cafes/bars | bad site: Google listing website links to a Facebook share/group link, no real site | IG none | email none | HubSpot 377940030160",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-silkers-epworth": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/SilkersStore",
+  "note": "GET URBAN PROSPECT 2026-12-09 | grocery/hardware store | no site: Google listing has no website link; Facebook page only | IG none | email none | HubSpot 378226104030",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-dingers-dlites-farley": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100063672213045",
+  "note": "GET URBAN PROSPECT 2026-12-09 | food truck/catering | no site: Google listing has no website link and no hours; Facebook page only | IG none | email none | HubSpot 378237256431",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-groomingdales-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/groomingdalesdbqiowa",
+  "note": "GET URBAN PROSPECT 2026-12-09 | pet groomer | no site: Google listing has no website link and no photos; Facebook page only | IG none | email none | HubSpot 377940030161",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-hoof-and-paw-pet-grooming-parlor-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/hoofandpawgrooming",
+  "note": "GET URBAN PROSPECT 2026-12-09 | pet groomer | no site: Google listing has no website link; Facebook page only. Google hours read 5 PM to 12 AM weekdays, worth confirming | IG none | email none | HubSpot 378240759529",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-edwards-supper-club-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61594772657853",
+  "note": "GET URBAN PROSPECT 2026-12-09 | restaurants/cafes/bars | no site: newly opened, Google listing has no website link; Facebook page only | IG none | email none | HubSpot 378525663977",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-dubuque-mobile-mechanics-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-09 | auto repair | no site: Google listing has no website link, no hours, no photos; no Facebook page found | IG none | email none | HubSpot 378240055003",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-sam-culbertson-exit-realty-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-09 | real estate agents | no site: Google listing has no website link; all listing photos are people so page is typographic; no Facebook page found | IG none | email none | HubSpot 378525663978",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
  }
 }

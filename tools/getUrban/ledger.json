@@ -1182,5 +1182,77 @@
     "date": "2026-12-08",
     "site": "no site",
     "hubspot": 378241284821
+  },
+  "5632042047": {
+    "name": "Locals Bar",
+    "slug": "ia-locals-bar-epworth",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-09",
+    "site": "no site",
+    "hubspot": 377940030159
+  },
+  "5635835406": {
+    "name": "311 Fuel and Food Restaurant",
+    "slug": "ia-311-fuel-and-food-peosta",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-09",
+    "site": "bad site",
+    "hubspot": 377940030160
+  },
+  "5638765575": {
+    "name": "Silker's",
+    "slug": "ia-silkers-epworth",
+    "vertical": "grocery/hardware store",
+    "date": "2026-12-09",
+    "site": "no site",
+    "hubspot": 378226104030
+  },
+  "5635999923": {
+    "name": "Dinger's D'Lite's",
+    "slug": "ia-dingers-dlites-farley",
+    "vertical": "food truck/catering",
+    "date": "2026-12-09",
+    "site": "no site",
+    "hubspot": 378237256431
+  },
+  "5635821060": {
+    "name": "Groomingdales",
+    "slug": "ia-groomingdales-dubuque",
+    "vertical": "pet groomer",
+    "date": "2026-12-09",
+    "site": "no site",
+    "hubspot": 377940030161
+  },
+  "5635802749": {
+    "name": "Hoof and Paw Pet Grooming Parlor",
+    "slug": "ia-hoof-and-paw-pet-grooming-parlor-dubuque",
+    "vertical": "pet groomer",
+    "date": "2026-12-09",
+    "site": "no site",
+    "hubspot": 378240759529
+  },
+  "5633413597": {
+    "name": "Edward's Supper Club",
+    "slug": "ia-edwards-supper-club-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-09",
+    "site": "no site",
+    "hubspot": 378525663977
+  },
+  "5635803846": {
+    "name": "Dubuque Mobile Mechanics LLC",
+    "slug": "ia-dubuque-mobile-mechanics-dubuque",
+    "vertical": "auto repair",
+    "date": "2026-12-09",
+    "site": "no site",
+    "hubspot": 378240055003
+  },
+  "5635526485": {
+    "name": "Sam Culbertson EXIT Realty Dubuque",
+    "slug": "ia-sam-culbertson-exit-realty-dubuque",
+    "vertical": "real estate agents",
+    "date": "2026-12-09",
+    "site": "no site",
+    "hubspot": 378525663978
   }
 }

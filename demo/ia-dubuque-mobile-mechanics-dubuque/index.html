@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dubuque Mobile Mechanics | We Come to Your Car</title>
+<meta name="description" content="Dubuque Mobile Mechanics LLC brings the repair to you. Roadside fixes, flat tires, dead batteries and bigger repairs done where your vehicle sits, anywhere around Dubuque.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f6f4;--fg:#111614;--ac:#e0a100;--mut:#4f5853;--card:#e9ebe6;--line:#d3d7cf;--onac:#111614}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 'Inter',system-ui,sans-serif;padding-bottom:64px}
+h1,h2,h3{font-family:'Archivo Black',Impact,sans-serif;line-height:1.1;margin:0 0 .5em;font-weight:700;}
+h2{font-size:clamp(1.6rem,4vw,2.4rem)}
+a{color:var(--ac)}img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+nav.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{font-family:'Archivo Black',Impact,sans-serif;font-weight:700;font-size:1.15rem;color:var(--fg);text-decoration:none}
+.links{display:flex;gap:18px;align-items:center}.links a{color:var(--fg);text-decoration:none;font-size:.95rem}
+.links a.call{background:var(--ac);color:var(--onac);padding:8px 14px;border-radius:2px;font-weight:600}
+@media(max-width:760px){.links a:not(.call){display:none}}
+.btn{display:inline-block;background:var(--ac);color:var(--onac);padding:14px 22px;border-radius:2px;font-weight:600;text-decoration:none;margin:6px 10px 0 0}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:600;margin:0 0 .8em;opacity:.9}
+.lede{font-size:1.15rem;max-width:38em}
+.hero-photo{min-height:78vh;display:flex;align-items:flex-end;background-size:cover;background-position:center;color:#fff;padding:120px 0 56px}
+.hero-photo h1{font-size:clamp(2.2rem,6.5vw,4.4rem);max-width:14em;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero-split{display:grid;grid-template-columns:1fr 1fr;min-height:74vh;background:var(--card)}
+.split-pad{padding:64px clamp(20px,5vw,64px);max-width:620px;margin-left:auto}.split-txt{display:flex;align-items:center}
+.hero-split h1{font-size:clamp(2.1rem,5vw,3.8rem)}
+.split-img{background-size:cover;background-position:center;min-height:320px}
+@media(max-width:820px){.hero-split{grid-template-columns:1fr}.split-img{order:-1;min-height:300px}.split-pad{padding:36px 20px}}
+.hero-type{padding:88px 0 72px;background:#111614;color:#f5f6f4}
+.hero-type h1{font-size:clamp(2.4rem,7vw,5rem);max-width:13em}
+.hero-logo{width:150px;height:auto;border-radius:12px;margin-bottom:22px}
+.sec{padding:72px 0}.sec.alt{background:var(--card)}
+.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+@media(max-width:820px){.intro{grid-template-columns:1fr}}
+.facts{display:grid;gap:12px}
+.fact{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ac);padding:16px 18px;border-radius:2px}
+.fact b{display:block;font-family:'Archivo Black',Impact,sans-serif;font-size:1.25rem}.fact span{color:var(--mut);font-size:.95rem}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal figcaption{padding:10px 14px;font-size:.92rem;color:var(--mut)}
+.offer{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.offer li{background:var(--bg);border:1px solid var(--line);padding:18px;border-radius:2px}
+.offer b{display:block;margin-bottom:4px;font-size:1.05rem}.offer span{color:var(--mut);font-size:.95rem}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);padding:20px;border-radius:2px;font-size:1.02rem}
+blockquote:before{content:'\201C';display:block;font:700 2.4rem/1 Georgia,serif;color:var(--ac);margin-bottom:4px}
+.note{font-size:.82rem;color:var(--mut);margin-top:14px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}@media(max-width:820px){.visit{grid-template-columns:1fr}}
+.hours{width:100%;border-collapse:collapse}.hours th,.hours td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);font-weight:400}
+.hours tr.today{background:var(--ac);color:var(--onac)}.hours tr.today th{font-weight:700}
+form{display:grid;gap:12px}label{font-size:.9rem;font-weight:600}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:2px;font:inherit;background:var(--bg);color:var(--fg)}
+button{background:var(--ac);color:var(--onac);border:0;padding:14px;border-radius:2px;font:600 1rem 'Inter',system-ui,sans-serif;cursor:pointer}
+footer{padding:36px 0;border-top:1px solid var(--line);font-size:.88rem;color:var(--mut)}footer a{color:var(--mut)}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;background:var(--ac);color:var(--onac);text-align:center;padding:16px;font-weight:700;text-decoration:none;font-size:1.05rem}
+@media(max-width:760px){.callbar{display:block}.hero-photo{min-height:0;padding:150px 0 40px}}
+@media print{nav.top,.callbar,form,.ctas{display:none!important}body{padding:0;background:#fff;color:#000}.hero-photo,.hero-split,.hero-type{min-height:0;color:#000;background:#fff!important;padding:20px 0}.split-img{display:none}.sec{padding:20px 0}a{color:#000}}
+
+</style></head>
+<body>
+<nav class="top"><div class="wrap"><a class="brand" href="#">Dubuque Mobile Mechanics</a><div class="links"><a href="#services">Repairs</a><a href="#visit">Hours &amp; location</a><a class="call" href="tel:+15635803846">Call</a></div></div></nav>
+<header class="hero-type"><div class="wrap"><p class="kicker">Mobile auto repair · Dubuque, Iowa</p><h1>Broke down? Stay put. We come to you.</h1><p class="lede">Dubuque Mobile Mechanics drives the tools and the parts to your vehicle, whether it is in your driveway, a parking lot or the side of the road.</p><div class="ctas"><a class="btn" href="tel:+15635803846">Call (563) 580-3846</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Dubuque%20Mobile%20Mechanics%20LLC%20635%20Clarke%20Dr%2C%20Dubuque%2C%20IA%2052001" target="_blank" rel="noopener">Get directions</a></div></div></header>
+<section class="sec"><div class="wrap intro"><div><h2>The shop that shows up</h2><p>Dubuque Mobile Mechanics LLC is a mobile repair crew based on Clarke Drive. Instead of a tow and a wait, they come to where the vehicle stopped and fix it there.</p><p>Customers have called them for a tie rod that let go on a city street, a lug nut too rusted to remove 20 minutes out of town, and a truck that lost power leaving a store parking lot while the family was visiting from Wisconsin. One customer had four major repairs done in a month and was kept up to date the whole way.</p></div><div class="facts"><div class="fact"><b>We come to you</b><span>Driveway, parking lot or roadside</span></div><div class="fact"><b>Parts in hand</b><span>Brought ready so the fix is quick</span></div><div class="fact"><b>4.4 stars</b><span>From 14 Google reviews</span></div></div></div></section>
+
+<section class="sec alt" id="services"><div class="wrap"><h2>What they handle</h2><ul class="offer"><li><b>Roadside breakdowns</b><span>Steering and suspension failures like a disconnected tie rod, fixed on the spot.</span></li><li><b>Tires</b><span>Flats and stuck or stripped lug nuts, even out of town.</span></li><li><b>Electrical and no-starts</b><span>Batteries and charging problems that leave you stranded.</span></li><li><b>Bigger repairs</b><span>Major repairs at your place, with updates from start to finish.</span></li></ul></div></section>
+<section class="sec" id="reviews"><div class="wrap"><h2>What customers say</h2><div class="revs"><blockquote>My car was stuck on the side of the street when the tie rod came off the wheel. They came to me with the parts ready, and the fix was quick and affordable. The friendliest people.</blockquote><blockquote>They have helped with four major repairs on my car in the last month. Professional, kept me updated the whole way, and the prices cannot be beat.</blockquote><blockquote>We were visiting from out of state when our truck lost power in a parking lot. One call and he came straight over to help.</blockquote></div><p class="note">Paraphrased from public Google reviews.</p></div></section>
+<section class="sec alt" id="visit"><div class="wrap visit"><div><h2>Hours</h2><table class="hours"><tr data-d="0"><th>Monday</th><td>Call</td></tr><tr data-d="1"><th>Tuesday</th><td>Call</td></tr><tr data-d="2"><th>Wednesday</th><td>Call</td></tr><tr data-d="3"><th>Thursday</th><td>Call</td></tr><tr data-d="4"><th>Friday</th><td>Call</td></tr><tr data-d="5"><th>Saturday</th><td>Call</td></tr><tr data-d="6"><th>Sunday</th><td>Call</td></tr></table><p class="note">Call to check availability and get on the schedule.</p></div><div><h2>Find us</h2><p><b>Dubuque Mobile Mechanics LLC</b><br>635 Clarke Dr, Dubuque, IA 52001</p><p><a class="btn" href="tel:+15635803846">Call (563) 580-3846</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Dubuque%20Mobile%20Mechanics%20LLC%20635%20Clarke%20Dr%2C%20Dubuque%2C%20IA%2052001" target="_blank" rel="noopener">Directions</a></p></div></div></section>
+<section class="sec" id="contact"><div class="wrap" style="max-width:720px"><h2>Request a mechanic</h2><p>Tell us where the vehicle is and what it is doing, and we will call you back.</p>
+<form onsubmit="event.preventDefault();this.innerHTML='<p><b>Thanks. This demo form is not connected yet. Please call (563) 580-3846.</b></p>'">
+<label for="n">Name</label><input id="n" name="name" required autocomplete="name">
+<label for="p">Phone</label><input id="p" name="phone" type="tel" required autocomplete="tel">
+<label for="s">I am interested in</label><select id="s" name="topic"><option>My vehicle will not start</option><option>Flat tire</option><option>A scheduled repair</option><option>Something else</option></select>
+<label for="m">Message</label><textarea id="m" name="message" rows="4"></textarea>
+<button type="submit">Send</button></form></div></section>
+<footer><div class="wrap"><p><b>Dubuque Mobile Mechanics LLC</b> &middot; 635 Clarke Dr, Dubuque, IA 52001 &middot; <a href="tel:+15635803846">(563) 580-3846</a></p>
+<p>Demo homepage built by Get Urban, geturbanniche.com.</p></div></footer>
+<a class="callbar" href="tel:+15635803846">Tap to call &middot; (563) 580-3846</a>
+<script>(function(){var d=(new Date().getDay()+6)%7;var r=document.querySelector('.hours tr[data-d="'+d+'"]');if(r)r.className='today';})();</script>
+</body></html>
