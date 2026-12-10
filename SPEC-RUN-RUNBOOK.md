@@ -59,16 +59,25 @@ with **no "Website" button**, rating 4.3+ and 10+ reviews (8+ if the photos are 
      shultz-roofing.com on his yard sign). Load any URL you find. Live = out.
    - Check the listing's About and "From the owner" posts for a domain.
    - A dead domain or a Facebook-only presence still counts as no website. Note it.
-2. **Not already ours.** Search HubSpot COMPANY and CONTACT by name and by the 10 phone digits. Grep
-   `demo/status.json` and `demo/index.html` for the phone digits and name. Any hit = skip (another run or
-   an earlier batch has it).
+2. **No demo yet, and nobody else is on it.** Other runs push all night, so first refresh the library:
+   `git fetch --depth=50 origin main && git checkout -B main origin/main`. Then grep `demo/status.json`,
+   `demo/index.html` and `sales-ops/mockup-reveal/queue/latest.json` for the 10 phone digits, and for the
+   business name with punctuation and suffixes stripped (LLC, Inc, Co, Services, Construction), since the
+   Google name can differ from ours ("Brown's LLC" is our "Brown's Complete Construction"). **A demo
+   already exists = skip.** Then search HubSpot COMPANY and CONTACT by name and phone digits:
+   - Company description contains `SPEC MOCKUP IN PROGRESS`, or a contact has `mockup_url` = another run
+     has it. Skip.
+   - Already in the CRM with no demo and no mockup_url = **build it** (Ricky, 2026-12-10). Use the
+     existing records, never create duplicates. Owner names and notes already there are good material.
 3. **Identity gate.** Name, city and phone agree across the listing and anything else you find. Google
    fuzzy-matches hard; check you are on the right pin.
 4. **Enough real material:** at least 4 usable owner photos of real jobs, and reviews with real specifics.
 
-**Claim it immediately** once it passes: create the HubSpot COMPANY now (name, phone, street, city, state as
-a 2-letter code, zip, `trade_type`, `lifecyclestage=lead`, description starting
-`SPEC MOCKUP IN PROGRESS <date> run <A|B|C>.`). The company record is the claim other runs search for.
+**Claim it immediately** once it passes. New to the CRM: create the HubSpot COMPANY now (name, phone,
+street, city, state as a 2-letter code, zip, `trade_type`, `lifecyclestage=lead`, description starting
+`SPEC MOCKUP IN PROGRESS <date> run <A|B|C>.`). Already in the CRM: add that same line to the **top** of
+the existing company description and keep every word that was there. That line is the claim other runs
+search for.
 
 ## 3. Collect
 
@@ -142,9 +151,11 @@ status note as a caution, never on the page.
 
 ## 6. HubSpot
 
-1. Update the claimed company's description to the final note: owner name if found, rating and count,
-   no-website evidence, any bad review as a caution, mockup URL, "No outreach sent."
-2. Contact: search CONTACT by phone digits and name first. None found: create one (`firstname` = owner
+1. Update the claimed company's description: replace the `SPEC MOCKUP IN PROGRESS` line with the final
+   note (owner name if found, rating and count, no-website evidence, any bad review as a caution, mockup
+   URL, "No outreach sent."). On an existing company, keep everything that was already written below it.
+2. Contact: search CONTACT by phone digits and name first. Found: use it, and associate it to the company
+   if it is not already. None found: create one (`firstname` = owner
    first name or `Owner`, `lastname` = business name, phone, company, city, state, `trade_type`,
    `lifecyclestage=lead`, `lead_source=Other`) **associated to the company**.
 3. Set `mockup_url` and `mockup_built_date` on the contact.
