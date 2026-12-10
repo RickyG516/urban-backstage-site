@@ -82,7 +82,7 @@ var NO_TAKE = [['paint', 'Paint, solvents or chemicals'], ['propane', 'Propane t
   ['asbestos', 'Asbestos or anything that may contain it'], ['bio', 'Biohazard', 'Animal waste, rot, mold'], ['hoarder', 'Hoarder cleanout']];
 
 var junk = (function(){
-  var st = { mode: 'items', qty: {}, load: null, no: {} };
+  var st = { mode: 'load', qty: {}, load: null, no: {} };
   function tier(id){ return JUNK.tiers.filter(function(t){ return t.id === id; })[0]; }
   function item(id){ for (var c = 0; c < ITEMS.length; c++) for (var i = 0; i < ITEMS[c][1].length; i++) if (ITEMS[c][1][i][0] === id) return ITEMS[c][1][i]; }
   function vol(){
@@ -114,11 +114,11 @@ var junk = (function(){
   function quoteOnly(){ var a = []; if ($('qjCommercial') && $('qjCommercial').checked) a.push('commercial or construction debris'); if ($('qjHeavy') && $('qjHeavy').checked) a.push('concrete, dirt or rock'); return a; }
   return {
     name: 'Junk Removal', slug: 'junk-removal',
-    h1: 'What is going?', s1: 'Count the items, or pick how big the pile is. Rough is fine.',
+    h1: 'What is going?', s1: 'Pick how big the pile is, or count the items. Rough is fine.',
     h2: 'Where is it?', s2: 'So the crew knows what to expect.', meterSvg: true,
     body1: function(){
-      var h = '<div class="q-tabs"><button type="button" class="q-tab' + (st.mode === 'items' ? ' on' : '') + '" data-mode="items">Pick items<small>A few pieces of furniture or appliances</small></button>' +
-        '<button type="button" class="q-tab' + (st.mode === 'load' ? ' on' : '') + '" data-mode="load">Pick a load size<small>Garage, basement or full cleanout</small></button></div><div id="qjItems"' + (st.mode === 'items' ? '' : ' class="q-hidden"') + '>';
+      var h = '<div class="q-tabs"><button type="button" class="q-tab' + (st.mode === 'load' ? ' on' : '') + '" data-mode="load">Pick a load size<small>Garage, basement or full cleanout</small></button>' +
+        '<button type="button" class="q-tab' + (st.mode === 'items' ? ' on' : '') + '" data-mode="items">Pick items<small>A few pieces of furniture or appliances</small></button></div><div id="qjItems"' + (st.mode === 'items' ? '' : ' class="q-hidden"') + '>';
       ITEMS.forEach(function(c){
         h += '<div class="q-cat"><h4>' + esc(c[0]) + '</h4>';
         c[1].forEach(function(it){
