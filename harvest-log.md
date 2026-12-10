@@ -713,3 +713,11 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **Reviews stop at 10 if you only set scrollTop.** Real wheel scrolls in the reviews pane load the rest; save the text to a blob file in Downloads, stage it and read it there.
 - **The next ring paid again.** Keokuk and Ottumwa gave three clean builds after the core Quad Cities and river towns ran dry.
 - urbanbackstage.com is blocked by the workspace proxy; check live pages from the Chrome tab (count images, check naturalWidth) instead of curl. Pages were live in 2 to 3 minutes.
+
+## 2026-12-10 Run C extension (afternoon, Ricky live in the session): built 1 more, Run C total 9
+- Built and checked live: ia-good-to-geaux-handyman-kalona (P23, LIGHT). 41 owner photos on the listing, three true before and after pairs used, a 2022 Kalona News feature supplied the owner's background. Filed as Remodeling / Design-Build with trade Remodeler, same as Damir's Handyman.
+- Screened, claimed in HubSpot as "Screened, NOT built" so nobody repeats the work: Hawkins Construction and Trucking (Durant, concrete, 5.0 on 16, only 4 owner photos plus a logo), DP Painting & More (Quad Cities, 5.0 on 11, 18 owner photos with a barn before and after, but every review is 2 to 3 years old and one line long).
+- Has a website after all: Precision Flooring Service, QC Hardwood Flooring, Mike's Floorpro (Eldridge). The flooring results page drops the Website button from every card, so the list filter passes everything.
+- **Map searches with OR in the query wander statewide.** One trade and one town per search keeps the results in territory.
+- **A local newspaper feature is gold for the About section.** Search the business name plus the town paper before writing.
+- Run C's core cities are close to tapped for true no-website shops with photos. Next run should start in the next ring (Kalona, Wellman, Fairfield, West Liberty, Wilton, Tipton, DeWitt).
