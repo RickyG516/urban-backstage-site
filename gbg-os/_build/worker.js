@@ -13,7 +13,7 @@ const OWNERS = ['ricky', 'kevin', 'both']; // 'both' = all owners (label only, k
 const STAGES = ['lead', 'consult', 'estimate', 'booked', 'done', 'review', 'lost'];
 const LAUNCH = '2027-04-01';
 const ALERT_FROM = 'alerts@gbg.urbanbackstage.com';
-const ALERT_TO = ['ricky@urbannicheco.com', 'Jaxt3@icloud.com'];
+const ALERT_TO = ['ricky@urbannicheco.com']; // call alerts; doug removed 2026-12-10
 
 function cors(req) {
   const o = req.headers.get('Origin') || '';
