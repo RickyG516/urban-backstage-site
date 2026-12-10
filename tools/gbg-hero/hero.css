@@ -34,7 +34,8 @@ nav.top{position:fixed;inset:0 0 auto 0;z-index:50;padding:18px 0}
 .bars i{position:absolute;left:0;right:0;height:var(--bar,0px);background:#000;transition:height .8s cubic-bezier(.2,.7,.2,1)}
 .bars i:first-child{top:0}.bars i:last-child{bottom:0}
 .veil{position:absolute;inset:0;background:var(--ink);transition:opacity 1.2s ease;pointer-events:none}
-.veil.gone{opacity:0}
+.veil.gone{opacity:0;transition-delay:.3s}
+.veil .intro{transition:opacity .28s ease}.veil.gone .intro{opacity:0}
 
 .shot{position:absolute;left:max(20px,calc((100vw - 1280px)/2));top:50%;width:min(38rem,calc(100vw - 40px));
   transform:translateY(calc(-50% + 30px));opacity:0;pointer-events:none;transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -72,7 +73,8 @@ h1 em,h2 em{font-style:italic;font-weight:500;color:var(--accent-hi)}
 
 @media (max-width:760px){
   .tel,.where{display:none}
-  .scrim{background:linear-gradient(0deg,rgba(8,8,10,.86) 0%,rgba(8,8,10,.55) 34%,rgba(8,8,10,0) 60%),linear-gradient(180deg,rgba(8,8,10,.45) 0%,rgba(8,8,10,0) 16%)}
+  .scrim{background:linear-gradient(0deg,rgba(8,8,10,.94) 0%,rgba(8,8,10,.84) 38%,rgba(8,8,10,.5) 54%,rgba(8,8,10,0) 68%),linear-gradient(180deg,rgba(8,8,10,.45) 0%,rgba(8,8,10,0) 16%)}
+  .shot h1,.shot h2,.shot .sub,.shot .eyebrow{text-shadow:0 1px 14px rgba(8,8,10,.75)}.s0 .eyebrow{display:none}
   .shot{top:auto;bottom:74px;transform:translateY(30px)}
   .shot.on{transform:none}
   h1{font-size:clamp(2.6rem,12vw,3.6rem)}h2{font-size:clamp(2.3rem,10.5vw,3.4rem)}
@@ -98,7 +100,7 @@ html.touring{scroll-behavior:auto!important}
 .veil .intro{position:absolute;left:64%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
 .veil .intro svg{width:74px;height:74px}
 .veil .intro rect{opacity:0;transform:translateY(-14px);animation:introBlock .45s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.13s)}
-.veil .intro b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:1.7rem;letter-spacing:.01em;color:#f4efe8;opacity:0;animation:introFade .7s ease .5s forwards}
+.veil .intro b{white-space:nowrap;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:1.7rem;letter-spacing:.01em;color:#f4efe8;opacity:0;animation:introFade .7s ease .5s forwards}
 .veil .intro i{display:block;width:170px;height:2px;background:rgba(255,255,255,.14);position:relative;overflow:hidden;border-radius:2px}
 .veil .intro i::after{content:"";position:absolute;inset:0;background:#e36b1e;transform:scaleX(0);transform-origin:left;animation:introBar 1.7s ease-out forwards}
 @keyframes introBlock{to{opacity:1;transform:none}}

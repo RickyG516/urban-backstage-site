@@ -572,8 +572,8 @@ function start() {
     sun.position.set(-250, lerp(56, -40, n) + day * 190, -420); sun.material.opacity = 1 - smooth(range(.5, .9, n));
     moon.material.opacity = smooth(range(.6, 1, n));
     if (!first && !reduced) { flyT += dt; const pass = Math.floor(flyT / 28), u = flyT % 28; if (pass !== flyPass) { flyPass = pass; flyOn = day > .5; }   // decided once per pass, so it never blinks out mid-flight
-      const sx = FLY[0] - FLY[3] * u, k = W < H ? .6 : 1; flyer.visible = flyOn && sx > -300;
-      if (flyer.visible) { flyer.scale.setScalar(k); flyer.position.set(cp.x + right.z * FLY[2] + right.x * sx * k, cp.y + FLY[1] + Math.sin(T * .6) * .6, cp.z - right.x * FLY[2] + right.z * sx * k); flyer.rotation.y = Math.atan2(-right.z, right.x); propeller.rotation.x = T * 40;
+      const ph = W < H, k = ph ? .8 : 1, sx = ph ? 46 - 9 * u : FLY[0] - FLY[3] * u, fh = ph ? 7 : FLY[1]; flyer.visible = flyOn && sx > -300;   // phones: lower, slower and already near the edge, so it crosses the thin strip of sky
+      if (flyer.visible) { flyer.scale.setScalar(k); flyer.position.set(cp.x + right.z * FLY[2] + right.x * sx, cp.y + fh + Math.sin(T * .6) * .6, cp.z - right.x * FLY[2] + right.z * sx); flyer.rotation.y = Math.atan2(-right.z, right.x); propeller.rotation.x = T * 40;
         const q = bannerGeo.attributes.position; for (let i = 0; i < q.count; i++) { const x = bannerX[i * 3] + 13.5; q.setZ(i, Math.sin(x * .55 - T * 6) * .5 * (x / 27)); q.setY(i, bannerX[i * 3 + 1] + Math.sin(x * .4 - T * 5) * .22 * (x / 27)); } q.needsUpdate = true; } }
     stars.material.opacity = smooth(range(.55, 1, n)) * .95; town.material.opacity = smooth(range(.35, 1, n)) * .9;
     for (let i = 0; i < DROPS; i++) { const d = dSeed[i], [r0, y0, r1, y1, lift] = TIER[d.tier], u = (T * (.9 + d.tier * .15) + d.ph) % 1, r = lerp(r0, r1, u);

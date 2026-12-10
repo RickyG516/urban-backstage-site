@@ -8,7 +8,8 @@
 .film .bars i{position:absolute;left:0;right:0;height:var(--bar,0px);background:#000;transition:height .8s cubic-bezier(.2,.7,.2,1)}
 .film .bars i:first-child{top:0}.film .bars i:last-child{bottom:0}
 .film .veil{position:absolute;inset:0;background:var(--ink);transition:opacity 1.2s ease;pointer-events:none}
-.film .veil.gone{opacity:0}
+.film .veil.gone{opacity:0;transition-delay:.3s}
+.film .veil .intro{transition:opacity .28s ease}.film .veil.gone .intro{opacity:0}
 
 .film .shot{position:absolute;left:max(20px,calc((100vw - 1280px)/2));top:50%;width:min(38rem,calc(100vw - 40px));
   transform:translateY(calc(-50% + 30px));opacity:0;pointer-events:none;transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -40,7 +41,8 @@
 .film .cue.off{opacity:0}
 
 @media (max-width:760px){
-  .film .scrim{background:linear-gradient(0deg,rgba(8,8,10,.86) 0%,rgba(8,8,10,.55) 34%,rgba(8,8,10,0) 60%),linear-gradient(180deg,rgba(8,8,10,.45) 0%,rgba(8,8,10,0) 16%)}
+  .film .scrim{background:linear-gradient(0deg,rgba(8,8,10,.94) 0%,rgba(8,8,10,.84) 38%,rgba(8,8,10,.5) 54%,rgba(8,8,10,0) 68%),linear-gradient(180deg,rgba(8,8,10,.45) 0%,rgba(8,8,10,0) 16%)}
+  .film .shot h1,.film .shot h2,.film .shot .sub,.film .shot .eyebrow{text-shadow:0 1px 14px rgba(8,8,10,.75)}.film .s0 .eyebrow{display:none}
   .film .shot{top:auto;bottom:74px;transform:translateY(30px)}
   .film .shot.on{transform:none}
   .film h1{font-size:clamp(2.6rem,12vw,3.6rem)}.film h2{font-size:clamp(2.3rem,10.5vw,3.4rem)}
@@ -66,7 +68,7 @@ html.touring{scroll-behavior:auto!important}
 .film .veil .intro{position:absolute;left:64%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
 .film .veil .intro svg{width:74px;height:74px}
 .film .veil .intro rect{opacity:0;transform:translateY(-14px);animation:introBlock .45s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.13s)}
-.film .veil .intro b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:1.7rem;letter-spacing:.01em;color:#f4efe8;opacity:0;animation:introFade .7s ease .5s forwards}
+.film .veil .intro b{white-space:nowrap;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:1.7rem;letter-spacing:.01em;color:#f4efe8;opacity:0;animation:introFade .7s ease .5s forwards}
 .film .veil .intro i{display:block;width:170px;height:2px;background:rgba(255,255,255,.14);position:relative;overflow:hidden;border-radius:2px}
 .film .veil .intro i::after{content:"";position:absolute;inset:0;background:#e36b1e;transform:scaleX(0);transform-origin:left;animation:introBar 1.7s ease-out forwards}
 @keyframes introBlock{to{opacity:1;transform:none}}
