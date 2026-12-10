@@ -94,10 +94,11 @@ SERVICES = [
        desc='Junk and furniture removal in Dubuque, Iowa and nearby towns. Single items, appliances and accessible cleanouts. We quote from photos before we load.',
        h1a='Junk removal,', h1b='gone in one trip.',
        lead='The couch nobody wants to carry. The appliance in the garage. The pile in the basement. We load it, haul it and leave the space clear, in Dubuque and the towns around it.',
-       bullets=['Furniture, appliances, mattresses and single-item pickups','Garage, basement, shed and attic cleanouts where items are reachable','Move-out and estate loads of household goods','Priced by how much space it takes in the trailer, quoted before we load','Reusable items go to donation and metal goes to scrap where we can','Serving Dubuque and communities within about 30 miles'],
+       bullets=['Furniture, appliances, mattresses and single-item pickups','Garage, basement, shed and attic cleanouts where items are reachable','Move-out and estate loads of household goods','Priced by how much space it takes in the trailer, quoted before we load','Curbside pickup for less: set it by the curb or in the driveway and ask about our curbside rate','Reusable items go to donation and metal goes to scrap where we can','Serving Dubuque and communities within about 30 miles'],
        steps=[('Send photos','Text or upload a few shots of the pile. We quote from what we can see.'),('Agree the price','You get the number before anyone shows up. No surprises on the day.'),('We load and go','We carry it out, sweep the space and haul it away.')],
        faqs=[('How much does junk removal cost?','It depends on how much of the trailer your load fills: $75 for a single item, $150 for a quarter trailer, $250 for a half, $325 for three quarters and $400 for a full trailer. Fridges, freezers and AC units add $25 each for the freon. Concrete, dirt, rock and commercial or construction debris are quoted from photos. Use the calculator on this page for your number, and we confirm it before we load anything.'),
              ('What will you not take?','Hoarder cleanouts, biohazard situations such as animal waste, rot or mold, and hazardous material like paint, solvents, chemicals, asbestos, propane and motor oil. We will tell you before booking rather than on the day.'),
+             ('Is it cheaper if I set it at the curb?','Yes. When everything is at the curb or in the driveway, loading is faster and there is nothing to carry out, so we can charge less. Ask about our curbside pickup rate when you call or send photos.'),
              ('Do I need to move everything outside first?','No. We carry it out. We only ask that the items are reachable and that we are not working around a space that needs a specialist.'),
              ('Does any of it get donated?','Where an item is in usable shape we try to route it to donation, and metal goes to scrap. Not everything qualifies, but it keeps loads out of the landfill where we can.'),
              ('Do you serve towns outside Dubuque?','Yes, within roughly 30 miles of Dubuque across Iowa, Illinois and Wisconsin. Check the service areas page.')],
@@ -888,8 +889,8 @@ def build_home():
 
 # Services with the instant quote calculator (assets/quote.js + quote.css). Junk removal first, 2026-12-03.
 QUOTE_SERVICES = ['junk-removal', 'driveway-sealing', 'power-washing', 'permanent-lights']  # sealing, lights, power washing added 2026-12-03
-QUOTE_V = '7'
-HERO_V = '15'   # bump after running sync_hero.py
+QUOTE_V = '8'
+HERO_V = '16'   # bump after running sync_hero.py
 HERO_ACT = {'junk-removal': 'junk', 'driveway-sealing': 'seal', 'permanent-lights': 'lights'}   # service pages that open on one act of the film
 
 def hero_head(r):

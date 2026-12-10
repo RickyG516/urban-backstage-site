@@ -167,7 +167,7 @@ var junk = (function(){
       return { share: 0, ready: false, t: 'Nothing added yet', s: st.mode === 'items' ? 'Add items to see your price.' : 'Pick the size that looks closest.' };
     },
     body2: function(){
-      return '<label class="q-label" for="qjWhere">Where will we pick it up?</label><select id="qjWhere"><option>At the curb or in the driveway</option><option selected>In the garage</option><option>Inside, ground floor</option><option>Inside, upstairs</option><option>Inside, basement</option><option>A mix of places</option></select>' +
+      return '<label class="q-label" for="qjWhere">Where will we pick it up?</label><select id="qjWhere"><option>At the curb or in the driveway</option><option selected>In the garage</option><option>Inside, ground floor</option><option>Inside, upstairs</option><option>Inside, basement</option><option>A mix of places</option></select><div class="q-note info q-hidden" id="qjCurb">Curbside pickup costs less, since there is nothing to carry out. Ask about our curbside rate when we confirm your price.</div>' +
         '<label class="q-label" for="qjFlights">Flights of stairs</label><select id="qjFlights"><option value="0">None</option><option value="1">1 flight</option><option value="2">2 flights</option><option value="3">3 or more</option></select>' +
         '<div class="q-checks" style="margin-top:12px"><label class="q-chk"><input type="checkbox" id="qjCarry"><span>Long carry<small>Truck cannot park within about 50 feet</small></span></label>' +
         '<label class="q-chk"><input type="checkbox" id="qjApart"><span>Something needs taking apart<small>Swing set, trampoline, bed frame</small></span></label></div>';
@@ -503,6 +503,7 @@ function done(r, name, preview){
 }
 
 $('qTown').innerHTML = TOWNS.map(function(t){ return '<option>' + esc(t) + '</option>'; }).join('');
+document.addEventListener('change', function(e){ if (e.target.id === 'qjWhere') { var n = $('qjCurb'); if (n) n.classList.toggle('q-hidden', e.target.selectedIndex !== 0); } });
 $('qTown').addEventListener('change', function(){ $('qTownNote').classList.toggle('q-hidden', $('qTown').value !== 'Somewhere else'); });
 $('qSvc').value = cur.slug;
 $('qSvc').addEventListener('change', function(){ cur = SERVICES[$('qSvc').value]; render1(); });

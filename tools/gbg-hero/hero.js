@@ -88,6 +88,26 @@ function start() {
   const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 1.7, sizeAttenuation: false, transparent: true, opacity: 0, fog: false, depthWrite: false }));
   scene.add(stars);
 
+  // a banner plane crosses the daytime sky, so there is always something moving up high
+  const flyer = new THREE.Group(); flyer.visible = false; scene.add(flyer);
+  const propeller = new THREE.Group();
+  { const body = new THREE.MeshStandardMaterial({ color: 0xf2efe8, roughness: .6, fog: false }), trim = new THREE.MeshStandardMaterial({ color: 0xe36b1e, roughness: .6, fog: false }), dark = new THREE.MeshBasicMaterial({ color: 0x23252b, fog: false });
+    const fus = new THREE.Mesh(new THREE.CylinderGeometry(.55, .3, 5.4, 10), body); fus.rotation.z = Math.PI / 2; flyer.add(fus);
+    const nose = new THREE.Mesh(new THREE.ConeGeometry(.55, .9, 10), trim); nose.rotation.z = Math.PI / 2; nose.position.x = -3.15; flyer.add(nose);
+    const wing = new THREE.Mesh(new THREE.BoxGeometry(1.3, .12, 8.4), trim); wing.position.set(-.7, .62, 0); flyer.add(wing);
+    const tail = new THREE.Mesh(new THREE.BoxGeometry(.8, .1, 2.8), body); tail.position.set(2.4, .15, 0); flyer.add(tail);
+    const fin = new THREE.Mesh(new THREE.BoxGeometry(.9, 1.2, .1), trim); fin.position.set(2.4, .7, 0); flyer.add(fin);
+    const cab = new THREE.Mesh(new THREE.BoxGeometry(1.2, .5, .8), dark); cab.position.set(-.9, .3, 0); flyer.add(cab);
+    propeller.add(new THREE.Mesh(new THREE.BoxGeometry(.06, 2.2, .16), dark)); propeller.position.x = -3.62; flyer.add(propeller);
+    flyer.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints([[2.7, 0], [8, 1.6], [2.7, 0], [8, -1.6]].map(([x, y]) => new THREE.Vector3(x, y, 0))), new THREE.LineBasicMaterial({ color: 0x33353b, fog: false }))); }
+  const bannerGeo = new THREE.PlaneGeometry(27, 4.4, 26, 1), bannerX = Array.from(bannerGeo.attributes.position.array);
+  const banner = new THREE.Mesh(bannerGeo, new THREE.MeshBasicMaterial({ fog: false, side: THREE.DoubleSide, map: paint(1024, 168, (g, w, h) => {
+    g.fillStyle = '#fbf8f2'; g.fillRect(0, 0, w, h); g.fillStyle = '#e36b1e'; g.fillRect(0, 0, w, 12); g.fillRect(0, h - 12, w, 12);
+    g.fillStyle = '#17181c'; g.font = '800 104px Inter, "Segoe UI", Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('CALL US TODAY!', w / 2, h / 2 + 6, w - 60);
+  }, false) }));
+  banner.position.x = 21.5; flyer.add(banner);
+  let flyT = 0;
+
   /* ---------------------------------------------------------------- light */
   const hemi = new THREE.HemisphereLight(0xbcd4ff, 0x4a4030, .9); scene.add(hemi);
   const sunL = new THREE.DirectionalLight(0xffd2a0, 2.6); scene.add(sunL); scene.add(sunL.target);
@@ -498,6 +518,7 @@ function start() {
   let target = actMap(0), p = target, mx = 0, my = 0, smx = 0, smy = 0, visible = true, W = 0, H = 0;
   // the film runs on its own clock and loops; the page scrolls past it like any other section
   let play = 0, wait = 2.6, hold = 0, loopAt = 0;
+  const FLY = [90, 12, 125, 14];   // banner plane, held just above the horizon ahead of the camera: half the run, height, distance, speed
   seek = v => { play = clamp(v); wait = 0; hold = 0; loopAt = 0; veilEl.classList.add('gone'); };
   addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; }, { passive: true });
   new IntersectionObserver(e => { visible = e[0].isIntersecting; }).observe(stage);
@@ -519,11 +540,11 @@ function start() {
     if (!visible) return;
     const dt = Math.min(clock.getDelta(), .05), T = clock.elapsedTime;
     if (!first && !reduced) {
-      if (loopAt) { if (T >= loopAt) { loopAt = 0; play = 0; wait = 2.6; p = actMap(0); veilEl.classList.add('gone'); } }
+      if (loopAt) { if (T >= loopAt) { loopAt = 0; play = 0; wait = 2.6; flyT = 0; p = actMap(0); veilEl.classList.add('gone'); } }
       else if (hold > 0) { hold -= dt; if (hold <= 0) { veilEl.classList.add('loop'); veilEl.classList.remove('gone'); loopAt = T + 1.3; } }
       else if (wait > 0) wait -= dt;
-      else { play += (ACT ? .075 : play < .13 ? .03 : play > .575 && play < .69 ? .034 : play > .93 ? .03 : .0135) * dt;   // share of the film per second
-        if (play >= 1) { play = 1; hold = ACT ? 8 : 9; } }
+      else { play += (ACT ? .075 : play < .13 ? .03 : play > .575 && play < .69 ? .034 : play > .93 ? .03 : .023) * dt;   // share of the film per second
+        if (play >= 1) { play = 1; hold = ACT ? 7 : 7; } }
     }
     target = actMap(play);
     p += (target - p) * (1 - Math.pow(.006, dt));           // eased, frame-rate independent
@@ -550,6 +571,9 @@ function start() {
     renderer.toneMappingExposure = lerp(lerp(1.3, 1.05, n), 1.12, day);
     sun.position.set(-250, lerp(56, -40, n) + day * 190, -420); sun.material.opacity = 1 - smooth(range(.5, .9, n));
     moon.material.opacity = smooth(range(.6, 1, n));
+    if (!first && !reduced) { flyT += dt; const u = flyT % 24; const sx = FLY[0] - FLY[3] * u, k = W < H ? .6 : 1; flyer.visible = day > .5 && sx > -FLY[0] && dir.y / dir.length() < .5;
+      if (flyer.visible) { flyer.scale.setScalar(k); flyer.position.set(cp.x + right.z * FLY[2] + right.x * sx * k, cp.y + FLY[1] + Math.sin(T * .6) * .6, cp.z - right.x * FLY[2] + right.z * sx * k); flyer.rotation.y = Math.atan2(-right.z, right.x); propeller.rotation.x = T * 40;
+        const q = bannerGeo.attributes.position; for (let i = 0; i < q.count; i++) { const x = bannerX[i * 3] + 13.5; q.setZ(i, Math.sin(x * .55 - T * 6) * .5 * (x / 27)); q.setY(i, bannerX[i * 3 + 1] + Math.sin(x * .4 - T * 5) * .22 * (x / 27)); } q.needsUpdate = true; } }
     stars.material.opacity = smooth(range(.55, 1, n)) * .95; town.material.opacity = smooth(range(.35, 1, n)) * .9;
     for (let i = 0; i < DROPS; i++) { const d = dSeed[i], [r0, y0, r1, y1, lift] = TIER[d.tier], u = (T * (.9 + d.tier * .15) + d.ph) % 1, r = lerp(r0, r1, u);
       dPos[i * 3] = bx + Math.cos(d.a) * r; dPos[i * 3 + 1] = lerp(y0, y1, u * u) + Math.sin(Math.PI * u) * lift; dPos[i * 3 + 2] = bz + Math.sin(d.a) * r; }
