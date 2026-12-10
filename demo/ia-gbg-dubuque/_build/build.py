@@ -235,7 +235,7 @@ HOME_FAQ = [
   ('What areas do you serve?','Dubuque and communities within roughly 30 miles, including parts of Iowa, Illinois and Wisconsin. See our service areas page or call to confirm your address.'),
   ('What is the difference between permanent and seasonal lights?','Seasonal lights go up and come down every year. Permanent lights are installed once and stay on the house, so there is no yearly hanging or takedown.'),
   ('Do you do painting, landscaping and tree work?','Yes, through trusted local partners. We make the introduction, they quote and do the work, and we walk the finished job with you. Permanent lights, driveway sealing, junk removal and power washing are our in-house services.'),
-  ('How do I get a private estimate?',f'Use the form on this page or call {PHONE_DISPLAY}. We follow up personally to schedule a visit to your home.'),
+  ('How do I get a price?',f'For junk removal, driveway sealing and permanent lights you can see a price range online in about a minute, and we confirm it before any work starts. Or call {PHONE_DISPLAY}.'),
 ]
 
 # --------------------------------------------------------------------------
@@ -340,8 +340,8 @@ def nav(r):
       <h4 style="--i:0">Company</h4>
       <a class="sm" href="{r}service-areas/" style="--i:1">Service areas</a>
       <a class="sm" href="{r}blog/" style="--i:2">Blog</a>
-      <a class="sm" href="{r}careers/" style="--i:3">Careers</a>
-      <a class="sm" href="{r}#contact" style="--i:4">Request an estimate</a>
+      <a class="sm" href="{r}faq/" style="--i:3">Questions</a>
+      <a class="sm" href="{r}careers/" style="--i:4">Careers</a>
       <a class="mcall" href="tel:{PHONE_TEL}" style="--i:5">{PHONE_DISPLAY}</a>
       <p class="mnote" style="--i:6">Locally owned. Serving Dubuque and communities within about 30 miles.</p>
     </div>
@@ -378,7 +378,7 @@ def footer(r):
       </div>
       <div><h4>Services</h4><ul>{svc}</ul></div>
       <div><h4>Areas</h4><ul>{towns}<li><a href="{r}service-areas/">All service areas</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="{r}blog/">Blog</a></li><li><a href="{r}careers/">Careers</a></li><li><a href="{r}#contact">Request an estimate</a></li><li><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="{r}blog/">Blog</a></li><li><a href="{r}faq/">Questions</a></li><li><a href="{r}careers/">Careers</a></li><li><a href="{r}quote/">Get a price</a></li><li><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></li></ul></div>
     </div>
     <div class="legal"><span>&copy; {datetime.date.today().year} GBG Dubuque &middot; Dubuque, Iowa &middot; <a href="{r}privacy/">Privacy and terms</a></span><span>Trusted-partner services are introduced by GBG and performed by independent local businesses.</span></div>
   </div>
@@ -787,7 +787,6 @@ def build_home():
         desc='Junk removal, driveway sealing and permanent roofline lights in Dubuque, Iowa and within 30 miles. See your price online in about a minute.',
         path='', extra_head=hero_head(r) + quote_head(r), schema=[business_ld(True),
             {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "GBG Dubuque", "publisher": {"@id": BASE + "/#business"}},
-            faq_ld(HOME_FAQ),
             {"@context": "https://schema.org", "@type": "ItemList", "name": "GBG Dubuque services",
              "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": sv['name'], "url": url(sv['slug'] + '/')} for i, sv in enumerate(SERVICES)]}])
     h = head(page, r) + svg_defs() + nav(r)
@@ -855,95 +854,34 @@ def build_home():
   </div>
 </section>
 
-<section class="sec alt" id="junk">
-  <div class="wrap split">
-    <div>
-      <div class="eyebrow rv">01 &middot; Junk Removal</div>
-      <h2 class="rv d1">Gone in one trip.</h2>
-      <p class="lead rv d2">The couch nobody wants to carry. The old fridge in the garage. The basement you have been meaning to clear. Send a few photos, get the price, and we load it, haul it and leave the space swept.</p>
-      <div class="steps rv d2">
-        <div class="step"><b>Send photos</b><span>Text or upload a few shots. We quote from what we can see.</span></div>
-        <div class="step"><b>Agree the price</b><span>You get the number before anyone shows up.</span></div>
-        <div class="step"><b>We load and go</b><span>We carry it out, sweep up and haul it away.</span></div>
-      </div>
-      <div class="cta-row rv d3"><a href="junk-removal/" class="btn btn-ghost">Junk removal details</a><a href="junk-removal/#quote" class="btn btn-primary">Get a junk removal price</a></div>
-    </div>
-    <div class="rv d1">{art_junk()}</div>
-  </div>
-</section>
-
-<section class="sec" id="driveway">
-  <div class="wrap split flip">
-    <div class="rv d1">{seal_html()}</div>
-    <div>
-      <div class="eyebrow rv">02 &middot; Driveway Sealing</div>
-      <h2 class="rv d1">The finish that frames the house.</h2>
-      <p class="lead rv d2">A driveway is the first thing people see. We restore it to a deep, uniform finish that protects the surface through Iowa winters and sharpens the whole property.</p>
-      <div class="steps rv d2">
-        <div class="step"><b>Clean</b><span>Deep clean to remove dirt, oil and growth.</span></div>
-        <div class="step"><b>Repair</b><span>Cracks filled before anything is sealed.</span></div>
-        <div class="step"><b>Seal</b><span>Even coat, clean edges, no missed corners.</span></div>
-      </div>
-      <div class="cta-row rv d3"><a href="driveway-sealing/" class="btn btn-ghost">Driveway sealing details</a><a href="driveway-sealing/#quote" class="btn btn-primary">Get a sealing price</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec alt" id="lights">
-  <div class="wrap split">
-    <div>
-      <div class="eyebrow rv">03 &middot; Permanent Lights</div>
-      <h2 class="rv d1">Any color. Any pattern. Any night.</h2>
-      <p class="lead rv d2">A clean line of light along your eaves and gables that disappears by day. Then it goes to work: warm white on a quiet Tuesday, holiday colors in December, your team’s colors on game day.</p>
-      <ul class="ticks rv d2">
-        <li>Custom-fit to your home’s exact roofline</li>
-        <li>Themes, patterns, speed and colors, controlled from your phone</li>
-        <li>Blends into the trim during the day</li>
-        <li>One install replaces every seasonal light job</li>
-      </ul>
-      <p class="rv d3"><a href="permanent-lights/" class="btn btn-ghost">Permanent lighting details</a></p>
-    </div>
-    <div class="rv d1">{studio_html()}</div>
-  </div>
-</section>
-
 <section class="sec" id="more">
   <div class="wrap">
     <div class="eyebrow rv">Beyond the big three</div>
     <h2 class="rv d1">The rest of the exterior.</h2>
     <p class="lead rv d2">Power washing is ours too. For painting, landscaping and tree work, we introduce you to trusted local partners and walk the finished job with you.</p>
-    {more_services_grid(r)}
-  </div>
-</section>
-
-<section class="sec alt" id="areas">
-  <div class="wrap">
-    <div class="eyebrow rv">Service area</div>
-    <h2 class="rv d1">Dubuque and everywhere within 30 miles.</h2>
-    <p class="lead rv d2">We serve the whole tri-state neighborhood: eastern Iowa, northwest Illinois and southwest Wisconsin.</p>
-    <div class="rv d2">{town_chips()}</div>
-    <p style="margin-top:1.6rem" class="rv d3"><a class="btn btn-ghost" href="service-areas/">See all service areas</a></p>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap">
-    <div class="eyebrow rv">The GBG standard</div>
-    <h2 class="rv d1">Locally owned. Built in North Dubuque.</h2>
-    <div class="trio">
-      <div class="rv"><div class="k">I</div><h3>One point of contact</h3><p>On the work we do ourselves, you talk to the same people from the first call to the last day, not a call center.</p></div>
-      <div class="rv d1"><div class="k">II</div><h3>Quality first</h3><p>We would rather do fewer jobs beautifully than many jobs quickly. Your home is not a volume game.</p></div>
-      <div class="rv d2"><div class="k">III</div><h3>Plain quotes</h3><p>Clear scope, clear price, no pressure. If we are not the right fit, we will say so.</p></div>
-    </div>
+    {more_services_grid(r, exclude=('junk-removal', 'driveway-sealing', 'permanent-lights'))}
   </div>
 </section>
 
 <section class="sec alt">
-  <div class="wrap"><div style="text-align:center"><div class="eyebrow rv">Questions</div><h2 class="rv d1">Good to know.</h2></div>{faq_html(HOME_FAQ)}</div>
+  <div class="wrap">
+    <div class="eyebrow rv">Before you book</div>
+    <h2 class="rv d1">Answers, areas and advice.</h2>
+    <div class="grid6">
+      <a class="mini rv" href="service-areas/"><span class="pill in">Service areas</span><h3>Do we come to you?</h3><p>Dubuque and the towns within about 30 miles, across Iowa, Illinois and Wisconsin.</p><span class="go">Find your town &rarr;</span></a>
+      <a class="mini rv d1" href="faq/"><span class="pill in">Questions</span><h3>Good to know.</h3><p>Pricing, timing, what we take, how the lights work and who does the partner work.</p><span class="go">Read the answers &rarr;</span></a>
+      <a class="mini rv d2" href="blog/"><span class="pill in">Blog</span><h3>Plain advice.</h3><p>Short reads on junk removal, driveway sealing and permanent lights for Dubuque homeowners.</p><span class="go">Read the blog &rarr;</span></a>
+    </div>
+  </div>
 </section>
 
-{blog_strip('blog/', alt=False, heading='Plain advice for Dubuque homeowners.')}
-{contact_section()}
+<section class="sec" style="text-align:center">
+  <div class="wrap">
+    <div class="eyebrow rv">Ready when you are</div>
+    <h2 class="rv d1">See your price, or just call.</h2>
+    <div class="cta-row rv d2" style="justify-content:center;margin-top:1.8rem"><a class="btn btn-primary" href="#quote">Get my price</a><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
+  </div>
+</section>
 </main>
 ''' + sticky(r) + footer(r)
     write('index.html', h)
@@ -1259,6 +1197,39 @@ def build_areas():
 ''' + sticky(r) + footer(r)
     write('service-areas/index.html', h)
 
+def build_faq():
+    r = '../'
+    seen = set(q for q, _ in HOME_FAQ)
+    groups = [('General', None, HOME_FAQ)]
+    for s in SERVICES:
+        if s['slug'] in RETIRED: continue
+        qs = [(q, a) for q, a in s['faqs'] if q not in seen]
+        seen.update(q for q, _ in qs)
+        if qs: groups.append((s['name'], s['slug'], qs))
+    page = dict(title='Questions and Answers | GBG Dubuque',
+                desc='Answers on junk removal pricing, driveway sealing timing, permanent lights and trusted-partner work from GBG Dubuque in Dubuque, Iowa.',
+                path='faq/', schema=[business_ld(False), faq_ld(HOME_FAQ), crumbs_ld([('Home', url()), ('Questions', url('faq/'))])])
+    jump = ''.join(f'<a href="#g{i}"><span>{esc(n)}</span></a>' for i, (n, _, _) in enumerate(groups))
+    body = ''
+    for i, (n, slug, qs) in enumerate(groups):
+        link = f'<p class="rv" style="margin-top:1.2rem"><a class="btn btn-ghost" href="../{slug}/">{esc(n)} details</a></p>' if slug else ''
+        body += (f'<section class="sec{" alt" if i % 2 == 0 else ""}" id="g{i}"><div class="wrap"><div style="text-align:center">'
+                 f'<h2 class="rv">{esc(n)}</h2></div>{faq_html(qs)}<div style="text-align:center">{link}</div></div></section>')
+    h = head(page, r) + svg_defs() + nav(r)
+    h += f'''<main id="main">
+<header class="phero"><div class="wrap">
+  <div class="crumbs rv"><a href="../">Home</a><span>/</span>Questions</div>
+  <div class="eyebrow rv">Good to know</div>
+  <h1 class="rv d1">Questions,<br><em>answered plainly.</em></h1>
+  <p class="lead rv d2">Pricing, timing and how the work gets done. If yours is not here, call and ask.</p>
+  <div class="towns faq-jump rv d2" style="margin-top:1.4rem">{jump}</div>
+  <div class="cta rv d3"><a class="btn btn-primary" href="../quote/">Get a price</a><a class="btn btn-ghost" href="tel:{PHONE_TEL}">Call {PHONE_DISPLAY}</a></div>
+</div></header>
+{body}
+</main>
+''' + sticky(r) + footer(r)
+    write('faq/index.html', h)
+
 def build_careers():
     r = '../'
     title = 'Careers at GBG Dubuque | Join the Crew'
@@ -1470,7 +1441,7 @@ def build_404():
 def build_files():  # sitemap lists live posts only
     write('assets/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90"><rect width="90" height="90" rx="16" fill="#1a1a1a"/><g fill="#e36b1e"><rect x="8" y="58" width="22" height="22" rx="2"/><rect x="34" y="58" width="22" height="22" rx="2"/><rect x="60" y="58" width="22" height="22" rx="2"/><rect x="21" y="33" width="22" height="22" rx="2"/><rect x="47" y="33" width="22" height="22" rx="2"/><rect x="34" y="8" width="22" height="22" rx="2"/></g></svg>')
     posts = live_posts()
-    pages = [('', '1.0', None)] + [(s['slug'] + '/', '0.9' if i < FEATURED else '0.7', None) for i, s in enumerate(SERVICES)] + [('service-areas/', '0.8', None), ('privacy/', '0.2', None), ('blog/', '0.6', posts[0]['date'] if posts else None)] + [('blog/%s/' % p['slug'], '0.6', p['date']) for p in posts] + [('careers/', '0.4', None)]
+    pages = [('', '1.0', None)] + [(s['slug'] + '/', '0.9' if i < FEATURED else '0.7', None) for i, s in enumerate(SERVICES)] + [('service-areas/', '0.8', None), ('faq/', '0.6', None), ('privacy/', '0.2', None), ('blog/', '0.6', posts[0]['date'] if posts else None)] + [('blog/%s/' % p['slug'], '0.6', p['date']) for p in posts] + [('careers/', '0.4', None)]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for p, pr, lm in pages:
         stamp = f'<lastmod>{lm}</lastmod>' if lm else ''
@@ -1489,6 +1460,7 @@ if __name__ == '__main__':
     build_home()
     for s in ALL_SERVICES: build_service(s)
     build_areas()
+    build_faq()
     build_careers()
     build_blog()
     build_404()
