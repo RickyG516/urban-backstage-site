@@ -1,0 +1,62 @@
+{
+ "ia-acg-builders-coon-rapids": {
+  "date": "2026-12-10",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns ACG Construction, an Omaha company with a 402 number and its own site"
+ },
+ "ia-b-and-b-construction-manchester": {
+  "date": "2026-12-10",
+  "result": "no-photos",
+  "note": "Google listing 'B & B Construction' (2996 Neon Rd, Oelwein address, (563) 518-1000 matches, 3.7 on 3) has no photos at all; no matching Facebook page; phone search found no site"
+ },
+ "ia-better-home-improvements-bettendorf": {
+  "date": "2026-12-10",
+  "result": "no-photos",
+  "note": "Google listing (1022 Jones St, (563) 940-8733 matches, 3.7 on 3) has one owner photo and it reads as a stock house shot; no matching Facebook page; betterhomeimprovementsllc.com still does not load"
+ },
+ "ia-borer-contracting-5z7f1y": {
+  "date": "2026-12-10",
+  "result": "identity-unclear",
+  "note": "no Google listing for Borer Contracting in Nevada IA; Maps returns other contractors only"
+ },
+ "ia-brecht-construction-norway": {
+  "date": "2026-12-10",
+  "result": "no-photos",
+  "note": "Google listing 'Brecht's Construction' (Marengo, (319) 981-7502 matches, 4.3 on 6) is unclaimed with Street View only; no matching Facebook page; phone search found no site"
+ },
+ "ia-breon-roofing-siding-sheldon": {
+  "date": "2026-12-10",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns O'Brien Roofing, Sheldon, (712) 324-4696, a different business"
+ },
+ "ia-buhmeyer-construction-iowa-city": {
+  "date": "2026-12-10",
+  "result": "no-photos",
+  "note": "Google listing (3901 Hensleigh Dr NE) is unclaimed with no phone, no reviews and no photos"
+ },
+ "ia-bull-west-design-s4t6wm": {
+  "date": "2026-12-10",
+  "result": "identity-unclear",
+  "note": "no Google listing for Bull West Design in Norwalk; Maps returns other businesses only"
+ },
+ "ia-christner-concrete-k4m9tq": {
+  "date": "2026-12-10",
+  "result": "no-photos",
+  "note": "Google listing ((319) 533-3038 matches, 5.0 on 1 review from 6 years ago) has one owner photo; Facebook shows a 'Christner Concrete' page in Cedar Rapids with 7 followers, not verified; phone search found no site"
+ },
+ "ia-cy-ment-construction-hubbard": {
+  "date": "2026-12-10",
+  "result": "identity-unclear",
+  "note": "Google listing 'Cy-Ment Construction', 30585 H Ave, Hubbard, shows (641) 864-2462, not the page phone (515) 689-0792; unclaimed, 5.0 on 2, no photos"
+ },
+ "ia-redmond-roofing-dubuque": {
+  "date": "2026-12-10",
+  "result": "identity-unclear",
+  "note": "no Google listing under this name; Maps returns 'Dubuque Roof and Remodel', (563) 213-3466, 5.0 on 5, 8 owner photos. Different name and phone from the page ((563) 599-9466). Could be the same people under a new name: worth Ricky's eye"
+ },
+ "ia-widick-roofing-construction-jakbn0": {
+  "date": "2026-12-10",
+  "result": "identity-unclear",
+  "note": "Google listing 'Widick Roofing & Construction Inc', Webster City, shows (515) 832-2056, not the page phone (515) 297-1077; unclaimed, no reviews, Street View only"
+ }
+}

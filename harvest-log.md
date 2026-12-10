@@ -669,3 +669,11 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Screen every pick with a web search on name plus phone, and read the signs and trucks in the owner's photos for a URL, before building.
 - **Reviewer photos sit in the same gallery as owner photos.** Brown's has a 1 star driveway review whose crack photos are mixed into "All". Use the "By owner" filter and match URLs against it before picking.
 - Photo path from a cloud session: fetch the lh3 URL in the Maps tab, save as a blob download to Downloads, stage from there. A file can report "hardlinked" for about 20 seconds after download; retry.
+
+## 2026-12-10 mockup-enrichment (first run of the enrichment-only skill): rebuilt 0, screened out 12
+- Screened 12 zero-photo, high-ticket pages in Chrome (Maps "By owner" filter, then Facebook page search, then a phone search for a site). None had 3 usable owner photos, so nothing was rebuilt.
+- no-photos (5, identity passed, `photos` set to `none`, stay phone leads): ia-b-and-b-construction-manchester, ia-better-home-improvements-bettendorf, ia-brecht-construction-norway, ia-buhmeyer-construction-iowa-city, ia-christner-concrete-k4m9tq.
+- identity-unclear (7): ia-acg-builders-coon-rapids, ia-borer-contracting-5z7f1y, ia-breon-roofing-siding-sheldon, ia-bull-west-design-s4t6wm (no listing at all); ia-cy-ment-construction-hubbard and ia-widick-roofing-construction-jakbn0 (listing phone differs from the page phone); ia-redmond-roofing-dubuque (Maps returns "Dubuque Roof and Remodel", (563) 213-3466, 8 owner photos: possibly a rename, needs Ricky).
+- **The zero-photo backlog is mostly BBB-sourced prospects with no Google listing or an unclaimed one.** Earlier nightly runs already wrote "no matching listing" or "nothing harvestable" into status.json notes for many of them. Read the note before spending a screen: skip a slug whose note already records a dead screen, and prefer slugs whose note names a matched listing with reviews or a Facebook page.
+- `tools/enrich/ledger.json` now exists. These 12 are skipped for 60 days.
+- One helper covers the listing check in a single javascript_tool call: read `div[role=main]` innerText for name, address and phone, click the button whose label starts with "By owner", then count `a[data-photo-index]`. No "By owner" button means no owner photos.
