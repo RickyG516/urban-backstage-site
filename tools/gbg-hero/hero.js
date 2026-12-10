@@ -17,7 +17,12 @@ const ACTS = { junk: [.165, .385], seal: [.405, .605], lights: [.63, .86] }, ACT
 const actMap = v => ACT ? ACT[0] + (ACT[1] - ACT[0]) * v : v;
 
 /* ------------------------------------------------------------------ renderer */
-let renderer;
+let renderer, onReady = null;
+// opening card: shown while the scene warms up, so the film starts smooth instead of hitching on its first frames
+const veilEl = $('#veil');
+if (veilEl) veilEl.innerHTML = '<div class="intro"><svg viewBox="0 0 90 90" aria-hidden="true"><g fill="#e36b1e">' +
+  [[4, 60], [33, 60], [62, 60], [18.5, 32], [47.5, 32], [33, 4]].map(([x, y], i) => `<rect x="${x}" y="${y}" width="24" height="24" rx="2" style="--i:${i}"/>`).join('') +
+  '</g></svg><b>' + (ACT ? 'Setting the scene' : 'One house. One day.') + '</b><i></i></div>';
 try {
   renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
 } catch (e) {
@@ -507,11 +512,13 @@ function start() {
 
   const right = new THREE.Vector3(), upV = new THREE.Vector3(0, 1, 0), dir = new THREE.Vector3();
   const clock = new THREE.Clock(); let first = true, lastShot = -2;
+  const t0 = performance.now(), warm = reduced ? [] : ACT ? [ACT[1], (ACT[0] + ACT[1]) / 2, ACT[0]] : [1, .85, .7, .62, .5, .46, .3, .2, .08];
   function frame() {
     requestAnimationFrame(frame);
     if (!visible) return;
     const dt = Math.min(clock.getDelta(), .05), T = clock.elapsedTime;
     p += (target - p) * (1 - Math.pow(.006, dt));           // eased scroll, frame-rate independent
+    const liveP = p, warming = warm.length > 0; if (warming) p = warm.shift();   // behind the opening card, draw each part of the day once so nothing compiles mid-film
     smx += (mx - smx) * .05; smy += (my - smy) * .05;
 
     // camera
@@ -598,7 +605,8 @@ function start() {
       pose(walker, moving ? .7 : 0, false); }
 
     renderer.render(scene, camera);
-    if (first) { first = false; $('#veil').classList.add('gone'); }
+    if (warming) { p = liveP; return; }
+    if (first && (reduced || performance.now() - t0 > 1700)) { first = false; $('#veil').classList.add('gone'); if (onReady) setTimeout(onReady, 2400); }
 
     // copy, rail, clock, letterbox
     let s = -1; SHOW.forEach(([a, b2], i) => { if (p >= a && p < b2) s = i; }); if (ACT) s = 0;
@@ -618,8 +626,7 @@ function ui() {
   let tour = 0;
   const stopTour = () => { if (tour) { cancelAnimationFrame(tour); tour = 0; document.documentElement.classList.remove('touring'); } };
   ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(ev => addEventListener(ev, stopTour, { passive: true }));
-  document.querySelectorAll('[data-tour]').forEach(b => b.addEventListener('click', e => {
-    e.preventDefault(); e.stopImmediatePropagation(); stopTour(); if (reduced) return;
+  const startTour = () => {
     const top = film.getBoundingClientRect().top + scrollY, span = film.offsetHeight - innerHeight; let q = clamp((scrollY - top) / span), last = performance.now();
     document.documentElement.classList.add('touring');
     const step = now => { const dt = Math.min((now - last) / 1000, .05); last = now;
@@ -627,7 +634,19 @@ function ui() {
       q += v * dt; scrollTo({ top: top + Math.min(q, 1) * span, behavior: 'instant' });
       tour = q < 1 ? requestAnimationFrame(step) : 0; if (!tour) document.documentElement.classList.remove('touring'); };
     tour = requestAnimationFrame(step);
+  };
+  document.querySelectorAll('[data-tour]').forEach(b => b.addEventListener('click', e => {
+    e.preventDefault(); e.stopImmediatePropagation(); stopTour(); if (!reduced) startTour();
   }));
+  // the home film plays itself once per visit, as soon as the opening card lifts; any scroll, tap or key hands control back
+  const stageEl = $('.fstage');
+  if (stageEl) { const tip = document.createElement('div'); tip.className = 'playing'; tip.setAttribute('aria-hidden', 'true'); tip.innerHTML = '<i></i>Playing the day &middot; scroll or tap to take over'; stageEl.appendChild(tip); }
+  let seen = false; try { seen = sessionStorage.getItem('gbgFilm') === '1'; } catch (e) {}
+  if (!ACT && !reduced && !seen && !location.hash) onReady = () => {
+    if (scrollY > 8 || document.visibilityState !== 'visible' || tour) return;
+    try { sessionStorage.setItem('gbgFilm', '1'); } catch (e) {}
+    startTour();
+  };
   document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', e => {
     e.preventDefault();
     const top = film.getBoundingClientRect().top + scrollY, y = top + (+b.dataset.go) * (film.offsetHeight - innerHeight);
