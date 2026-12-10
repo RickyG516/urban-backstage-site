@@ -242,7 +242,11 @@
    "t1_skipped": "2026-11-19",
    "t1_video_built": "2026-11-19",
    "t1_drive": "2026-11-19",
-   "t1_note": "page not found in Messenger search (tried Cordes Heating / Cordes Heating & Cooling)"
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
+   "sent": "2026-12-10",
+   "manual": true,
+   "link_sent": true,
+   "variant": "2027-found-online"
   }
  },
  "ia-crcb-concrete-iowa-city": {
@@ -359,7 +363,14 @@
   "note": "FB-DM 2026-10-27: FB page is a personal-style page (19 followers, no phone, no business contact info); fails identity gate.",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "sent": "2026-12-10",
+   "manual": true,
+   "link_sent": true,
+   "variant": "2027-found-online",
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+  }
  },
  "ia-dulin-contracting-okoboji": {
   "channel": "phone",
@@ -675,7 +686,9 @@
    "sent": "2026-10-30",
    "t2_video": "2026-11-06",
    "t2_note": "video attached, draft typed, awaiting Ricky send",
-   "t2_drive": "2026-11-06"
+   "t2_drive": "2026-11-06",
+   "t3_sent": "2026-12-10",
+   "t3_note": "follow-up sent by Ricky 2026-12-10, logged in HubSpot"
   }
  },
  "ia-marks-pump-sales-sutherland": {
@@ -2856,7 +2869,9 @@
    "status": "warm",
    "link_sent": true,
    "manual_followup": true,
-   "reply_gist": "asked for previews; Ricky sent the link by hand 2026-11-27; owner asked about ownership and pricing 2026-11-29, Ricky handling the conversation by hand"
+   "reply_gist": "asked for previews; Ricky sent the link by hand 2026-11-27; owner asked about ownership and pricing 2026-11-29, Ricky handling the conversation by hand",
+   "t3_sent": "2026-12-10",
+   "t3_note": "follow-up sent by Ricky 2026-12-10, logged in HubSpot"
   }
  },
  "ia-world-wide-construction-reasnor": {
@@ -2891,7 +2906,14 @@
   "photos": "real",
   "ready": true,
   "stage": "none",
-  "enrich_level": "BRONZE"
+  "enrich_level": "BRONZE",
+  "fb_dm": {
+   "sent": "2026-12-10",
+   "manual": true,
+   "link_sent": true,
+   "variant": "2027-found-online",
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+  }
  },
  "wi-la-crosse-tree-stump": {
   "channel": "phone",
@@ -2931,7 +2953,9 @@
    "t1_sent": "2026-12-02",
    "t1_variant": "A",
    "replied": "2026-12-02",
-   "reply_note": "6:31 PM: 'Damn not bad we already have a website tho'. Checked: FB contact info has no site, Google shows only directories, badgerstateconcrete.com redirects to a blank /lander (parked). Reply sent ~7:30 PM asking for the link and pointing out the blank domain."
+   "reply_note": "6:31 PM: 'Damn not bad we already have a website tho'. Checked: FB contact info has no site, Google shows only directories, badgerstateconcrete.com redirects to a blank /lander (parked). Reply sent ~7:30 PM asking for the link and pointing out the blank domain.",
+   "t3_sent": "2026-12-10",
+   "t3_note": "follow-up sent by Ricky 2026-12-10, logged in HubSpot"
   }
  },
  "il-rc-lawns-poplar-grove": {
@@ -3887,7 +3911,14 @@
   "note": "in HubSpot 2026-12-03 (company 376515669730, contact 612592292561 Kyle Cashman) | sourced 2026-12-02: running FB ads, Ricky has mutual friends with owner Kyle Cashman | carpenter, Bryant neighborhood Dubuque IA, 292 followers, 5.0 rating 3 reviews | no website anywhere (confirmed via web search, FB only) | built 2026-12-02: 4 real job photos (deck/stair builds on hillside lots) + real logo pulled from FB profile photo, all identity-gate checked (name+city+phone match) | 3 real reviews used verbatim (Kelley Donovan, Layla Vondal, John Vondal) | style-pack P08, GC trade, charcoal+blueprint-blue variant | NOT yet sent to prospect - mockup built and pushed live only, Ricky holding outreach for now, possible trade-for-services angle (Airbnb/greenhouse work) under consideration | FB-DM 2026-12-04: not staged, outreach on HOLD per Ricky (queue ai_hook and HubSpot note); also mutual friends with owner",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "sent": "2026-12-10",
+   "manual": true,
+   "link_sent": true,
+   "variant": "2027-found-online",
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+  }
  },
  "ia-bri-x-creative-studio-dubuque": {
   "channel": "FB",
@@ -4273,7 +4304,14 @@
   "note": "in HubSpot 2026-12-09 (company 378226035405, contact 615319925478 Jesse Markus) | sourced 2026-12-09 from a Google Maps no-website scan (surfaced under remodeling near Waterloo, pin is Dubuque) | No-website VERIFIED 2026-12-09 in Chrome: Google listing shows 'Add website'; the Website link on the Facebook page (markusremodels.wixsite.com/dubuque) returns a Wix 404 | identity gate: name, Dubuque and (563) 500-6489 match on Google and Facebook | Google 5.0 on 45 reviews, FB 1.6K followers, 100% recommend (5) | built 2026-12-09 by hand: 6 real owner photos from the Google listing saved locally (covered deck hero, 2 kitchens, tile shower, basement, deck exterior), each looked at, no people, no other company's branding | no real logo found, text wordmark | reviews paraphrased from Google and Facebook, marked as paraphrased | style-pack P06, LIGHT scheme greige + matte black, inline animated deck-framing drawing | email on FB page: markusremodels@gmail.com | NOT sent, Ricky holding outreach until back from travel",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "sent": "2026-12-10",
+   "manual": true,
+   "link_sent": true,
+   "variant": "2027-found-online",
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+  }
  },
  "ia-locals-bar-epworth": {
   "channel": "facebook",
@@ -4481,7 +4519,14 @@
   "note": "in HubSpot 2026-12-10 (company 378240084667, contact 616415502022 Alex Diaz) | sourced 2026-12-10 run B from a Google Maps scan (roofing contractor Marshalltown, next ring after the core territory) | No-website VERIFIED 2026-12-10: no site on the listing; BBB profile (Alejandro Diaz, 209 Newcastle Rd, Marshalltown) lists none; WebSearch on name plus phone returns only BBB, Nextdoor, Facebook and Instagram; diazconstruction.org (Oxnard CA) and diazconstruct.com (Delaware) are other companies | identity gate: listed as Concrete contractor, service area Marshalltown, Grinnell, Newton, Tama, Toledo; phone matches BBB and Marshalltown city bid lists | Google 5.0 on 14 reviews, none negative; owner Alex; concrete plus some roofing and a retaining wall | 81 By owner photos, all looked at in numbered grids; 14 used plus 5 strip crops; no faces, no other branding | reviews paraphrased, one short quote, no reviewer names | style-pack P11 L-E (all 20 packs collided with tonight's batch or the last 10 concrete; P11 oldest concrete use), SLATE, charcoal plus ochre, text wordmark, animated forms to rebar to pour to screed to broom slab drawing | NOT sent, Ricky holds all outreach",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "sent": "2026-12-10",
+   "manual": true,
+   "link_sent": true,
+   "variant": "2027-found-online",
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+  }
  },
  "ia-grace-electric-grinnell": {
   "channel": "phone",
@@ -4489,7 +4534,14 @@
   "note": "in HubSpot 2026-12-10 (company 378242792130, contact 615323410145 Aaron Grace, grace-electric@outlook.com) | sourced 2026-12-10 run B from a Google Maps scan (contractor Grinnell, next ring) | No-website VERIFIED 2026-12-10: no site on the listing; BBB profile lists none; EXIT Huls Realty contractor list gives only Facebook and an outlook email; WebSearch on name plus phone returns directories only | identity gate: 411 320th Ave Grinnell on listing and BBB, phone matches, their own backlit sign in the owner photos | Google 4.9 on 20 reviews; owner Aaron Grace, Todd on the crew | CAUTION (not on page): one 2-star from 4 yrs ago about a $600 splice | all 11 By owner photos used, looked at in a numbered grid; one shows a worker on a ladder from behind at a distance, no faces | reviews paraphrased, one short quote, staff first names only, no reviewer names | style-pack P19 L-B (only P18 and P19 unused tonight, both in the last 10 electrical; P19 older), DARK, deep blue plus white hot yellow, text wordmark, animated one line diagram utility to meter to transfer and generator to panel to lights, outlets and bin | NOT sent, Ricky holds all outreach",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "sent": "2026-12-10",
+   "manual": true,
+   "link_sent": true,
+   "variant": "2027-found-online",
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+  }
  },
  "ia-holmes-improvement-burlington": {
   "channel": "phone",
