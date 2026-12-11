@@ -4619,5 +4619,40 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-vintage-treasures-museum-dyersville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-10 | antique store | no site: Google listing has no website, phone only | IG none | email none | HubSpot 378237404921 | photos from Google listing: yes | NOT sent"
+ },
+ "ia-moonlight-esthetics-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-10 | day spa/esthetics | bad site: Google website link is a Backbar booking page only | IG none | email none | HubSpot 377940172496 | photos from Google listing: yes | NOT sent"
+ },
+ "ia-this-and-that-designs-dyersville": {
+  "channel": "email",
+  "fb": "https://www.facebook.com/thisandthatdesignsbylynnwatters",
+  "note": "GET URBAN PROSPECT 2026-12-10 | gift shop | bad site: Google website link is the Facebook page only | IG none | email thisandthatdesigns5@gmail.com (on FB page) | HubSpot 378706261741 | photos from Google listing: no | NOT sent"
+ },
+ "ia-reicher-shoes-dyersville": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/reichershoes",
+  "note": "GET URBAN PROSPECT 2026-12-10 | shoe store | no site: Google listing has no website; FB page links only to google.com | IG none | email none | HubSpot 378706261742 | photos from Google listing: no | NOT sent"
+ },
+ "ia-kims-kreations-epworth": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/GiftsandFloral",
+  "note": "GET URBAN PROSPECT 2026-12-10 | florist | no site on Google listing; kimskreations.com linked from their FB page is parked and for sale at GoDaddy | IG none | email none | HubSpot 378240915172 | photos from Google listing: yes | NOT sent"
+ },
+ "ia-hair-shoppe-epworth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-10 | salons/barbers | no site: unclaimed Google listing, no website, no hours; no matching FB page | IG none | email none | HubSpot 378706261743 | photos from Google listing: no | NOT sent"
+ },
+ "ia-the-wood-shed-epworth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-10 | furniture restoration | no site: Google listing has no website; no matching FB page | IG none | email none | HubSpot 378526472901 | photos from Google listing: no | NOT sent"
  }
 }

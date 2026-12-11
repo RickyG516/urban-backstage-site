@@ -1254,5 +1254,61 @@
     "date": "2026-12-09",
     "site": "no site",
     "hubspot": 378525663978
+  },
+  "5158227038": {
+    "name": "Vintage Treasures and Museum, LLC",
+    "slug": "ia-vintage-treasures-museum-dyersville",
+    "vertical": "antique store",
+    "date": "2026-12-10",
+    "site": "no site",
+    "hubspot": 378237404921
+  },
+  "5636636998": {
+    "name": "Moonlight Esthetics by Morgan",
+    "slug": "ia-moonlight-esthetics-dubuque",
+    "vertical": "day spa/esthetics",
+    "date": "2026-12-10",
+    "site": "bad site",
+    "hubspot": 377940172496
+  },
+  "5635820598": {
+    "name": "This & That Designs",
+    "slug": "ia-this-and-that-designs-dyersville",
+    "vertical": "gift shop",
+    "date": "2026-12-10",
+    "site": "bad site",
+    "hubspot": 378706261741
+  },
+  "5638758171": {
+    "name": "Reicher Shoes",
+    "slug": "ia-reicher-shoes-dyersville",
+    "vertical": "shoe store",
+    "date": "2026-12-10",
+    "site": "no site",
+    "hubspot": 378706261742
+  },
+  "5638763078": {
+    "name": "Kim's Kreations",
+    "slug": "ia-kims-kreations-epworth",
+    "vertical": "florist",
+    "date": "2026-12-10",
+    "site": "bad site",
+    "hubspot": 378240915172
+  },
+  "5638763220": {
+    "name": "Hair Shoppe",
+    "slug": "ia-hair-shoppe-epworth",
+    "vertical": "salons/barbers",
+    "date": "2026-12-10",
+    "site": "no site",
+    "hubspot": 378706261743
+  },
+  "5638763046": {
+    "name": "The Wood Shed",
+    "slug": "ia-the-wood-shed-epworth",
+    "vertical": "furniture restoration",
+    "date": "2026-12-10",
+    "site": "no site",
+    "hubspot": 378526472901
   }
 }
