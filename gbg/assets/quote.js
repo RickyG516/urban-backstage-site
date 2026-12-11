@@ -41,11 +41,11 @@ var TOWNS = ['Dubuque', 'Asbury', 'East Dubuque', 'Sageville', 'Centralia', 'She
 var JUNK = {
   trailerYards: 12, looseFactor: 1.25, singleMaxYards: 2.5,
   tiers: [
-    { id: 'single',  name: 'Single item',           price: 75,  max: 0.25, batched: true },
-    { id: 'quarter', name: 'Quarter trailer',       price: 150, max: 0.25, batched: true },
-    { id: 'half',    name: 'Half trailer',          price: 250, max: 0.5 },
-    { id: 'three',   name: 'Three-quarter trailer', price: 325, max: 0.75 },
-    { id: 'full',    name: 'Full trailer',          price: 400, max: 1 }
+    { id: 'single',  name: 'Single item',           price: 75,  curb: 75,  max: 0.25, batched: true },
+    { id: 'quarter', name: 'Quarter trailer',       price: 150, curb: 125, max: 0.25, batched: true },
+    { id: 'half',    name: 'Half trailer',          price: 250, curb: 210, max: 0.5 },
+    { id: 'three',   name: 'Three-quarter trailer', price: 325, curb: 275, max: 0.75 },
+    { id: 'full',    name: 'Full trailer',          price: 400, curb: 340, max: 1 }
   ],
   extraTrailer: 350, priority: 250, freon: 25, nearTop: 0.8, overflowRange: 0.25
 };
@@ -167,14 +167,15 @@ var junk = (function(){
       return { share: 0, ready: false, t: 'Nothing added yet', s: st.mode === 'items' ? 'Add items to see your price.' : 'Pick the size that looks closest.' };
     },
     body2: function(){
-      return '<label class="q-label" for="qjWhere">Where will we pick it up?</label><select id="qjWhere"><option>At the curb or in the driveway</option><option selected>In the garage</option><option>Inside, ground floor</option><option>Inside, upstairs</option><option>Inside, basement</option><option>A mix of places</option></select><div class="q-note info q-hidden" id="qjCurb">Curbside pickup costs less, since there is nothing to carry out. Ask about our curbside rate when we confirm your price.</div>' +
+      return '<label class="q-label" for="qjWhere">Where will we pick it up?</label><select id="qjWhere"><option>At the curb or in the driveway</option><option selected>In the garage</option><option>Inside, ground floor</option><option>Inside, upstairs</option><option>Inside, basement</option><option>A mix of places</option></select><div class="q-note info q-hidden" id="qjCurb">Curbside saves you money: a quarter trailer or more gets our lower curbside price when everything is set out at ground level where the truck can pull right up. Anything still inside when we arrive is charged at the regular price.</div>' +
         '<label class="q-label" for="qjFlights">Flights of stairs</label><select id="qjFlights"><option value="0">None</option><option value="1">1 flight</option><option value="2">2 flights</option><option value="3">3 or more</option></select>' +
         '<div class="q-checks" style="margin-top:12px"><label class="q-chk"><input type="checkbox" id="qjCarry"><span>Long carry<small>Truck cannot park within about 50 feet</small></span></label>' +
         '<label class="q-chk"><input type="checkbox" id="qjApart"><span>Something needs taking apart<small>Swing set, trampoline, bed frame</small></span></label></div>';
     },
     extra: function(r){
       var show = r.p && r.p.tier.batched && !r.p.extra;
-      return show ? '<div class="q-note warn">' + esc(BATCH_COPY) + '</div><label class="q-chk' + (st.priority ? ' on' : '') + '" style="margin-top:10px"><input type="checkbox" id="qjPriority"' + (st.priority ? ' checked' : '') + '><span>Add Priority Scheduling<small>$250 flat for any load under a half trailer</small></span></label>' : '';
+      var one = r.p && r.p.tier.id === 'single' && !r.atCurb ? '<div class="q-note warn">Single items are picked up at the curb or in the driveway only, on our route day for your area. If it has to come out of the house, call us and we will price the carry out.</div>' : '';
+      return one + (show ? '<div class="q-note warn">' + esc(BATCH_COPY) + '</div><label class="q-chk' + (st.priority ? ' on' : '') + '" style="margin-top:10px"><input type="checkbox" id="qjPriority"' + (st.priority ? ' checked' : '') + '><span>Add Priority Scheduling<small>$250 flat for any load under a half trailer</small></span></label>' : '');
     },
     bindExtra: function(rerun){ var c = $('qjPriority'); if (c) c.addEventListener('change', function(){ st.priority = c.checked; rerun(); }); },
     compute: function(){
@@ -182,11 +183,17 @@ var junk = (function(){
       var pri = p && p.tier.batched && !p.extra && st.priority;
       r.priority = !!pri;
       if (p) { r.low = pri ? JUNK.priority + v.freon * JUNK.freon : p.low; r.high = pri ? r.low : p.high; }
+      // curbside: everything set out at ground level, so the load fee drops to the curbside price (extra trailers, freon and Priority are unchanged)
+      r.atCurb = !!$('qjWhere') && $('qjWhere').selectedIndex === 0 && !+$('qjFlights').value && !$('qjCarry').checked;
+      var off = p ? p.tier.price - p.tier.curb : 0, nx = p && JUNK.tiers[JUNK.tiers.indexOf(p.tier) + 1];
+      r.curbOff = r.atCurb && !pri ? off : 0;
+      if (r.curbOff) { r.high -= (!p.extra && p.high > p.low && nx) ? nx.price - nx.curb : off; r.low -= off; }
       r.sub = p ? (qo.length ? 'Plus a photo quote for the ' + qo.join(' and ') : (r.high > r.low ? 'Your load sits near the next size up' : 'Your price for what you told us')) : 'We price this from your photos';
       r.lines = [['What is going', v.list.join(', ') || qo.join(', ')]];
       if (p) r.lines.push(['Load size', p.label]);
       if (v.freon) r.lines.push(['Freon appliances', v.freon + ' x ' + money(JUNK.freon) + ' included']);
       r.lines.push(['Scheduling', pri ? 'Priority, within 2 to 3 business days' : p && p.tier.batched ? 'Batched with nearby pickups' : 'Standard queue']);
+      if (r.curbOff) r.lines.push(['Curbside price', money(r.curbOff) + ' less, everything set out for us']);
       r.lines.push(['Pickup', sel('qjWhere') + (+$('qjFlights').value ? ', ' + sel('qjFlights').toLowerCase() + ' of stairs' : '')]);
       r.details = ['Details: ' + (v.list.join(', ') || 'see quote-only items')];
       if (p) r.details.push('Size: ' + p.label + (st.mode === 'items' ? ' (about ' + Math.round(v.share * 100) + '% of a trailer, ' + (Math.round(v.yards * 10) / 10) + ' cu yd)' : ''));
@@ -194,6 +201,8 @@ var junk = (function(){
       if (qo.length) r.details.push('QUOTE FROM PHOTOS: ' + qo.join(', '));
       r.details.push('Scheduling: ' + (pri ? 'Priority Scheduling, $250 flat' : p && p.tier.batched ? 'Batched with nearby pickups' : 'Standard queue'));
       r.details.push('Pickup: ' + sel('qjWhere') + ', stairs: ' + sel('qjFlights') + ', long carry: ' + ($('qjCarry').checked ? 'yes' : 'no') + ', take apart: ' + ($('qjApart').checked ? 'yes' : 'no'));
+      if (r.curbOff) r.details.push('CURBSIDE PRICE applied (' + money(r.curbOff) + ' off the load fee). Regular price applies if anything is still inside.');
+      if (p && p.tier.id === 'single' && !r.atCurb) r.details.push('FLAG: single item is NOT at the curb. Single items are curbside only.');
       var no = NO_TAKE.filter(function(n){ return st.no[n[0]]; }).map(function(n){ return n[1]; });
       if (no.length) r.details.push('FLAGGED, we do not take: ' + no.join(', '));
       return r;
