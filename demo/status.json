@@ -4391,7 +4391,11 @@
   "note": "in HubSpot 2026-12-10 (company 378240068325, contact 616416174840 Rick Clendenen) | sourced 2026-12-09 from a Google Maps no-website scan (roofing near Cedar Rapids) | No-website VERIFIED 2026-12-10 in Chrome: Google listing shows 'Add website'; the Facebook page RCI Roofing & Builders lists rci-builders.com, which fails to load | identity gate: name, Cedar Rapids and (319) 329-2795 match on Google and on the Facebook logo | Google 4.9 on 41 reviews going back 9 years, 110 owner photos; FB only 24 followers, so phone is the channel | owner name from the logo fine print (Rick Clendenen Inc.) and reviews that call him Rick | built 2026-12-10 by hand: 5 real owner photos saved locally (ranch hero, grey ranch, foursquare, valley close-up, new build), each looked at, no people, no other company's branding; skipped one that looked like a magazine photo and one with another business's door decal | real logo from the Facebook profile photo (low resolution) | reviews paraphrased from Google, marked as paraphrased | style-pack P09, dark graphite + logo yellow, inline animated shingle-course drawing | email on FB page: rclendenen99@gmail.com | NOT sent, Ricky holding outreach until back from travel",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2026-12-10",
+   "variant": "C"
+  }
  },
  "ia-james-concrete-waverly": {
   "channel": "phone",
@@ -4525,7 +4529,8 @@
    "manual": true,
    "link_sent": true,
    "variant": "2027-found-online",
-   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
+   "auto_reply": "2026-12-10"
   }
  },
  "ia-grace-electric-grinnell": {
