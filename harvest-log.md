@@ -721,3 +721,12 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **Map searches with OR in the query wander statewide.** One trade and one town per search keeps the results in territory.
 - **A local newspaper feature is gold for the About section.** Search the business name plus the town paper before writing.
 - Run C's core cities are close to tapped for true no-website shops with photos. Next run should start in the next ring (Kalona, Wellman, Fairfield, West Liberty, Wilton, Tipton, DeWitt).
+
+## 2026-12-11 mockup-enrichment: rebuilt 1, screened out 11
+- Rebuilt ia-eastern-iowa-masonry-cedar-rapids (P27, LIGHT, brick red from the owner's card graphic). 7 photos from the business Facebook page: stone fireplace (hero), brick chimney, two terraced stone walls, stone veneer, brick along a foundation, curved glass block. No Google listing exists, so identity rests on the Facebook page (name, Cedar Rapids 52403, (319) 202-3065, card graphic naming Ben Hines). Wordmark, no reviews section. Call caution: the one Facebook review is a "doesn't recommend" about missed timelines, and the last post is March 2023.
+- no-photos (6): L & C Builders, Mike Holmes Construction, Palace Roofing, Ridge View Roofing, Hunt Construction (Facebook has one generic photo), Redoy Roofing (reviewer photos only).
+- has-site (1): CRC&B Concrete, conco.pro, already in its status note since 2026-10-09. **Read the whole status note before screening, not the first 500 characters.**
+- identity-unclear (4): Dimmer Bros (Maps returns a UK firm), Eash Construction (Facebook page is the Kentucky namesake), Niklasen Carpentry, R.D. Primmer Roofing (Maps returns the Tampa namesake).
+- **Facebook is the photo source when there is no Google listing.** The page's /photos tab lists every upload; open `facebook.com/photo/?fbid=<id>` for the full-size image, overlay it alone in a fixed div on that same page, and zoom-save the region. Facebook wipes custom localStorage keys between navigations, so read the image src on the photo page itself.
+- **Zoom with save_to_disk lands in the cloud session's own /tmp**, no Downloads folder or device bridge needed. A 1200x675 region at scale 1 saves at 1456x819.
+- Photo captions on Facebook carry facts worth more than the photo: the chimney repair steps and the 100 foot boom truck both came from post text.

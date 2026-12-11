@@ -58,5 +58,65 @@
   "date": "2026-12-10",
   "result": "identity-unclear",
   "note": "Google listing 'Widick Roofing & Construction Inc', Webster City, shows (515) 832-2056, not the page phone (515) 297-1077; unclaimed, no reviews, Street View only"
+ },
+ "ia-eastern-iowa-masonry-cedar-rapids": {
+  "date": "2026-12-11",
+  "result": "rebuilt",
+  "note": "7 owner photos from the business Facebook page (name, Cedar Rapids and phone match; no Google listing), wordmark, P27 light, no reviews section"
+ },
+ "ia-l-and-c-builders-new-hampton": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing 'LC Builders' (2303 150th St, phone matches) has no photos and no reviews"
+ },
+ "ia-mike-holmes-construction-qa70hw": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing matches (2368 110th St, Delmar, phone matches), unclaimed, 3.2 on 5, no owner photos"
+ },
+ "ia-palace-roofing-construction-q32rcy": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing matches (403 E 4th St, Clutier, phone matches), unclaimed, 3.0 on 4, Street View only"
+ },
+ "ia-ridge-view-roofing-hopkinton-z3k8fp": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing 'Ridgeview Roofing and Construction LLC' (2836 Quarter Rd, phone matches, 5.0 on 2) has no photos; no matching Facebook page"
+ },
+ "ia-hunt-construction-alburnett": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "no Google listing; Facebook page matches on phone and Alburnett address but holds one generic house photo and a text logo"
+ },
+ "ia-redoy-roofing-siding-bloomfield": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing matches (5.0 on 5) but has no By owner tab, reviewer photos only; Facebook page search found nothing"
+ },
+ "ia-crcb-concrete-iowa-city": {
+  "date": "2026-12-11",
+  "result": "has-site",
+  "note": "conco.pro: CRC&B merged into CONCO Concrete Constructors (found 2026-10-09, same phone). Facebook page matches and has about 30 job photos if Ricky wants a rebuild pitch"
+ },
+ "ia-dimmer-brothers-dubuque": {
+  "date": "2026-12-11",
+  "result": "identity-unclear",
+  "note": "no Google listing in Dubuque; Maps returns Dimmer Bros in Northampton, England; Facebook search shows only an unlocated plumbing page"
+ },
+ "ia-eash-construction-ycz7ql": {
+  "date": "2026-12-11",
+  "result": "identity-unclear",
+  "note": "no Google listing for Blakesburg; the Facebook page Eash Construction is the Kentucky company, (270) 308-8051, eashconstruction.com"
+ },
+ "ia-niklasen-carpentry-monticello-r6b2wt": {
+  "date": "2026-12-11",
+  "result": "identity-unclear",
+  "note": "no Google listing and no Facebook page under this name"
+ },
+ "ia-rd-primmer-roofing-walker": {
+  "date": "2026-12-11",
+  "result": "identity-unclear",
+  "note": "Maps returns Primmer Roofing of Tampa FL, (813) 802-8826, primmerroofing.com; no Walker IA listing"
  }
 }
