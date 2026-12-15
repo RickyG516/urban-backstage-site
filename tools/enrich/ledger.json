@@ -173,5 +173,65 @@
   "date": "2026-12-15",
   "result": "no-photos",
   "note": "no Google listing (Maps returns namesakes in other states); Facebook page has no job photos per the 2026-11-24 check"
+ },
+ "il-april-building-services-roselle": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "Maps returns 'April Building Services', a window cleaning company with a 214 Dallas number; no Roselle IL masonry listing"
+ },
+ "il-duran-concrete-yezui8": {
+  "date": "2026-12-15",
+  "result": "reputation",
+  "note": "Google listing 'Duran Concrete, Inc.', 1839 N Long Ave, Chicago, (773) 316-7129 matches, claimed, no website, 4 usable owner photos (colored slab, stamped patio, footing forms, rebar mat). Not rebuilt: 3.2 on 15 with six 1 star reviews, and the two newest (6 and 7 months old) report crumbling concrete and unanswered calls. Every 5 star review with text is 5 or more years old. Ricky's call whether to pitch"
+ },
+ "il-hard-rock-terrazzo-f5nrfi": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "Google listing 'Hard Rock Terrazzo Products Inc.', 4122 S Union Ave, Chicago, shows (708) 692-7222, not the page phone (773) 523-2004; unclaimed, 5.0 on 1, Street View only"
+ },
+ "il-landgrebe-interior-springfield": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns other Springfield contractors only"
+ },
+ "il-murray-custom-cabinetry-gh5alo": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Murray Custom Cabinetry', 4310 N Sheridan Rd, Peoria, (309) 966-0624 matches; unclaimed, no owner photos, 2.6 on 26. Do not open on reviews"
+ },
+ "il-top-quality-roofing-mount-zion": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Top Quality Roofing Co', 1293 IL-121, Mt Zion, has no phone, is unclaimed, 3.5 on 8, Street View only"
+ },
+ "wi-ab-concrete-wisconsin-rapids": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'A B Concrete LLC', 11011 WI-13, (715) 325-7200 matches; unclaimed, 2.0 on 1, Street View only"
+ },
+ "wi-armada-coatings-bg1sus": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Armada Coatings LLC', 134 5th St, Neenah, (920) 450-1962 matches, 5.0 on 1, Street View only. Listing links armadacoatingsonline.com, which now serves a 'Site not found' page, so still no working website. Google files them as a painter"
+ },
+ "wi-arteaga-construction-milwaukee": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Arteaga Construction Inc', 4000 S Pine Ave, (414) 744-7944 matches; unclaimed, 4.6 on 5, Street View only"
+ },
+ "wi-bear-renovations-6i95sn": {
+  "date": "2026-12-15",
+  "result": "dormant",
+  "note": "Google listing 'Bear Renovations', Tomahawk, (715) 966-6649 matches, 3.3 on 41, is marked Permanently closed"
+ },
+ "wi-dons-concrete-racine": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns other Racine concrete companies only"
+ },
+ "wi-genteman-enterprises-plcodc": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Genteman Enterprises LLC', W5241 Ridge Rd, Neillsville, (715) 937-5991 matches; 3.7 on 6, no photos of any kind"
  }
 }

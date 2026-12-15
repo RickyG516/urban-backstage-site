@@ -1398,7 +1398,7 @@
  "il-duran-concrete-yezui8": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-15 mockup-enrichment SCREEN: Google listing 'Duran Concrete, Inc.', 1839 N Long Ave, Chicago, (773) 316-7129 matches, claimed, no website, 4 usable owner photos (colored slab, stamped patio, footing forms, rebar mat). Not rebuilt: 3.2 on 15 with six 1 star reviews, and the two newest (6 and 7 months old) report crumbling concrete and unanswered calls. Every 5 star review with text is 5 or more years old. Ricky's call whether to pitch.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1685,8 +1685,8 @@
  "il-murray-custom-cabinetry-gh5alo": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
-  "photos": "generated",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | phone-only, no gallery 2026-12-15 (mockup-enrichment: Google listing 'Murray Custom Cabinetry', 4310 N Sheridan Rd, Peoria, (309) 966-0624 matches; unclaimed, no owner photos, 2.6 on 26. Do not open on reviews)",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -1937,8 +1937,8 @@
  "il-top-quality-roofing-mount-zion": {
   "channel": "phone",
   "fb": false,
-  "note": "in HubSpot 2026-08-19 (company 340934618859, contact 537722340064) | BBB renders NO Visit Website button, control-verified vs Knapp Concrete | tqrfg.com (listed as their site on Procore) tested live in Chrome 2026-08-19 -> browser error page, DEAD - this closes the open question from the 2026-08-18 run | Roofers Local 69 signatory, IL licence 104012273 | revenue proof THIN | DO NOT MENTION the public complaint about unreturned calls | no-website RE-VERIFIED 2026-08-21 in Chrome: topqualityroofingco.com is LIVE but belongs to an UNRELATED Top Quality Roofing LLC in FLORIDA (407-782-2442, 'serving Florida since 1996'). Namesake only - Mount Zion IL firm still has no site. DO NOT let the call imply he already has a website",
-  "photos": 0,
+  "note": "in HubSpot 2026-08-19 (company 340934618859, contact 537722340064) | BBB renders NO Visit Website button, control-verified vs Knapp Concrete | tqrfg.com (listed as their site on Procore) tested live in Chrome 2026-08-19 -> browser error page, DEAD - this closes the open question from the 2026-08-18 run | Roofers Local 69 signatory, IL licence 104012273 | revenue proof THIN | DO NOT MENTION the public complaint about unreturned calls | no-website RE-VERIFIED 2026-08-21 in Chrome: topqualityroofingco.com is LIVE but belongs to an UNRELATED Top Quality Roofing LLC in FLORIDA (407-782-2442, 'serving Florida since 1996'). Namesake only - Mount Zion IL firm still has no site. DO NOT let the call imply he already has a website | phone-only, no gallery 2026-12-15 (mockup-enrichment: Google listing 'Top Quality Roofing Co', 1293 IL-121, Mt Zion, has no phone, is unclaimed, 3.5 on 8, Street View only)",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -2113,8 +2113,8 @@
  "wi-ab-concrete-wisconsin-rapids": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-27 (company 348743508703) | No-website VERIFIED 2026-09-27 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) BBB profile for AB Concrete, LLC (bbb.org/us/wi/wisc-rapids/profile/concrete-contractors/ab-concrete-llc-0694-44004084) carries no 'Visit Website' element and no Additional Websites field - recorded from a live profile HTML fetch at pool add time the same day, re-confirmed this run via a bbb.org-scoped search. (2) Domain-scoped WebSearch across abconcretellc.com / abconcretewi.com / ab-concrete.com / abconcrete.com - hits exist but ALL belong to other companies, see call warning. (3) Plain WebSearch of name + city + owner surfaced only BBB, The Blue Book, D&B, the wirapids.gov contractor PDF, YellowPages and homeyou. Confidence HIGH. Owner Todd J. Bloyd per BBB Business Management. REVENUE PROOF: started and incorporated 3/29/2004 as an LLC (22 years); on the City of Wisconsin Rapids 2026 approved Concrete Contractor list, which the city re-approves annually so it is current-year proof of trading; listed on The Blue Book ProView as a concrete subcontractor, i.e. GCs hire them; fixed commercial address at 11011 State Hwy 13 S plus a working fax line. BBB file open since 8/10/2005. CALL WARNINGS: abconcretellc.com is AB Concrete LLC of WESTMORELAND COUNTY PENNSYLVANIA (fetched and confirmed 2026-09-27) and ab-concrete.com is a separate concrete-supplies operation - do not tell Todd he has a site; BBB is 'Not Rated' for insufficient information; BBB prints 'Years in Business: 21' against a 3/29/2004 start date giving 22, so say 'twenty-plus years'.",
-  "photos": "generated",
+  "note": "in HubSpot 2026-09-27 (company 348743508703) | No-website VERIFIED 2026-09-27 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) BBB profile for AB Concrete, LLC (bbb.org/us/wi/wisc-rapids/profile/concrete-contractors/ab-concrete-llc-0694-44004084) carries no 'Visit Website' element and no Additional Websites field - recorded from a live profile HTML fetch at pool add time the same day, re-confirmed this run via a bbb.org-scoped search. (2) Domain-scoped WebSearch across abconcretellc.com / abconcretewi.com / ab-concrete.com / abconcrete.com - hits exist but ALL belong to other companies, see call warning. (3) Plain WebSearch of name + city + owner surfaced only BBB, The Blue Book, D&B, the wirapids.gov contractor PDF, YellowPages and homeyou. Confidence HIGH. Owner Todd J. Bloyd per BBB Business Management. REVENUE PROOF: started and incorporated 3/29/2004 as an LLC (22 years); on the City of Wisconsin Rapids 2026 approved Concrete Contractor list, which the city re-approves annually so it is current-year proof of trading; listed on The Blue Book ProView as a concrete subcontractor, i.e. GCs hire them; fixed commercial address at 11011 State Hwy 13 S plus a working fax line. BBB file open since 8/10/2005. CALL WARNINGS: abconcretellc.com is AB Concrete LLC of WESTMORELAND COUNTY PENNSYLVANIA (fetched and confirmed 2026-09-27) and ab-concrete.com is a separate concrete-supplies operation - do not tell Todd he has a site; BBB is 'Not Rated' for insufficient information; BBB prints 'Years in Business: 21' against a 3/29/2004 start date giving 22, so say 'twenty-plus years'. | phone-only, no gallery 2026-12-15 (mockup-enrichment: Google listing 'A B Concrete LLC', 11011 WI-13, (715) 325-7200 matches; unclaimed, 2.0 on 1, Street View only)",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -2139,16 +2139,16 @@
  "wi-armada-coatings-bg1sus": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
-  "photos": "generated",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | phone-only, no gallery 2026-12-15 (mockup-enrichment: Google listing 'Armada Coatings LLC', 134 5th St, Neenah, (920) 450-1962 matches, 5.0 on 1, Street View only. Listing links armadacoatingsonline.com, which now serves a 'Site not found' page, so still no working website. Google files them as a painter)",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
  "wi-arteaga-construction-milwaukee": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-15 (company 340321388257) | NO-WEBSITE VERIFIED 2026-08-15: arteagaconstruction.com resolves but redirects to /lander and serves a GoDaddy PARKED-DOMAIN page ('parked free, courtesy of GoDaddy.com / Get This Domain') - confirmed live in Chrome; a raw non-JS fetch returns an empty shell with no title and no body copy. BBB website field blank, no Visit Website button. WMA member directory shows no site link. arteagaconstructions.com and arteaga-construction.com belong to an unrelated SF Bay Area company. REVENUE: incorporated 1986; 39 permitted projects totaling $1,285,900, 15 in the last 3 years; BuildZoom 103 = top 10% of 94,017 WI contractors; Milwaukee HVAC license 862111 and WI DSPS 862111-HVACCONT both active July 2026; Milwaukee concrete license RWCL-25-00092 active; union shop, MBE/SBE; SAM-registered federal contractor, award 2025-10-09; City Hall, VA Madison and Tomah, USDA Forest Products Lab, UWM, Indian Community School. PHONE SOURCE: BBB profile 0694-14000209, corroborated at wma-online.org. PHONE ONLY, no Facebook. CAUTION: WisDOT DENIED their DBE application - never mention it; do not quote 'workforce over 100' (their own copy; ZoomInfo says 20-49); WI entity M048090 / Nicholas De Arteaga is a DIFFERENT company, do not attach it. OPEN: WI DFI status not directly confirmed (JS-gated); OpenCorporates indexes entity P023959.",
-  "photos": "generated",
+  "note": "in HubSpot 2026-08-15 (company 340321388257) | NO-WEBSITE VERIFIED 2026-08-15: arteagaconstruction.com resolves but redirects to /lander and serves a GoDaddy PARKED-DOMAIN page ('parked free, courtesy of GoDaddy.com / Get This Domain') - confirmed live in Chrome; a raw non-JS fetch returns an empty shell with no title and no body copy. BBB website field blank, no Visit Website button. WMA member directory shows no site link. arteagaconstructions.com and arteaga-construction.com belong to an unrelated SF Bay Area company. REVENUE: incorporated 1986; 39 permitted projects totaling $1,285,900, 15 in the last 3 years; BuildZoom 103 = top 10% of 94,017 WI contractors; Milwaukee HVAC license 862111 and WI DSPS 862111-HVACCONT both active July 2026; Milwaukee concrete license RWCL-25-00092 active; union shop, MBE/SBE; SAM-registered federal contractor, award 2025-10-09; City Hall, VA Madison and Tomah, USDA Forest Products Lab, UWM, Indian Community School. PHONE SOURCE: BBB profile 0694-14000209, corroborated at wma-online.org. PHONE ONLY, no Facebook. CAUTION: WisDOT DENIED their DBE application - never mention it; do not quote 'workforce over 100' (their own copy; ZoomInfo says 20-49); WI entity M048090 / Nicholas De Arteaga is a DIFFERENT company, do not attach it. OPEN: WI DFI status not directly confirmed (JS-gated); OpenCorporates indexes entity P023959. | phone-only, no gallery 2026-12-15 (mockup-enrichment: Google listing 'Arteaga Construction Inc', 4000 S Pine Ave, (414) 744-7944 matches; unclaimed, 4.6 on 5, Street View only)",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -2179,7 +2179,7 @@
  "wi-bear-renovations-6i95sn": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-15 mockup-enrichment: Google listing is marked PERMANENTLY CLOSED. Confirm they are operating before dialling.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2302,8 +2302,8 @@
  "wi-genteman-enterprises-plcodc": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-27 (company 342354948809) | contact 541899711203 Justin Genteman | no-website RE-VERIFIED live in Chrome 2026-08-28: gentemanenterprises.com, gentemanconstruction.com and genteman.com all fail to resolve, BBB has no Visit Website button | revenue: 15 yrs, LLC since 2011, BBB A+ accredited since 2022, 35 BBB service categories, 2 service addresses | page BUILT AND PUBLISHED 2026-08-28 - 08-27 run created the CRM record but never pushed the page",
-  "photos": "generated",
+  "note": "in HubSpot 2026-08-27 (company 342354948809) | contact 541899711203 Justin Genteman | no-website RE-VERIFIED live in Chrome 2026-08-28: gentemanenterprises.com, gentemanconstruction.com and genteman.com all fail to resolve, BBB has no Visit Website button | revenue: 15 yrs, LLC since 2011, BBB A+ accredited since 2022, 35 BBB service categories, 2 service addresses | page BUILT AND PUBLISHED 2026-08-28 - 08-27 run created the CRM record but never pushed the page | phone-only, no gallery 2026-12-15 (mockup-enrichment: Google listing 'Genteman Enterprises LLC', W5241 Ridge Rd, Neillsville, (715) 937-5991 matches; 3.7 on 6, no photos of any kind)",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },

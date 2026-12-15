@@ -740,3 +740,12 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **Facebook logged out works for the Photos tab, but photo pages trip a sign-in.** Every second `facebook.com/photo/?fbid=` load redirected to Facebook's own two-step and passkey prompt for the saved account. Nothing was entered; navigate away at once and take the next photo. The run's tab was also closed from outside once. Expect 4 to 5 photos per page at most this way.
 - **The post caption is the story.** The 2018 Fort Madison caption (molds off the surviving terra cotta, poured in lightweight concrete, hand sculpted, painted) became the page's feature section.
 - The laptop viewport is 1536x639, so a 1200x675 hero region does not fit. Render the hero at 1136x639 and zoom at scale 1: it saves at 1420x799.
+
+## 2026-12-15 mockup-enrichment, make-up run (second run of the day): rebuilt 0, screened out 12
+- Maps only this run. Facebook was left alone after the first run's sign-in prompts.
+- no-photos (6): Murray Custom Cabinetry (2.6 on 26), Top Quality Roofing, AB Concrete, Armada Coatings (its listed domain now serves "Site not found"), Arteaga Construction, Genteman Enterprises.
+- identity-unclear (4): April Building Services (Maps returns a Dallas window cleaner), Hard Rock Terrazzo (listing phone differs), Landgrebe Interior, Don's Concrete (no listing).
+- dormant (1): Bear Renovations, Tomahawk. Permanently closed on Google.
+- reputation (1): Duran Concrete, Chicago. Identity passes and there are 4 usable owner photos, but it is 3.2 on 15 and the two newest reviews report crumbling concrete and unanswered calls. Left for Ricky.
+- **Several make-up runs shared one Chrome.** The tab group was wiped twice mid-run. Call tabs_context_mcp again, take the new tab, and keep batches to three listings so a wipe costs little.
+- **The zero-photo high-ticket pool is now fully screened** (ledger or a dead screen in the note on every one). Next run should start on zero-photo pages in the other trades, then the one and two photo pages.
