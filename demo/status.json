@@ -4728,5 +4728,32 @@
   "stage": "none",
   "photos": "none",
   "ready": false
+ },
+ "wi-capitano-painting-marinette": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/people/Capitano-Painting/100083314844269/",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD",
+  "note": "in HubSpot (company 380566054641, contact 625137213140 'Irving', both created 2026-12-15; first name from two Google reviews, a third spells it Irvin: confirm on the call) | SOURCE A: Facebook Ad Library search 'painting Wisconsin', active ad seen 2026-12-15 with no landing link. Built 2026-12-15 as a spec mockup, GOLD. IDENTITY: Google listing 'Capitano Painting LLC', 3121 Hall Ave, Marinette WI, (906) 290-4721, 5.0 from 6, website field points to Facebook; Facebook page 'Capitano Painting', Marinette WI, same phone, 418 followers. No website on either. PHOTOS CHECKED: the 10 listing tiles visible logged out (95 on the listing), all uploaded by the business; 7 used, skipped the duplicate logo and a 'before' garage shot. Facebook Photos tab looked at as thumbnails, none used. REAL: logo (their captain badge, 1800px, from their own listing), 7 photos, 3 verbatim Google reviews (Kim Witte, Tim Nicklaus, Robert Jarentowski). Brand colours from the logo. Generated asset: painting motion.svg in the gallery. Services and 'since 2021' are from their Facebook intro. Area chips beyond Marinette and Menominee are an assumption: call to check. DO NOT SAY: licensed, insured, prices."
+ },
+ "il-morris-tree-service-creve-coeur": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/people/Morris-tree-service-LLC/61576235357478/",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD",
+  "note": "in HubSpot (company 380586492650, contact 625137933004 'Easton Morris', both created 2026-12-15; named in two Google reviews and on his own Facebook page) | SOURCE: Google Maps no-website scan 'tree service near Peoria, IL' (71 cards). Built 2026-12-15 as a spec mockup, GOLD. IDENTITY: Google listing 'Morris tree service LLC', 301 S Stewart St, Creve Coeur IL, (309) 213-4816, 4.9 from 15, no website; Facebook page, same name, address and phone, 100% recommend from 12, 1.3K followers; the logo prints 'Morris Tree Service, Fully insured!' and their truck door carries it. No website found. PHOTOS CHECKED: the 10 listing tiles visible logged out (34 on the listing, all uploaded by the business; several are stills from their own videos) and the 9 on the Facebook Photos tab; 7 used, 4 from Google and 3 from Facebook. REAL: logo (Facebook, 1254px), 7 photos, 3 verbatim Google reviews (Jamie Prim, Anita Jurick, Aimee Hood). Brand colours from the logo (hot pink and tan on black). The headline is from their own graphic: 'We go high. Your price stays low.' Generated asset: tree motion.svg in the gallery. Services, 24/7 and fully insured are from their Google description. Area chips beyond Creve Coeur and Peoria are an assumption: call to check. DO NOT SAY: licensed, certified arborist, years in business, prices."
+ },
+ "wi-platinum-painting-green-bay": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/people/Platinum-Painting-Wisconsin-LLC/100084982955156/",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target",
+  "enrich_level": "GOLD",
+  "note": "REBUILD PITCH, current domain platinumpaintingwisconsin.com | in HubSpot (company 380565334765, created 2026-12-15; not in the dial queue) | SOURCE A: Facebook Ad Library search 'painting Wisconsin', active ad seen 2026-12-15 with no landing link. Built 2026-12-15, GOLD. IDENTITY: their site, Google listing (5.0 from 13) and Facebook page (100% recommend from 21) all show (920) 265-4163 and Green Bay. WHY REBUILD (seen 2026-12-15): WordPress site with a gray boxed header and plain Arial-style text, footer reads (c) 2025; no reviews anywhere on the home page although Google shows 5.0 and Facebook 21 recommendations; on a phone the logo, name, two numbers and an email fill the first screen before any work shows; the service pages use stock pictures (one file is still named as an Unsplash download). IMPROVED: their best finished house as the hero, the owners' shipyard story up front, 7 real jobs in one grid, real reviews, phone and call button fixed on mobile, FAQ. PHOTOS CHECKED: 23 images from their site (kept the 'Our work' set plus the blue cedar house, which also appears in their Google photos; rejected the stock ones and the family portrait) and 10 Google tiles (customer uploads and before shots, not used). REAL: logo (their site), 8 photos, 3 verbatim Google reviews (Beverly Landry, Bill Grede, Craig Genske). Brand colours from the logo. Generated asset: painting motion.svg in the gallery. Owners Carlos Martin Del Campo and Samantha Ramirez, shipyard background, no subcontractors, licensed and insured are from their own About page. Second number on their site: (920) 492-8030. DO NOT SAY: prices, years in business."
  }
 }
