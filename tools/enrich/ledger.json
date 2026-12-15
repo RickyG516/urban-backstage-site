@@ -118,5 +118,60 @@
   "date": "2026-12-11",
   "result": "identity-unclear",
   "note": "Maps returns Primmer Roofing of Tampa FL, (813) 802-8826, primmerroofing.com; no Walker IA listing"
+ },
+ "il-seward-masonry-taylor-springs": {
+  "date": "2026-12-15",
+  "result": "rebuilt",
+  "note": "4 real photos from the business Facebook page (name, Taylor Springs, (217) 532-3213 match; branded job trailer in the photos). No Google listing. sewardmasonryinc.com still says Under Construction. P32 light."
+ },
+ "il-eric-sebree-construction-lewistown": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Eric Sebree Construction', 11369 N Waterford Rd, Lewistown, shows the alternate number (309) 547-7412; unclaimed, no reviews, Street View only"
+ },
+ "ia-may-masonry-ames": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns other masonry companies only"
+ },
+ "ia-santee-construction-eldridge-q7d4mv": {
+  "date": "2026-12-15",
+  "result": "dormant",
+  "note": "Google listing 'Santee Construction', 26950 190th Ave, Eldridge, is marked Permanently closed"
+ },
+ "ia-sawvell-construction-bellevue": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns Scheckel, Sieverding and other contractors only"
+ },
+ "ia-schroeder-construction-lemars": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "Maps shows two 'Schroeder Construction' listings, (712) 378-2838 at 119 Main St and (319) 823-0743, neither with the page phone (712) 540-2265"
+ },
+ "ia-woodhouse-lee-concrete-t8rv2c": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns only the town of Carlisle"
+ },
+ "ia-ym-construction-albia-p4m2vt": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns YPM Construction (205 number) and other businesses"
+ },
+ "il-designed-roofing-springfield": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Designed Roofing Systems', 4850 Jeffory St, (217) 585-1101 matches, 5.0 on 7; unclaimed, Street View only; its website field points at a spam directory (topbusinessesusa.top), not a site of theirs"
+ },
+ "il-garcia-roofing-peoria": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns other Peoria roofers only"
+ },
+ "il-jc-construction-gutters-odin": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "no Google listing (Maps returns namesakes in other states); Facebook page has no job photos per the 2026-11-24 check"
  }
 }
