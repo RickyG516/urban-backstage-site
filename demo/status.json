@@ -142,7 +142,9 @@
    "sent": "2026-10-28",
    "t2_video": "2026-11-02",
    "t2_note": "video attached, draft typed, awaiting Ricky send",
-   "t2_drive": "2026-11-02"
+   "t2_drive": "2026-11-02",
+   "t3_staged": "2026-12-16",
+   "t3_style": "specific-fact"
   }
  },
  "ia-borer-contracting-5z7f1y": {
@@ -817,7 +819,9 @@
    "status": "manual-outside-sequence",
    "t2_video": "2026-10-22",
    "t2_note": "video attached, draft typed, awaiting Ricky send",
-   "t2_drive": "2026-10-22"
+   "t2_drive": "2026-10-22",
+   "t3_staged": "2026-12-16",
+   "t3_style": "specific-fact"
   }
  },
  "ia-ness-custom-flooring-k3n7wd": {
@@ -1713,7 +1717,9 @@
    "t2_video": "2026-10-23",
    "t2_note": "video attached by Claude, sent by Ricky 2026-10-23",
    "t2_drive": "2026-10-23",
-   "t2_sent": "2026-10-23"
+   "t2_sent": "2026-10-23",
+   "t3_staged": "2026-12-16",
+   "t3_style": "specific-fact"
   },
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-03 -> GOLD. IDENTITY: Google listing 'North Park Heating & Air Conditioning', 912 River Ln, Loves Park, (815) 654-3389 = page; FB business page facebook.com/northparkhvacil same address, its graphics print 815-654-3389. NO-WEBSITE now verified: Google listing has no website; FB 'Links' points at northparkheatingandair.net which is NXDOMAIN (checked live 2026-10-03). REAL: logo ('NORTH PARK Heating AC - Keeping it simple.', FB profile image 283px, shown on a white chip in the nav), brand colours sampled (navy + red; dark stays #111d33, accent red lightened to #f2605c for contrast, dark2 brown -> navy #0a1226), 1 photo (van + man in a navy shirt cropped off their FB cover banner - likely Ron, NOT confirmed, caption does not name him), 2 verbatim Google review excerpts (Chris S. 2024, Karen V. 2022 - Maps limited view would not expand 'More', quotes cut with an ellipsis at the truncation point, words unaltered), 4.4 from 19. Reviews name 'Ron'. PLACEHOLDER: first and last work tiles. COPY FIX: page said 'Since 1993' / 'over three decades' - unverified; replaced with FB's own claim 'over 38 years'. Google AI overview calls them veteran-owned - NOT verified, not on the page.",
   "photos": "real",
@@ -2045,7 +2051,9 @@
    "t2_video": "2026-10-23",
    "t2_note": "video attached by Claude, sent by Ricky 2026-10-23",
    "t2_drive": "2026-10-23",
-   "t2_sent": "2026-10-23"
+   "t2_sent": "2026-10-23",
+   "t3_staged": "2026-12-16",
+   "t3_style": "specific-fact"
   },
   "note": "FB: title names Racine WI — matches | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-09-28 GOLD. Identity gate passed 3 ways: FB page (Conner Cuts Lawn Care & Exterior Maintenance, Racine WI 53408, (262) 822-0496, connercuts@yahoo.com) and GBP 'Conner Cuts Lawn & Garden, LLC' (same phone, Racine area, identifies as veteran-owned, 4.8 from 73). NO-WEBSITE NOW VERIFIED: GBP website field points at connercutslawncare.com which is DNS_PROBE_FINISHED_NXDOMAIN (loaded in Chrome 2026-09-28) - a dead link on their own profile. REAL: logo (FB profile PNG, 231x116, orange/green wordmark, shown on a white pill in the nav), brand colours sampled (orange #e46e25 accent, logo green #138040), 2 photos from the GBP listing itself (header photo of a striped front lawn -> hero; 'By owner' flower bed along a cedar fence -> about panel), 3 verbatim Google reviews (Lesa, Trygve T., QC & Vonn). Reviews name Conner and Travis. REJECTED: a red spider-lift photo (Konfrst Tree Service, Maps Recents-rail leftover); all FB photos are promo graphics, no job photos. Also fixed: the page's own <header> was hidden by the badgefix rule (no nav at all) - tagged unc-nav. PLACEHOLDERS: none. Name note: GBP now reads 'Conner Cuts Lawn & Garden, LLC'; page keeps the FB/logo name.",
   "photos": "real",
@@ -2538,7 +2546,9 @@
    "sent": "2026-10-12",
    "t2_video": "2026-10-21",
    "t2_note": "video attached by Claude, sent by Ricky 8:23 PM; first attach attempt failed, second went through",
-   "t2_drive": "2026-10-22"
+   "t2_drive": "2026-10-22",
+   "t3_staged": "2026-12-16",
+   "t3_style": "specific-fact"
   }
  },
  "wi-superior-flooring-sheboygan": {
@@ -2924,7 +2934,8 @@
    "variant": "2027-found-online",
    "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
    "t2_staged": "2026-12-16",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-16"
   }
  },
  "wi-la-crosse-tree-stump": {
@@ -2944,7 +2955,9 @@
    "t1_drive": "2026-12-02",
    "t1_note": "video SENT 2026-12-02 21:13Z by automation on Ricky's instruction (he was away), follow-up under his own text, line variant B: Figured it was easier to just show you than ask again. Here's the homepage.",
    "t1_sent": "2026-12-02",
-   "t1_variant": "B"
+   "t1_variant": "B",
+   "t3_staged": "2026-12-16",
+   "t3_style": "specific-fact"
   }
  },
  "wi-badger-state-concrete-deforest": {
@@ -3008,7 +3021,9 @@
   "fb_dm": {
    "staged": "2026-12-01",
    "variant": "B",
-   "sent": "2026-12-01"
+   "sent": "2026-12-01",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "il-affordable-stump-removal-moline": {
@@ -3032,7 +3047,9 @@
    "sent": "2026-12-03",
    "manual": true,
    "variant": "C",
-   "t1_note": "found already sent in Messenger on the 2026-12-04 nightly run (Thu 5:16 PM, question-first shape); not staged by the pipeline, never logged before"
+   "t1_note": "found already sent in Messenger on the 2026-12-04 nightly run (Thu 5:16 PM, question-first shape); not staged by the pipeline, never logged before",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "ia-supreme-fencing-mount-pleasant": {
@@ -3056,7 +3073,9 @@
    "sent": "2026-12-02",
    "manual": true,
    "variant": "C",
-   "t1_note": "found already sent in Messenger on the 2026-12-04 nightly run (Wed 11:00 PM, question-first shape); not staged by the pipeline, never logged before"
+   "t1_note": "found already sent in Messenger on the 2026-12-04 nightly run (Wed 11:00 PM, question-first shape); not staged by the pipeline, never logged before",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "ia-cadillac-cutz-barbershop-dubuque": {
@@ -4324,7 +4343,8 @@
    "variant": "2027-found-online",
    "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
    "t2_staged": "2026-12-16",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-16"
   }
  },
  "ia-locals-bar-epworth": {
@@ -4411,7 +4431,8 @@
    "variant": "C",
    "sent": "2026-12-10",
    "t2_staged": "2026-12-16",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-16"
   }
  },
  "ia-james-concrete-waverly": {
@@ -4549,7 +4570,8 @@
    "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
    "auto_reply": "2026-12-10",
    "t2_staged": "2026-12-16",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-16"
   }
  },
  "ia-grace-electric-grinnell": {
@@ -4566,7 +4588,8 @@
    "variant": "2027-found-online",
    "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
    "t2_staged": "2026-12-16",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-16"
   }
  },
  "ia-holmes-improvement-burlington": {
