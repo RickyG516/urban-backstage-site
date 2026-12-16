@@ -1,5 +1,5 @@
 <!-- style-pack: P32 | layout: L-C | trade: masonry | accent: #1f5a43 -->
-<!-- scheme: LIGHT | brand-colors: sampled, black and white from the lettering on the owner's own job trailer | photos: 4 real, business Facebook page, identity-gated on name, town and phone | hand-built 2026-12-15 by mockup-enrichment -->
+<!-- scheme: LIGHT | brand-colors: sampled, black and white from the lettering on the owner's own job trailer | photos: 6 real, business Facebook page, identity-gated on name, town and phone | hand-built 2026-12-15, reworked 2026-12-16 around the Fort Madison brownstone -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,6 +9,9 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>Seward Masonry Inc. | Union Masonry, Concrete &amp; Restoration | Taylor Springs, IL</title>
 <meta name="description" content="Seward Masonry Inc., 812 Park Street, Taylor Springs IL. Bricklayers Local 8 signatory. Brick, block, stone, concrete, air barriers and masonry restoration. Call (217) 532-3213.">
+<meta property="og:title" content="Seward Masonry Inc. | Union masonry and stone restoration">
+<meta property="og:description" content="Brick, block, stone and concrete out of Taylor Springs, Illinois. Call (217) 532-3213.">
+<meta property="og:image" content="https://urbanbackstage.com/demo/il-seward-masonry-taylor-springs/img/fort-madison-brownstone-bank-restoration.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f3efe6;--stone:#e6dfd0;--ink:#151515;--green:#1f5a43;--mortar:#cfc5ae;--soft:#5b564c;--white:#fff}
@@ -75,12 +78,19 @@ section.blk{padding:78px 0}
 @keyframes set{from{opacity:0;transform:translateY(-9px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.v{animation:none}}
 
-.shots{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;margin-top:36px;align-items:start}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px;align-items:start}
 .shots figure{background:var(--white);padding:10px 10px 14px;box-shadow:0 12px 30px rgba(21,21,21,.1)}
-.shots img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.shots img{width:100%;aspect-ratio:1/1;object-fit:cover}
 .shots figcaption{font-size:.92rem;color:var(--soft);padding:12px 4px 0}
 .shots figcaption b{color:var(--ink);display:block;font-size:1rem}
 
+.job .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;align-items:center}
+.job ul{list-style:none;border-top:2px solid var(--mortar)}
+.job li{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.job li b{display:block;font-family:'Zilla Slab',Georgia,serif;font-size:1.5rem;line-height:1.2}
+.job li span{color:rgba(255,255,255,.78);font-size:.97rem}
+.rig{margin-top:28px}
+.rig img{width:100%;border:8px solid var(--white);box-shadow:0 14px 34px rgba(21,21,21,.14)}
 .area{background:var(--ink);color:#fff}
 .area .eyebrow{color:var(--mortar)}
 .area p.sub{color:rgba(255,255,255,.75)}
@@ -123,8 +133,9 @@ footer b{color:#fff}
 
 @media(max-width:900px){
  nav.top ul{display:none}
- .hero .wrap,.replica .wrap,.contact .wrap{grid-template-columns:1fr;gap:34px}
- .hero .wrap{padding-top:40px;padding-bottom:46px}
+ .hero .wrap,.replica .wrap,.contact .wrap,.job .wrap{grid-template-columns:1fr;gap:34px}
+ .hero figure{order:-1}
+ .hero .wrap{padding-top:22px;padding-bottom:46px}
  .hero figcaption{left:0}
  .facts .wrap{grid-template-columns:1fr 1fr}
  .facts .wrap>div{padding:18px 14px}
@@ -167,16 +178,16 @@ footer b{color:#fff}
 <section class="hero" id="top"><div class="wrap">
   <div>
     <span class="eyebrow">Bricklayers Local 8 signatory</span>
-    <h1>Masonry, concrete and restoration from a union shop in Taylor Springs.</h1>
-    <p class="lead">New brick and block, footings and flatwork, air barriers, and repair work on walls that went up in the 1890s. Call Brett with the scope and the schedule.</p>
+    <h1>Union masonry and stone restoration out of Taylor Springs.</h1>
+    <p class="lead">That is an 1880s brownstone bank in Fort Madison, Iowa. Our crew did the complete restoration. We also lay new brick and block, pour concrete and install air barriers. Call Brett with the scope and the schedule.</p>
     <div class="cta">
       <a class="btn" href="tel:+12175323213">Call (217) 532-3213</a>
       <a class="btn ghost" href="#contact">Send the plans</a>
     </div>
   </div>
   <figure>
-    <img src="img/brick-wall-restoration-mast-climber.jpg" width="1420" height="596" alt="Brick wall with the old mortar joints ground out and window openings boarded, seen from a mast climbing work platform">
-    <figcaption>Joints ground out, openings covered, platform set. A Seward wall mid-repair.</figcaption>
+    <img src="img/fort-madison-brownstone-bank-restoration.jpg" width="1285" height="1000" alt="Three story 1880s brownstone bank building in Fort Madison with arched windows, after restoration">
+    <figcaption>Restored by Seward. Fort Madison, Iowa.</figcaption>
   </figure>
 </div></section>
 
@@ -184,7 +195,7 @@ footer b{color:#fff}
   <div><b>Local 8</b><span>Bricklayers signatory contractor</span></div>
   <div><b>CIB AGC + SIBA</b><span>Listed with both builders' associations</span></div>
   <div><b>100% recommend</b><span>5 of 5 reviews on Facebook</span></div>
-  <div><b>812 Park Street</b><span>Shop and office, Taylor Springs</span></div>
+  <div><b>1880s brownstone</b><span>Complete restoration, Fort Madison</span></div>
 </div></div>
 
 <section class="blk" id="services"><div class="wrap">
@@ -193,19 +204,32 @@ footer b{color:#fff}
   <p class="sub">The wall and the work that keeps water out of it belong to the same crew. That way nobody on your job is pointing at another sub when something leaks.</p>
   <div class="scopes">
     <div class="scope"><i>01</i><div><h3>Masonry</h3><p>Brick, block and stone. New walls on commercial and institutional buildings, laid by Local 8 bricklayers.</p></div></div>
-    <div class="scope"><i>02</i><div><h3>Restoration and repair</h3><p>Grinding out failed joints, relaying brick, and remaking pieces that cannot be bought anymore, like the terra cotta surround we replicated in Fort Madison.</p></div></div>
+    <div class="scope"><i>02</i><div><h3>Restoration and repair</h3><p>Grinding out failed joints, relaying brick, and remaking pieces that cannot be bought anymore, like the terra cotta surround we replicated in Fort Madison. Brownstone patching by certified installers.</p></div></div>
     <div class="scope"><i>03</i><div><h3>Concrete</h3><p>Footings, foundations and flatwork, timed with the masonry so the schedule does not stall between trades.</p></div></div>
     <div class="scope"><i>04</i><div><h3>Air barriers and moisture protection</h3><p>Air barrier and thermal and moisture protection put in as part of the wall assembly, by the people building the wall.</p></div></div>
   </div>
 </div></section>
 
-<section class="blk replica" id="restoration"><div class="wrap">
+<section class="blk area job" id="restoration"><div class="wrap">
+  <div>
+    <span class="eyebrow">Fort Madison, the bank</span>
+    <h2>The old brownstone bank is back in use</h2>
+    <p class="sub">It was an 1880s bank. Now it is apartments and commercial space, and our crew did the complete restoration of the stone. Iowa's governor came to praise the renovation.</p>
+  </div>
+  <ul>
+    <li><b>70+ pails</b><span>Of Cathedral Stone patching material in that one building</span></li>
+    <li><b>Certified installers</b><span>Our masons are trained in putting that material in</span></li>
+    <li><b>All Local 8</b><span>Every mason on the job was a BAC Local 8 member</span></li>
+  </ul>
+</div></section>
+
+<section class="blk replica"><div class="wrap">
   <figure>
     <img src="img/cattermole-library-surround-replica.jpg" width="840" height="578" alt="Arched masonry surround around the date stone of the Cattermole Memorial Library Building, erected 1893">
     <figcaption>The date stone at the Cattermole Memorial Library Building, Fort Madison. The surround around it is ours.</figcaption>
   </figure>
   <div>
-    <span class="eyebrow">Fort Madison project</span>
+    <span class="eyebrow">Fort Madison, the library</span>
     <h2>The 1893 surround was gone. We made it again.</h2>
     <p class="sub">The original piece around the Cattermole date stone was destroyed in an earlier renovation. Nobody sells a replacement for that, so our crew built one.</p>
     <ol class="steps">
@@ -248,6 +272,10 @@ footer b{color:#fff}
   <p class="sub">Photos from the company's own page, posted together in August 2020.</p>
   <div class="shots">
     <figure>
+      <img src="img/brick-wall-mast-climber-full.jpg" width="1200" height="1150" alt="Full height of a brick wall under repair with a mast climbing work platform across it and window openings boarded">
+      <figcaption><b>Full wall, full platform</b>Mast climbers set the length of the building so the crew and the brick go up together.</figcaption>
+    </figure>
+    <figure>
       <img src="img/courtyard-scaffold-buff-brick.jpg" width="840" height="630" alt="Inside corner of a buff brick building with a mast climbing platform overhead and frame scaffold up the chimney side">
       <figcaption><b>Inside corner, two kinds of access</b>Mast climbing platform across the long wall, frame scaffold up the tall side by the chimney. Window openings boarded over while the wall is worked.</figcaption>
     </figure>
@@ -272,7 +300,7 @@ footer b{color:#fff}
   <h2>What contractors ask Brett first</h2>
   <div class="faq">
     <details open><summary>Are you a union contractor?</summary><p>Yes. Seward Masonry is a Bricklayers Local 8 signatory and is listed in the union contractors directory.</p></details>
-    <details><summary>Do you take restoration work or only new construction?</summary><p>Both. The Fort Madison library job meant remaking a terra cotta surround from molds and hand sculpting. We also grind and repoint brick walls from mast climbing platforms.</p></details>
+    <details><summary>Do you take restoration work or only new construction?</summary><p>Both. We did the complete restoration of an 1880s brownstone bank in Fort Madison. The library job there meant remaking a terra cotta surround from molds and hand sculpting. We also grind and repoint brick walls from mast climbing platforms.</p></details>
     <details><summary>Can you carry the air barrier along with the masonry?</summary><p>Yes. Masonry, concrete, air barrier and thermal and moisture protection can all sit under one contract with us.</p></details>
     <details><summary>How far will you travel?</summary><p>We are based in Taylor Springs and work across central and southern Illinois. Fort Madison, Iowa is the farthest job on this page.</p></details>
     <details><summary>How do we get a number from you?</summary><p>Call (217) 532-3213 or send the plans through the form below. Brett handles the bids.</p></details>
@@ -286,8 +314,9 @@ footer b{color:#fff}
     <p class="sub">Bids, budget numbers or a question about scope. The quickest way is a call.</p>
     <a class="bigtel" href="tel:+12175323213">(217) 532-3213</a>
     <p class="sub">Seward Masonry Inc.<br>812 Park Street, Taylor Springs, IL 62089</p>
+    <div class="rig"><img src="img/seward-masonry-trailer.jpg" width="1398" height="610" loading="lazy" alt="Black Seward Masonry job trailer with the phone number 217-532-3213 on the side"></div>
   </div>
-  <form class="form" onsubmit="event.preventDefault();this.innerHTML='&lt;p style=&quot;padding:30px 0;text-align:center&quot;&gt;Thanks. Brett will be in touch.&lt;/p&gt;'">
+  <form class="form" onsubmit="event.preventDefault();this.innerHTML='&lt;p style=&quot;padding:30px 0;text-align:center&quot;&gt;This is a preview, so the form is not connected yet. Once the site is live, this goes straight to Brett.&lt;/p&gt;'">
     <label>Name<input type="text" name="name" required></label>
     <label>Phone<input type="tel" name="phone" required></label>
     <label>What do you need?
