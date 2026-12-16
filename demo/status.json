@@ -234,7 +234,7 @@
  "ia-cordes-heating-cooling-bf6wwp": {
   "channel": "fb",
   "fb": "https://www.facebook.com/p/Cordes-Heating-Cooling-100063490332453/",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-DM 2026-10-27: FB page links cordesheatingandcooling.com (HTTP 200, live) and shows no phone; fails website and identity gates.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-DM 2026-10-27: FB page links cordesheatingandcooling.com (HTTP 200, live) and shows no phone; fails website and identity gates. | CORRECTED 2026-12-16: cordesheatingandcooling.com is a parked domain showing a generic HVAC ad page with an 877 number, not his site; his FB page still links to it. FB page now shows (319) 215-9607 and New Hartford, matching the mockup, so the 10-27 gate failures no longer apply.",
   "photos": "real",
   "ready": true,
   "stage": "none",
@@ -246,7 +246,9 @@
    "sent": "2026-12-10",
    "manual": true,
    "link_sent": true,
-   "variant": "2027-found-online"
+   "variant": "2027-found-online",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "ia-crcb-concrete-iowa-city": {
@@ -2920,7 +2922,9 @@
    "manual": true,
    "link_sent": true,
    "variant": "2027-found-online",
-   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "wi-la-crosse-tree-stump": {
@@ -4318,7 +4322,9 @@
    "manual": true,
    "link_sent": true,
    "variant": "2027-found-online",
-   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "ia-locals-bar-epworth": {
@@ -4403,7 +4409,9 @@
   "fb_dm": {
    "staged": "2026-12-10",
    "variant": "C",
-   "sent": "2026-12-10"
+   "sent": "2026-12-10",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "ia-james-concrete-waverly": {
@@ -4539,7 +4547,9 @@
    "link_sent": true,
    "variant": "2027-found-online",
    "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
-   "auto_reply": "2026-12-10"
+   "auto_reply": "2026-12-10",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "ia-grace-electric-grinnell": {
@@ -4554,7 +4564,9 @@
    "manual": true,
    "link_sent": true,
    "variant": "2027-found-online",
-   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot"
+   "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
+   "t2_staged": "2026-12-16",
+   "t2_style": "specific-fact"
   }
  },
  "ia-holmes-improvement-burlington": {
