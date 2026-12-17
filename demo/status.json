@@ -4855,5 +4855,109 @@
   "stage": "rebuild-target",
   "enrich_level": "GOLD",
   "note": "REBUILD PITCH, current domain loyaltyfinisheswi.com | in HubSpot (company 378706269920, created 2026-12-11; not in the dial queue) | SOURCE A: Facebook Ad Library search 'painting Wisconsin free estimate', active ad seen 2026-12-11 (no landing link on the ad). Built 2026-12-11, GOLD. IDENTITY: Google listing 'Loyalty Finishes WI', (608) 772-6350, Website button = loyaltyfinisheswi.com, 5.0 from 30; Facebook page 'Loyalty Finishes WI' (profile id 61550975556792), 231 Walnut St, Oregon WI 53575, same phone, links the same domain, 100% recommend (11 reviews); the site footer shows 608-772-6350 and Kyle@loyaltyfinishes.com; their own yard sign photo on the site reads 'Free Estimates (608) 772-6350, Ready to Paint, Loyalty'. WHY REBUILD (seen 2026-12-11): Wix site with only three pages (Home, Services, Contact); the home page is about 1,150 characters of text; the footer reads '(c) 2035 by Loyalty Finishes' (a template year never corrected); the page opened with an 'Our VIP List' email pop-up covering the content; no gallery page and no reviews anywhere on the site although Google shows 5.0 from 30; the quote form label reads 'Chosose Your Project'; the footer lists 'Madison, WI | Atlanta, GA'. IMPROVED: a real work gallery, three Google reviews, a service-area section with their towns, FAQ, phone in the header and a sticky call button, no pop-up. REAL: logo (fox mascot wordmark, from their own site); 9 photos from their own site (all 11 site images looked at; two that show a painter's face or back were left out); 3 verbatim Google reviews (Jim Gingras, Till Bruett, Amie Reineke; typos are the reviewers' own). Brand colours sampled from the logo yellow and the navy on their yard sign. Services are the ones on their own Services page. Generated asset: painting motion.svg in the gallery. No placeholders. PHOTO HARVEST: own site used; the Google listing gallery and Facebook Photos tab were not harvested (the site supplied enough). DO NOT SAY: anything about Atlanta, crew size, years in business, licence or insurance (none seen). Owner contact on the site is Kyle; reviews also name Ben."
+ },
+ "ia-piggers-motorcycle-parts-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100064546365655",
+  "note": "GET URBAN PROSPECT 2026-12-16 | motorcycle parts | bad site: Google listing has no website; piggersmotorcycles.com linked from their FB page does not load | IG none | email k_martelle@yahoo.com (on FB page) | HubSpot 381115997914 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-j-and-j-consignment-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/jConsignment",
+  "note": "GET URBAN PROSPECT 2026-12-16 | consignment shop | bad site: Google listing has no website; jnjconsignment.com linked from their FB page does not load | IG none | email jenjen3681@gmail.com (on FB page) | HubSpot 380967245530 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-it-guys-custom-pc-builds-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/YourITguydubuque",
+  "note": "GET URBAN PROSPECT 2026-12-16 | computer repair | bad site: Google listing has no website; itguyscustompcbuilds.com linked from their FB page returns 404 Not Found | IG none | email sales@itguyscustompcbuilds.com (on FB page) | HubSpot 380911188687 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-comic-world-and-games-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/ComicWorldGames",
+  "note": "GET URBAN PROSPECT 2026-12-16 | comic and game store | bad site: Google website link is the Facebook page only | IG none | email comicworldgames@gmail.com (on FB page) | HubSpot 380967245531 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-artistic-cleaners-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100057055916581",
+  "note": "GET URBAN PROSPECT 2026-12-16 | dry cleaner | no site: Google listing and FB page have no website | IG none | email none | HubSpot 380912623296 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-leick-small-engine-repair-luxemburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-16 | small engine repair | no site: Google listing has no website; no matching FB page | IG none | email none | HubSpot 380912623297 | photos from Google listing: no | NOT sent",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-hoyne-power-equipment-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-16 | power equipment store | no site: Google listing has no website; no matching FB page | IG none | email none | HubSpot 380912623298 | photos from Google listing: no | NOT sent",
+  "stage": "none",
+  "photos": "none",
+  "ready": false
+ },
+ "ia-cds-4-change-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100062874775478",
+  "note": "GET URBAN PROSPECT 2026-12-16 | record store | bad site: Google website link goes to an eBay store, no site of their own | IG none | email hackjohn01@gmail.com (on FB page) | HubSpot 380912623299 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-a-plus-pc-techneer-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-16 | computer repair | no site: Google listing has no website; no matching FB page | IG none | email none | HubSpot 380965802728 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-dubuque-furniture-and-flooring-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100090077702141",
+  "note": "GET URBAN PROSPECT 2026-12-16 | furniture store | no site: Google listing and both FB pages have no website | IG none | email dbqwhlcrp@aol.com (on FB page) | HubSpot 380912623300 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-coleman-and-klein-tax-services-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-16 | tax preparation | no site: Google listing has no website; no matching FB page | IG none | email none | HubSpot 380911188688 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-luecks-cycles-worthington": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/lueckscycles",
+  "note": "GET URBAN PROSPECT 2026-12-16 | motorcycle repair | no site: Google listing and FB page have no website | IG none | email luecktony@yahoo.com (on FB page) | HubSpot 380912623301 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
+ },
+ "ia-blue-ribbon-cycles-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/BlueRibbonCycles",
+  "note": "GET URBAN PROSPECT 2026-12-16 | motorcycle repair | no site: Google listing and FB page have no website | IG none | email blueribboncycles13@gmail.com (on FB page) | HubSpot 380967245532 | photos from Google listing: yes | NOT sent",
+  "stage": "none",
+  "photos": "google",
+  "ready": false
  }
 }
