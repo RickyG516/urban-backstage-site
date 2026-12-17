@@ -4959,5 +4959,32 @@
   "stage": "none",
   "photos": "google",
   "ready": false
+ },
+ "wi-concrete-kings-oconto": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/concretekings.info/",
+  "note": "in HubSpot (company 381118162625, contact 625748371150 'Danny', both created 2026-12-17; first name from Google reviews, last name unknown: confirm on the call) | SOURCE: Google Maps no-website scan 'concrete contractor near Green Bay, WI' run 2026-12-17 (no Website button on the listing). Built 2026-12-17 as a spec mockup, GOLD. IDENTITY: Google listing 'Concrete Kings LLC', 5336 Co Rd J, Oconto WI 54153, (920) 362-5164, claimed, 4.7 from 25; Facebook page 'Concrete Kings' (/concretekings.info, 555 followers) shows the same phone and lists Oconto and nearby towns; a crew shirt in their own listing photo is lettered 'Concrete Kings 920-362-5164'. WEBSITE: the Facebook page links concretekings.info, which in Chrome on 2026-12-17 showed 'Service Unavailable, No monetization channels available' (a parked or lapsed domain), so no working site. concretekingsllc.com is a DIFFERENT company in Covington with a 985 number: do not mix them up. REAL: logo = the shirt lettering, straightened and cut out; 12 photos from the Google listing (88 tiles, all viewed as contact sheets, 22 pulled full size); 3 verbatim Google reviews (Ryan McNamara, Paul Lubahn, John Lavarda; line breaks joined, typos are the reviewers' own). Left out: a web screenshot of an epoxy floor, a staged basement image that may not be theirs, a Harley logo shot. PHOTO HARVEST: Google listing used; Facebook Photos tab not harvested (the listing supplied enough). Brand colors from the shirt navy; accent is a light tint of it. '20+ years experience', epoxy, flake floors and overlays come from their Facebook intro. Towns come from their Facebook service area. Generated asset: concrete motion.svg in the gallery. CALL WARNING: two 1-star reviews on the listing (a no-show appointment and a patio workmanship complaint), so do not open on the rating. DO NOT SAY: licensed, insured, warranty, prices.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD"
+ },
+ "wi-neta-treeworks-spooner": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/profile.php?id=61577021971321",
+  "note": "in HubSpot (company 380911241961, contact 625744597703 'Steve Neta', both created 2026-12-17) | SOURCE: Google Maps no-website scan 'tree service near Spooner, WI' run 2026-12-17 (no Website button on the listing). Built 2026-12-17 as a spec mockup, GOLD. IDENTITY: Google listing 'Neta Treeworks', 417 Dale St, Spooner WI 54801, (715) 416-0109, claimed, 5.0 from 28; the sign photo on the listing reads 'Neta Tree Works, Spooner Wisconsin, Steve Neta, 715-416-0109'; Facebook page 'Neta Tree Works' (profile id 61577021971321) shows the same address and phone. netatreeworks.com and netatree.com do not answer; a Google search on name and phone found directories only. REAL: logo cropped from the sign; 7 customer-uploaded photos from the Google listing (hero included) and 1 lift photo from the matching Facebook page; 4 verbatim Google reviews (Kirsten Stenoien, Kathy Austing, James Brummel, Christian Gould; line breaks joined). NOT USED: a second Facebook page 'Neta Tree Works' (profile id 100064269753090, 47 followers) has good climbing photos but shows no town or phone and its trailer is lettered with 416-0110, so it failed the name+city+phone gate; ask Steve whether it is his old page. Photos with clear faces left out. Brand colors sampled from the sign. Area chips beyond Spooner are an assumption worded 'call to check'. Generated asset: tree motion.svg in the gallery. ASK HIM: a reviewer mentions a discount for military veterans (not on the page). DO NOT SAY: certified arborist, licensed, insured, years in business, prices.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enrich_level": "GOLD"
+ },
+ "il-js-remodeling-hauling-springfield": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/jremodelingandhauling/",
+  "note": "REBUILD PITCH, current domain jsremodelingandhauling.com | in HubSpot (company 380912671454, contact 625748371151 'Jesse', both created 2026-12-17; first name from Google reviews, last name unknown; not in the dial queue) | SOURCE: Google Maps no-website scan 'painting contractor near Springfield, IL' run 2026-12-17 (the listing has no Website button, but the domain is live). Built 2026-12-17, GOLD. IDENTITY: Google listing 'J's Remodeling and Hauling', (217) 638-1520, claimed, 5.0 from 126; Facebook page (/jremodelingandhauling, 1.2K followers) shows the same phone on its banner and Springfield IL; the truck doors in their photos are lettered with the name and phone; the site hero shows the same number and Springfield, IL. WHY REBUILD (seen 2026-12-17 in Chrome): the home page header still shows template filler, phone '+(1) 2345 6789' and '11001 14th Street Ave, San Francisco, CA'; the testimonials are Lorem ipsum from 'Jeniffer Smith, CHEF', 'Pamela Duncan, DIRECTOR' and 'Steve Tailor, CFO'; most image slots are grey placeholders, including two of the three service cards; the footer lists Roof Installation, Roof Repair, Leak Repair and Window Changing; a heading reads 'Get A Solutions For All Roofing Services'; the contact email is office@example.com; the hero call button and Book A Call link to '#'. IMPROVED: real number everywhere and tap-to-call, 13 real photos with before-and-after pairs, 4 Google reviews, their actual services, towns, FAQ, sticky call button. REAL: logo (cropped from their Google banner, the owner's face left out); 13 photos from the Google listing (over 200 tiles, about 130 viewed as contact sheets, 25 pulled full size); 4 verbatim Google reviews (Smriti Thapa, J. Hinds, Joy Graney, Amy Dunn; the first spells the owner 'Jessie'). Own-site photos: only one before-and-after foyer image seen on the home page, not used. Facebook Photos tab not harvested. Left out: stock or generated people images, a restaurant's signage, cluttered rooms, a porch photo showing a house number. Brand colors from the logo. Towns, drywall, languages and family-owned come from their Facebook page. Generated asset: painting motion.svg in the gallery. CHECK WITH HIM: start year conflicts (Facebook says 2002, the website says 2004), so no year is on the page. DO NOT SAY: licensed, insured, accredited, years in business.",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target",
+  "enrich_level": "GOLD"
  }
 }
