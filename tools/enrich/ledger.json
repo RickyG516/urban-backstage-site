@@ -233,5 +233,65 @@
   "date": "2026-12-15",
   "result": "no-photos",
   "note": "Google listing 'Genteman Enterprises LLC', W5241 Ridge Rd, Neillsville, (715) 937-5991 matches; 3.7 on 6, no photos of any kind"
+ },
+ "wi-t-and-t-builders-pound": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'T & T Builders', 10786 Wescott Lake Rd, Pound, (920) 897-3975 matches, 5.0 on 2, concrete contractor; the only listing photo is a sunset over the lake, not a job"
+ },
+ "wi-klunck-masonry-sheboygan": {
+  "date": "2026-12-16",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns D K Masonry, Ken Klemme Masonry and other Sheboygan masons only"
+ },
+ "wi-rich-weiler-construction-48cetj": {
+  "date": "2026-12-16",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns Trierweiler Construction and Supply of Marshfield, a different company with its own site"
+ },
+ "wi-hein-construction-de-pere": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'William A Hein Construction Co', 1700 E Matthew Dr, De Pere, (920) 336-9411 matches; unclaimed, 4.0 on 3, Street View only"
+ },
+ "wi-john-sheehan-construction-west-allis": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'John Sheehan Construction, Co.', 1353 S 119th St, West Allis, (414) 258-9838 matches; unclaimed, 4.3 on 6, Street View only"
+ },
+ "wi-sean-kollman-concrete-hxmq56": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'Sean Kollman Concrete Services', 215 Marcoe St, North Fond du Lac, (920) 322-0262 matches; unclaimed, 5.0 on 1, Street View only"
+ },
+ "il-aldos-concrete-landscaping-5j51rs": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing matches (522 W Lincoln Ave, Belvidere, (815) 505-8739, 4.8 on 12) and still shows no website, but it is unclaimed with no By owner tab: every photo is a customer's (driveways, a paver patio with a seat wall). Customer photos were not used. Ricky's call whether happy-reviewer photos are fair game here; phone search found no site"
+ },
+ "ia-robert-l-smith-construction-mtpleasant": {
+  "date": "2026-12-16",
+  "result": "rebuilt",
+  "note": "4 owner photos from the By owner tab (5 exist, the pump truck pour has workers in it), wordmark, P36 light, trust block instead of reviews"
+ },
+ "ia-lynch-roofing-siding-w4e1du": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'Lynch Roofing & Siding Inc', 1900 Honey Creek Rd, Manchester, (563) 927-2882 matches; unclaimed, 5.0 on 4, no By owner tab"
+ },
+ "il-tjc-roofing-kqgnl7": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'TJC Roofing', 1728 Olive Rd, Homewood, (708) 772-1604 matches; unclaimed, 4.3 on 12, no By owner tab"
+ },
+ "ia-muller-plumbing-heating-iowa-city": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing matches (97 Commercial Dr, (319) 337-3312); the By owner tab holds one photo, the rough-in already on the page. Phone search found no site"
+ },
+ "ia-tile-pros-webstercity": {
+  "date": "2026-12-16",
+  "result": "rebuilt",
+  "note": "3 owner photos (box truck, shop sign, shop with pickup), real logo, P37. Trade corrected from flooring to plumbing, sewer and farm drainage per the lettering on their own trucks; HubSpot and the queue hook still say tile flooring"
  }
 }
