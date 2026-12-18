@@ -381,7 +381,7 @@ def footer(r):
       <div><h4>Areas</h4><ul>{towns}<li><a href="{r}service-areas/">All service areas</a></li></ul></div>
       <div><h4>Company</h4><ul><li><a href="{r}blog/">Blog</a></li><li><a href="{r}faq/">Questions</a></li><li><a href="{r}careers/">Careers</a></li><li><a href="{r}quote/">Get a price</a></li><li><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></li></ul></div>
     </div>
-    <div class="legal"><span>&copy; {datetime.date.today().year} GBG Dubuque &middot; Dubuque, Iowa &middot; <a href="{r}privacy/">Privacy and terms</a></span><span>Trusted-partner services are introduced by GBG and performed by independent local businesses.</span></div>
+    <div class="legal"><span>&copy; {datetime.date.today().year} GBG Dubuque &middot; Dubuque, Iowa &middot; <a href="{r}privacy/">Privacy and terms</a> &middot; <a href="https://urbannicheco.com" target="_blank" rel="noopener">Website by Urban Niche Co.</a></span><span>Trusted-partner services are introduced by GBG and performed by independent local businesses.</span></div>
   </div>
 </footer>
 <script src="{r}assets/site.js?v=4" defer></script>
