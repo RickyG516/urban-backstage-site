@@ -1414,5 +1414,69 @@
     "date": "2026-12-16",
     "site": "no site",
     "hubspot": 380967245532
+  },
+  "5635824131": {
+    "name": "Ocean Nails",
+    "slug": "ia-ocean-nails-dubuque",
+    "vertical": "nail salons",
+    "date": "2026-12-17",
+    "site": "no site",
+    "hubspot": 380970198768
+  },
+  "5635842335": {
+    "name": "No 1 Nails",
+    "slug": "ia-no-1-nails-dubuque",
+    "vertical": "nail salons",
+    "date": "2026-12-17",
+    "site": "bad site",
+    "hubspot": 381119684341
+  },
+  "5638450129": {
+    "name": "Sky Nails Spa",
+    "slug": "ia-sky-nails-spa-dubuque",
+    "vertical": "nail salons",
+    "date": "2026-12-17",
+    "site": "bad site",
+    "hubspot": 381223516866
+  },
+  "5635828300": {
+    "name": "Elite Nails",
+    "slug": "ia-elite-nails-dubuque",
+    "vertical": "nail salons",
+    "date": "2026-12-17",
+    "site": "bad site",
+    "hubspot": 381119684342
+  },
+  "5632070155": {
+    "name": "JP's Detailing",
+    "slug": "ia-jps-detailing-dubuque",
+    "vertical": "auto detailing",
+    "date": "2026-12-17",
+    "site": "no site",
+    "hubspot": 380969511660
+  },
+  "5635006300": {
+    "name": "KB Auto Detailing",
+    "slug": "ia-kb-auto-detailing-dubuque",
+    "vertical": "auto detailing",
+    "date": "2026-12-17",
+    "site": "no site",
+    "hubspot": 381119684343
+  },
+  "5635880160": {
+    "name": "Peosta Automotive",
+    "slug": "ia-peosta-automotive-peosta",
+    "vertical": "auto repair",
+    "date": "2026-12-17",
+    "site": "no site",
+    "hubspot": 381119684344
+  },
+  "5635801634": {
+    "name": "Hoover Law Firm",
+    "slug": "ia-hoover-law-firm-epworth",
+    "vertical": "attorneys",
+    "date": "2026-12-17",
+    "site": "no site",
+    "hubspot": 381119684345
   }
 }

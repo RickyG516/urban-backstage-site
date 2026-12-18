@@ -5002,5 +5002,45 @@
   "ready": true,
   "stage": "rebuild-target",
   "enrich_level": "GOLD"
+ },
+ "ia-ocean-nails-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-17 | nail salons | no site: no website on Google listing | IG none | email none | HubSpot 380970198768"
+ },
+ "ia-no-1-nails-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=100063740101058",
+  "note": "GET URBAN PROSPECT 2026-12-17 | nail salons | bad site: Google listing links only to a Facebook profile | IG none | email none | HubSpot 381119684341"
+ },
+ "ia-sky-nails-spa-dubuque": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/skynailsspadubuque",
+  "note": "GET URBAN PROSPECT 2026-12-17 | nail salons | bad site: Google listing links only to the Facebook page | IG none | email none | HubSpot 381223516866"
+ },
+ "ia-elite-nails-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-17 | nail salons | bad site: Google listing links to a third-party directory page (elite-nails-dubuque.poi.place) | IG none | email none | HubSpot 381119684342"
+ },
+ "ia-jps-detailing-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-17 | auto detailing | no site: no website on Google listing | IG none | email none | HubSpot 380969511660"
+ },
+ "ia-kb-auto-detailing-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-17 | auto detailing | no site: no website on Google listing | IG none | email none | HubSpot 381119684343"
+ },
+ "ia-peosta-automotive-peosta": {
+  "channel": "FB",
+  "fb": "https://www.facebook.com/profile.php?id=61572962025227",
+  "note": "GET URBAN PROSPECT 2026-12-17 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 381119684344"
+ },
+ "ia-hoover-law-firm-epworth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-17 | attorneys | no site: no website on Google listing | IG none | email none | HubSpot 381119684345"
  }
 }
