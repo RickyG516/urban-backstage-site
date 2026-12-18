@@ -293,5 +293,60 @@
   "date": "2026-12-16",
   "result": "rebuilt",
   "note": "3 owner photos (box truck, shop sign, shop with pickup), real logo, P37. Trade corrected from flooring to plumbing, sewer and farm drainage per the lettering on their own trucks; HubSpot and the queue hook still say tile flooring"
+ },
+ "il-elby-smith-sawmill-m2v8dc": {
+  "date": "2026-12-17",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns only the town of Stronghurst"
+ },
+ "il-serranos-concrete-rockford": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing matches (1202 20th Ave, phone matches, 3.7 on 3); By owner holds one business card photo; Facebook page noted empty 2026-09-26"
+ },
+ "wi-primetime-roofing-fpfviu": {
+  "date": "2026-12-17",
+  "result": "identity-unclear",
+  "note": "no Sheboygan listing with (920) 287-8250; Maps returns Primetime namesakes with 859, 423, 574 and 734 numbers and Premier Roofing Sheboygan"
+ },
+ "wi-switlick-and-sons-athens": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing (1208 Mt View Ln, Athens, shows the alternate (715) 257-9081), unclaimed, 3.4 on 5, no photos"
+ },
+ "il-granite-style-design-8lquwv": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing matches (3111 N Rockwell St, phone matches, 5.0 on 5), unclaimed, no By owner tab"
+ },
+ "wi-alcar-roofing-la-crosse": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing (93 Copeland Ave, (608) 782-1133, the alternate number), unclaimed, 3.8 on 13, no By owner tab"
+ },
+ "il-rns-electric-washington-h6q3zn": {
+  "date": "2026-12-17",
+  "result": "rebuilt",
+  "note": "6 owner photos from By owner on the Google listing, real logo, 3 paraphrased reviews, P38 light with navy"
+ },
+ "ia-rubel-roofing-construction-6nihze": {
+  "date": "2026-12-17",
+  "result": "rebuilt",
+  "note": "3 owner photos from the Facebook page (Google By owner has only the business card), wordmark plus the card, 3 paraphrased reviews, P39 dark"
+ },
+ "ia-demmer-mechanical-dyersville": {
+  "date": "2026-12-17",
+  "result": "rebuilt",
+  "note": "5 owner photos and the logo from the Facebook page (Google listing matches, no By owner tab), 2 paraphrased reviews, P40 light"
+ },
+ "il-solar-heating-ac-peoria": {
+  "date": "2026-12-17",
+  "result": "has-site",
+  "note": "Google listing links solarheatingac.com (not opened) and is marked Temporarily closed, 3.0 on 14"
+ },
+ "ia-greg-wirth-electric-lucodo": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing matches (52576 160th St, Gilbert, phone matches, 4.6 on 9), no photo tabs; Facebook page noted dead"
  }
 }
