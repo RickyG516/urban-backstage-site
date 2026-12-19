@@ -1478,5 +1478,61 @@
     "date": "2026-12-17",
     "site": "no site",
     "hubspot": 381119684345
+  },
+  "5637443920": {
+    "name": "Bill's Tap II Sports Bar & Grill",
+    "slug": "ia-bills-tap-ii-farley",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-18",
+    "site": "no site",
+    "hubspot": 381427038939
+  },
+  "5639213463": {
+    "name": "TJ Shooters",
+    "slug": "ia-tj-shooters-new-vienna",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-18",
+    "site": "bad site",
+    "hubspot": 381775645388
+  },
+  "5635819348": {
+    "name": "Doc's Brew",
+    "slug": "ia-docs-brew-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-18",
+    "site": "no site",
+    "hubspot": 381421271750
+  },
+  "5635835434": {
+    "name": "Dog Tales Pet Grooming",
+    "slug": "ia-dog-tales-asbury",
+    "vertical": "pet groomer",
+    "date": "2026-12-18",
+    "site": "no site",
+    "hubspot": 381419827951
+  },
+  "5634512825": {
+    "name": "A Hair A Head Salon",
+    "slug": "ia-a-hair-a-head-salon-dubuque",
+    "vertical": "salons/barbers",
+    "date": "2026-12-18",
+    "site": "no site",
+    "hubspot": 381427757766
+  },
+  "5635420774": {
+    "name": "Looking Glass Beauty Salon",
+    "slug": "ia-looking-glass-beauty-salon-dubuque",
+    "vertical": "salons/barbers",
+    "date": "2026-12-18",
+    "site": "no site",
+    "hubspot": 381427757767
+  },
+  "5638752215": {
+    "name": "Hair Pantry",
+    "slug": "ia-hair-pantry-dyersville",
+    "vertical": "salons/barbers",
+    "date": "2026-12-18",
+    "site": "no site",
+    "hubspot": 381775645389
   }
 }
