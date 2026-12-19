@@ -348,5 +348,65 @@
   "date": "2026-12-17",
   "result": "no-photos",
   "note": "Google listing matches (52576 160th St, Gilbert, phone matches, 4.6 on 9), no photo tabs; Facebook page noted dead"
+ },
+ "wi-brad-bowman-roofing-shawano": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing 'Bowman Roofing' matches the page phone, 5.0 from 3, Street View only, no By owner tab; its Website button still points at the spam domain; no Facebook page found"
+ },
+ "ia-michael-painting-waterloo": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (1008 Jefferson St, phone matches, 3.5 from 6), unclaimed, Street View only; no Facebook page found"
+ },
+ "il-molleck-electric-brimfield": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (14926 W Winchester Dr, phone matches, 4.8 from 8), unclaimed, Street View only; no Facebook page found"
+ },
+ "ia-hinz-plumbing-w9r4tb": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (21213 158th St, Anamosa, phone matches, 4.1 from 8), unclaimed, no photo tabs; no Facebook page found"
+ },
+ "ia-sgr-plumbing-heating-w8k5rd": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing at 15162 Rock Rd, Monticello shows (319) 465-4314 (the alternate number), 3.7 from 6, no photo tabs; the only Facebook page by that name is a South Wales company, not them"
+ },
+ "il-ja-fritch-and-sons-peoria": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (1016 NE Adams St, phone matches, 4.2 from 5), unclaimed, Street View only; no Facebook page found"
+ },
+ "ia-rw-cardella-keokuk-k7m2vd": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (411 Bank St, phone matches, 4.7 from 3), Street View only; no Facebook page found"
+ },
+ "ia-world-wide-construction-reasnor": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google By owner tab holds 2 photos, both already on the page, so still under 3; no Facebook page found; worldwideconstructionia.com on the listing gave a Chrome error page"
+ },
+ "ia-stufflebeem-llc-k3n7qa": {
+  "date": "2026-12-18",
+  "result": "identity-unclear",
+  "note": "Maps search for Stufflebeem electric in Centerville returned other electricians only, no listing by that name"
+ },
+ "ia-weber-construction-electric-wadena-k5m8zp": {
+  "date": "2026-12-18",
+  "result": "identity-unclear",
+  "note": "Maps returned Weber Electric Inc, Cedar Falls, (319) 277-5579: different town and phone, no Wadena listing"
+ },
+ "il-cover-electric-peoria": {
+  "date": "2026-12-18",
+  "result": "identity-unclear",
+  "note": "Maps search returned other Peoria electricians only (CO. Electric Inc. is not a name match confirmed by phone), no Cover Electric listing"
+ },
+ "ia-action-plus-plumbing-h3v8nr": {
+  "date": "2026-12-18",
+  "result": "identity-unclear",
+  "note": "Maps search returned other plumbers only, no Action Plus listing in Bondurant"
  }
 }

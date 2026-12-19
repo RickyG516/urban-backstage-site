@@ -863,3 +863,11 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **An async function passed to javascript_tool must be awaited** (`await (async()=>{...})()`), or the call returns {} and the screenshot fires before the overlay exists.
 - A Facebook photo link that keeps returning a 150px image is a video or a removed photo. Move on.
 - Order note: six zero-photo high-ticket pages went first and all six were dead. The five that followed were one and two photo pages whose notes named a Facebook page or a Google gallery; all three rebuilds came from those.
+
+## 2026-12-18 mockup-enrichment: rebuilt 0, screened out 12
+- No page qualified. 12 screened on Maps and Facebook in Claude in Chrome, all dead.
+- no-photos (8): Brad Bowman Roofing (5.0/3, Street View only), World Wide Construction (By owner still holds the same 2 photos the page already uses), Michael Painting, Molleck Electric, Hinz Plumbing, SGR Plumbing and Heating, J.A. Fritch and Sons, R.W. Cardella (all Street View only or no photo tabs, no Facebook page).
+- identity-unclear (4): Stufflebeem LLC, Weber Construction and Electric (Maps offers Weber Electric Inc of Cedar Falls, a different company), Cover Electric, Action Plus Plumbing (no listing by the name).
+- World Wide Construction's listing links worldwideconstructionia.com, which gave a Chrome error page tonight (on 11-26 it redirected to a directory page). Still no working site.
+- The only Facebook page named SGR Plumbing and heating is a Gas Safe firm in South Wales. Namesake, not used.
+- **The unscreened backlog is now mostly bulk-batch and commercial pages with no claimed listing.** After three nights the pages whose notes name a gallery or a Facebook page are used up. Of 131 open candidates, 53 already carry a dead screen in their status note and tonight's 12 came from the 78 that did not. Expect more zero nights unless the order starts with a quick "By owner button present" sweep across many listings before the 12-screen cap is spent.
