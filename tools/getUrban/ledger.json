@@ -1534,5 +1534,53 @@
     "date": "2026-12-18",
     "site": "no site",
     "hubspot": 381775645389
+  },
+  "8157476449": {
+    "name": "Obie's Service Center",
+    "slug": "il-obies-service-center-east-dubuque",
+    "vertical": "auto repair",
+    "date": "2026-12-19",
+    "site": "no site",
+    "hubspot": 381423417023
+  },
+  "5638756432": {
+    "name": "Kurt's Auto & Tire",
+    "slug": "ia-kurts-auto-tire-dyersville",
+    "vertical": "auto repair",
+    "date": "2026-12-19",
+    "site": "no site",
+    "hubspot": 381851086563
+  },
+  "8157472500": {
+    "name": "Custom Auto Repair and Sales",
+    "slug": "il-custom-auto-repair-and-sales-east-dubuque",
+    "vertical": "car dealerships",
+    "date": "2026-12-19",
+    "site": "no site",
+    "hubspot": 381427815132
+  },
+  "5635825464": {
+    "name": "Auto Wholesalers, Inc.",
+    "slug": "ia-auto-wholesalers-dubuque",
+    "vertical": "car dealerships",
+    "date": "2026-12-19",
+    "site": "no site",
+    "hubspot": 381419883196
+  },
+  "5635433644": {
+    "name": "Andrea Grace LMT",
+    "slug": "ia-andrea-grace-lmt-dubuque",
+    "vertical": "massage therapist",
+    "date": "2026-12-19",
+    "site": "bad site",
+    "hubspot": 381427815133
+  },
+  "5634515435": {
+    "name": "Lights!Camera!Selfie!",
+    "slug": "ia-lights-camera-selfie-dubuque",
+    "vertical": "content creators/photographers",
+    "date": "2026-12-19",
+    "site": "no site",
+    "hubspot": 381421322948
   }
 }
