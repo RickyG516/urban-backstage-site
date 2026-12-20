@@ -408,5 +408,60 @@
   "date": "2026-12-18",
   "result": "identity-unclear",
   "note": "Maps search returned other plumbers only, no Action Plus listing in Bondurant"
+ },
+ "wi-wisconsin-concrete-restoration-boscobel": {
+  "date": "2026-12-19",
+  "result": "rebuilt",
+  "note": "P41 light; 7 Facebook photos; identity settled by truck-door photo reading W.C.R. 608-375-4888"
+ },
+ "wi-thomson-heating-cooling-mtt7ps": {
+  "date": "2026-12-19",
+  "result": "rebuilt",
+  "note": "P42 dark; 8 Facebook photos, real logo, Google 4.8/26"
+ },
+ "ia-central-iowa-builders-jefferson": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name, no Facebook page"
+ },
+ "il-big-jims-tree-service-canton": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "two Google listings carry the name (Big Jim's Tree Service Inc and Big Jim's Tree Service)"
+ },
+ "wi-midwest-painting-service-madison": {
+  "date": "2026-12-19",
+  "result": "no-photos",
+  "note": "unclaimed listing, Street View only; Facebook page has a logo and one photo"
+ },
+ "ia-carpet-specialists-iowa-city": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name"
+ },
+ "il-mixer-insulation-quincy": {
+  "date": "2026-12-19",
+  "result": "no-photos",
+  "note": "unclaimed listing, no rating, Street View only; no Facebook page"
+ },
+ "ia-van-hemert-electrical-oskaloosa": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name"
+ },
+ "ia-superior-wood-floors-tile-fzi0sg": {
+  "date": "2026-12-19",
+  "result": "dormant",
+  "note": "Google marks it Temporarily closed; unclaimed, 4.0 from 2, Street View only"
+ },
+ "ia-jesco-painting-9y03gp": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name"
+ },
+ "ia-hartwig-plumbing-46ly39": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Marshalltown listing; Maps offers a Wisconsin namesake (262 number, hartwigmechanical.com)"
  }
 }

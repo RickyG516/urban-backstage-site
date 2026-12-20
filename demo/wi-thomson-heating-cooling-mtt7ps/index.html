@@ -1,4 +1,4 @@
-<!-- style-pack: P04 | trade: hvac | accent: #e5484f -->
+<!-- style-pack: P42 | layout: L-E | trade: hvac | accent: #d0222c -->
 <!-- brand-colors: sampled -->
 <!DOCTYPE html>
 <html lang="en">
@@ -7,384 +7,299 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="unc-added" content="2026-07-29">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>Thomson Heating and Cooling | Lena, WI</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<title>Thomson Heating and Cooling | Boilers, In-Floor Heat, Furnaces &amp; AC | Lena, WI</title>
+<meta name="description" content="Thomson Heating and Cooling, Lena, Wisconsin. Bryant dealer serving northeastern Wisconsin since 1947. Boilers, in-floor heat, furnaces, mini splits and AC. Call (920) 829-5232.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --dark:#15171a;
-    --dark2:#0d0e10;
-    --accent:#e5484f;
-    --accent2:#f6a5a8;
-    --light:#f4f6f7;
-    --white:#ffffff;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{font-family:'Roboto',sans-serif;color:#28323a;background:var(--light);overflow-x:hidden;}
-  h1,h2,h3{font-family:'Bebas Neue',sans-serif;font-weight:700;letter-spacing:0.5px;}
-
-  .hero{
-    position:relative;height:92vh;min-height:560px;
-    display:flex;align-items:center;justify-content:center;
-    overflow:hidden;background:var(--dark);
-  }
-  .hero-bg{
-    position:absolute;inset:0;
-    background:
-      radial-gradient(circle at 70% 25%, rgba(229,72,79,0.25), transparent 55%),
-      radial-gradient(circle at 15% 80%, rgba(60,120,160,0.2), transparent 55%);
-    animation: kenburns 22s ease-in-out infinite alternate;
-  }
-  @keyframes kenburns{
-    0%{ transform: scale(1) translate(0,0); }
-    100%{ transform: scale(1.15) translate(-2%, -1%); }
-  }
-  .hero-content{position:relative;z-index:2;text-align:center;color:var(--white);padding:0 24px;max-width:820px;}
-  .hero-badge{
-    display:inline-block;background:rgba(229,72,79,0.15);border:1px solid var(--accent);
-    color:var(--accent2);font-size:0.78rem;letter-spacing:2px;text-transform:uppercase;
-    padding:6px 16px;border-radius:30px;margin-bottom:22px;
-  }
-  .hero h1{font-size:clamp(2.2rem, 5.5vw, 3.8rem);line-height:1.15;margin-bottom:18px;text-shadow:0 4px 24px rgba(0,0,0,0.4);}
-  .hero h1 span{color:var(--accent2);}
-  .hero p.sub{font-size:1.15rem;color:#dfe4e6;margin-bottom:34px;font-weight:400;}
-  .btn-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
-  .btn{
-    display:inline-block;padding:15px 34px;border-radius:6px;font-family:'Bebas Neue',sans-serif;
-    font-weight:600;letter-spacing:1px;text-transform:uppercase;text-decoration:none;font-size:0.95rem;
-    transition:transform 0.25s ease, box-shadow 0.25s ease;cursor:pointer;border:2px solid transparent;
-  }
-  .btn-primary{background:var(--accent);color:var(--white);box-shadow:0 8px 24px rgba(229,72,79,0.35);}
-  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(229,72,79,0.5);}
-  .btn-secondary{background:transparent;color:var(--white);border-color:rgba(255,255,255,0.4);}
-  .btn-secondary:hover{border-color:var(--white);transform:translateY(-3px);}
-
-  .reveal{opacity:0;transform:translateY(28px);transition:opacity 0.7s ease, transform 0.7s ease;}
-  .reveal.is-visible{opacity:1;transform:translateY(0);}
-
-  section{padding:90px 24px;}
-  .container{max-width:1100px;margin:0 auto;}
-  .section-tag{color:var(--accent);font-size:0.8rem;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;margin-bottom:10px;display:block;}
-  .section-title{font-size:clamp(1.7rem, 3.5vw, 2.4rem);color:var(--dark);margin-bottom:16px;}
-  .section-lead{color:#555;max-width:620px;margin-bottom:50px;font-size:1.05rem;}
-
-  .services-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(240px,1fr));gap:28px;}
-  .service-card{
-    background:var(--white);border:1px solid #e3e7e9;border-radius:10px;padding:32px 26px;
-    box-shadow:0 4px 18px rgba(23,36,46,0.05);transition:transform 0.3s ease, box-shadow 0.3s ease;
-  }
-  .service-card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(23,36,46,0.1);}
-  .service-icon{width:54px;height:54px;background:var(--dark);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;}
-  .service-icon svg{width:28px;height:28px;stroke:var(--accent2);}
-  .service-card h3{font-size:1.15rem;color:var(--dark);margin-bottom:10px;}
-  .service-card p{color:#666;font-size:0.95rem;line-height:1.55;}
-
-  .trust-section{background:var(--dark);color:var(--white);}
-  .trust-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(220px,1fr));gap:30px;margin-top:20px;}
-  .trust-item{text-align:center;padding:28px 16px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:10px;}
-  .trust-item svg{width:34px;height:34px;stroke:var(--accent2);margin-bottom:14px;}
-  .trust-item h4{font-family:'Bebas Neue',sans-serif;font-size:1.05rem;margin-bottom:8px;}
-  .trust-item p{color:#c7ced1;font-size:0.9rem;}
-  .trust-section .section-title, .trust-section .section-lead{color:var(--white);}
-  .trust-section .section-lead{color:#c7ced1;}
-
-  .area-list{display:flex;flex-wrap:wrap;gap:12px;}
-  .area-chip{background:var(--white);border:1px solid #dfe3e5;padding:10px 20px;border-radius:30px;font-size:0.92rem;color:var(--dark);font-weight:600;}
-  .area-chip span{color:var(--accent);margin-right:6px;}
-
-  .contact-section{background:#e9edef;}
-  .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start;}
-  @media (max-width:800px){.contact-wrap{grid-template-columns:1fr;}}
-  .contact-info h3{color:var(--dark);font-size:1.3rem;margin-bottom:18px;}
-  .contact-line{margin-bottom:14px;color:#444;font-size:1rem;display:flex;gap:10px;align-items:flex-start;}
-  .contact-line svg{width:20px;height:20px;stroke:var(--accent);flex-shrink:0;margin-top:2px;}
-  form.demo-form{background:var(--white);padding:34px;border-radius:12px;box-shadow:0 10px 34px rgba(23,36,46,0.08);}
-  form.demo-form label{display:block;font-size:0.85rem;font-weight:600;color:var(--dark);margin-bottom:6px;margin-top:16px;}
-  form.demo-form input, form.demo-form textarea{width:100%;padding:12px 14px;border:1px solid #ddd;border-radius:6px;font-family:'Roboto',sans-serif;font-size:0.95rem;}
-  form.demo-form input:first-of-type{margin-top:0;}
-  form.demo-form button{
-    margin-top:24px;width:100%;padding:14px;background:var(--accent);color:var(--white);
-    border:none;border-radius:6px;font-family:'Bebas Neue',sans-serif;font-weight:600;letter-spacing:1px;
-    text-transform:uppercase;font-size:0.95rem;cursor:not-allowed;
-  }
-  form.demo-form .form-note{font-size:0.78rem;color:#999;margin-top:10px;text-align:center;}
-
-  footer{background:var(--dark2);color:#9aa5ab;text-align:center;padding:36px 24px;font-size:0.9rem;}
-  footer strong{color:var(--white);font-family:'Bebas Neue',sans-serif;letter-spacing:1px;}
-
-  .spec-flag{
-    position:fixed;bottom:16px;right:16px;background:rgba(20,20,20,0.88);color:#fff;
-    font-size:0.72rem;padding:9px 14px;border-radius:6px;z-index:999;font-family:'Roboto',sans-serif;
-    letter-spacing:0.3px;box-shadow:0 4px 14px rgba(0,0,0,0.3);pointer-events:none;
-  }
-
-  /* Hero visual — real photo or generated asset. Never stock. */
-  .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;
-    animation:kenburns 24s ease-in-out infinite alternate;}
-  @media (prefers-reduced-motion: reduce){.hero-photo{animation:none}}
-  @media print{.hero-photo{animation:none;break-inside:avoid}}
-</style>
-<style>
-.unc-nav{position:sticky;top:0;z-index:900;display:flex;align-items:center;justify-content:space-between;
-gap:1rem;padding:.7rem 1.4rem;background:#15171a;border-bottom:2px solid #e5484f}
-.unc-mark{font-family:'Bebas Neue',sans-serif;font-size:1.35rem;letter-spacing:.02em;color:#fff;text-decoration:none}
-.unc-navlinks{display:flex;align-items:center;gap:1.3rem}
-.unc-navlinks a{color:#fff;text-decoration:none;font-family:'Roboto',sans-serif;font-size:.95rem}
-.unc-navcall{background:#e5484f;color:#15171a!important;padding:.5rem .95rem;border-radius:4px;font-weight:700}
-.unc-faq{padding:4rem 1.4rem;background:#15171a;color:#fff}
-.unc-faq h2{font-family:'Bebas Neue',sans-serif;font-size:2rem;margin-bottom:1.6rem}
-.unc-wrap{max-width:820px;margin:0 auto}
-.unc-q{border-bottom:1px solid rgba(255,255,255,.16);padding:1rem 0}
-.unc-q summary{cursor:pointer;font-weight:700;font-family:'Roboto',sans-serif;font-size:1.03rem}
-.unc-q p{margin:.7rem 0 0;opacity:.85;line-height:1.6}
-.unc-formsec{padding:4rem 1.4rem;background:#f6a5a8}
-.unc-formsec h2{font-family:'Bebas Neue',sans-serif;font-size:2rem;margin-bottom:1.3rem;color:#15171a}
-.unc-form{display:grid;gap:.8rem;max-width:520px}
-.unc-form input,.unc-form textarea{padding:.85rem;border:1px solid rgba(0,0,0,.25);border-radius:4px;
-font-family:'Roboto',sans-serif;font-size:1rem}
-.unc-form button{background:#15171a;color:#fff;border:0;padding:.95rem;border-radius:4px;
-font-family:'Bebas Neue',sans-serif;font-size:1.1rem;cursor:pointer}
-.unc-sticky{display:none}
-#unc-kobe{position:fixed;right:18px;bottom:18px;z-index:950;font-family:'Roboto',sans-serif}
-#unc-kobe-btn{background:#e5484f;color:#15171a;border:0;border-radius:30px;padding:.8rem 1.4rem;
-font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.3)}
-#unc-kobe-panel{position:absolute;right:0;bottom:56px;width:290px;background:#fff;border-radius:10px;
-overflow:hidden;box-shadow:0 10px 34px rgba(0,0,0,.32)}
-#unc-kobe-head{background:#15171a;color:#fff;padding:.75rem 1rem;font-weight:700}
-#unc-kobe-body{padding:.85rem;max-height:230px;overflow-y:auto}
-.unc-kobe-msg{background:#eef0f2;padding:.6rem .8rem;border-radius:8px;margin:0 0 .55rem;font-size:.9rem}
-.unc-kobe-you{background:#f6a5a8;text-align:right}
-#unc-kobe-form{display:flex;border-top:1px solid #e2e5e8}
-#unc-kobe-form input{flex:1;border:0;padding:.7rem;font-size:.9rem}
-#unc-kobe-form button{border:0;background:#e5484f;color:#15171a;padding:0 1rem;font-weight:700;cursor:pointer}
-@media(max-width:768px){
- .unc-navlinks a:not(.unc-navcall){display:none}
- .unc-sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:940;background:#e5484f;
- color:#15171a;text-align:center;padding:.95rem;font-weight:800;text-decoration:none;
- font-family:'Bebas Neue',sans-serif;font-size:1.1rem}
- body{padding-bottom:3.4rem}
- #unc-kobe{bottom:64px}
+:root{--coal:#131416;--iron:#1d1f23;--plate:#272a2f;--ash:#a9adb3;--white:#f5f3ef;--red:#d0222c;--red-d:#a81922;--pex:#e2333d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--coal);color:var(--white);font:400 1.04rem/1.6 'Source Sans 3',system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Oswald',Impact,sans-serif;font-weight:700;line-height:1.05;margin:0;text-transform:uppercase;letter-spacing:.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.kick{display:inline-block;font:600 .78rem/1 'Source Sans 3',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--pex);margin-bottom:14px}
+nav{position:sticky;top:0;z-index:900;background:var(--white);color:var(--coal);border-bottom:4px solid var(--red)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+nav .logo img{height:50px;width:auto}
+.links{display:flex;gap:24px;font-weight:700;font-size:.92rem;text-transform:uppercase;letter-spacing:.05em}
+.links a{text-decoration:none}
+.links a:hover{color:var(--red)}
+.navtel{background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:11px 16px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:560px;background:var(--iron)}
+.hero-copy{padding:64px 44px 56px max(22px,calc((100vw - 1160px)/2 + 22px));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.4rem)}
+.hero h1 span{color:var(--pex)}
+.hero p{color:var(--ash);font-size:1.12rem;max-width:48ch;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;font-weight:700;text-decoration:none;text-transform:uppercase;letter-spacing:.05em;font-size:.92rem;border:2px solid var(--white)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover{background:var(--white);color:var(--coal);border-color:var(--white)}
+.poll{margin-top:30px;display:flex;gap:14px;align-items:center;font-size:.92rem;color:var(--ash)}
+.poll b{flex:none;font:700 1.05rem/1 'Oswald',sans-serif;color:var(--coal);background:var(--white);padding:9px 11px;text-transform:uppercase}
+.hero-img{position:relative;min-height:340px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%}
+.hero-img figcaption{position:absolute;left:0;bottom:0;background:var(--coal);padding:8px 14px;font-size:.82rem;color:var(--ash)}
+.hero-img{margin:0}
+.strip{background:var(--red);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:16px 14px;border-right:1px solid rgba(255,255,255,.25);font-size:.88rem}
+.strip div:last-child{border-right:0}
+.strip b{display:block;font:700 1.35rem/1.1 'Oswald',sans-serif;text-transform:uppercase}
+.blk{padding:80px 0}
+.blk h2{font-size:clamp(1.9rem,4.2vw,3rem);max-width:19ch;margin-bottom:14px}
+.lede{color:var(--ash);max-width:64ch;margin:0 0 36px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc div{background:var(--iron);border-top:3px solid var(--red);padding:24px 22px}
+.svc h3{font-size:1.25rem;margin-bottom:8px}
+.svc p{margin:0;color:var(--ash);font-size:.97rem}
+.floor{background:var(--white);color:var(--coal)}
+.floor .kick{color:var(--red)}
+.floor .lede{color:#4b4e53}
+.floor-top{display:grid;grid-template-columns:1fr 330px;gap:40px;align-items:center;margin-bottom:34px}
+.floor-top .lede{margin-bottom:0}
+.loop svg{width:100%;height:auto;display:block}
+.loop p{font-size:.84rem;color:#4b4e53;margin:8px 0 0}
+.tube{stroke-dasharray:1400;stroke-dashoffset:0;animation:lay 5s ease-in-out 1 both}
+@keyframes lay{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.tube{animation:none}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pair figure,.grid figure{margin:0}
+.pair img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.pair figcaption{padding:10px 2px 0;font-size:.92rem;color:#4b4e53}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.grid figure{position:relative;background:var(--iron)}
+.grid img{width:100%;height:auto;object-fit:cover}
+.grid .a{grid-column:span 4}.grid .a img{aspect-ratio:3/4}
+.grid .b{grid-column:span 6}.grid .b img{aspect-ratio:4/3}
+.grid figcaption{padding:12px 14px 14px;font-size:.9rem;color:var(--ash)}
+.said{background:var(--iron)}
+.score{display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;margin-bottom:10px}
+.score b{font:700 3.4rem/1 'Oswald',sans-serif;color:var(--pex)}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
+.topics span{border:1px solid #474b52;padding:6px 12px;font-size:.86rem;color:var(--ash)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.quotes blockquote{margin:0;background:var(--plate);padding:22px;border-left:3px solid var(--red)}
+.note{font-size:.84rem;color:var(--ash);margin-top:16px}
+.towns{display:flex;flex-wrap:wrap;gap:10px}
+.towns span{padding:9px 15px;background:var(--iron);border-bottom:2px solid var(--red);font-weight:600;font-size:.94rem}
+.faq details{border-bottom:1px solid #33363c;padding:16px 0}
+.faq summary{cursor:pointer;font:500 1.2rem/1.3 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.faq p{margin:10px 0 0;color:var(--ash);max-width:70ch}
+.contact{background:var(--white);color:var(--coal)}
+.contact .kick{color:var(--red)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.bigtel{display:inline-block;font:700 clamp(2rem,5vw,3rem)/1 'Oswald',sans-serif;color:var(--red);text-decoration:none;margin:10px 0 14px}
+.form{background:#fff;border:2px solid var(--coal);padding:24px;display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-weight:700;font-size:.9rem}
+.form input,.form select,.form textarea{font:inherit;padding:11px 12px;border:1px solid #9a9da2;background:#fff;width:100%}
+.form textarea{min-height:96px}
+.form button{font:inherit;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:var(--red);color:#fff;border:0;padding:14px;cursor:pointer}
+footer{background:#0c0d0e;color:var(--ash);padding:26px 0 74px;font-size:.86rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer b{color:#fff}
+.sticky{display:none}
+#kobe{position:fixed;right:16px;bottom:16px;z-index:940}
+#kobe-btn{background:var(--red);color:#fff;border:2px solid #fff;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer}
+#kobe-panel{position:absolute;right:0;bottom:56px;width:290px;background:#fff;color:var(--coal);border:2px solid var(--coal);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+#kobe-head{background:var(--coal);color:#fff;padding:10px 14px;font-weight:700}
+#kobe-body{padding:12px 14px;max-height:200px;overflow:auto;font-size:.92rem}
+#kobe-body p{margin:0 0 8px}
+#kobe-form{display:flex;border-top:1px solid #ddd}
+#kobe-form input{flex:1;border:0;padding:10px;font:inherit;min-width:0}
+#kobe-form button{border:0;background:var(--red);color:#fff;padding:0 14px;font-weight:700}
+.spec-flag{position:fixed;left:0;bottom:0;z-index:930;background:rgba(0,0,0,.85);color:#fff;font-size:.7rem;letter-spacing:.06em;padding:5px 10px}
+@media (max-width:900px){
+ .links{display:none}
+ nav .logo img{height:40px}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-copy{padding:40px 22px 36px}
+ .hero-img{min-height:0}
+ .hero-img img{position:static;aspect-ratio:4/3;height:auto}
+ .strip .wrap{grid-template-columns:1fr 1fr;padding:0}
+ .strip div{border-bottom:1px solid rgba(255,255,255,.25)}
+ .svc,.quotes,.pair,.floor-top,.contact .wrap{grid-template-columns:1fr}
+ .loop{max-width:300px}
+ .grid .a,.grid .b{grid-column:span 12}
+ .grid .a img{aspect-ratio:4/4.6}
+ .blk{padding:54px 0}
+ .navtel{padding:9px 12px;font-size:.9rem}
+ .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:920;background:var(--red);color:#fff;text-align:center;font-weight:700;padding:15px;text-decoration:none}
+ #kobe{bottom:64px}
+ .spec-flag{position:static;text-align:center;background:#0c0d0e;padding:0 10px 66px;margin-top:-70px;color:#777}
 }
 @media print{
- .unc-nav{position:static} .unc-sticky,#unc-kobe{display:none!important}
- section,.unc-q,img,.card{break-inside:avoid}
+ nav,.sticky,#kobe,.spec-flag,.form{display:none!important}
+ body,.hero,.said,.strip,.svc div,footer{background:#fff!important;color:#000!important}
+ .blk{padding:22px 0}
+ .tube{animation:none}
 }
-</style><style>.unc-callband{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem;padding:1.5rem 1.2rem;background:#e5484f;text-align:center}.unc-callband span{font-weight:700;color:#12141a;opacity:.8}.unc-callband a{font-size:1.7rem;font-weight:800;color:#12141a;text-decoration:none;letter-spacing:.01em}</style><style>.spec-flag{left:14px!important;right:auto!important;bottom:14px!important;z-index:930}@media(max-width:768px){.spec-flag{bottom:60px!important}}</style><style>
-@media print{[class*=reveal]{opacity:1!important;transform:none!important;filter:none!important}}
-.unc-forced{opacity:1!important;transform:none!important;filter:none!important}
-</style>
-<script>(function(){
- function showAll(){document.querySelectorAll('[class*=reveal]').forEach(function(e){e.classList.add('unc-forced')});}
- window.addEventListener('beforeprint',showAll);
- if(window.matchMedia){var m=window.matchMedia('print');m.addEventListener&&m.addEventListener('change',function(e){if(e.matches)showAll()});}
- setTimeout(showAll,2500);
- document.addEventListener('DOMContentLoaded',function(){setTimeout(showAll,2500)});
-})();</script><style data-unc="unc-badgefix">.flag,.spec-flag{left:14px!important;right:auto!important;bottom:14px!important;z-index:930!important;}@media(max-width:768px){.flag,.spec-flag{bottom:60px!important}}body header:not(.unc-nav),.hero>header,.hero .site-header{display:none!important}@media print{.flag,.spec-flag{display:none!important}}</style><style>.unc-gallery{padding:4rem 1.4rem;background:#f4f4f2}.unc-gallery h2{font-size:2rem;margin-bottom:1.5rem;text-align:center}.unc-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.unc-grid figure{margin:0;overflow:hidden;border-radius:6px;aspect-ratio:4/3}.unc-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}.unc-grid figure:hover img{transform:scale(1.06)}.unc-galnote{text-align:center;margin-top:1.1rem;font-size:.82rem;opacity:.6}@media print{.unc-grid figure{break-inside:avoid}}
-
-/* Branded-asset gallery: graphics carry the visual, captions carry the facts. */
-.unc-grid figure{aspect-ratio:auto;background:none;border-radius:0}
-.unc-grid figure img{aspect-ratio:4/3;height:auto;border-radius:6px;background:#15171a}
-.unc-grid figure:hover img{transform:none}
-.unc-grid figcaption{margin-top:.7rem;font-size:.86rem;line-height:1.45;color:#4a4a46}
-.unc-grid figcaption strong{display:block;color:#15171a;font-weight:700;margin-bottom:.15rem}
-.unc-galnote{max-width:640px;margin:2rem auto 0;padding:1.1rem 1.3rem;border:1px dashed #e5484f;border-radius:8px;
-  opacity:1;font-size:.92rem;line-height:1.55;color:#3a3934;background:rgba(255,255,255,.04)}
-.unc-galnote strong{color:#e5484f}
-@media print{.unc-galnote{border-style:solid}}
-</style><style>/* enrichment 2026-10-07 */
-.unc-reviews{padding:4rem 1.4rem;background:var(--light)}
-.unc-reviews h2{font-size:2rem;margin-bottom:.4rem;text-align:center;color:var(--dark)}
-.unc-rlead{text-align:center;color:#5d6663;margin-bottom:1.2rem}
-.unc-score{display:table;margin:0 auto 2rem;background:var(--dark);color:#fff;font-weight:700;border-radius:999px;padding:.38rem 1rem;font-size:.95rem}
-.unc-rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
-.unc-rcard{background:#fff;border:1px solid rgba(0,0,0,.09);border-left:4px solid var(--accent);border-radius:8px;padding:22px 22px 18px;margin:0;box-shadow:0 2px 10px rgba(0,0,0,.05)}
-.unc-rcard .s{color:var(--dark);letter-spacing:.14em;font-size:.95rem}
-.unc-rcard blockquote{margin:.6rem 0 1rem;font-size:1rem;line-height:1.6;color:var(--dark)}
-.unc-rcard cite{font-style:normal;font-weight:700;font-size:.93rem}
-.unc-rcard .when{display:block;font-weight:400;color:#5d6663;font-size:.84rem;margin-top:2px}
-.swap-notice{max-width:820px;margin:2rem auto 0;padding:1.1rem 1.4rem;border:1px dashed var(--dark);border-radius:8px;font-size:.95rem;line-height:1.6;color:var(--dark);background:rgba(0,0,0,.03)}
-@media print{.swap-notice{border-style:solid}.unc-rcard{break-inside:avoid}}
 </style>
 </head>
-<body><nav class="unc-nav"><a href="#" class="unc-mark"><img src="logo.png" data-role="logo" alt="Thomson Heating &amp; Cooling logo" height="40" style="height:40px;width:auto;display:block;background:#fff;padding:3px 7px;border-radius:4px"></a><div class="unc-navlinks"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#area">Service Area</a><a href="#faq">FAQ</a><a href="tel:+19208295232" class="unc-navcall">(920) 829-5232</a></div></nav>
+<body>
 
-<div class="hero">
-  <img class="hero-photo" src="motion-hero.svg" alt="Animated hvac graphic for Thomson Heating and Cooling">
-  <div class="hero-bg"></div>
-  <div class="hero-content">
-    <span class="hero-badge">Lena &amp; Oconto County, WI</span>
-    <h1>Keeping Lena warm <span>since 1947.</span></h1>
-    <p class="sub">Your Bryant dealer in Lena &mdash; furnaces, boilers, heat pumps, geothermal and AC, installed and serviced for homes and light commercial across Oconto County.</p>
-    <div class="btn-row">
-      <a href="#contact" class="btn btn-primary">Request Service</a>
-      <a href="#services" class="btn btn-secondary">See Services</a>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><img src="logo.png" width="697" height="237" alt="Thomson Heating and Cooling logo, serving northeastern Wisconsin since 1947"></a>
+  <div class="links"><a href="#services">Services</a><a href="#floor">In-floor heat</a><a href="#gallery">Jobs</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+  <a class="navtel" href="tel:+19208295232">(920) 829-5232</a>
+</div></nav>
+
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <span class="kick">Lena, Wisconsin &middot; Bryant dealer</span>
+    <h1>The box truck on Rosera Street has kept Lena warm <span>since 1947.</span></h1>
+    <p>Furnaces and AC, sure. Thomson also pipes boilers, lays in-floor heat before the concrete goes down, hangs mini splits and sets rooftop units with a crane.</p>
+    <div class="cta">
+      <a class="btn red" href="tel:+19208295232">Call (920) 829-5232</a>
+      <a class="btn" href="#contact">Request service</a>
     </div>
+    <div class="poll"><b>Best of 2021</b><span>Voted Best A/C &amp; Heating in the Oconto County Times Herald Reader's Poll.</span></div>
+  </div>
+  <figure class="hero-img">
+    <img src="img/hero-crane-truck-lift.jpg" width="762" height="774" alt="Thomson Heating and Cooling box truck parked beside a crane on a job site">
+    <figcaption>The Thomson truck on a crane day.</figcaption>
+  </figure>
+</section>
+
+<div class="strip"><div class="wrap">
+  <div><b>Since 1947</b>Northeastern Wisconsin</div>
+  <div><b>4.8 stars</b>26 Google reviews</div>
+  <div><b>Bryant</b>Factory dealer, on the truck</div>
+  <div><b>NATE</b>Certified technicians</div>
+</div></div>
+
+<section class="blk" id="services"><div class="wrap">
+  <span class="kick">What the shop does</span>
+  <h2>Hot water, warm air and cold air, all from one shop</h2>
+  <p class="lede">Every service below shows up in Thomson's own job photos or in what customers wrote on Google.</p>
+  <div class="svc">
+    <div><h3>Furnace repair and replacement</h3><p>The word in more Google reviews than any other. Seven reviewers bring up their furnace, and two talk about being squeezed in.</p></div>
+    <div><h3>Boilers</h3><p>Wall-hung gas boilers and electric boilers, piped in copper with pumps, zone valves and an expansion tank where you can get at them.</p></div>
+    <div><h3>In-floor radiant heat</h3><p>Tubing laid out and tied down on the foam before the pour, run back to labeled manifolds.</p></div>
+    <div><h3>Air conditioning</h3><p>Central AC installed and serviced. One reviewer had a new unit put in and called the price fair.</p></div>
+    <div><h3>Mini splits and heat pumps</h3><p>Ductless heads for the room or building that never had ductwork, plus heat pumps and geothermal.</p></div>
+    <div><h3>Light commercial</h3><p>Exposed spiral duct in an open ceiling, and rooftop units lifted into place by crane.</p></div>
+  </div>
+</div></section>
+
+<section class="blk floor" id="floor"><div class="wrap">
+  <span class="kick">Before the concrete truck shows up</span>
+  <div class="floor-top">
+    <div>
+      <h2>The part of a warm floor you never see again</h2>
+      <p class="lede">Once the slab is poured, the tubing is in there for good. These are two Thomson slabs on the day it all still showed: every loop spaced, stapled to the foam and brought back to its manifold.</p>
+    </div>
+    <div class="loop">
+      <svg viewBox="0 0 330 200" role="img" aria-label="Drawing of in-floor heat tubing looping back and forth across a slab from a manifold">
+        <rect x="4" y="4" width="322" height="192" fill="#dfe3e6" stroke="#131416" stroke-width="3"/>
+        <g stroke="#b9c0c5" stroke-width="1"><path d="M4 52H326M4 100H326M4 148H326M84 4V196M164 4V196M244 4V196"/></g>
+        <path class="tube" d="M30 184V28H58V172H86V28H114V172H142V28H170V172H198V28H226V172H254V28H282V172H306V184" fill="none" stroke="#d0222c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="18" y="182" width="300" height="10" fill="#131416"/>
+        <g fill="#d0222c"><circle cx="30" cy="187" r="3.5"/><circle cx="306" cy="187" r="3.5"/></g>
+      </svg>
+      <p>One loop, out from the manifold and back.</p>
+    </div>
+  </div>
+  <div class="pair">
+    <figure><img src="img/radiant-slab-manifolds.jpg" width="837" height="473" loading="lazy" alt="Red radiant tubing laid across a foam-covered slab with two manifolds standing at the edge"><figcaption>A new slab with two manifolds set and every loop run back to them.</figcaption></figure>
+    <figure><img src="img/radiant-tubing-layout.jpg" width="837" height="473" loading="lazy" alt="Serpentine red radiant tubing covering a slab beside a house"><figcaption>Tubing across a slab next to the house, ready for the pour.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="blk" id="gallery"><div class="wrap">
+  <span class="kick">Off Thomson's own Facebook page</span>
+  <h2>Boiler rooms you could eat lunch in</h2>
+  <p class="lede">Look at the piping. Level, square, labeled. That is what the reviews mean by quality work.</p>
+  <div class="grid">
+    <figure class="a"><img src="img/electric-boiler-manifolds.jpg" width="598" height="797" loading="lazy" alt="Electric boiler on an OSB wall with red tubing running to two radiant manifolds"><figcaption>Electric boiler feeding two radiant manifolds in a mechanical closet.</figcaption></figure>
+    <figure class="a"><img src="img/boiler-basement-zones.jpg" width="598" height="797" loading="lazy" alt="Wall-hung boiler in a concrete basement with copper piping, three pumps and a floor manifold"><figcaption>Wall-hung boiler in a poured basement, three pumps and a zone manifold.</figcaption></figure>
+    <figure class="a"><img src="img/mini-split-green-building.jpg" width="598" height="797" loading="lazy" alt="Ductless mini split outdoor unit on a stand beside a green steel building"><figcaption>Mini split outdoor unit on a stand, line set covered up the wall.</figcaption></figure>
+    <figure class="b"><img src="img/nti-boiler-plywood-wall.jpg" width="837" height="628" loading="lazy" alt="Gas boiler mounted on a plywood wall with copper near-boiler piping and a radiant manifold below"><figcaption>Gas boiler on a plywood board, near-boiler piping in copper.</figcaption></figure>
+    <figure class="b"><img src="img/spiral-duct-ceiling.jpg" width="837" height="628" loading="lazy" alt="Exposed spiral ductwork hung from the ceiling of an open commercial room"><figcaption>Spiral duct hung in an open commercial ceiling.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="blk said" id="reviews"><div class="wrap">
+  <span class="kick">Paraphrased from public Google reviews</span>
+  <div class="score"><b>4.8</b><h2>from 26 Google reviews</h2></div>
+  <div class="topics"><span>furnace &middot; 7 reviews</span><span>furnace repair &middot; 2</span><span>quality work &middot; 2</span><span>squeezing in &middot; 2</span><span>hvac needs &middot; 2</span></div>
+  <div class="quotes">
+    <blockquote>Used them a number of times, and it always feels like an emergency. They have fit us in every time and been honest about it.</blockquote>
+    <blockquote>Dennis and Cindy got the furnace fixed quickly, then got a fireplace going that had not worked in months.</blockquote>
+    <blockquote>New AC unit went in and it works great. They go out of their way to help and they do not gouge on price.</blockquote>
+  </div>
+  <p class="note">Reviews are summarized, not quoted. The full reviews are on the Thomson Heating and Cooling Google listing.</p>
+</div></section>
+
+<section class="blk" id="area"><div class="wrap">
+  <span class="kick">Out of the shop at 222 S Rosera St</span>
+  <h2>Lena first, then the rest of Oconto County</h2>
+  <p class="lede">The logo says northeastern Wisconsin. These are the towns closest to the shop.</p>
+  <div class="towns"><span>Lena</span><span>Coleman</span><span>Pound</span><span>Oconto</span><span>Oconto Falls</span><span>Suring</span><span>Crivitz</span></div>
+</div></section>
+
+<section class="blk said" id="faq"><div class="wrap">
+  <span class="kick">Good to know</span>
+  <h2>Questions before you call Dennis and Cindy</h2>
+  <div class="faq">
+    <details open><summary>The heat is out. Can you get here?</summary><p>Call the shop at (920) 829-5232. More than one Google reviewer says Thomson squeezed them in when it could not wait.</p></details>
+    <details><summary>Do you do boilers and in-floor heat, or just furnaces?</summary><p>Both. The photos on this page are Thomson's own boiler rooms and radiant slabs.</p></details>
+    <details><summary>What brand do you install?</summary><p>Thomson is a Bryant dealer. It is lettered on the truck. The boiler and mini split jobs in the photos use other makes where the job calls for it.</p></details>
+    <details><summary>Can you heat or cool a building with no ductwork?</summary><p>Yes. A ductless mini split or a boiler with in-floor heat both do it without ducts.</p></details>
+    <details><summary>Are your techs certified?</summary><p>Yes. Thomson lists NATE certification, the national test for heating and cooling technicians.</p></details>
+  </div>
+</div></section>
+
+<section class="blk contact" id="contact"><div class="wrap">
+  <div>
+    <span class="kick">Get on the schedule</span>
+    <h2>Call the shop in Lena</h2>
+    <a class="bigtel" href="tel:+19208295232">(920) 829-5232</a>
+    <p>Thomson Heating and Cooling<br>222 S Rosera St, Lena, WI 54139</p>
+  </div>
+  <form class="form" onsubmit="event.preventDefault();this.innerHTML='&lt;p style=&quot;padding:30px 0;text-align:center&quot;&gt;This is a preview, so the form is not connected yet. Once the site is live, this goes straight to the shop.&lt;/p&gt;'">
+    <label>Name<input type="text" name="name" required></label>
+    <label>Phone<input type="tel" name="phone" required></label>
+    <label>What do you need?
+      <select name="service"><option>Furnace repair</option><option>New furnace or AC</option><option>Boiler</option><option>In-floor heat</option><option>Mini split or heat pump</option><option>Commercial</option><option>Something else</option></select>
+    </label>
+    <label>Details<textarea name="details" placeholder="What quit or what you are building, and the address"></textarea></label>
+    <button type="submit">Send to the shop</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <span><b>Thomson Heating and Cooling</b> &middot; Lena, WI &middot; <a href="tel:+19208295232">(920) 829-5232</a></span>
+  <span>Photos from the business's public Facebook page. Rating from its public Google listing.</span>
+</div></footer>
+
+<a class="sticky" href="tel:+19208295232">Call (920) 829-5232</a>
+
+<div id="kobe">
+  <button id="kobe-btn" aria-label="Chat with us">Chat</button>
+  <div id="kobe-panel" hidden>
+    <div id="kobe-head">Thomson Heating and Cooling</div>
+    <div id="kobe-body"><p>Furnace, boiler or AC? Tell us what quit and where, and the shop will call you back.</p></div>
+    <form id="kobe-form"><input placeholder="Type a message" aria-label="Message"><button>Send</button></form>
   </div>
 </div>
 
-<section id="services">
-  <div class="container">
-    <span class="section-tag reveal">What We Handle</span>
-    <h2 class="section-title reveal">Heating, Cooling &amp; Indoor Air</h2>
-    <p class="section-lead reveal">Furnaces, air conditioners, heat pumps, and everything that keeps a Wisconsin home comfortable through every season.</p>
-    <div class="services-grid">
-
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M6 6l6-4 6 4M6 18l6 4 6-4"/></svg>
-        </div>
-        <h3>Furnace Installation &amp; Repair</h3>
-        <p>New furnace installs, repairs, and tune-ups to keep your system running through the coldest months.</p>
-      </div>
-
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
-        </div>
-        <h3>Air Conditioning</h3>
-        <p>AC installation, repair, and seasonal maintenance so your system is ready before the heat hits.</p>
-      </div>
-
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
-        </div>
-        <h3>Heat Pump Service</h3>
-        <p>Efficient heat pump installation and repair &mdash; one system for heating and cooling year-round.</p>
-      </div>
-
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4"/></svg>
-        </div>
-        <h3>Geothermal &amp; Boilers</h3>
-        <p>Geothermal, thermal storage, boilers and plenum heaters &mdash; not just the standard furnace-and-AC pairing.</p>
-      </div>
-
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-        </div>
-        <h3>Service &amp; Tune-ups</h3>
-        <p>Repairs and maintenance on the system you already have &mdash; fixed, not upsold, when a fix is all it needs.</p>
-      </div>
-
-      <div class="service-card reveal">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l2-2 4 4 8-8 2 2"/><path d="M3 18h18"/></svg>
-        </div>
-        <h3>Commercial HVAC</h3>
-        <p>Installation and service for light commercial buildings across Oconto County.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section class="trust-section">
-  <div class="container">
-    <span class="section-tag reveal">Why Folks Call Thomson</span>
-    <h2 class="section-title reveal">Since 1947, Right Here</h2>
-    <p class="section-lead reveal">A family-run Bryant dealer customers keep calling back &mdash; 4.8 stars from 26 Google reviews.</p>
-    <div class="trust-grid">
-      <div class="trust-item reveal">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg>
-        <h4>Since 1947</h4>
-        <p>Serving northeastern Wisconsin from Lena for over seventy-five years.</p>
-      </div>
-      <div class="trust-item reveal">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 018 0v2"/></svg>
-        <h4>Residential &amp; Light Commercial</h4>
-        <p>Homes and small commercial buildings across Oconto County.</p>
-      </div>
-      <div class="trust-item reveal">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-        <h4>NATE Certified</h4>
-        <p>Technicians certified by North American Technician Excellence.</p>
-      </div>
-      <div class="trust-item reveal">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V7a2 2 0 012-2h8l6 6v6a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M14 5v6h6"/></svg>
-        <h4>Bryant Dealer</h4>
-        <p>Factory-backed equipment, installed and serviced by the people who sold it.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="area">
-  <div class="container">
-    <span class="section-tag reveal">Service Area</span>
-    <h2 class="section-title reveal">Serving Oconto County &amp; Nearby</h2>
-    <p class="section-lead reveal">Based in Lena, on the road across the county every week.</p>
-    <div class="area-list">
-      <div class="area-chip reveal"><span>&#9679;</span>Lena</div>
-      <div class="area-chip reveal"><span>&#9679;</span>Coleman</div>
-      <div class="area-chip reveal"><span>&#9679;</span>Suring</div>
-      <div class="area-chip reveal"><span>&#9679;</span>Oconto</div>
-      <div class="area-chip reveal"><span>&#9679;</span>Oconto Falls</div>
-      <div class="area-chip reveal"><span>&#9679;</span>Crivitz</div>
-      <div class="area-chip reveal"><span>&#9679;</span>Pound</div>
-    </div>
-  </div>
-</section>
-
-<section id="reviews" class="unc-reviews" data-reviews="real"><div class="unc-wrap" style="max-width:1100px"><h2>What your customers say</h2><p class="unc-rlead">Word for word, from your Google profile.</p><span class="unc-score">4.8 &#9733; from 26 Google reviews</span><div class="unc-rgrid"><figure class="unc-rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;This company is one of the good ones! We have used them a number of times and of course it&rsquo;s always an emergency (or it feels like one anyways) and they have been accommodating, honest and helpful! Will use them again and always recommend them to others confidently.&rdquo;</blockquote><cite>Ann E.<span class="when">Google review, 2026</span></cite></figure><figure class="unc-rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;I don&rsquo;t leave reviews often, but I was so impressed with Dennis and Cindy&rsquo;s service. Very kind, knowledgeable, and professional folks. Promptly fixed my furnace issue and helped me fix my fireplace that hadn&rsquo;t worked in months.&rdquo;</blockquote><cite>Chad K.<span class="when">Google review</span></cite></figure><figure class="unc-rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;Thompson Heating and Cooling is consistently going above and beyond to help with any HVAC needs one might have without price gouging. They just installed my new AC unit and its amazing! Highly recommend them!!&rdquo;</blockquote><cite>Elexsis B.<span class="when">Google review, 2024</span></cite></figure></div></div></section>
-<section id="gallery" class="unc-gallery"><div class="unc-wrap"><h2>The work we do</h2><div class="unc-grid"><figure><img src="job-new-ac-install.jpg" loading="lazy" alt="New outdoor AC condenser on a pad beside a house"><figcaption><strong>New AC install</strong>A customer&rsquo;s photo of the unit you put in, posted with their review.</figcaption></figure><figure><img src="motion.svg" loading="lazy" data-placeholder="stock" alt="Generated heating graphic, placeholder for a job photo"><figcaption><strong>&#10033; Your job photo here</strong>A furnace or boiler install from this season.</figcaption></figure><figure><img src="texture.svg" loading="lazy" data-placeholder="stock" alt="Generated pattern, placeholder for a job photo"><figcaption><strong>&#10033; Your job photo here</strong>The truck, the crew, or a geothermal job.</figcaption></figure></div>
-<div class="swap-notice"><p><strong>&#10033; Dennis, Cindy &mdash; the logo up top is yours,</strong> taken off your Facebook page, and the page colours are matched to its red. The reviews are yours too, word for word from your Google profile, and the AC photo is one a customer posted with theirs. The two tiles marked &#10033; are placeholders. Send a handful of job photos and they go on the page, usually the same week.</p></div></div></section><section id="faq" class="unc-faq"><div class="unc-wrap"><h2>Questions We Get A Lot</h2><details class="unc-q"><summary>How often should I service my system?</summary><p>Once a year for heating, once for cooling. Catching a small problem in the fall beats a no-heat call in January.</p></details><details class="unc-q"><summary>What if the heat goes out?</summary><p>Call. Customers tell us we&rsquo;ve squeezed them in after hours and the day after Christmas &mdash; we&rsquo;ll do what we can to get you running.</p></details><details class="unc-q"><summary>How long does a system last?</summary><p>Most furnaces run 15-20 years, AC units 12-15. If yours is in that range and needing repairs, it's worth pricing a replacement.</p></details><details class="unc-q"><summary>Do you only sell Bryant?</summary><p>We&rsquo;re a Bryant dealer for new equipment, and we service what you already have &mdash; we&rsquo;ve worked through warranty headaches on other brands for customers too.</p></details></div></section><div class="unc-callband"><span>Talk to us direct</span><a href="tel:+19208295232">(920) 829-5232</a></div><section id="contact" class="contact-section">
-  <div class="container">
-    <span class="section-tag reveal">Get In Touch</span>
-    <h2 class="section-title reveal">Request Service</h2>
-    <p class="section-lead reveal">Tell us what's going on with your system and where &mdash; we'll follow up to schedule a visit.</p>
-    <div class="contact-wrap">
-      <div class="contact-info reveal">
-        <h3>Thomson Heating and Cooling</h3>
-        <div class="contact-line">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          <span>Lena, WI &mdash; serving Oconto County</span>
-        </div>
-        <div class="contact-line">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.68 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.32 1.85.55 2.81.68A2 2 0 0122 16.92z"/></svg>
-          <span>Residential &amp; commercial service calls</span>
-        </div>
-        <div class="contact-line">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-          <span>Bryant dealer &middot; NATE certified</span>
-        </div>
-      </div>
-      <form class="demo-form" onsubmit="return false;">
-        <label>Name</label>
-        <input type="text" placeholder="Your name" disabled>
-        <label>Phone</label>
-        <input type="text" placeholder="Best number to reach you" disabled>
-        <label>What's going on?</label>
-        <textarea rows="4" placeholder="No heat, no cool, annual tune-up, etc." disabled></textarea>
-        <button type="submit" disabled>Request Service</button>
-        <p class="form-note">Preview form &mdash; not connected. For demonstration only.</p>
-      </form>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <strong>Thomson Heating and Cooling</strong><br>
-  Lena, Wisconsin
-</footer>
-
-<div class="spec-flag">Speculative preview build &mdash; Urban Niche Co.</div>
+<div class="spec-flag">Speculative preview build &middot; Urban Niche Co.</div>
 
 <script>
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+(function(){
+ var b=document.getElementById('kobe-btn'),p=document.getElementById('kobe-panel');
+ b.onclick=function(){p.hidden=!p.hidden};
+ document.getElementById('kobe-form').onsubmit=function(e){e.preventDefault();
+  var i=this.querySelector('input'),d=document.getElementById('kobe-body');
+  if(!i.value.trim())return;
+  var m=document.createElement('p');m.style.textAlign='right';m.textContent=i.value;d.appendChild(m);
+  var r=document.createElement('p');r.textContent='Got it. For the fastest answer call (920) 829-5232.';d.appendChild(r);
+  i.value='';d.scrollTop=d.scrollHeight;};
+})();
 </script>
-
-<a class="unc-sticky" href="tel:+19208295232">Call (920) 829-5232</a><div id="unc-kobe"><button id="unc-kobe-btn" aria-label="Chat with us">Chat</button><div id="unc-kobe-panel" hidden><div id="unc-kobe-head">Chat with us</div><div id="unc-kobe-body"><p class="unc-kobe-msg">Hi — thanks for stopping by Thomson Heating and Cooling LLC. What can we help you with?</p></div><form id="unc-kobe-form"><input placeholder="Type a message" aria-label="Message"><button>Send</button></form></div></div><script>(function(){var b=document.getElementById("unc-kobe-btn"),p=document.getElementById("unc-kobe-panel");b.onclick=function(){p.hidden=!p.hidden};document.getElementById("unc-kobe-form").onsubmit=function(e){e.preventDefault();var i=this.querySelector("input"),d=document.getElementById("unc-kobe-body");if(!i.value.trim())return;var u=document.createElement("p");u.className="unc-kobe-msg unc-kobe-you";u.textContent=i.value;d.appendChild(u);i.value="";var r=document.createElement("p");r.className="unc-kobe-msg";r.textContent="Thanks — we'll get right back to you. For anything urgent, give us a call.";setTimeout(function(){d.appendChild(r);d.scrollTop=d.scrollHeight},600)}})();</script></body>
+</body>
 </html>
