@@ -1582,5 +1582,61 @@
     "date": "2026-12-19",
     "site": "no site",
     "hubspot": 381421322948
+  },
+  "8157473845": {
+    "name": "Mulgrew's Tavern and Restaurant",
+    "slug": "il-mulgrews-tavern-east-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-20",
+    "site": "no site",
+    "hubspot": 381427869390
+  },
+  "8157472113": {
+    "name": "Shorty's Saloon",
+    "slug": "il-shortys-saloon-east-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-20",
+    "site": "no site",
+    "hubspot": 381423468220
+  },
+  "8155546076": {
+    "name": "Frentress Lake Bar & Grill",
+    "slug": "il-frentress-lake-bar-and-grill-east-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-20",
+    "site": "no site",
+    "hubspot": 381851806411
+  },
+  "8157478810": {
+    "name": "Jimmy's Pub",
+    "slug": "il-jimmys-pub-east-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-20",
+    "site": "facebook only",
+    "hubspot": 381421368011
+  },
+  "8157472325": {
+    "name": "Salon 150",
+    "slug": "il-salon-150-east-dubuque",
+    "vertical": "salons/barbers/spas",
+    "date": "2026-12-20",
+    "site": "no site",
+    "hubspot": 381851133644
+  },
+  "8157472991": {
+    "name": "Finally R Place",
+    "slug": "il-r-place-east-dubuque",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-20",
+    "site": "no site",
+    "hubspot": 381421368012
+  },
+  "5632309012": {
+    "name": "The English Pub",
+    "slug": "ia-the-english-pub-dyersville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-20",
+    "site": "no site",
+    "hubspot": 381851133645
   }
 }
