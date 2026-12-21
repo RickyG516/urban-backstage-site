@@ -128,7 +128,7 @@
     },
     {
       "slug": "moving-in-winter-clear-out-first",
-      "status": "todo",
+      "status": "drafted",
       "title": "Moving this winter? Clear out what you are not taking first",
       "service_page": "/junk-removal/",
       "target_keyword": "move out junk removal Dubuque",
@@ -138,7 +138,9 @@
         1,
         2,
         3
-      ]
+      ],
+      "draft": "2026-12-21-moving-in-winter-clear-out-first.md",
+      "drafted_on": "2026-12-21"
     },
     {
       "slug": "after-the-holidays-haul-away",
