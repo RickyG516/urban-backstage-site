@@ -882,3 +882,12 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - 11 of 12 screens used. Both rebuilds came from pages whose status entry had a Facebook URL in the fb field. Of the open backlog, most remaining entries with a URL there already carry a has-site or dropped note.
 - **fetch() of a Facebook photo page returns a shell with no image URL.** The full-size URL only appears after a real navigation. The window.name relay from 12-11 is still the way.
 - The zoom region is in screenshot pixels, not CSS pixels: on Ricky's Chrome a 1200 CSS px image covers about 1138 of them, so the saved PNG carries a black strip on the right and bottom. Trim it in the container.
+
+## 2026-12-20 mockup-enrichment: rebuilt 1, screened out 11
+- Rebuilt landscaping-prescott-racine (P43, LIGHT, stone and spruce green, full-width photo hero with an overlapping headline card and a fact panel, wordmark). 7 of 149 By owner photos: apartment rock beds (hero), brick-edged walk at a stone Tudor, mulch bed at a brick commercial building, arborvitae row with a block border, hosta beds, a stone ring on a birch, a drain line with a cleanout. The listing name is Prescott Landscape LLC and the owner line reads "Free estimates landscaping and snow removal", so snow removal is now on the page and the old weekly-mowing copy is gone.
+- identity-unclear (7): Anderson Lawn and Landscaping, A-Team Flooring, Midwest Pest Management (several namesakes each), Double D Resurfacing, Papa's Painting, Pauley and Sons (no listing by the name), Paint Productions (a Belvidere listing with a By owner tab, but a different phone: (815) 289-6016).
+- no-photos (3): Budget Rooter, Pro Serve Painting, Dewco Insulation (all unclaimed, no Facebook page).
+- has-site (1): Kevin Daniels Painting and Drywall, Champaign. The listing links kevindanielspaintinganddrywall.com.
+- **Maps opened centred on Tirana tonight, so a name search returns namesakes from the whole country and a bare phone search returns nothing.** Put the town and state in the query, and read the phone off each feed card before calling a miss.
+- **Scale the render by innerWidth/1456 and the zoom lands clean.** Setting the img to 1200 x k CSS px (k was 1.055) and zooming on 0,0,1200,675 gave a full frame with no black strip to trim.
+- The 07-29 bulk-batch pages with an empty status note are the last unscreened pool. Tonight's rebuild came from one; most of the others had no claimed listing.

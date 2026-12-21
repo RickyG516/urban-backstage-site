@@ -1338,8 +1338,8 @@
  "il-budget-rooter-535r60": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
-  "photos": "generated",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | phone-only, no gallery 2026-12-20: Google listing matches (23689 Spring Creek Rd, Washington, (309) 699-3404) but is unclaimed, 4.0 from 4, no photo tabs; no Facebook page found.",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -1385,8 +1385,8 @@
  "il-dewco-insulation-8uet11": {
   "channel": "unknown",
   "fb": "",
-  "note": "",
-  "photos": "generated",
+  "note": "phone-only, no gallery 2026-12-20: Google listing 'Dewco Insulation Inc' matches (9026 78th Ave, Coal Valley, (309) 799-9842) but is unclaimed, no reviews, Street View only; no Facebook page found.",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -1640,7 +1640,7 @@
  "il-kevin-daniels-painting-olobmk": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | has-site 2026-12-20: Google listing 'Kevin Daniels Painting and Drywall, Inc.', 2806 Hundman Dr, Champaign, (217) 355-2478 matches and links kevindanielspaintinganddrywall.com (site not opened). 5.0 from 20. Not a no-website prospect; do not tell him he has no site.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2077,10 +2077,11 @@
  "landscaping-prescott-racine": {
   "channel": "unknown",
   "fb": "",
-  "note": "",
-  "photos": "generated",
-  "ready": false,
-  "stage": "none"
+  "note": "REBUILT 2026-12-20 by mockup-enrichment: 7 real owner photos, logo wordmark, reviews paraphrased, style-pack P43. Google listing 'Prescott Landscape LLC', 3356 Charles St, Racine, (262) 672-5115 matches the page phone; claimed, 4.4 from 28, 149 By owner photos, no Website button, web search on name plus phone found no site. Listing name is Prescott Landscape LLC, not Prescott Landscaping; page now uses the listing name. Owner Kevin (reviews, and an owner photo is a Facebook screenshot posted by Kevin Prescott). CALL WARNING: three 1-star reviews (sod job, lawn repair that did not take, a regrade and drainage job that ran past its contract dates); do not open on reviews.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none",
+  "enriched": "2026-12-20"
  },
  "landscaping-zaisers-burlington": {
   "channel": "fb",
@@ -2500,8 +2501,8 @@
  "wi-pro-serve-painting-p4l1hc": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
-  "photos": "generated",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | phone-only, no gallery 2026-12-20: Google listing matches (3606 Rio Vista Rd, Racine, (262) 632-3110) but is unclaimed, 5.0 from 1, Street View only; no Facebook page found.",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
