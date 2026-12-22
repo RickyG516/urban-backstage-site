@@ -1830,5 +1830,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 381420195551
+  },
+  "3195692176": {
+    "name": "S&D Auto Repair Center",
+    "slug": "ia-s-and-d-auto-repair-center-iowa-city",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420207809
+  },
+  "3193381068": {
+    "name": "The Hairport",
+    "slug": "ia-the-hairport-iowa-city",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225409768
+  },
+  "4045799014": {
+    "name": "NaNa's African Boutique and Gift Shop",
+    "slug": "ia-nanas-african-boutique-iowa-city",
+    "vertical": "boutique/gift shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854693052
+  },
+  "3195454444": {
+    "name": "Brons Family Chiropractic",
+    "slug": "ia-brons-family-chiropractic-coralville",
+    "vertical": "chiropractor/wellness",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226793205
+  },
+  "3193512861": {
+    "name": "Stan's Barber Stylists",
+    "slug": "ia-stans-barber-stylists-iowa-city",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332250869
   }
 }
