@@ -2470,5 +2470,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382332304075
+  },
+  "6085272218": {
+    "name": "Dorflinde Tavern",
+    "slug": "wi-dorflinde-tavern-new-glarus",
+    "vertical": "bar and grill",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381428232920
+  },
+  "6088972345": {
+    "name": "M & J Bar & Pizza",
+    "slug": "wi-m-and-j-bar-and-pizza-brodhead",
+    "vertical": "bar and pizza",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381429647072
+  },
+  "6088978447": {
+    "name": "Body Crafters Auto Body Repair",
+    "slug": "wi-body-crafters-auto-body-repair-brodhead",
+    "vertical": "auto body",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428232921
+  },
+  "6082200953": {
+    "name": "9 Nutz Repair LLC",
+    "slug": "wi-9-nutz-repair-brodhead",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428232922
+  },
+  "6088974705": {
+    "name": "Tropical Exposure Spa",
+    "slug": "wi-tropical-exposure-spa-brodhead",
+    "vertical": "salon and spa",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332305134
   }
 }

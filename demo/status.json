@@ -6117,5 +6117,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "wi-dorflinde-tavern-new-glarus": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/dorflindetavern",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar and grill | bad site: Facebook only on Google listing (4.6, 465 reviews) | IG none | email none | HubSpot 381428232920",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-m-and-j-bar-and-pizza-brodhead": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/TheBarBrodhead/",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar and pizza | bad site: Facebook only on Google listing (4.6, 219 reviews) | IG none | email none | HubSpot 381429647072",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-body-crafters-auto-body-repair-brodhead": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto body | no site: no website on Google listing (4.5, 44 reviews) | IG none | email none | HubSpot 381428232921",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-9-nutz-repair-brodhead": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (5.0, 21 reviews) | IG none | email none | HubSpot 381428232922",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-tropical-exposure-spa-brodhead": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | salon and spa | no site: no website on Google listing (4.7, 92 reviews) | IG none | email none | HubSpot 382332305134",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
