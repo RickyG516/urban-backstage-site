@@ -2510,5 +2510,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382332305134
+  },
+  "6084372886": {
+    "name": "My Mechanic Auto Repair LLC",
+    "slug": "wi-my-mechanic-auto-repair-mount-horeb",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854745329
+  },
+  "6084375620": {
+    "name": "Oimoen's Muffler & Tire Center",
+    "slug": "wi-oimoens-muffler-and-tire-center-mount-horeb",
+    "vertical": "muffler and tire shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429648105
+  },
+  "6085758515": {
+    "name": "Ron's Barber Shop",
+    "slug": "wi-rons-barber-shop-mount-horeb",
+    "vertical": "barber shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420260051
+  },
+  "6084375638": {
+    "name": "The Hair Loft",
+    "slug": "wi-the-hair-loft-mount-horeb",
+    "vertical": "hair salon",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382227552967
+  },
+  "6084690489": {
+    "name": "The Dog House Bar & Grill",
+    "slug": "wi-the-dog-house-bar-and-grill-mount-horeb",
+    "vertical": "bar and grill",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420260052
   }
 }
