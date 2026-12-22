@@ -1718,5 +1718,37 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 381420194540
+  },
+  "3193501346": {
+    "name": "Messy Bitts and more Grooming",
+    "slug": "ia-messy-bitts-and-more-grooming-north-liberty",
+    "vertical": "pet groomer",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429578470
+  },
+  "3193638141": {
+    "name": "Eberle's Automotive Services",
+    "slug": "ia-eberles-automotive-services-cedar-rapids",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332238543
+  },
+  "3193046510": {
+    "name": "Kline Auto Sales",
+    "slug": "ia-kline-auto-sales-cedar-rapids",
+    "vertical": "car dealerships",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227486419
+  },
+  "3194509557": {
+    "name": "Katelynz Kutz",
+    "slug": "ia-katelynz-kutz-marion",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382332238544
   }
 }

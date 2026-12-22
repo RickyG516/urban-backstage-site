@@ -5365,5 +5365,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-messy-bitts-and-more-grooming-north-liberty": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61558331511096",
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google, Facebook page only | IG none | email messybitts@gmail.com | HubSpot 381429578470",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-eberles-automotive-services-cedar-rapids": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google, no matching Facebook page | IG none | email none | HubSpot 382332238543",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-kline-auto-sales-cedar-rapids": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61583587820449",
+  "note": "GET URBAN PROSPECT 2026-12-22 | car dealerships | no site: no website on Google, Facebook page only | IG none | email klineautosalesllc@gmail.com | HubSpot 382227486419",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-katelynz-kutz-marion": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/katelynzkutz",
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google website is an Acuity booking page only, no homepage | IG none | email none | HubSpot 382332238544",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

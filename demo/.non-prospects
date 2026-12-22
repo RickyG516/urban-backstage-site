@@ -232,3 +232,7 @@ ia-graces-place-cascade   # Get Urban restaurants/cafes/bars, not a trade contra
 ia-traditions-barbershop-manchester   # Get Urban salons/barbers, not a trade contractor
 ia-bent-rim-cascade   # Get Urban restaurants/cafes/bars, not a trade contractor
 ia-envy-salon-manchester   # Get Urban salons/barbers, not a trade contractor
+ia-messy-bitts-and-more-grooming-north-liberty   # Get Urban pet groomer, not a trade contractor
+ia-eberles-automotive-services-cedar-rapids   # Get Urban auto repair, not a trade contractor
+ia-kline-auto-sales-cedar-rapids   # Get Urban car dealerships, not a trade contractor
+ia-katelynz-kutz-marion   # Get Urban salons/barbers, not a trade contractor
