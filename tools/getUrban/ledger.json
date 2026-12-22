@@ -2430,5 +2430,45 @@
     "date": "2026-12-22",
     "site": "bad site",
     "hubspot": 381428228795
+  },
+  "6083301668": {
+    "name": "Wyatt's Tempting Sweets",
+    "slug": "wi-wyatts-tempting-sweets-dodgeville",
+    "vertical": "ice cream/candy shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428230861
+  },
+  "6089301120": {
+    "name": "A great look salon",
+    "slug": "wi-a-great-look-salon-dodgeville",
+    "vertical": "hair salon",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332304074
+  },
+  "6089355566": {
+    "name": "Jan's Hair Design",
+    "slug": "wi-jans-hair-design-dodgeville",
+    "vertical": "hair salon",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854742251
+  },
+  "6087781488": {
+    "name": "Hefty's Service",
+    "slug": "wi-heftys-service-darlington",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854742252
+  },
+  "6084824401": {
+    "name": "F & K Tire Service",
+    "slug": "wi-f-and-k-tire-service-darlington",
+    "vertical": "tire shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332304075
   }
 }

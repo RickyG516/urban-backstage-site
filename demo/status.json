@@ -6041,26 +6041,81 @@
  "wi-waynes-automotive-mineral-point": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (5.0, 21 reviews) | IG none | email none | HubSpot 381429642981"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (5.0, 21 reviews) | IG none | email none | HubSpot 381429642981",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-desirees-hair-salon-mineral-point": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing (4.8, 19 reviews); no own photos, typographic page | IG none | email none | HubSpot 381854740170"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing (4.8, 19 reviews); no own photos, typographic page | IG none | email none | HubSpot 381854740170",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "wi-bs-groom-n-bloom-mineral-point": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing (4.7, 23 reviews); two recent 1-star grooming complaints | IG none | email none | HubSpot 381854740171"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing (4.7, 23 reviews); two recent 1-star grooming complaints | IG none | email none | HubSpot 381854740171",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-pointer-cafe-mineral-point": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | restaurant | no site: no website on Google listing (4.4, 464 reviews) | IG none | email none | HubSpot 381420253930"
+  "note": "GET URBAN PROSPECT 2026-12-22 | restaurant | no site: no website on Google listing (4.4, 464 reviews) | IG none | email none | HubSpot 381420253930",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-red-rooster-cafe-mineral-point": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/lawingersredroostercafe/",
-  "note": "GET URBAN PROSPECT 2026-12-22 | restaurant | bad site: Google listing links Facebook only (4.6, 339 reviews); some service complaints | IG none | email none | HubSpot 381428228795"
+  "note": "GET URBAN PROSPECT 2026-12-22 | restaurant | bad site: Google listing links Facebook only (4.6, 339 reviews); some service complaints | IG none | email none | HubSpot 381428228795",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-wyatts-tempting-sweets-dodgeville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | ice cream/candy shop | no site: no website on Google listing (5.0, 25 reviews) | IG none | email none | HubSpot 381428230861",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-a-great-look-salon-dodgeville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | hair salon | no site: no website on Google listing (4.9, 49 reviews) | IG none | email none | HubSpot 382332304074",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-jans-hair-design-dodgeville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | hair salon | no site: no website on Google listing (4.9, 28 reviews) | IG none | email none | HubSpot 381854742251",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-heftys-service-darlington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (5.0, 15 reviews) | IG none | email none | HubSpot 381854742252",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-f-and-k-tire-service-darlington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | tire shop | no site: no website on Google listing (4.9, 40 reviews) | IG none | email none | HubSpot 382332304075",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
