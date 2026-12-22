@@ -2070,5 +2070,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382225424094
+  },
+  "7738076741": {
+    "name": "Baghdad Barber Shop",
+    "slug": "ia-baghdad-barber-shop-des-moines",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225425127
+  },
+  "5153145781": {
+    "name": "Design Fetish by Deshara",
+    "slug": "ia-design-fetish-by-deshara-des-moines",
+    "vertical": "florist",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420222140
+  },
+  "5155145559": {
+    "name": "Twisted Ink",
+    "slug": "ia-twisted-ink-des-moines",
+    "vertical": "tattoo/piercing",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226807540
+  },
+  "5152822812": {
+    "name": "Lein Automotive",
+    "slug": "ia-lein-automotive-des-moines",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332267198
+  },
+  "5152659014": {
+    "name": "Panadería La Mona",
+    "slug": "ia-panaderia-la-mona-des-moines",
+    "vertical": "bakery",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226807541
   }
 }
