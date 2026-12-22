@@ -1790,5 +1790,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382332238522
+  },
+  "5633916010": {
+    "name": "Dutchman's Barber Shop",
+    "slug": "ia-dutchmans-barber-shop-davenport",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420195549
+  },
+  "5635791386": {
+    "name": "The Hippie Life",
+    "slug": "ia-the-hippie-life-davenport",
+    "vertical": "boutique/gift shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227486455
+  },
+  "5635293256": {
+    "name": "Vic's Repair",
+    "slug": "ia-vics-repair-davenport",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854679776
+  },
+  "5633324889": {
+    "name": "The Paddling Pooch",
+    "slug": "ia-the-paddling-pooch-bettendorf",
+    "vertical": "pet groomer / dog aqua fitness",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381420195550
+  },
+  "3092811614": {
+    "name": "Jaded Java",
+    "slug": "il-jaded-java-east-moline",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420195551
   }
 }
