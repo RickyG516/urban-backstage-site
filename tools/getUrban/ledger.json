@@ -2150,5 +2150,45 @@
     "date": "2026-12-22",
     "site": "bad site",
     "hubspot": 381429609164
+  },
+  "8153124450": {
+    "name": "HyTech Automotive",
+    "slug": "il-hytech-automotive-rockford",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227521255
+  },
+  "8157088691": {
+    "name": "Las Tapatias Cakery",
+    "slug": "il-las-tapatias-cakery-rockford",
+    "vertical": "bakery",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381429615293
+  },
+  "7794232245": {
+    "name": "Master Cut Barbershop",
+    "slug": "il-master-cut-rockford",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854714589
+  },
+  "8158738200": {
+    "name": "Ashley's Pet Palace",
+    "slug": "il-ashleys-pet-palace-rockford",
+    "vertical": "pet groomer",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854714590
+  },
+  "8158730042": {
+    "name": "Gottman's Automotive Service",
+    "slug": "il-gottmans-automotive-service-rockford",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226814709
   }
 }
