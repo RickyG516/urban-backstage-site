@@ -2350,5 +2350,45 @@
     "date": "2026-12-22",
     "site": "bad site",
     "hubspot": 382227544799
+  },
+  "6083302054": {
+    "name": "Cake and Eat it Too",
+    "slug": "wi-cake-and-eat-it-too-platteville",
+    "vertical": "bakery",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428225727
+  },
+  "6084266308": {
+    "name": "Strese Automotive LLC",
+    "slug": "wi-strese-automotive-monroe",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428225728
+  },
+  "6085589856": {
+    "name": "Handsome Devil",
+    "slug": "wi-handsome-devil-monroe",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382227544800
+  },
+  "6082144343": {
+    "name": "The Green Dragon Barbershop",
+    "slug": "wi-the-green-dragon-barbershop-monroe",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381428225729
+  },
+  "6083288154": {
+    "name": "Green County Repair",
+    "slug": "wi-green-county-repair-monroe",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428225730
   }
 }
