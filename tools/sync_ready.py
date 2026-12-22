@@ -9,6 +9,8 @@ header counted BASE pages as "ready to send" (277 flagged against 157 sendable o
 Pages in .client-sites, .non-prospects and .website-build-prospects are left
 alone: they are not scored by enrich_level.py either.
 
+Also fills any missing photos/ready/stage key, on every entry with a page.
+
   python tools/sync_ready.py            # dry run, lists every flip
   python tools/sync_ready.py --write    # apply (status.json formatting kept)
 """
@@ -27,6 +29,18 @@ def main():
                 if l: excl.add(l)
     sp = os.path.join(ROOT, 'demo', 'status.json')
     status = json.load(open(sp, encoding='utf-8'))
+    # Fill keys enrich_audit requires that some builders (Get Urban) never write.
+    # Only missing keys are added; existing values are never changed.
+    filled = 0
+    for slug, v in status.items():
+        page = os.path.join(ROOT, 'demo', slug, 'index.html')
+        if all(k in v for k in ('photos', 'ready', 'stage')) or not os.path.exists(page): continue
+        lvl, flags, _ = classify(open(page, encoding='utf-8').read())
+        v.setdefault('photos', 'real' if flags['photo'] else 'none')
+        v.setdefault('ready', lvl != "BASE")
+        v.setdefault('stage', 'none')
+        filled += 1
+    print(f"{filled} entry(ies) missing photos/ready/stage")
     flips = []
     for d in sorted(glob.glob(os.path.join(ROOT, 'demo', '*', 'index.html'))):
         slug = os.path.basename(os.path.dirname(d))
@@ -39,7 +53,7 @@ def main():
     for slug, lvl, was, now in flips:
         print(f"  {slug}: {lvl}  ready {was} -> {now}")
     print(f"{len(flips)} flip(s)")
-    if "--write" in sys.argv and flips:
+    if "--write" in sys.argv and (flips or filled):
         with open(sp, 'w', encoding='utf-8', newline='') as fh:
             fh.write(json.dumps(status, indent=1, ensure_ascii=False) + "\n")
         print("status.json written")

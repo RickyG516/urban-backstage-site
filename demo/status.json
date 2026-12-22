@@ -5401,401 +5401,641 @@
  "ia-andys-barber-shop-waterloo": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site or bad site: no website on Google listing, no Facebook page found | IG none | email none | HubSpot 382225396455"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site or bad site: no website on Google listing, no Facebook page found | IG none | email none | HubSpot 382225396455",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-con-amor-bakery-cafe-waterloo": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/con.amor.bakery",
-  "note": "GET URBAN PROSPECT 2026-12-22 | bakery/cafe | no site or bad site: Google listing website is a Facebook share link, no site of its own | IG none | email none | HubSpot 381428163276"
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery/cafe | no site or bad site: Google listing website is a Facebook share link, no site of its own | IG none | email none | HubSpot 381428163276",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-eternal-ink-tattoos-waterloo": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/Eternalinktattoos",
-  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site or bad site: no website on Google listing; Facebook page links only a hub.biz directory listing | IG none | email none | HubSpot 382295333564"
+  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site or bad site: no website on Google listing; Facebook page links only a hub.biz directory listing | IG none | email none | HubSpot 382295333564",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-lowells-auto-service-waterloo": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site or bad site: no website, no Facebook page found, no hours on Google (hours only on fence sign) | IG none | email none | HubSpot 381420194520"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site or bad site: no website, no Facebook page found, no hours on Google (hours only on fence sign) | IG none | email none | HubSpot 381420194520",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-pampered-pup-grooming-studio-cedar-falls": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/profile.php?id=61579610596271",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site or bad site: no website on Google listing or Facebook | IG none | email none | HubSpot 382332238522"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site or bad site: no website on Google listing or Facebook | IG none | email none | HubSpot 382332238522",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-dutchmans-barber-shop-davenport": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/profile.php?id=100063621938181",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, Facebook page has no site link | IG none | email spdutchmans@hotmail.com (from FB page) | HubSpot 381420195549"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, Facebook page has no site link | IG none | email spdutchmans@hotmail.com (from FB page) | HubSpot 381420195549",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-the-hippie-life-davenport": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | boutique/gift shop | no site: no website on Google listing, no matching Facebook page found | IG none | email none | HubSpot 382227486455"
+  "note": "GET URBAN PROSPECT 2026-12-22 | boutique/gift shop | no site: no website on Google listing, no matching Facebook page found | IG none | email none | HubSpot 382227486455",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-vics-repair-davenport": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/vicsrepair",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (unclaimed, no hours posted), Facebook only | IG none | email none | HubSpot 381854679776"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (unclaimed, no hours posted), Facebook only | IG none | email none | HubSpot 381854679776",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-the-paddling-pooch-bettendorf": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/Thepaddlingpooch",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer / dog aqua fitness | bad site: no website on Google listing, Facebook links thepaddlingpoochqc.com which does not resolve | IG none | email none | HubSpot 381420195550"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer / dog aqua fitness | bad site: no website on Google listing, Facebook links thepaddlingpoochqc.com which does not resolve | IG none | email none | HubSpot 381420195550",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-jaded-java-east-moline": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/jadedjava",
-  "note": "GET URBAN PROSPECT 2026-12-22 | restaurants/cafes/bars | no site: no website on Google listing, Facebook only | IG none | email none | HubSpot 381420195551"
+  "note": "GET URBAN PROSPECT 2026-12-22 | restaurants/cafes/bars | no site: no website on Google listing, Facebook only | IG none | email none | HubSpot 381420195551",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-s-and-d-auto-repair-center-iowa-city": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no matching Facebook page found | IG none | email none | HubSpot 381420207809"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no matching Facebook page found | IG none | email none | HubSpot 381420207809",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-the-hairport-iowa-city": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, no matching Facebook page found | IG none | email none | HubSpot 382225409768"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, no matching Facebook page found | IG none | email none | HubSpot 382225409768",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-nanas-african-boutique-iowa-city": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | boutique/gift shop | no site: no website on Google listing (5.0, 869 reviews), no matching Facebook page found | IG none | email none | HubSpot 381854693052"
+  "note": "GET URBAN PROSPECT 2026-12-22 | boutique/gift shop | no site: no website on Google listing (5.0, 869 reviews), no matching Facebook page found | IG none | email none | HubSpot 381854693052",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-brons-family-chiropractic-coralville": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | chiropractor/wellness | no site: no website on Google listing, listing photos show old Bakeris Family Chiropractic signage, no matching Facebook page found | IG none | email none | HubSpot 382226793205"
+  "note": "GET URBAN PROSPECT 2026-12-22 | chiropractor/wellness | no site: no website on Google listing, listing photos show old Bakeris Family Chiropractic signage, no matching Facebook page found | IG none | email none | HubSpot 382226793205",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-stans-barber-stylists-iowa-city": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, no usable listing photos (typographic page), no matching Facebook page found | IG none | email none | HubSpot 382332250869"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, no usable listing photos (typographic page), no matching Facebook page found | IG none | email none | HubSpot 382332250869",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-master-auto-repair-and-tire-marion": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 382227501758"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 382227501758",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-my-moms-bakery-ely": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: no website on Google listing (4.9, 167 reviews), open Fri/Sat mornings only | IG none | email none | HubSpot 381428180710"
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: no website on Google listing (4.9, 167 reviews), open Fri/Sat mornings only | IG none | email none | HubSpot 381428180710",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-waltons-auto-sales-cedar-rapids": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto detailing / used cars | no site: no website on Google listing | IG none | email none | HubSpot 382332253909"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto detailing / used cars | no site: no website on Google listing | IG none | email none | HubSpot 382332253909",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-functional-grooming-patterns-marion": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing, newer business | IG none | email none | HubSpot 382332253910"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing, newer business | IG none | email none | HubSpot 382332253910",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-leftys-tattoo-and-body-piercing-cedar-rapids": {
   "channel": "instagram",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | bad site: Google listing links Instagram only | IG @leftystattoocedarrapids | email none | HubSpot 382332253911"
+  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | bad site: Google listing links Instagram only | IG @leftystattoocedarrapids | email none | HubSpot 382332253911",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-butler-and-sons-barber-shop-waterloo": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/butlerandsonswaterloo/",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links Facebook only | IG none | email none | HubSpot 382227504868"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links Facebook only | IG none | email none | HubSpot 382227504868",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-core-family-chiropractic-cedar-falls": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | chiropractor/wellness | no site: no website on Google listing, no listing photos (typographic page) | IG none | email none | HubSpot 382227504869"
+  "note": "GET URBAN PROSPECT 2026-12-22 | chiropractor/wellness | no site: no website on Google listing, no listing photos (typographic page) | IG none | email none | HubSpot 382227504869",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-coffmans-body-shop-cedar-falls": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto body/collision | no site: no website on Google listing | IG none | email none | HubSpot 382332257003"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto body/collision | no site: no website on Google listing | IG none | email none | HubSpot 382332257003",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-a-and-d-auto-sales-waterloo": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | car dealerships | no site: no website on Google listing | IG none | email none | HubSpot 381429598907"
+  "note": "GET URBAN PROSPECT 2026-12-22 | car dealerships | no site: no website on Google listing | IG none | email none | HubSpot 381429598907",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-picture-pawfect-grooming-salon-waterloo": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing, newer business | IG none | email none | HubSpot 382225415867"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing, newer business | IG none | email none | HubSpot 382225415867",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-magic-mufflers-and-brakes-ames": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.8, 260 reviews) | IG none | email none | HubSpot 381420215008"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.8, 260 reviews) | IG none | email none | HubSpot 381420215008",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-k2-collision-center-ames": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto body/collision | no site: no website on Google listing (5.0, 213 reviews) | IG none | email none | HubSpot 381854701279"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto body/collision | no site: no website on Google listing (5.0, 213 reviews) | IG none | email none | HubSpot 381854701279",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-all-cuts-barber-shop-ames": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 382225417951"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 382225417951",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-all-day-tattoo-and-art-studio-ankeny": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/alldaytattoostudio/",
-  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | bad site: Google listing links Facebook only, old domain alldaystudio.com is parked for sale | IG none | email none | HubSpot 382225417952"
+  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | bad site: Google listing links Facebook only, old domain alldaystudio.com is parked for sale | IG none | email none | HubSpot 382225417952",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-ames-silversmithing-ames": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | jewelry | no site: no website on Google listing (5.0, 469 reviews) | IG none | email none | HubSpot 381420215009"
+  "note": "GET URBAN PROSPECT 2026-12-22 | jewelry | no site: no website on Google listing (5.0, 469 reviews) | IG none | email none | HubSpot 381420215009",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-cliffs-place-waverly": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | restaurants/cafes/bars | no site: no website on Google listing (sign shows a web address, unverified) | IG none | email none | HubSpot 382227513025"
+  "note": "GET URBAN PROSPECT 2026-12-22 | restaurants/cafes/bars | no site: no website on Google listing (sign shows a web address, unverified) | IG none | email none | HubSpot 382227513025",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-liebaus-strictly-hair-waverly": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, no usable photos (typographic page) | IG none | email none | HubSpot 381428191932"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, no usable photos (typographic page) | IG none | email none | HubSpot 381428191932",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-next-2-new-auto-detailing-waverly": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto detailing | no site: no website on Google listing | IG none | email none | HubSpot 381429606084"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto detailing | no site: no website on Google listing | IG none | email none | HubSpot 381429606084",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-bienemann-auto-service-waverly": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 382332264177"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 382332264177",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-brothaz-barber-shop-waterloo": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, photos all show people (typographic page) | IG none | email none | HubSpot 382227513026"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing, photos all show people (typographic page) | IG none | email none | HubSpot 382227513026",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-anywhere-auto-repair-des-moines": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.9, 215 reviews), no hours or street number listed | IG none | email none | HubSpot 382225424093"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.9, 215 reviews), no hours or street number listed | IG none | email none | HubSpot 382225424093",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-joels-broadway-auto-repair-des-moines": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 381428192971"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 381428192971",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-park-avenue-jewelry-des-moines": {
   "channel": "facebook",
   "fb": "https://facebook.com/pages/Park-Avenue-Jewelry/8071895260622",
-  "note": "GET URBAN PROSPECT 2026-12-22 | jewelry | bad site: Google listing links Facebook only, typographic page | IG none | email none | HubSpot 381429607110"
+  "note": "GET URBAN PROSPECT 2026-12-22 | jewelry | bad site: Google listing links Facebook only, typographic page | IG none | email none | HubSpot 381429607110",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-pasteleria-raquel-des-moines": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: no website on Google listing (4.4, 200 reviews) | IG none | email none | HubSpot 381428192972"
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: no website on Google listing (4.4, 200 reviews) | IG none | email none | HubSpot 381428192972",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-groomers-inc-clive": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing | IG none | email none | HubSpot 382225424094"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing | IG none | email none | HubSpot 382225424094",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-baghdad-barber-shop-des-moines": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing (5.0, 229 reviews) | IG none | email none | HubSpot 382225425127"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing (5.0, 229 reviews) | IG none | email none | HubSpot 382225425127",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-design-fetish-by-deshara-des-moines": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | florist | no site: no website on Google listing (5.0, 90 reviews) | IG none | email none | HubSpot 381420222140"
+  "note": "GET URBAN PROSPECT 2026-12-22 | florist | no site: no website on Google listing (5.0, 90 reviews) | IG none | email none | HubSpot 381420222140",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "ia-twisted-ink-des-moines": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site: no website on Google listing, typographic page | IG none | email none | HubSpot 382226807540"
+  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site: no website on Google listing, typographic page | IG none | email none | HubSpot 382226807540",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-lein-automotive-des-moines": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no photos (typographic page) | IG none | email none | HubSpot 382332267198"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no photos (typographic page) | IG none | email none | HubSpot 382332267198",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-panaderia-la-mona-des-moines": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: no website on Google listing (4.5, 113 reviews) | IG none | email none | HubSpot 382226807541"
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: no website on Google listing (4.5, 113 reviews) | IG none | email none | HubSpot 382226807541",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-camfield-and-sons-auto-repair-moline": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.8, 191 reviews), no photos (typographic page) | IG none | email none | HubSpot 381428195033"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.8, 191 reviews), no photos (typographic page) | IG none | email none | HubSpot 381428195033",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "ia-country-living-kennels-davenport": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer / boarding | no site: no website on Google listing | IG none | email none | HubSpot 381428195034"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer / boarding | no site: no website on Google listing | IG none | email none | HubSpot 381428195034",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-flowers-by-staacks-moline": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | florist | no site: no website on Google listing | IG none | email none | HubSpot 382225427132"
+  "note": "GET URBAN PROSPECT 2026-12-22 | florist | no site: no website on Google listing | IG none | email none | HubSpot 382225427132",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-ace-of-fadez-barber-lounge-rock-island": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing (4.7, 180 reviews) | IG none | email none | HubSpot 382226808558"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing (4.7, 180 reviews) | IG none | email none | HubSpot 382226808558",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-new-style-barbershop-moline": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links Linktree only (726 reviews) | IG see linktr.ee/newstylebarbers | email none | HubSpot 381429609164"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links Linktree only (726 reviews) | IG see linktr.ee/newstylebarbers | email none | HubSpot 381429609164",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-hytech-automotive-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.7, 110 reviews) | IG none | email none | HubSpot 382227521255"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.7, 110 reviews) | IG none | email none | HubSpot 382227521255",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-las-tapatias-cakery-rockford": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/Las-Tapatias-Cakery-106555091014497",
-  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | bad site: Google listing links Facebook only | IG none | email none | HubSpot 381429615293"
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | bad site: Google listing links Facebook only | IG none | email none | HubSpot 381429615293",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-master-cut-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing (4.7, 463 reviews) | IG none | email none | HubSpot 381854714589"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing (4.7, 463 reviews) | IG none | email none | HubSpot 381854714589",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-ashleys-pet-palace-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing | IG none | email none | HubSpot 381854714590"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing | IG none | email none | HubSpot 381854714590",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-gottmans-automotive-service-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 382226814709"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 382226814709",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-percys-service-station-madison": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 382226820811"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 382226820811",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-ruiz-garage-madison": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no hours listed | IG none | email none | HubSpot 382332279510"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no hours listed | IG none | email none | HubSpot 382332279510",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-maurice-and-sons-automotive-world-madison": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | towing / auto repair | no site: no website on Google listing (4.5, 232 reviews) | IG none | email none | HubSpot 382227526388"
+  "note": "GET URBAN PROSPECT 2026-12-22 | towing / auto repair | no site: no website on Google listing (4.5, 232 reviews) | IG none | email none | HubSpot 382227526388",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-k-barber-shop-madison": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links a Vagaro booking page only | IG none | email none | HubSpot 382226820812"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links a Vagaro booking page only | IG none | email none | HubSpot 382226820812",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-barking-boutique-madison": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing, typographic page | IG none | email none | HubSpot 381420233445"
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site: no website on Google listing, typographic page | IG none | email none | HubSpot 381420233445",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "il-c-and-s-auto-service-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no photos (typographic page) | IG none | email none | HubSpot 382332286702"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no photos (typographic page) | IG none | email none | HubSpot 382332286702",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "il-mickeys-barber-shop-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 381420240592"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 381420240592",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-las-canelitas-bakery-rockford": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/LasCanelitasBakery5/",
-  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | bad site: Google listing links Facebook only | IG none | email none | HubSpot 381420240593"
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | bad site: Google listing links Facebook only | IG none | email none | HubSpot 381420240593",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-house-of-pain-tattoo-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site: no website on Google listing (4.9, 291 reviews) | IG none | email none | HubSpot 382332286703"
+  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site: no website on Google listing (4.9, 291 reviews) | IG none | email none | HubSpot 382332286703",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-petals-and-pickins-floral-cherry-valley": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/petalsandpickins",
-  "note": "GET URBAN PROSPECT 2026-12-22 | florist | bad site: Google listing links Facebook only | IG none | email none | HubSpot 381429629646"
+  "note": "GET URBAN PROSPECT 2026-12-22 | florist | bad site: Google listing links Facebook only | IG none | email none | HubSpot 381429629646",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-morts-bar-and-grill-freeport": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | restaurants/cafes/bars | no site: no website on Google listing (4.8, 292 reviews) | IG none | email none | HubSpot 382225447639"
+  "note": "GET URBAN PROSPECT 2026-12-22 | restaurants/cafes/bars | no site: no website on Google listing (4.8, 292 reviews) | IG none | email none | HubSpot 382225447639",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-the-cookie-jar-freeport": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/TheFreeportCookieJar/",
-  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | bad site: Google listing links Facebook only | IG none | email none | HubSpot 382227534541"
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | bad site: Google listing links Facebook only | IG none | email none | HubSpot 382227534541",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-6-finger-tattoo-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site: no website on Google listing (5.0, 110 reviews), typographic page | IG none | email none | HubSpot 382226828009"
+  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site: no website on Google listing (5.0, 110 reviews), typographic page | IG none | email none | HubSpot 382226828009",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "il-jazzy-fades-belvidere": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links a spammy third-party directory page, typographic page | IG none | email none | HubSpot 381428215518"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links a spammy third-party directory page, typographic page | IG none | email none | HubSpot 381428215518",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "il-c-and-a-auto-services-loves-park": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no photos (typographic page) | IG none | email none | HubSpot 382226828010"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing, no photos (typographic page) | IG none | email none | HubSpot 382226828010",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "il-ross-auto-glass-freeport": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto glass | no site: no website on Google listing (4.8, 44 reviews) | IG none | email none | HubSpot 381429640919"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto glass | no site: no website on Google listing (4.8, 44 reviews) | IG none | email none | HubSpot 381429640919",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  },
  "il-pfeiffers-engine-specialties-freeport": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | engine building/machine shop | no site: no website on Google listing (4.6, 28 reviews) | IG none | email none | HubSpot 382332297969"
+  "note": "GET URBAN PROSPECT 2026-12-22 | engine building/machine shop | no site: no website on Google listing (4.6, 28 reviews) | IG none | email none | HubSpot 382332297969",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-brinker-tire-and-auto-lena": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (5.0, 32 reviews) | IG none | email none | HubSpot 381420251836"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (5.0, 32 reviews) | IG none | email none | HubSpot 381420251836",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "il-konings-precision-paint-and-body-lena": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto body/collision | no site: no website on Google listing (4.6, 28 reviews) | IG none | email none | HubSpot 381854737127"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto body/collision | no site: no website on Google listing (4.6, 28 reviews) | IG none | email none | HubSpot 381854737127",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-ye-old-tattoo-shoppe-platteville": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/yeoldtattooshoppe/",
-  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | bad site: Google listing links Facebook only | IG none | email none | HubSpot 382227544799"
+  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | bad site: Google listing links Facebook only | IG none | email none | HubSpot 382227544799",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-cake-and-eat-it-too-platteville": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: no website on Google listing (5.0, 11 reviews) | IG none | email none | HubSpot 381428225727"
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: no website on Google listing (5.0, 11 reviews) | IG none | email none | HubSpot 381428225727",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-strese-automotive-monroe": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.8, 33 reviews) | IG none | email none | HubSpot 381428225728"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.8, 33 reviews) | IG none | email none | HubSpot 381428225728",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-handsome-devil-monroe": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/handsomedevilhair",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links Facebook only | IG none | email none | HubSpot 382227544800"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links Facebook only | IG none | email none | HubSpot 382227544800",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-the-green-dragon-barbershop-monroe": {
   "channel": "facebook",
   "fb": "https://www.facebook.com/profile.php?id=61555227423389",
-  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links a Facebook profile only; cash only, text to schedule | IG none | email none | HubSpot 381428225729"
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google listing links a Facebook profile only; cash only, text to schedule | IG none | email none | HubSpot 381428225729",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  },
  "wi-green-county-repair-monroe": {
   "channel": "phone",
   "fb": "",
-  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.4, 31 reviews) | IG none | email none | HubSpot 381428225730"
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site: no website on Google listing (4.4, 31 reviews) | IG none | email none | HubSpot 381428225730",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

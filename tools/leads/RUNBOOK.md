@@ -42,6 +42,12 @@ HVAC/plumbing/electric. Spread across IA, IL, WI (MN/MO/NE only if Ricky asks). 
 date back into `done` at the end.
 
 ## 2. Google Maps scan (the volume source)
+> **Any run that publishes mockups (including every Get Urban build), before committing:**
+> run `python tools/sync_ready.py --write` (adds the `photos`, `ready` and `stage` keys to `demo/status.json`),
+> then `python tools/added_dates.py`, then `python tools/enrich_audit.py` and `python tools/added_dates.py --check`,
+> which must both print "clean". Never use the same image twice on one page
+> (a hero photo does not go in the gallery too). A red audit on main blocks the 1 AM build from publishing.
+
 1. `navigate` to `https://www.google.com/maps/search/<first query URL-encoded>/`.
 2. `javascript_tool`: paste the whole of `tools/leads/maps-scan.js` once (defines helpers).
 3. For each remaining query: `await window.__search('<query>')`, at most TWO per
