@@ -2230,5 +2230,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 381420233445
+  },
+  "8159657498": {
+    "name": "C&S Auto Service",
+    "slug": "il-c-and-s-auto-service-rockford",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332286702
+  },
+  "7793484711": {
+    "name": "Mickey's Barber Shop",
+    "slug": "il-mickeys-barber-shop-rockford",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420240592
+  },
+  "8153987500": {
+    "name": "Las Canelitas Bakery",
+    "slug": "il-las-canelitas-bakery-rockford",
+    "vertical": "bakery",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381420240593
+  },
+  "8159795016": {
+    "name": "House Of Pain Tattoo",
+    "slug": "il-house-of-pain-tattoo-rockford",
+    "vertical": "tattoo/piercing",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332286703
+  },
+  "8159774883": {
+    "name": "Petals & Pickin's Floral, Gifts & Workshops",
+    "slug": "il-petals-and-pickins-floral-cherry-valley",
+    "vertical": "florist",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381429629646
   }
 }
