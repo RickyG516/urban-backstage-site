@@ -2190,5 +2190,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382226814709
+  },
+  "6082313304": {
+    "name": "Percy's Service Station",
+    "slug": "wi-percys-service-station-madison",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226820811
+  },
+  "6086653733": {
+    "name": "Ruiz Garage LLC",
+    "slug": "wi-ruiz-garage-madison",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332279510
+  },
+  "6082137790": {
+    "name": "Maurice & Sons Automotive World",
+    "slug": "wi-maurice-and-sons-automotive-world-madison",
+    "vertical": "towing / auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227526388
+  },
+  "6084676335": {
+    "name": "K Barber Shop",
+    "slug": "wi-k-barber-shop-madison",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382226820812
+  },
+  "6083344599": {
+    "name": "Barking Boutique",
+    "slug": "wi-barking-boutique-madison",
+    "vertical": "pet groomer",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420233445
   }
 }
