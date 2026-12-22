@@ -2390,5 +2390,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 381428225730
+  },
+  "6089872710": {
+    "name": "Wayne's Automotive",
+    "slug": "wi-waynes-automotive-mineral-point",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429642981
+  },
+  "6089872973": {
+    "name": "Desiree's Hair Salon",
+    "slug": "wi-desirees-hair-salon-mineral-point",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854740170
+  },
+  "6085744526": {
+    "name": "B's Groom N Bloom",
+    "slug": "wi-bs-groom-n-bloom-mineral-point",
+    "vertical": "pet groomer",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854740171
+  },
+  "6089873733": {
+    "name": "Pointer Cafe",
+    "slug": "wi-pointer-cafe-mineral-point",
+    "vertical": "restaurant",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420253930
+  },
+  "6089879936": {
+    "name": "Red Rooster Cafe",
+    "slug": "wi-red-rooster-cafe-mineral-point",
+    "vertical": "restaurant",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381428228795
   }
 }
