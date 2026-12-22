@@ -1678,5 +1678,45 @@
     "date": "2026-12-21",
     "site": "no site",
     "hubspot": 382227411667
+  },
+  "5638525232": {
+    "name": "Cheryl's Flour Garden Bakery & Coffee Bar",
+    "slug": "ia-cheryls-flour-garden-cascade",
+    "vertical": "bakery",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382295333578
+  },
+  "5638525200": {
+    "name": "Grace's Place",
+    "slug": "ia-graces-place-cascade",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225396466
+  },
+  "3193273273": {
+    "name": "Traditions Barbershop",
+    "slug": "ia-traditions-barbershop-manchester",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382227486415
+  },
+  "5638527399": {
+    "name": "The Bent Rim",
+    "slug": "ia-bent-rim-cascade",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420194539
+  },
+  "5639271468": {
+    "name": "EnVy Salon",
+    "slug": "ia-envy-salon-manchester",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420194540
   }
 }

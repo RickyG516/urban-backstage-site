@@ -5325,5 +5325,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-cheryls-flour-garden-cascade": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/cherylsflourgarden/",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery | no site: Google menu link is Facebook only | IG none | email none | HubSpot 382295333578",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-graces-place-cascade": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/GracesPlaceCascade",
+  "note": "GET URBAN PROSPECT 2026-12-22 | restaurants/cafes/bars | no site: no website on Google, listing unclaimed | IG none | email none | HubSpot 382225396466",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-traditions-barbershop-manchester": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100091355915300",
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | bad site: Google website is a Facebook share link, booking via theCut only | IG none | email none | HubSpot 382227486415",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-bent-rim-cascade": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | restaurants/cafes/bars | no site: no website on Google, no matching Facebook page | IG none | email none | HubSpot 381420194539",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-envy-salon-manchester": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100089773154586",
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site: no website on Google, Facebook page only | IG none | email none | HubSpot 381420194540",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
