@@ -523,5 +523,65 @@
   "date": "2026-12-20",
   "result": "no-photos",
   "note": "unclaimed listing, Street View only, no Facebook page"
+ },
+ "il-foxs-repair-remodeling-freeport-r9x4bd": {
+  "date": "2026-12-21",
+  "result": "rebuilt",
+  "note": "9 Facebook photos (4-step tile shower sequence, finished basement bedroom, basement drywall, deck stair stringers, red entry door, block retaining wall), wordmark, P44 light"
+ },
+ "ia-freiburger-heating-cooling-dubuque": {
+  "date": "2026-12-21",
+  "result": "no-photos",
+  "note": "By owner is the logo only; Facebook has two distinct job photos among 42"
+ },
+ "il-triple-d-roofing-wyoming": {
+  "date": "2026-12-21",
+  "result": "has-site",
+  "note": "listing links https://www.tripledroofing.com/, live"
+ },
+ "ia-pinecrest-construction-hazleton": {
+  "date": "2026-12-21",
+  "result": "no-photos",
+  "note": "listing matches, unclaimed, no photo tabs"
+ },
+ "ia-voss-concrete-dexter": {
+  "date": "2026-12-21",
+  "result": "no-photos",
+  "note": "listing matches, unclaimed, no photo tabs"
+ },
+ "il-woltils-heating-cooling-kewanee": {
+  "date": "2026-12-21",
+  "result": "no-photos",
+  "note": "listing matches, unclaimed, Street View only"
+ },
+ "wi-kempen-masonry-pewaukee": {
+  "date": "2026-12-21",
+  "result": "identity-unclear",
+  "note": "two listings carry the name: Kempen Masonry at 524 Hickory St with the matching (414) 379-4674 and no reviews, and Kempen Masonry, Llc on Prospect Ave marked Permanently closed"
+ },
+ "il-til-masonry-des-plaines": {
+  "date": "2026-12-21",
+  "result": "identity-unclear",
+  "note": "no listing by the name; Maps offers other tuckpointing firms"
+ },
+ "il-mccoy-concrete-streator": {
+  "date": "2026-12-21",
+  "result": "identity-unclear",
+  "note": "no listing by the name; Maps offers Minnesota McCoy Concrete firms and Mc Coy Construction Co of Pontiac"
+ },
+ "il-forest-city-masonry-rockford": {
+  "date": "2026-12-21",
+  "result": "dormant",
+  "note": "listing matches (2314 Grant Ave, (815) 968-0583) but Google marks it Temporarily closed; unclaimed, Street View only"
+ },
+ "wi-covenant-carpentry-omro": {
+  "date": "2026-12-21",
+  "result": "identity-unclear",
+  "note": "no listing by the name; namesakes in other states only"
+ },
+ "wi-jjs-roofing-construction-sturgeon-bay": {
+  "date": "2026-12-21",
+  "result": "identity-unclear",
+  "note": "no listing by the name; Maps offers JJJ Roofing Llc, a (920) 939 number"
  }
 }

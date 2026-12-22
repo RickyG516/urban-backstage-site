@@ -891,3 +891,15 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **Maps opened centred on Tirana tonight, so a name search returns namesakes from the whole country and a bare phone search returns nothing.** Put the town and state in the query, and read the phone off each feed card before calling a miss.
 - **Scale the render by innerWidth/1456 and the zoom lands clean.** Setting the img to 1200 x k CSS px (k was 1.055) and zooming on 0,0,1200,675 gave a full frame with no black strip to trim.
 - The 07-29 bulk-batch pages with an empty status note are the last unscreened pool. Tonight's rebuild came from one; most of the others had no claimed listing.
+
+## 2026-12-21 mockup-enrichment: rebuilt 1, screened out 11
+- Rebuilt il-foxs-repair-remodeling-freeport-r9x4bd (P44, LIGHT, paper white with teal and door red, type-left hero beside one framed photo on a tan offset, dark fact ledger, wordmark). 9 of 101 photos from facebook.com/foxsrepairandremodeling: a finished basement bedroom (hero), one tile shower in four stages (studs and pan liner, cement board, tile set, glass door), a basement room mid drywall, new deck stair stringers, a red entry door, a curved block retaining wall. The shower sequence is the page's feature.
+- **The 10-07 skip on that page is settled.** The post crediting "Brian's Handyman Service" is on the owner's own page (Brian Fox, same Freeport address and (815) 291-8369), so it is his earlier trade name, not another company. The Facebook page's last post is March 2016, so every photo is about ten years old. Flagged in the status note.
+- Facebook photos on that page top out at 960px on the long side. A framed split hero at about 480px wide carries that; a full-bleed hero would not.
+- no-photos (4): Freiburger Heating and Cooling (By owner is still the logo alone; Facebook has two distinct job photos among 42, the rest logos, holiday cards and race sponsorships), Pinecrest Construction, Voss Concrete, Woltil's Heating (all unclaimed, no By owner tab).
+- identity-unclear (5): Kempen Masonry (two listings, one Permanently closed), Til Masonry, McCoy Concrete, Covenant Carpentry, JJ's Roofing and Construction (no listing by the name).
+- has-site (1): Triple D Roofing, Wyoming IL. The listing links tripledroofing.com, a live branded site.
+- dormant (1): Forest City Masonry, Rockford. Google marks it Temporarily closed.
+- Skipped as in outreach without spending a screen: Conner Cuts (warm, link sent 2026-12-16), North Park Heating (touch 3 sent 2026-12-16). Skipped as already known has-site: Van't Hof Concrete, Midwest Home Improvements, Johnson Tree Care.
+- bbb.org showed a "Just a moment" bot check in Chrome and was left alone, so the three BBB reviews on the Fox's record were not read. The page states only that they exist.
+- **A `.ledger div` style rule also hits the `.wrap` div inside it.** Scope strips like that to `.wrap>div` or the first cell loses its left gutter.
