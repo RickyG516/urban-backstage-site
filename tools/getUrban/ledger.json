@@ -2310,5 +2310,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382226828010
+  },
+  "8152326444": {
+    "name": "Ross Auto Glass",
+    "slug": "il-ross-auto-glass-freeport",
+    "vertical": "auto glass",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429640919
+  },
+  "8152332267": {
+    "name": "Pfeiffer's Engine Specialties Inc",
+    "slug": "il-pfeiffers-engine-specialties-freeport",
+    "vertical": "engine building/machine shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332297969
+  },
+  "8153692229": {
+    "name": "Brinker Tire & Auto, Inc.",
+    "slug": "il-brinker-tire-and-auto-lena",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420251836
+  },
+  "8153694148": {
+    "name": "Koning's Precision Paint & Body Inc.",
+    "slug": "il-konings-precision-paint-and-body-lena",
+    "vertical": "auto body/collision",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854737127
+  },
+  "6083481211": {
+    "name": "Ye Old Tattoo Shoppe, llc",
+    "slug": "wi-ye-old-tattoo-shoppe-platteville",
+    "vertical": "tattoo/piercing",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382227544799
   }
 }
