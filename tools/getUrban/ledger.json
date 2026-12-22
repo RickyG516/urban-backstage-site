@@ -1990,5 +1990,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 381420215009
+  },
+  "3192763114": {
+    "name": "Cliff's Place",
+    "slug": "ia-cliffs-place-waverly",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227513025
+  },
+  "3193523469": {
+    "name": "Liebau's Strictly Hair",
+    "slug": "ia-liebaus-strictly-hair-waverly",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428191932
+  },
+  "3194273820": {
+    "name": "Next 2 New Auto Detailing",
+    "slug": "ia-next-2-new-auto-detailing-waverly",
+    "vertical": "auto detailing",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429606084
+  },
+  "3193526178": {
+    "name": "Bienemann Auto Service",
+    "slug": "ia-bienemann-auto-service-waverly",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332264177
+  },
+  "3193481150": {
+    "name": "Brothaz Barber Shop",
+    "slug": "ia-brothaz-barber-shop-waterloo",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227513026
   }
 }

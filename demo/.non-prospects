@@ -266,3 +266,8 @@ ia-k2-collision-center-ames   # Get Urban auto body/collision, not a trade contr
 ia-all-cuts-barber-shop-ames   # Get Urban salons/barbers, not a trade contractor
 ia-all-day-tattoo-and-art-studio-ankeny   # Get Urban tattoo/piercing, not a trade contractor
 ia-ames-silversmithing-ames   # Get Urban jewelry, not a trade contractor
+ia-cliffs-place-waverly   # Get Urban restaurants/cafes/bars, not a trade contractor
+ia-liebaus-strictly-hair-waverly   # Get Urban salons/barbers, not a trade contractor
+ia-next-2-new-auto-detailing-waverly   # Get Urban auto detailing, not a trade contractor
+ia-bienemann-auto-service-waverly   # Get Urban auto repair, not a trade contractor
+ia-brothaz-barber-shop-waterloo   # Get Urban salons/barbers, not a trade contractor
