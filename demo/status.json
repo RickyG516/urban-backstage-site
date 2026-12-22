@@ -5397,5 +5397,30 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-andys-barber-shop-waterloo": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | salons/barbers | no site or bad site: no website on Google listing, no Facebook page found | IG none | email none | HubSpot 382225396455"
+ },
+ "ia-con-amor-bakery-cafe-waterloo": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/con.amor.bakery",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bakery/cafe | no site or bad site: Google listing website is a Facebook share link, no site of its own | IG none | email none | HubSpot 381428163276"
+ },
+ "ia-eternal-ink-tattoos-waterloo": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/Eternalinktattoos",
+  "note": "GET URBAN PROSPECT 2026-12-22 | tattoo/piercing | no site or bad site: no website on Google listing; Facebook page links only a hub.biz directory listing | IG none | email none | HubSpot 382295333564"
+ },
+ "ia-lowells-auto-service-waterloo": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | auto repair | no site or bad site: no website, no Facebook page found, no hours on Google (hours only on fence sign) | IG none | email none | HubSpot 381420194520"
+ },
+ "ia-pampered-pup-grooming-studio-cedar-falls": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61579610596271",
+  "note": "GET URBAN PROSPECT 2026-12-22 | pet groomer | no site or bad site: no website on Google listing or Facebook | IG none | email none | HubSpot 382332238522"
  }
 }
