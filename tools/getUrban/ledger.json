@@ -1870,5 +1870,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382332250869
+  },
+  "3193778350": {
+    "name": "Master Auto Repair & Tire",
+    "slug": "ia-master-auto-repair-and-tire-marion",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227501758
+  },
+  "3195510331": {
+    "name": "My Mom's Bakery",
+    "slug": "ia-my-moms-bakery-ely",
+    "vertical": "bakery",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428180710
+  },
+  "3193623542": {
+    "name": "Walton's Auto Sales",
+    "slug": "ia-waltons-auto-sales-cedar-rapids",
+    "vertical": "auto detailing / used cars",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332253909
+  },
+  "3199814022": {
+    "name": "Functional Grooming Patterns",
+    "slug": "ia-functional-grooming-patterns-marion",
+    "vertical": "pet groomer",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332253910
+  },
+  "3193653389": {
+    "name": "Lefty's Tattoo and Body Piercing",
+    "slug": "ia-leftys-tattoo-and-body-piercing-cedar-rapids",
+    "vertical": "tattoo/piercing",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382332253911
   }
 }
