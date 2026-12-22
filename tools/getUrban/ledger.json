@@ -1910,5 +1910,45 @@
     "date": "2026-12-22",
     "site": "bad site",
     "hubspot": 382332253911
+  },
+  "3192321881": {
+    "name": "Butler & Son's Barber Shop",
+    "slug": "ia-butler-and-sons-barber-shop-waterloo",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382227504868
+  },
+  "3195536241": {
+    "name": "Core Family Chiropractic",
+    "slug": "ia-core-family-chiropractic-cedar-falls",
+    "vertical": "chiropractor/wellness",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227504869
+  },
+  "3192773288": {
+    "name": "Coffman's Body Shop",
+    "slug": "ia-coffmans-body-shop-cedar-falls",
+    "vertical": "auto body/collision",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332257003
+  },
+  "3195048226": {
+    "name": "A&D Auto Sales",
+    "slug": "ia-a-and-d-auto-sales-waterloo",
+    "vertical": "car dealerships",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429598907
+  },
+  "3194062470": {
+    "name": "Picture Pawfect Grooming Salon",
+    "slug": "ia-picture-pawfect-grooming-salon-waterloo",
+    "vertical": "pet groomer",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225415867
   }
 }
