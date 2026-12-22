@@ -903,3 +903,11 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Skipped as in outreach without spending a screen: Conner Cuts (warm, link sent 2026-12-16), North Park Heating (touch 3 sent 2026-12-16). Skipped as already known has-site: Van't Hof Concrete, Midwest Home Improvements, Johnson Tree Care.
 - bbb.org showed a "Just a moment" bot check in Chrome and was left alone, so the three BBB reviews on the Fox's record were not read. The page states only that they exist.
 - **A `.ledger div` style rule also hits the `.wrap` div inside it.** Scope strips like that to `.wrap>div` or the first cell loses its left gutter.
+
+## 2026-12-22 nightly: enriched 0, built 3 (3 spec GOLD). NOT pushed: enrich_audit fails on main
+- Built ia-bryant-tree-service-mason-city, il-cavemans-tree-service-oakwood and ia-green-tree-care-polk-city, all from a Google Maps no-website scan ("tree service near" Mason City IA, Danville IL, Ottumwa IA). Two of the three print a domain on their own banner that does not resolve.
+- Ad Library "concrete free estimate Iowa" skipped: Hensley Concrete Coatings, Old Cap Coatings (Iowa City) and Top Tier Construction (toptierconstructionllc.org) all have working current sites. Concrete PolyFix, Ramrock Coatings and C2 Creative Concrete link their own domain. Des Moines Concrete Leveling and Repair: no phone, no reviews, too thin. Hyperion Construction already known.
+- Pool screened, not built: Kuppinger Concrete (5 reviews, Street View), LeRoy Morford Construction (5 reviews, one building photo), T A Services (unclaimed, 1 review), Reuther Construction (no listing by the name).
+- Enrichment screened, none qualified: RJS Snowplowing (temporarily closed), Tobin Bros, A-1 Pest Control, Klunck Masonry.
+- **Chrome blocks a second automatic download from facebook.com.** What worked: the built-in pane logged out prints full-size fbcdn and lh3 URLs, which curl downloads.
+- Unscreened leads from tonight's scan: A-1 Bowers Tree Services (4.6/16), Carlson Tree Services (4.3/19) near Danville IL, Family Roots Tree and Land Management (5.0/12) near Ottumwa.

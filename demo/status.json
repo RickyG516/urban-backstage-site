@@ -1815,7 +1815,7 @@
  "il-rjs-snowplowing-uv80je": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | NIGHTLY 2026-12-22 SCREEN: Google listing is marked Temporarily closed. Confirm before dialling.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1934,7 +1934,7 @@
  "il-tobin-bros-peoria": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-08 (company 338725414604) | no website: tobinbrothers.com loaded live in browser 2026-08-08 -> Chrome error page, domain owned but serves nothing; tobinbros.com no A record; CIB AGC website field = literal 'http://NULL' | no FB found, PHONE ONLY | revenue proof: 63 years, started 1963-01-01, BBB file since 1985, CIB AGC + MIMCA member, own fax line | phone from BBB, matched by CIB AGC + Blue Book | alt (309) 208-6124 | DO NOT RAISE: don't say 'no website' - they own the domain, lead with 'it's sitting empty'; zero reviews; entity/IDPH licence unverified (IL SOS + IDFPR are CAPTCHA-gated)",
+  "note": "in HubSpot 2026-08-08 (company 338725414604) | no website: tobinbrothers.com loaded live in browser 2026-08-08 -> Chrome error page, domain owned but serves nothing; tobinbros.com no A record; CIB AGC website field = literal 'http://NULL' | no FB found, PHONE ONLY | revenue proof: 63 years, started 1963-01-01, BBB file since 1985, CIB AGC + MIMCA member, own fax line | phone from BBB, matched by CIB AGC + Blue Book | alt (309) 208-6124 | DO NOT RAISE: don't say 'no website' - they own the domain, lead with 'it's sitting empty'; zero reviews; entity/IDPH licence unverified (IL SOS + IDFPR are CAPTCHA-gated) | NIGHTLY 2026-12-22 SCREEN: Google listing \"Tobin Brothers Mechanical\", (309) 685-7641, is unclaimed with no photos. Stays BASE.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2129,7 +2129,7 @@
  "wi-a1-pest-control-aslkvp": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | NIGHTLY 2026-12-22 SCREEN: Google listing matches (608) 781-1507; no reviews, Street View only. Stays BASE.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2402,7 +2402,7 @@
  "wi-klunck-masonry-sheboygan": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-28 (company 342484270787 - PRE-EXISTING record created 2026-08-28 with a COMPLETELY EMPTY description, repaired in place this run, not duplicated; the 1 AM pool builder re-added this business as a fresh candidate the same night, so its HubSpot dedupe gave a false negative) | No-website VERIFIED 2026-09-28, search+fetch only - NO BROWSER on this unattended run. (1) BBB profile carries no 'Visit Website' element (live profile HTML fetched by the pool builder at add time, same day). (2) PLAIN WebSearch of name + city + owner surfaced only Nextdoor, D&B, Yelp, YellowPages, BuildZoom, amfibi, sheboyganlife.com, chamberofcommerce.com and all-contractors.com - no first-party domain. (3) UNSCOPED search on the bare domain string klunckmasonry.com returned ZERO links to that domain. Strongest corroboration: the published contact email is klunckmasonry@yahoo.com, which is what a business with no domain uses. Confidence HIGH. Owner Jim Klunck per BBB Business Management plus Nextdoor, Yelp and chamberofcommerce.com. REVENUE PROOF: 3.9 stars from 8 reviewers across Yelp and aggregators - real review volume; approx 2-5 staff per directories; listed on thebluebook.com as a commercial subcontractor, i.e. GCs hire them; published trade hours Mon-Fri 7:00 AM - 5:00 PM; fixed street address at 2704 S 18th St. CALL WARNINGS: UNRESOLVED FOUNDING-YEAR CONFLICT - chamberofcommerce.com says 'Since 1978', other directories say ~1991, and the BBB file was opened 1998 with no start date printed. Do NOT state a founding year or a years-in-business number. BBB profile is thin and Not Rated, so 'still trading' rests on the reviews, the Blue Book listing and the published hours, not on BBB.",
+  "note": "in HubSpot 2026-09-28 (company 342484270787 - PRE-EXISTING record created 2026-08-28 with a COMPLETELY EMPTY description, repaired in place this run, not duplicated; the 1 AM pool builder re-added this business as a fresh candidate the same night, so its HubSpot dedupe gave a false negative) | No-website VERIFIED 2026-09-28, search+fetch only - NO BROWSER on this unattended run. (1) BBB profile carries no 'Visit Website' element (live profile HTML fetched by the pool builder at add time, same day). (2) PLAIN WebSearch of name + city + owner surfaced only Nextdoor, D&B, Yelp, YellowPages, BuildZoom, amfibi, sheboyganlife.com, chamberofcommerce.com and all-contractors.com - no first-party domain. (3) UNSCOPED search on the bare domain string klunckmasonry.com returned ZERO links to that domain. Strongest corroboration: the published contact email is klunckmasonry@yahoo.com, which is what a business with no domain uses. Confidence HIGH. Owner Jim Klunck per BBB Business Management plus Nextdoor, Yelp and chamberofcommerce.com. REVENUE PROOF: 3.9 stars from 8 reviewers across Yelp and aggregators - real review volume; approx 2-5 staff per directories; listed on thebluebook.com as a commercial subcontractor, i.e. GCs hire them; published trade hours Mon-Fri 7:00 AM - 5:00 PM; fixed street address at 2704 S 18th St. CALL WARNINGS: UNRESOLVED FOUNDING-YEAR CONFLICT - chamberofcommerce.com says 'Since 1978', other directories say ~1991, and the BBB file was opened 1998 with no start date printed. Do NOT state a founding year or a years-in-business number. BBB profile is thin and Not Rated, so 'still trading' rests on the reviews, the Blue Book listing and the published hours, not on BBB. | NIGHTLY 2026-12-22 SCREEN: no Google listing by the name. Stays BASE.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -5199,6 +5199,30 @@
   "channel": "phone",
   "fb": "",
   "note": "in HubSpot (company 381853264584, contact 626907744957 'Brett', both created 2026-12-21) | SOURCE: Google Maps no-website scan 'landscaping near Quincy IL' 2026-12-21. Built 2026-12-21 spec mockup, BRONZE. IDENTITY: Google listing 'Brett's Lawn Care', (217) 440-0574, Quincy IL, 5.0 from 9, no Website button; brettslawncare.com and brettslawncarequincy.com do not answer. REAL: 6 photos from the Google listing; 3 verbatim Google reviews (Braylynn H, Sarah Kamphaus, Noah Federoff). No logo, name shown as a wordmark. Facebook page search not run for this one. DO NOT SAY: licensed, insured, years in business, prices.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-bryant-tree-service-mason-city": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/Bryanttreeservices",
+  "note": "NIGHTLY 2026-12-22 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Mason City, IA\". IDENTITY: Google listing and Facebook page both (641) 530-5203, 1055 15th St SW. No Website button; bryanttreeservice.com is a GoDaddy for-sale page. PHOTOS: 5 from the Facebook Photos tab (of 50); Google checked, owner gallery holds only the banner. LOGO: Facebook profile mark. REVIEWS: 3 Google, verbatim (4.9 from 22). First name Ryan comes from a review, confirm.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-cavemans-tree-service-oakwood": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/CavemansTreeService",
+  "note": "NIGHTLY 2026-12-22 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Danville, IL\". IDENTITY: Google listing and Facebook page both (217) 304-7840, Oakwood IL. Their Facebook and banner name cavemanstreeservice.com, which does not resolve. PHOTOS: 7 from the Google listing (owner gallery plus customer uploads; at least one is by reviewer Brett Taflinger, 5 stars). Uploader not checked per photo. Facebook checked: mostly logos. LOGO: Facebook round mark. REVIEWS: 3 Google, verbatim (4.8 from 42).",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-green-tree-care-polk-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "NIGHTLY 2026-12-22 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Ottumwa, IA\". IDENTITY: Google listing (515) 402-8390, 613 Stippich St, Polk City. No Website button; greentreecarellc.com (printed on their banner) does not resolve. Facebook searched, no matching page. PHOTOS: 6 from the Google listing plus the banner logo; uploader not checked per photo. REVIEWS: 3 Google, verbatim (5.0 from 31). First name Matt from reviews.",
   "photos": "real",
   "ready": true,
   "stage": "none"
