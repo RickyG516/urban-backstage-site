@@ -1950,5 +1950,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382225415867
+  },
+  "5152321863": {
+    "name": "Magic Mufflers & Brakes",
+    "slug": "ia-magic-mufflers-and-brakes-ames",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420215008
+  },
+  "5152922113": {
+    "name": "K2 Collision Center",
+    "slug": "ia-k2-collision-center-ames",
+    "vertical": "auto body/collision",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854701279
+  },
+  "5152921667": {
+    "name": "All Cuts Barber Shop",
+    "slug": "ia-all-cuts-barber-shop-ames",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225417951
+  },
+  "5152234545": {
+    "name": "All Day Tattoo and Art Studio",
+    "slug": "ia-all-day-tattoo-and-art-studio-ankeny",
+    "vertical": "tattoo/piercing",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382225417952
+  },
+  "5152320080": {
+    "name": "Ames Silversmithing",
+    "slug": "ia-ames-silversmithing-ames",
+    "vertical": "jewelry",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420215009
   }
 }
