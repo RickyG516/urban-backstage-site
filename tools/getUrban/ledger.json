@@ -1638,5 +1638,45 @@
     "date": "2026-12-20",
     "site": "no site",
     "hubspot": 381851133645
+  },
+  "5638759300": {
+    "name": "Meisch Chiropractic & Acupuncture",
+    "slug": "ia-meisch-chiropractic-acupuncture-dyersville",
+    "vertical": "chiropractors/wellness",
+    "date": "2026-12-21",
+    "site": "bad site",
+    "hubspot": 381420116706
+  },
+  "5635878989": {
+    "name": "Wags 2 Wiggles",
+    "slug": "ia-wags-2-wiggles-dubuque",
+    "vertical": "pet groomer",
+    "date": "2026-12-21",
+    "site": "facebook only",
+    "hubspot": 382226702068
+  },
+  "5635992989": {
+    "name": "Club Pawsh Grooming",
+    "slug": "ia-club-pawsh-grooming-dubuque",
+    "vertical": "pet groomer",
+    "date": "2026-12-21",
+    "site": "booking-only link",
+    "hubspot": 381428082400
+  },
+  "5638756355": {
+    "name": "Big Wheels Repair / Jones Transport LLC",
+    "slug": "ia-big-wheels-repair-dyersville",
+    "vertical": "auto repair",
+    "date": "2026-12-21",
+    "site": "no site",
+    "hubspot": 381428082401
+  },
+  "5633070329": {
+    "name": "Hadley's Boutique",
+    "slug": "ia-hadleys-boutique-dubuque",
+    "vertical": "boutique",
+    "date": "2026-12-21",
+    "site": "no site",
+    "hubspot": 382227411667
   }
 }

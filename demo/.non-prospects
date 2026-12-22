@@ -222,3 +222,8 @@ il-jimmys-pub-east-dubuque   # Get Urban restaurants/cafes/bars, not a trade con
 il-salon-150-east-dubuque   # Get Urban salons/barbers/spas, not a trade contractor
 il-r-place-east-dubuque   # Get Urban restaurants/cafes/bars, not a trade contractor
 ia-the-english-pub-dyersville   # Get Urban restaurants/cafes/bars, not a trade contractor
+ia-meisch-chiropractic-acupuncture-dyersville   # Get Urban chiropractors/wellness, not a trade contractor
+ia-wags-2-wiggles-dubuque   # Get Urban pet groomer, not a trade contractor
+ia-club-pawsh-grooming-dubuque   # Get Urban pet groomer, not a trade contractor
+ia-big-wheels-repair-dyersville   # Get Urban auto repair, not a trade contractor
+ia-hadleys-boutique-dubuque   # Get Urban boutique, not a trade contractor

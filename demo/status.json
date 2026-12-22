@@ -5144,5 +5144,30 @@
   "channel": "phone",
   "fb": "",
   "note": "GET URBAN PROSPECT 2026-12-20 | restaurants/cafes/bars | no site: no website on Google listing | IG none | email none | HubSpot 381851133645"
+ },
+ "ia-meisch-chiropractic-acupuncture-dyersville": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100028153579375",
+  "note": "GET URBAN PROSPECT 2026-12-21 | chiropractors/wellness | bad site: no website on Google listing; FB links meischchiro.com, which redirects to a parked /lander page | IG none | email none | HubSpot 381420116706"
+ },
+ "ia-wags-2-wiggles-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/Wags2Wiggles/",
+  "note": "GET URBAN PROSPECT 2026-12-21 | pet groomer | bad site: Google listing website is Facebook only | IG none | email none | HubSpot 382226702068"
+ },
+ "ia-club-pawsh-grooming-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/Clubpawshgrooming",
+  "note": "GET URBAN PROSPECT 2026-12-21 | pet groomer | bad site: Google listing links only to a myonlineappointment.com booking page (FB featured post says not accepting new clients) | IG none | email none | HubSpot 381428082400"
+ },
+ "ia-big-wheels-repair-dyersville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-21 | auto repair | no site: no website on Google listing, no FB page found | IG none | email none | HubSpot 381428082401"
+ },
+ "ia-hadleys-boutique-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61595454088366",
+  "note": "GET URBAN PROSPECT 2026-12-21 | boutique | no site: no website on Google listing; FB links only a square.site store | IG none | email none | HubSpot 382227411667"
  }
 }
