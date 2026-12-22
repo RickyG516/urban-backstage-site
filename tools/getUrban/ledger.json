@@ -2270,5 +2270,45 @@
     "date": "2026-12-22",
     "site": "bad site",
     "hubspot": 381429629646
+  },
+  "8152331214": {
+    "name": "Mort's Bar & Grill",
+    "slug": "il-morts-bar-and-grill-freeport",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225447639
+  },
+  "8152324759": {
+    "name": "The Cookie Jar",
+    "slug": "il-the-cookie-jar-freeport",
+    "vertical": "bakery",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382227534541
+  },
+  "8156680136": {
+    "name": "6 Finger Tattoo",
+    "slug": "il-6-finger-tattoo-rockford",
+    "vertical": "tattoo/piercing",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226828009
+  },
+  "8153230751": {
+    "name": "Jazzy Fades",
+    "slug": "il-jazzy-fades-belvidere",
+    "vertical": "salons/barbers",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381428215518
+  },
+  "8156368459": {
+    "name": "C&A Auto Services",
+    "slug": "il-c-and-a-auto-services-loves-park",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226828010
   }
 }
