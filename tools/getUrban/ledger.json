@@ -2590,5 +2590,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382332307179
+  },
+  "6088826457": {
+    "name": "Evansville Oil Pros",
+    "slug": "wi-evansville-oil-pros-evansville",
+    "vertical": "oil change and auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227555002
+  },
+  "6088826620": {
+    "name": "Evansville Barber Shop",
+    "slug": "wi-evansville-barber-shop-evansville",
+    "vertical": "barber shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428236019
+  },
+  "6088821248": {
+    "name": "Allen Creek CoffeeHouse",
+    "slug": "wi-allen-creek-coffeehouse-evansville",
+    "vertical": "coffee shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225469169
+  },
+  "6088821500": {
+    "name": "A&R Automotive LLC",
+    "slug": "wi-a-and-r-automotive-evansville",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225469170
+  },
+  "6082052248": {
+    "name": "Viking Auto (Eli's Automotive)",
+    "slug": "wi-viking-auto-stoughton",
+    "vertical": "auto repair and used car sales",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225469171
   }
 }
