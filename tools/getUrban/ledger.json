@@ -2838,5 +2838,45 @@
     "date": "2026-12-22",
     "site": "bad site",
     "hubspot": 382332316376
+  },
+  "9203422915": {
+    "name": "Nails to Tails Pet Grooming",
+    "slug": "wi-nails-to-tails-pet-grooming-watertown",
+    "vertical": "dog groomer",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226858697
+  },
+  "9202627302": {
+    "name": "A Hair Off Main",
+    "slug": "wi-a-hair-off-main-watertown",
+    "vertical": "hair salon",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227565264
+  },
+  "9203902221": {
+    "name": "Evolution Ink",
+    "slug": "wi-evolution-ink-watertown",
+    "vertical": "tattoo shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420272349
+  },
+  "4142320605": {
+    "name": "Romeo's Roses Floral Design",
+    "slug": "wi-romeos-roses-floral-design-elkhorn",
+    "vertical": "florist",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382226858698
+  },
+  "9203902227": {
+    "name": "KC Automotive",
+    "slug": "wi-kc-automotive-watertown",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332317408
   }
 }
