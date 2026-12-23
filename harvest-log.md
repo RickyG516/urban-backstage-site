@@ -924,3 +924,10 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **A zoom with save_to_disk lands in the cloud container** under /tmp/claude-chrome-screenshots-*, so no Downloads staging is needed. The Chrome viewport was 1536x639, so a hero saves at 1136x639 (1420x799 at the 1.25 device ratio), not 1200x675.
 - **Maps does not find a listing by phone number alone** from this Chrome profile (the map opens on the wrong continent). Search name plus town, then read the phone off the place panel; it prints as +1 xxx-xxx-xxxx.
 - window.name survives navigation in the tab, so a screening helper stored there can be re-run with eval after each Maps search.
+
+## 2026-12-23 nightly: enriched 0, built 3 (3 spec GOLD), screened 11 for enrichment
+- Built tree-service-greener-tree-care-hannibal, ia-warland-tree-service-fort-dodge and ia-gould-tree-milling-humboldt, all from Google Maps no-website scans ("tree service near" Fort Dodge IA and Quincy IL). Source A first: "siding Iowa" (~76 ads) was almost all businesses with their own domain. The pool, Source 2 and Source 3 were not worked (target met).
+- **Read the lettering on every truck.** One photo in Gould's own gallery is a Ground Workz Tree Service truck (Winterset) that prints Gould's number next to the name Tannor. Rejected from the page and flagged in status.json.
+- **Photo download that worked in Claude in Chrome:** on the Maps tab, fetch the lh3 URLs at =w1600-h1600-k-no, join the blobs into one file with the byte sizes in its name, click one a[download]. One download per page load, several in a night, no prompt. Keep the helper in sessionStorage and eval it after each navigation.
+- Enrichment screens, none qualified (notes in status.json): Winegar, Rabalais, Widick, Woodhouse & Lee, Kuehl, P & K Termite, KVI, B & Sons, All-Wall, Borer, Don's Concrete.
+- Unused leads from tonight's scans, no Website button: Estlund Contracting (Fort Dodge, 5.0/20, (515) 745-4374), Hart's Tree Service (Clinton IA, 4.4/13), Cravatta's Tree Service (Clinton IA, 5.0/11).

@@ -153,7 +153,7 @@
  "ia-borer-contracting-5z7f1y": {
   "channel": "phone",
   "fb": "",
-  "note": "no FB page exists | FB searched, no confident match | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "no FB page exists | FB searched, no confident match | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -618,7 +618,7 @@
  "ia-kuehl-painting-decorating-5oy56m": {
   "channel": "phone",
   "fb": "",
-  "note": "Yelp, Manta, YellowPages, BuildZoom present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "Yelp, Manta, YellowPages, BuildZoom present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -905,7 +905,7 @@
  "ia-pk-termite-control-yoilo8": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: Maps returns P & K Pest Control, Sheldon IA, (712) 324-4656, pkpest.com, 3.7/3 - fails city+phone gate; if it IS the same family business it has a website. Re-qualify.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: Maps returns P & K Pest Control, Sheldon IA, (712) 324-4656, pkpest.com, 3.7/3 - fails city+phone gate; if it IS the same family business it has a website. Re-qualify. | 2026-12-23 enrichment screen (Maps): identity-unclear: only P and K Pest Control namesakes, not matched.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -950,7 +950,7 @@
  "ia-rabalais-electric-1nc4aj": {
   "channel": "phone",
   "fb": "",
-  "note": "whodoyou, OpenCorporates, BuildZoom, D&B present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "whodoyou, OpenCorporates, BuildZoom, D&B present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1201,7 +1201,7 @@
  "ia-widick-roofing-construction-jakbn0": {
   "channel": "unknown",
   "fb": "",
-  "note": "",
+  "note": "2026-12-23 enrichment screen (Maps): identity-unclear: listing phone (515) 832-2056 differs from the page (515) 297-1077; unclaimed, no By owner photos.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1209,7 +1209,7 @@
  "ia-winegar-plumbing-h4kq7m": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-05 (company 344298319580) | contact 546984198882 Craig Winegar | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: winegarplumbing.com and www both fail to resolve, BBB renders no 'Visit Website' button | owner Craig Winegar President (Matt VP, Wendy Sec/Treas) from BBB | revenue proof: 34 yrs (started 11/1/1991), Corporation inc 2012, ~4 staff, ~$288.9K est revenue, Craig holds 4 Iowa licences incl hydronics | phone (563) 652-4202 from BBB (pool row had 528-0552 which is a wrong digit; BBB alt is 528-0554) | PHONE ONLY | WARNING: winegarandsonplumbing.com is an unrelated MARYLAND namesake, verified in Chrome - never reference it",
+  "note": "in HubSpot 2026-09-05 (company 344298319580) | contact 546984198882 Craig Winegar | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: winegarplumbing.com and www both fail to resolve, BBB renders no 'Visit Website' button | owner Craig Winegar President (Matt VP, Wendy Sec/Treas) from BBB | revenue proof: 34 yrs (started 11/1/1991), Corporation inc 2012, ~4 staff, ~$288.9K est revenue, Craig holds 4 Iowa licences incl hydronics | phone (563) 652-4202 from BBB (pool row had 528-0552 which is a wrong digit; BBB alt is 528-0554) | PHONE ONLY | WARNING: winegarandsonplumbing.com is an unrelated MARYLAND namesake, verified in Chrome - never reference it | 2026-12-23 enrichment screen (Maps): no listing under the name (Maps offers Wells Heating).",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1217,7 +1217,7 @@
  "ia-woodhouse-lee-concrete-t8rv2c": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-05 (company 344303723218) | contact 547137643240 Tom Woodhouse | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: woodhouseandlee.com, woodhouselee.com and woodhouseandleeconstruction.com all fail to resolve, BBB renders no 'Visit Website' button; only web presence is a Thryv/localsearch.com rented template | owner Tom Woodhouse President (Mary VP) from BBB | revenue proof: 43 yrs (started 1/1/1983), Corporation inc 1986, BBB A+ accredited since 9/2/2002, commercial + residential + snow removal | phone (515) 989-3893 from BBB/Yelp | PHONE ONLY | HOOK: the Thryv page carries 515-809-0634, a DIFFERENT number than their real one",
+  "note": "in HubSpot 2026-09-05 (company 344303723218) | contact 547137643240 Tom Woodhouse | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: woodhouseandlee.com, woodhouselee.com and woodhouseandleeconstruction.com all fail to resolve, BBB renders no 'Visit Website' button; only web presence is a Thryv/localsearch.com rented template | owner Tom Woodhouse President (Mary VP) from BBB | revenue proof: 43 yrs (started 1/1/1983), Corporation inc 1986, BBB A+ accredited since 9/2/2002, commercial + residential + snow removal | phone (515) 989-3893 from BBB/Yelp | PHONE ONLY | HOOK: the Thryv page carries 515-809-0634, a DIFFERENT number than their real one | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name (Maps offers Woodhouse Concrete Services).",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1259,7 +1259,7 @@
  "il-all-wall-coatings-armstrong": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-17 (company 347242723022) | contact 553902872264 (Robert Ellett, Owner) | NO-WEBSITE FINDING: verified 2026-09-17 without a browser (none available on this scheduled run): (1) the CIB AGC member profile has NO website line at all, where every other profile on that source that has a site prints a clickable URL under phone/fax; (2) the profile's contact email is a protonmail.com address rather than a company domain; (3) domain-scoped WebSearch on allwallcoatings.com, all-wallcoatings.com and allwallcoatingsllc.com each returned ZERO links - every result for this business is a third-party directory (Blue Book, D&B, Yahoo Local, NAPC, G2X GovCon). Confidence HIGH. | REVENUE: commercial and industrial contractor, not residential side work. Service-Disabled Veteran-Owned Small Business with a federal contracting registration (UEI UTMFLLEFJMV3). Owner Robert Ellett has been IUPAT since 1993. Member of Central Illinois Builders of AGC. Listed in The Blue Book network since 2021. 3343 Gifford Ave, Armstrong IL - ZIP not independently verified, left blank in HubSpot on purpose. | PHONE ONLY - no Facebook page found.",
+  "note": "in HubSpot 2026-09-17 (company 347242723022) | contact 553902872264 (Robert Ellett, Owner) | NO-WEBSITE FINDING: verified 2026-09-17 without a browser (none available on this scheduled run): (1) the CIB AGC member profile has NO website line at all, where every other profile on that source that has a site prints a clickable URL under phone/fax; (2) the profile's contact email is a protonmail.com address rather than a company domain; (3) domain-scoped WebSearch on allwallcoatings.com, all-wallcoatings.com and allwallcoatingsllc.com each returned ZERO links - every result for this business is a third-party directory (Blue Book, D&B, Yahoo Local, NAPC, G2X GovCon). Confidence HIGH. | REVENUE: commercial and industrial contractor, not residential side work. Service-Disabled Veteran-Owned Small Business with a federal contracting registration (UEI UTMFLLEFJMV3). Owner Robert Ellett has been IUPAT since 1993. Member of Central Illinois Builders of AGC. Listed in The Blue Book network since 2021. 3343 Gifford Ave, Armstrong IL - ZIP not independently verified, left blank in HubSpot on purpose. | PHONE ONLY - no Facebook page found. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name (Maps offers Armor Shield, a different company).",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1291,7 +1291,7 @@
  "il-b-and-sons-lawncare-peoria": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-04 | ZERO digital footprint - no site, no FB, no email | strong pitch angle | owner single-sourced to BBB",
+  "note": "in HubSpot 2026-08-04 | ZERO digital footprint - no site, no FB, no email | strong pitch angle | owner single-sourced to BBB | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1650,7 +1650,7 @@
  "il-kvi-electrical-eureka": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-21 (company 347814818497) | contact 555793485551 (Scott McKnight, President) | NO-WEBSITE VERIFIED 2026-09-21 by the TWO-TEST method, NO BROWSER on this unattended run: (1) plain WebSearch 'KVI Inc Eureka Illinois electrical contractor' returned zero first-party domains - only Dun & Bradstreet, an Illinois Commerce Commission docket PDF, betterbuiltci.com, the westcentralbtc.org IBEW directory PDF, buzzfile, ezlocal and cylex; (2) domain-scoped WebSearch across kviinc.com / kvi-inc.com / kvielectric.com / kviinc.net returned ZERO links. Original signal: no website line in the IBEW Local 34 Commercial & Industrial listing while neighbouring entries print one. Confidence HIGH. | REVENUE PROOF STRONG: D&B models ~$629,293 annual revenue at ~6 employees, ~14 yrs in electrical work; IBEW signatory listed in BOTH the Local 34 (Peoria) and Local 16 contractor directories, so manpower scales through the hall; on record in Illinois Commerce Commission docket P2023-0432, i.e. utility-side work. | CALL WARNING: this is an INDUSTRIAL buyer, not residential - the lead-gen pitch will not land; the value is bid-shortlist credibility and recruiting. NEVER quote the $629K D&B figure back to him, it is a modelled estimate not filed accounts. One aggregator (ezlocal) miscategorises KVI as a 'Manufacturer' - do not open with that frame. No Facebook page - phone only.",
+  "note": "in HubSpot 2026-09-21 (company 347814818497) | contact 555793485551 (Scott McKnight, President) | NO-WEBSITE VERIFIED 2026-09-21 by the TWO-TEST method, NO BROWSER on this unattended run: (1) plain WebSearch 'KVI Inc Eureka Illinois electrical contractor' returned zero first-party domains - only Dun & Bradstreet, an Illinois Commerce Commission docket PDF, betterbuiltci.com, the westcentralbtc.org IBEW directory PDF, buzzfile, ezlocal and cylex; (2) domain-scoped WebSearch across kviinc.com / kvi-inc.com / kvielectric.com / kviinc.net returned ZERO links. Original signal: no website line in the IBEW Local 34 Commercial & Industrial listing while neighbouring entries print one. Confidence HIGH. | REVENUE PROOF STRONG: D&B models ~$629,293 annual revenue at ~6 employees, ~14 yrs in electrical work; IBEW signatory listed in BOTH the Local 34 (Peoria) and Local 16 contractor directories, so manpower scales through the hall; on record in Illinois Commerce Commission docket P2023-0432, i.e. utility-side work. | CALL WARNING: this is an INDUSTRIAL buyer, not residential - the lead-gen pitch will not land; the value is bid-shortlist credibility and recruiting. NEVER quote the $629K D&B figure back to him, it is a modelled estimate not filed accounts. One aggregator (ezlocal) miscategorises KVI as a 'Manufacturer' - do not open with that frame. No Facebook page - phone only. | 2026-12-23 enrichment screen (Maps): no photos: listing phone matches, no By owner tab, no rating.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2313,7 +2313,7 @@
  "wi-dons-concrete-racine": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-24 (company 348402992847) | No-website VERIFIED 2026-09-24 by the two-test method, re-run on top of the 2026-09-23 pool verification - no browser on this unattended run. (1) Plain WebSearch \"Don's Concrete\" Racine WI Babington concrete sawing returned only BBB, two FMCSA-data aggregators (bubba.ai, newbizbot.ai) and HomeAdvisor category pages - no owned domain. (2) Domain-scoped WebSearch on donsconcrete.com, donsconcreteinc.com and donsconcretewi.com returned ZERO links. (3) The BBB profile carries no Visit Website button. Confidence HIGH. Owner Don (Donald William) Babington per BBB Business Management, corroborated by the FMCSA carrier record registered to DONALD WILLIAM BABINGTON dba Don's Concrete Inc; Tara Babington also listed as an officer. REVENUE PROOF - strongest in this batch: started 5/1/2008 (18 years), incorporated, ACTIVE registered motor carrier USDOT #1879517 running his own trucks, BBB A+, and he does both concrete sawing and flatwork where most crews sub the sawing out. Address 1820 Blake Ave, Racine WI 53404. CALL WARNINGS: Don's Concrete & Snow Removal in Eau Claire WI is a different company; he is A+ but NOT BBB-accredited. No Facebook page found - phone only.",
+  "note": "in HubSpot 2026-09-24 (company 348402992847) | No-website VERIFIED 2026-09-24 by the two-test method, re-run on top of the 2026-09-23 pool verification - no browser on this unattended run. (1) Plain WebSearch \"Don's Concrete\" Racine WI Babington concrete sawing returned only BBB, two FMCSA-data aggregators (bubba.ai, newbizbot.ai) and HomeAdvisor category pages - no owned domain. (2) Domain-scoped WebSearch on donsconcrete.com, donsconcreteinc.com and donsconcretewi.com returned ZERO links. (3) The BBB profile carries no Visit Website button. Confidence HIGH. Owner Don (Donald William) Babington per BBB Business Management, corroborated by the FMCSA carrier record registered to DONALD WILLIAM BABINGTON dba Don's Concrete Inc; Tara Babington also listed as an officer. REVENUE PROOF - strongest in this batch: started 5/1/2008 (18 years), incorporated, ACTIVE registered motor carrier USDOT #1879517 running his own trucks, BBB A+, and he does both concrete sawing and flatwork where most crews sub the sawing out. Address 1820 Blake Ave, Racine WI 53404. CALL WARNINGS: Don's Concrete & Snow Removal in Eau Claire WI is a different company; he is A+ but NOT BBB-accredited. No Facebook page found - phone only. | 2026-12-23 enrichment screen (Maps): identity-unclear: the only Don's Concrete listing is (715) 839-8390, not the page phone.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
