@@ -2798,5 +2798,45 @@
     "date": "2026-12-22",
     "site": "bad site",
     "hubspot": 381854753529
+  },
+  "2624582336": {
+    "name": "Just Nails",
+    "slug": "wi-just-nails-whitewater",
+    "vertical": "nail salon",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381854755545
+  },
+  "2623095334": {
+    "name": "Camacho's Automotive Service",
+    "slug": "wi-camachos-automotive-service-whitewater",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226857664
+  },
+  "9206485100": {
+    "name": "Daydream Believer Books & Gifts",
+    "slug": "wi-daydream-believer-books-and-gifts-lake-mills",
+    "vertical": "bookstore, gift shop and coffee bar",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226857665
+  },
+  "9209447280": {
+    "name": "Bark of the Town",
+    "slug": "wi-bark-of-the-town-lake-mills",
+    "vertical": "dog groomer",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226857666
+  },
+  "9202220814": {
+    "name": "The Rockin' Blade Barbershop",
+    "slug": "wi-the-rockin-blade-barbershop-lake-mills",
+    "vertical": "barber shop",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382332316376
   }
 }
