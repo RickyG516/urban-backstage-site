@@ -2758,5 +2758,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382225473213
+  },
+  "6088689727": {
+    "name": "Cindy's Café",
+    "slug": "wi-cindys-cafe-milton",
+    "vertical": "breakfast and lunch cafe",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227562209
+  },
+  "6082892633": {
+    "name": "Indigo Salon and Suites",
+    "slug": "wi-indigo-salon-and-suites-milton",
+    "vertical": "hair and nail salon",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429658311
+  },
+  "9205684355": {
+    "name": "Jerry's Cake Corner",
+    "slug": "wi-jerrys-cake-corner-fort-atkinson",
+    "vertical": "cake bakery",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382332315325
+  },
+  "9206744360": {
+    "name": "Jefferson Barber Shop",
+    "slug": "wi-jefferson-barber-shop-jefferson",
+    "vertical": "barber shop",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382332315326
+  },
+  "9203977056": {
+    "name": "Lava Vintage Clothing",
+    "slug": "wi-lava-vintage-clothing-fort-atkinson",
+    "vertical": "vintage clothing boutique",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381854753529
   }
 }

@@ -6405,5 +6405,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-cindys-cafe-milton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | breakfast and lunch cafe | no site: no website on Google listing (5.0, 185 reviews) | IG none | email none | HubSpot 382227562209",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-indigo-salon-and-suites-milton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | hair and nail salon | no site: no website on Google listing (4.9, 33 reviews) | IG none | email none | HubSpot 381429658311",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-jerrys-cake-corner-fort-atkinson": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | cake bakery | bad site: free Wix subdomain jerryscakecorner.wixsite.com (4.9, 19 reviews) | IG none | email none | HubSpot 382332315325",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-jefferson-barber-shop-jefferson": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | barber shop | bad site: Google website link is the generic barbershops.net directory (4.8, 86 reviews) | IG none | email none | HubSpot 382332315326",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-lava-vintage-clothing-fort-atkinson": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | vintage clothing boutique | bad site: Instagram only (4.9, 10 reviews) | IG https://www.instagram.com/lavavintageclothing/ | email none | HubSpot 381854753529",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
