@@ -911,3 +911,16 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Enrichment screened, none qualified: RJS Snowplowing (temporarily closed), Tobin Bros, A-1 Pest Control, Klunck Masonry.
 - **Chrome blocks a second automatic download from facebook.com.** What worked: the built-in pane logged out prints full-size fbcdn and lh3 URLs, which curl downloads.
 - Unscreened leads from tonight's scan: A-1 Bowers Tree Services (4.6/16), Carlson Tree Services (4.3/19) near Danville IL, Family Roots Tree and Land Management (5.0/12) near Ottumwa.
+
+## 2026-12-22 mockup-enrichment: rebuilt 2, screened out 10
+- Rebuilt wi-jr-rogers-carpentry-plymouth (P45, dark walnut and cedar, full-bleed footbridge hero, wordmark). 6 of 8 By owner photos: cedar footbridge (hero), octagon ceiling, dark beam-grid ceiling, great room fireplace built-ins, curved cherry stair, arched glass doors. The 11-26 screen found no listing; one exists now under the exact LLC name with the matching 414 number. Photo 8 is a screenshot of a 2020 customer review, paraphrased on the page in place of Google reviews (there are none). Photo 6 is a phone shot of a printed page and was left out.
+- **The JR Rogers listing pins near Germantown, not Plymouth,** and one directory lists Germantown. The page keeps Plymouth from BBB. Flagged in the status note.
+- Rebuilt ia-asap-pest-control-w6nd3p (P46, LIGHT, navy and red sampled from the real logo, two stacked framed photos in the hero). 7 of 13 By owner photos: termite mud tubes on block walls and foundation corners, plus carpet jobs. Real oval logo from the listing. The mud tube explainer is the feature. Reviews are 6 to 8 years old, 4.4 from 7.
+- has-site (1): The Roofing Company, Dubuque. Listing links trc-dubuque.com and shows 563-495-8746, not the page phone.
+- no-photos (3): Bart Pals Construction (unclaimed, Facebook is the logo only), G.M. Sipes (3 owner photos, 2 are the logo), Dean's Light Box (unclaimed).
+- identity-unclear (5): Bentley Construction, AAA Roofing Wisconsin Dells, Benson's Heating (Maps returns the Florida company), Dan's Tree Service, Deutsch Tree and Timber.
+- dormant (1): Besco Electric, Oskaloosa. Google marks it Temporarily closed.
+- Skipped as already known has-site without a screen: Van't Hof Concrete, Midwest Home Improvements, Grind It Up.
+- **A zoom with save_to_disk lands in the cloud container** under /tmp/claude-chrome-screenshots-*, so no Downloads staging is needed. The Chrome viewport was 1536x639, so a hero saves at 1136x639 (1420x799 at the 1.25 device ratio), not 1200x675.
+- **Maps does not find a listing by phone number alone** from this Chrome profile (the map opens on the wrong continent). Search name plus town, then read the phone off the place panel; it prints as +1 xxx-xxx-xxxx.
+- window.name survives navigation in the tab, so a screening helper stored there can be re-run with eval after each Maps search.

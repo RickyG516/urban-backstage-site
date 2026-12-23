@@ -4,10 +4,35 @@
   "result": "identity-unclear",
   "note": "no Google listing; Maps returns ACG Construction, an Omaha company with a 402 number and its own site"
  },
+ "ia-action-plus-plumbing-h3v8nr": {
+  "date": "2026-12-18",
+  "result": "identity-unclear",
+  "note": "Maps search returned other plumbers only, no Action Plus listing in Bondurant"
+ },
+ "ia-asap-pest-control-w6nd3p": {
+  "date": "2026-12-22",
+  "result": "rebuilt",
+  "note": "P46 light, logo navy and red, stacked framed photos, 7 By owner photos, real logo"
+ },
  "ia-b-and-b-construction-manchester": {
   "date": "2026-12-10",
   "result": "no-photos",
   "note": "Google listing 'B & B Construction' (2996 Neon Rd, Oelwein address, (563) 518-1000 matches, 3.7 on 3) has no photos at all; no matching Facebook page; phone search found no site"
+ },
+ "ia-bart-pals-construction-masoncity": {
+  "date": "2026-12-22",
+  "result": "no-photos",
+  "note": "unclaimed listing Pals Construction, no By owner; Facebook page has the logo only"
+ },
+ "ia-bensons-heating-ac-eldon": {
+  "date": "2026-12-22",
+  "result": "identity-unclear",
+  "note": "Maps returns the Tallahassee FL Benson's (850 number, bensonshvac.com); no Eldon listing"
+ },
+ "ia-besco-electric-oskaloosa": {
+  "date": "2026-12-22",
+  "result": "dormant",
+  "note": "listing Besco Electric LLC, phone matches, marked Temporarily closed; 3 By owner photos"
  },
  "ia-better-home-improvements-bettendorf": {
   "date": "2026-12-10",
@@ -39,65 +64,50 @@
   "result": "identity-unclear",
   "note": "no Google listing for Bull West Design in Norwalk; Maps returns other businesses only"
  },
+ "ia-carpet-specialists-iowa-city": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name"
+ },
+ "ia-central-iowa-builders-jefferson": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name, no Facebook page"
+ },
  "ia-christner-concrete-k4m9tq": {
   "date": "2026-12-10",
   "result": "no-photos",
   "note": "Google listing ((319) 533-3038 matches, 5.0 on 1 review from 6 years ago) has one owner photo; Facebook shows a 'Christner Concrete' page in Cedar Rapids with 7 followers, not verified; phone search found no site"
+ },
+ "ia-crcb-concrete-iowa-city": {
+  "date": "2026-12-11",
+  "result": "has-site",
+  "note": "conco.pro: CRC&B merged into CONCO Concrete Constructors (found 2026-10-09, same phone). Facebook page matches and has about 30 job photos if Ricky wants a rebuild pitch"
  },
  "ia-cy-ment-construction-hubbard": {
   "date": "2026-12-10",
   "result": "identity-unclear",
   "note": "Google listing 'Cy-Ment Construction', 30585 H Ave, Hubbard, shows (641) 864-2462, not the page phone (515) 689-0792; unclaimed, 5.0 on 2, no photos"
  },
- "ia-redmond-roofing-dubuque": {
-  "date": "2026-12-10",
+ "ia-dans-tree-service-orange-city": {
+  "date": "2026-12-22",
   "result": "identity-unclear",
-  "note": "no Google listing under this name; Maps returns 'Dubuque Roof and Remodel', (563) 213-3466, 5.0 on 5, 8 owner photos. Different name and phone from the page ((563) 599-9466). Could be the same people under a new name: worth Ricky's eye"
+  "note": "no listing with (712) 395-1974; namesakes in other states only"
  },
- "ia-widick-roofing-construction-jakbn0": {
-  "date": "2026-12-10",
-  "result": "identity-unclear",
-  "note": "Google listing 'Widick Roofing & Construction Inc', Webster City, shows (515) 832-2056, not the page phone (515) 297-1077; unclaimed, no reviews, Street View only"
+ "ia-deans-light-box-waverly": {
+  "date": "2026-12-22",
+  "result": "no-photos",
+  "note": "unclaimed listing, phone matches, no By owner tab; no Facebook page on record"
  },
- "ia-eastern-iowa-masonry-cedar-rapids": {
-  "date": "2026-12-11",
+ "ia-demmer-mechanical-dyersville": {
+  "date": "2026-12-17",
   "result": "rebuilt",
-  "note": "7 owner photos from the business Facebook page (name, Cedar Rapids and phone match; no Google listing), wordmark, P27 light, no reviews section"
+  "note": "5 owner photos and the logo from the Facebook page (Google listing matches, no By owner tab), 2 paraphrased reviews, P40 light"
  },
- "ia-l-and-c-builders-new-hampton": {
-  "date": "2026-12-11",
-  "result": "no-photos",
-  "note": "Google listing 'LC Builders' (2303 150th St, phone matches) has no photos and no reviews"
- },
- "ia-mike-holmes-construction-qa70hw": {
-  "date": "2026-12-11",
-  "result": "no-photos",
-  "note": "Google listing matches (2368 110th St, Delmar, phone matches), unclaimed, 3.2 on 5, no owner photos"
- },
- "ia-palace-roofing-construction-q32rcy": {
-  "date": "2026-12-11",
-  "result": "no-photos",
-  "note": "Google listing matches (403 E 4th St, Clutier, phone matches), unclaimed, 3.0 on 4, Street View only"
- },
- "ia-ridge-view-roofing-hopkinton-z3k8fp": {
-  "date": "2026-12-11",
-  "result": "no-photos",
-  "note": "Google listing 'Ridgeview Roofing and Construction LLC' (2836 Quarter Rd, phone matches, 5.0 on 2) has no photos; no matching Facebook page"
- },
- "ia-hunt-construction-alburnett": {
-  "date": "2026-12-11",
-  "result": "no-photos",
-  "note": "no Google listing; Facebook page matches on phone and Alburnett address but holds one generic house photo and a text logo"
- },
- "ia-redoy-roofing-siding-bloomfield": {
-  "date": "2026-12-11",
-  "result": "no-photos",
-  "note": "Google listing matches (5.0 on 5) but has no By owner tab, reviewer photos only; Facebook page search found nothing"
- },
- "ia-crcb-concrete-iowa-city": {
-  "date": "2026-12-11",
-  "result": "has-site",
-  "note": "conco.pro: CRC&B merged into CONCO Concrete Constructors (found 2026-10-09, same phone). Facebook page matches and has about 30 job photos if Ricky wants a rebuild pitch"
+ "ia-deutsch-tree-timber-nashua": {
+  "date": "2026-12-22",
+  "result": "identity-unclear",
+  "note": "no listing by the name; Maps offers DHG Tree Service, an 864 number"
  },
  "ia-dimmer-brothers-dubuque": {
   "date": "2026-12-11",
@@ -109,30 +119,130 @@
   "result": "identity-unclear",
   "note": "no Google listing for Blakesburg; the Facebook page Eash Construction is the Kentucky company, (270) 308-8051, eashconstruction.com"
  },
+ "ia-eastern-iowa-masonry-cedar-rapids": {
+  "date": "2026-12-11",
+  "result": "rebuilt",
+  "note": "7 owner photos from the business Facebook page (name, Cedar Rapids and phone match; no Google listing), wordmark, P27 light, no reviews section"
+ },
+ "ia-freiburger-heating-cooling-dubuque": {
+  "date": "2026-12-21",
+  "result": "no-photos",
+  "note": "By owner is the logo only; Facebook has two distinct job photos among 42"
+ },
+ "ia-greg-wirth-electric-lucodo": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing matches (52576 160th St, Gilbert, phone matches, 4.6 on 9), no photo tabs; Facebook page noted dead"
+ },
+ "ia-hartwig-plumbing-46ly39": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Marshalltown listing; Maps offers a Wisconsin namesake (262 number, hartwigmechanical.com)"
+ },
+ "ia-hinz-plumbing-w9r4tb": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (21213 158th St, Anamosa, phone matches, 4.1 from 8), unclaimed, no photo tabs; no Facebook page found"
+ },
+ "ia-hunt-construction-alburnett": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "no Google listing; Facebook page matches on phone and Alburnett address but holds one generic house photo and a text logo"
+ },
+ "ia-jesco-painting-9y03gp": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name"
+ },
+ "ia-l-and-c-builders-new-hampton": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing 'LC Builders' (2303 150th St, phone matches) has no photos and no reviews"
+ },
+ "ia-lynch-roofing-siding-w4e1du": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'Lynch Roofing & Siding Inc', 1900 Honey Creek Rd, Manchester, (563) 927-2882 matches; unclaimed, 5.0 on 4, no By owner tab"
+ },
+ "ia-may-masonry-ames": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns other masonry companies only"
+ },
+ "ia-michael-painting-waterloo": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (1008 Jefferson St, phone matches, 3.5 from 6), unclaimed, Street View only; no Facebook page found"
+ },
+ "ia-midwest-pest-management-625dzl": {
+  "date": "2026-12-20",
+  "result": "identity-unclear",
+  "note": "several Midwest Pest listings, none matched by name"
+ },
+ "ia-mike-holmes-construction-qa70hw": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing matches (2368 110th St, Delmar, phone matches), unclaimed, 3.2 on 5, no owner photos"
+ },
+ "ia-muller-plumbing-heating-iowa-city": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing matches (97 Commercial Dr, (319) 337-3312); the By owner tab holds one photo, the rough-in already on the page. Phone search found no site"
+ },
  "ia-niklasen-carpentry-monticello-r6b2wt": {
   "date": "2026-12-11",
   "result": "identity-unclear",
   "note": "no Google listing and no Facebook page under this name"
+ },
+ "ia-palace-roofing-construction-q32rcy": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing matches (403 E 4th St, Clutier, phone matches), unclaimed, 3.0 on 4, Street View only"
+ },
+ "ia-pauley-sons-fammt9": {
+  "date": "2026-12-20",
+  "result": "identity-unclear",
+  "note": "no listing; Maps offers Pohl and Sons Painting, a 989 number"
+ },
+ "ia-pinecrest-construction-hazleton": {
+  "date": "2026-12-21",
+  "result": "no-photos",
+  "note": "listing matches, unclaimed, no photo tabs"
  },
  "ia-rd-primmer-roofing-walker": {
   "date": "2026-12-11",
   "result": "identity-unclear",
   "note": "Maps returns Primmer Roofing of Tampa FL, (813) 802-8826, primmerroofing.com; no Walker IA listing"
  },
- "il-seward-masonry-taylor-springs": {
-  "date": "2026-12-15",
-  "result": "rebuilt",
-  "note": "4 real photos from the business Facebook page (name, Taylor Springs, (217) 532-3213 match; branded job trailer in the photos). No Google listing. sewardmasonryinc.com still says Under Construction. P32 light."
- },
- "il-eric-sebree-construction-lewistown": {
-  "date": "2026-12-15",
-  "result": "no-photos",
-  "note": "Google listing 'Eric Sebree Construction', 11369 N Waterford Rd, Lewistown, shows the alternate number (309) 547-7412; unclaimed, no reviews, Street View only"
- },
- "ia-may-masonry-ames": {
-  "date": "2026-12-15",
+ "ia-redmond-roofing-dubuque": {
+  "date": "2026-12-10",
   "result": "identity-unclear",
-  "note": "no Google listing; Maps returns other masonry companies only"
+  "note": "no Google listing under this name; Maps returns 'Dubuque Roof and Remodel', (563) 213-3466, 5.0 on 5, 8 owner photos. Different name and phone from the page ((563) 599-9466). Could be the same people under a new name: worth Ricky's eye"
+ },
+ "ia-redoy-roofing-siding-bloomfield": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing matches (5.0 on 5) but has no By owner tab, reviewer photos only; Facebook page search found nothing"
+ },
+ "ia-ridge-view-roofing-hopkinton-z3k8fp": {
+  "date": "2026-12-11",
+  "result": "no-photos",
+  "note": "Google listing 'Ridgeview Roofing and Construction LLC' (2836 Quarter Rd, phone matches, 5.0 on 2) has no photos; no matching Facebook page"
+ },
+ "ia-robert-l-smith-construction-mtpleasant": {
+  "date": "2026-12-16",
+  "result": "rebuilt",
+  "note": "4 owner photos from the By owner tab (5 exist, the pump truck pour has workers in it), wordmark, P36 light, trust block instead of reviews"
+ },
+ "ia-rubel-roofing-construction-6nihze": {
+  "date": "2026-12-17",
+  "result": "rebuilt",
+  "note": "3 owner photos from the Facebook page (Google By owner has only the business card), wordmark plus the card, 3 paraphrased reviews, P39 dark"
+ },
+ "ia-rw-cardella-keokuk-k7m2vd": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (411 Bank St, phone matches, 4.7 from 3), Street View only; no Facebook page found"
  },
  "ia-santee-construction-eldridge-q7d4mv": {
   "date": "2026-12-15",
@@ -149,65 +259,275 @@
   "result": "identity-unclear",
   "note": "Maps shows two 'Schroeder Construction' listings, (712) 378-2838 at 119 Main St and (319) 823-0743, neither with the page phone (712) 540-2265"
  },
+ "ia-sgr-plumbing-heating-w8k5rd": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing at 15162 Rock Rd, Monticello shows (319) 465-4314 (the alternate number), 3.7 from 6, no photo tabs; the only Facebook page by that name is a South Wales company, not them"
+ },
+ "ia-stufflebeem-llc-k3n7qa": {
+  "date": "2026-12-18",
+  "result": "identity-unclear",
+  "note": "Maps search for Stufflebeem electric in Centerville returned other electricians only, no listing by that name"
+ },
+ "ia-superior-wood-floors-tile-fzi0sg": {
+  "date": "2026-12-19",
+  "result": "dormant",
+  "note": "Google marks it Temporarily closed; unclaimed, 4.0 from 2, Street View only"
+ },
+ "ia-the-roofing-company-dubuque": {
+  "date": "2026-12-22",
+  "result": "has-site",
+  "note": "https://trc-dubuque.com/ linked on the listing; listing phone 563-495-8746 differs from page phone"
+ },
+ "ia-tile-pros-webstercity": {
+  "date": "2026-12-16",
+  "result": "rebuilt",
+  "note": "3 owner photos (box truck, shop sign, shop with pickup), real logo, P37. Trade corrected from flooring to plumbing, sewer and farm drainage per the lettering on their own trucks; HubSpot and the queue hook still say tile flooring"
+ },
+ "ia-van-hemert-electrical-oskaloosa": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name"
+ },
+ "ia-voss-concrete-dexter": {
+  "date": "2026-12-21",
+  "result": "no-photos",
+  "note": "listing matches, unclaimed, no photo tabs"
+ },
+ "ia-weber-construction-electric-wadena-k5m8zp": {
+  "date": "2026-12-18",
+  "result": "identity-unclear",
+  "note": "Maps returned Weber Electric Inc, Cedar Falls, (319) 277-5579: different town and phone, no Wadena listing"
+ },
+ "ia-widick-roofing-construction-jakbn0": {
+  "date": "2026-12-10",
+  "result": "identity-unclear",
+  "note": "Google listing 'Widick Roofing & Construction Inc', Webster City, shows (515) 832-2056, not the page phone (515) 297-1077; unclaimed, no reviews, Street View only"
+ },
  "ia-woodhouse-lee-concrete-t8rv2c": {
   "date": "2026-12-15",
   "result": "identity-unclear",
   "note": "no Google listing; Maps returns only the town of Carlisle"
+ },
+ "ia-world-wide-construction-reasnor": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google By owner tab holds 2 photos, both already on the page, so still under 3; no Facebook page found; worldwideconstructionia.com on the listing gave a Chrome error page"
  },
  "ia-ym-construction-albia-p4m2vt": {
   "date": "2026-12-15",
   "result": "identity-unclear",
   "note": "no Google listing; Maps returns YPM Construction (205 number) and other businesses"
  },
- "il-designed-roofing-springfield": {
-  "date": "2026-12-15",
+ "il-aldos-concrete-landscaping-5j51rs": {
+  "date": "2026-12-16",
   "result": "no-photos",
-  "note": "Google listing 'Designed Roofing Systems', 4850 Jeffory St, (217) 585-1101 matches, 5.0 on 7; unclaimed, Street View only; its website field points at a spam directory (topbusinessesusa.top), not a site of theirs"
- },
- "il-garcia-roofing-peoria": {
-  "date": "2026-12-15",
-  "result": "identity-unclear",
-  "note": "no Google listing; Maps returns other Peoria roofers only"
- },
- "il-jc-construction-gutters-odin": {
-  "date": "2026-12-15",
-  "result": "no-photos",
-  "note": "no Google listing (Maps returns namesakes in other states); Facebook page has no job photos per the 2026-11-24 check"
+  "note": "Google listing matches (522 W Lincoln Ave, Belvidere, (815) 505-8739, 4.8 on 12) and still shows no website, but it is unclaimed with no By owner tab: every photo is a customer's (driveways, a paver patio with a seat wall). Customer photos were not used. Ricky's call whether happy-reviewer photos are fair game here; phone search found no site"
  },
  "il-april-building-services-roselle": {
   "date": "2026-12-15",
   "result": "identity-unclear",
   "note": "Maps returns 'April Building Services', a window cleaning company with a 214 Dallas number; no Roselle IL masonry listing"
  },
+ "il-bentley-construction-carlinville": {
+  "date": "2026-12-22",
+  "result": "identity-unclear",
+  "note": "no listing with (217) 854-3603; Maps offers Bentley Construction LLC with a 918 number and Bentley Construction and Design"
+ },
+ "il-big-jims-tree-service-canton": {
+  "date": "2026-12-19",
+  "result": "identity-unclear",
+  "note": "two Google listings carry the name (Big Jim's Tree Service Inc and Big Jim's Tree Service)"
+ },
+ "il-budget-rooter-535r60": {
+  "date": "2026-12-20",
+  "result": "no-photos",
+  "note": "unclaimed listing, no photo tabs, no Facebook page"
+ },
+ "il-cover-electric-peoria": {
+  "date": "2026-12-18",
+  "result": "identity-unclear",
+  "note": "Maps search returned other Peoria electricians only (CO. Electric Inc. is not a name match confirmed by phone), no Cover Electric listing"
+ },
+ "il-designed-roofing-springfield": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Designed Roofing Systems', 4850 Jeffory St, (217) 585-1101 matches, 5.0 on 7; unclaimed, Street View only; its website field points at a spam directory (topbusinessesusa.top), not a site of theirs"
+ },
+ "il-dewco-insulation-8uet11": {
+  "date": "2026-12-20",
+  "result": "no-photos",
+  "note": "unclaimed listing, Street View only, no Facebook page"
+ },
  "il-duran-concrete-yezui8": {
   "date": "2026-12-15",
   "result": "reputation",
   "note": "Google listing 'Duran Concrete, Inc.', 1839 N Long Ave, Chicago, (773) 316-7129 matches, claimed, no website, 4 usable owner photos (colored slab, stamped patio, footing forms, rebar mat). Not rebuilt: 3.2 on 15 with six 1 star reviews, and the two newest (6 and 7 months old) report crumbling concrete and unanswered calls. Every 5 star review with text is 5 or more years old. Ricky's call whether to pitch"
+ },
+ "il-elby-smith-sawmill-m2v8dc": {
+  "date": "2026-12-17",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns only the town of Stronghurst"
+ },
+ "il-eric-sebree-construction-lewistown": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Eric Sebree Construction', 11369 N Waterford Rd, Lewistown, shows the alternate number (309) 547-7412; unclaimed, no reviews, Street View only"
+ },
+ "il-forest-city-masonry-rockford": {
+  "date": "2026-12-21",
+  "result": "dormant",
+  "note": "listing matches (2314 Grant Ave, (815) 968-0583) but Google marks it Temporarily closed; unclaimed, Street View only"
+ },
+ "il-foxs-repair-remodeling-freeport-r9x4bd": {
+  "date": "2026-12-21",
+  "result": "rebuilt",
+  "note": "9 Facebook photos (4-step tile shower sequence, finished basement bedroom, basement drywall, deck stair stringers, red entry door, block retaining wall), wordmark, P44 light"
+ },
+ "il-garcia-roofing-peoria": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns other Peoria roofers only"
+ },
+ "il-gm-sipes-construction-rushville": {
+  "date": "2026-12-22",
+  "result": "no-photos",
+  "note": "3 By owner photos, 2 usable (logo, logo night shot, one road job); no Facebook page"
+ },
+ "il-granite-style-design-8lquwv": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing matches (3111 N Rockwell St, phone matches, 5.0 on 5), unclaimed, no By owner tab"
  },
  "il-hard-rock-terrazzo-f5nrfi": {
   "date": "2026-12-15",
   "result": "identity-unclear",
   "note": "Google listing 'Hard Rock Terrazzo Products Inc.', 4122 S Union Ave, Chicago, shows (708) 692-7222, not the page phone (773) 523-2004; unclaimed, 5.0 on 1, Street View only"
  },
+ "il-ja-fritch-and-sons-peoria": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (1016 NE Adams St, phone matches, 4.2 from 5), unclaimed, Street View only; no Facebook page found"
+ },
+ "il-jc-construction-gutters-odin": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "no Google listing (Maps returns namesakes in other states); Facebook page has no job photos per the 2026-11-24 check"
+ },
+ "il-kevin-daniels-painting-olobmk": {
+  "date": "2026-12-20",
+  "result": "has-site",
+  "note": "kevindanielspaintinganddrywall.com linked from the matching Google listing"
+ },
  "il-landgrebe-interior-springfield": {
   "date": "2026-12-15",
   "result": "identity-unclear",
   "note": "no Google listing; Maps returns other Springfield contractors only"
+ },
+ "il-mccoy-concrete-streator": {
+  "date": "2026-12-21",
+  "result": "identity-unclear",
+  "note": "no listing by the name; Maps offers Minnesota McCoy Concrete firms and Mc Coy Construction Co of Pontiac"
+ },
+ "il-mixer-insulation-quincy": {
+  "date": "2026-12-19",
+  "result": "no-photos",
+  "note": "unclaimed listing, no rating, Street View only; no Facebook page"
+ },
+ "il-molleck-electric-brimfield": {
+  "date": "2026-12-18",
+  "result": "no-photos",
+  "note": "Google listing matches (14926 W Winchester Dr, phone matches, 4.8 from 8), unclaimed, Street View only; no Facebook page found"
  },
  "il-murray-custom-cabinetry-gh5alo": {
   "date": "2026-12-15",
   "result": "no-photos",
   "note": "Google listing 'Murray Custom Cabinetry', 4310 N Sheridan Rd, Peoria, (309) 966-0624 matches; unclaimed, no owner photos, 2.6 on 26. Do not open on reviews"
  },
+ "il-paint-productions-km5ojd": {
+  "date": "2026-12-20",
+  "result": "identity-unclear",
+  "note": "Paint Productions Inc, W Ridge Dr, Belvidere has a By owner tab but lists (815) 289-6016, page has (815) 544-4623"
+ },
+ "il-papas-painting-drywall-lincoln": {
+  "date": "2026-12-20",
+  "result": "identity-unclear",
+  "note": "no Lincoln IL listing; Maps offers Papa's Painting LLC (248 number) and a Kentucky namesake"
+ },
+ "il-rns-electric-washington-h6q3zn": {
+  "date": "2026-12-17",
+  "result": "rebuilt",
+  "note": "6 owner photos from By owner on the Google listing, real logo, 3 paraphrased reviews, P38 light with navy"
+ },
+ "il-serranos-concrete-rockford": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing matches (1202 20th Ave, phone matches, 3.7 on 3); By owner holds one business card photo; Facebook page noted empty 2026-09-26"
+ },
+ "il-seward-masonry-taylor-springs": {
+  "date": "2026-12-15",
+  "result": "rebuilt",
+  "note": "4 real photos from the business Facebook page (name, Taylor Springs, (217) 532-3213 match; branded job trailer in the photos). No Google listing. sewardmasonryinc.com still says Under Construction. P32 light."
+ },
+ "il-solar-heating-ac-peoria": {
+  "date": "2026-12-17",
+  "result": "has-site",
+  "note": "Google listing links solarheatingac.com (not opened) and is marked Temporarily closed, 3.0 on 14"
+ },
+ "il-til-masonry-des-plaines": {
+  "date": "2026-12-21",
+  "result": "identity-unclear",
+  "note": "no listing by the name; Maps offers other tuckpointing firms"
+ },
+ "il-tjc-roofing-kqgnl7": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'TJC Roofing', 1728 Olive Rd, Homewood, (708) 772-1604 matches; unclaimed, 4.3 on 12, no By owner tab"
+ },
  "il-top-quality-roofing-mount-zion": {
   "date": "2026-12-15",
   "result": "no-photos",
   "note": "Google listing 'Top Quality Roofing Co', 1293 IL-121, Mt Zion, has no phone, is unclaimed, 3.5 on 8, Street View only"
  },
+ "il-triple-d-roofing-wyoming": {
+  "date": "2026-12-21",
+  "result": "has-site",
+  "note": "listing links https://www.tripledroofing.com/, live"
+ },
+ "il-woltils-heating-cooling-kewanee": {
+  "date": "2026-12-21",
+  "result": "no-photos",
+  "note": "listing matches, unclaimed, Street View only"
+ },
+ "landscaping-anderson-council-bluffs": {
+  "date": "2026-12-20",
+  "result": "identity-unclear",
+  "note": "six Anderson lawn listings nationwide, none with (712) 828-5747; phone search finds nothing"
+ },
+ "landscaping-prescott-racine": {
+  "date": "2026-12-20",
+  "result": "rebuilt",
+  "note": "P43 light, 7 By owner photos of 149, wordmark, 4 paraphrased reviews"
+ },
+ "wi-a-team-flooring-vjlffv": {
+  "date": "2026-12-20",
+  "result": "identity-unclear",
+  "note": "several A Team Flooring listings, none confirmed on (414) 202-0318"
+ },
+ "wi-aaa-roofing-wisconsin-dells": {
+  "date": "2026-12-22",
+  "result": "identity-unclear",
+  "note": "no listing with (608) 586-6485; six AAA Roofing namesakes in other states"
+ },
  "wi-ab-concrete-wisconsin-rapids": {
   "date": "2026-12-15",
   "result": "no-photos",
   "note": "Google listing 'A B Concrete LLC', 11011 WI-13, (715) 325-7200 matches; unclaimed, 2.0 on 1, Street View only"
+ },
+ "wi-alcar-roofing-la-crosse": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing (93 Copeland Ave, (608) 782-1133, the alternate number), unclaimed, 3.8 on 13, no By owner tab"
  },
  "wi-armada-coatings-bg1sus": {
   "date": "2026-12-15",
@@ -224,364 +544,104 @@
   "result": "dormant",
   "note": "Google listing 'Bear Renovations', Tomahawk, (715) 966-6649 matches, 3.3 on 41, is marked Permanently closed"
  },
- "wi-dons-concrete-racine": {
-  "date": "2026-12-15",
-  "result": "identity-unclear",
-  "note": "no Google listing; Maps returns other Racine concrete companies only"
- },
- "wi-genteman-enterprises-plcodc": {
-  "date": "2026-12-15",
-  "result": "no-photos",
-  "note": "Google listing 'Genteman Enterprises LLC', W5241 Ridge Rd, Neillsville, (715) 937-5991 matches; 3.7 on 6, no photos of any kind"
- },
- "wi-t-and-t-builders-pound": {
-  "date": "2026-12-16",
-  "result": "no-photos",
-  "note": "Google listing 'T & T Builders', 10786 Wescott Lake Rd, Pound, (920) 897-3975 matches, 5.0 on 2, concrete contractor; the only listing photo is a sunset over the lake, not a job"
- },
- "wi-klunck-masonry-sheboygan": {
-  "date": "2026-12-16",
-  "result": "identity-unclear",
-  "note": "no Google listing; Maps returns D K Masonry, Ken Klemme Masonry and other Sheboygan masons only"
- },
- "wi-rich-weiler-construction-48cetj": {
-  "date": "2026-12-16",
-  "result": "identity-unclear",
-  "note": "no Google listing; Maps returns Trierweiler Construction and Supply of Marshfield, a different company with its own site"
- },
- "wi-hein-construction-de-pere": {
-  "date": "2026-12-16",
-  "result": "no-photos",
-  "note": "Google listing 'William A Hein Construction Co', 1700 E Matthew Dr, De Pere, (920) 336-9411 matches; unclaimed, 4.0 on 3, Street View only"
- },
- "wi-john-sheehan-construction-west-allis": {
-  "date": "2026-12-16",
-  "result": "no-photos",
-  "note": "Google listing 'John Sheehan Construction, Co.', 1353 S 119th St, West Allis, (414) 258-9838 matches; unclaimed, 4.3 on 6, Street View only"
- },
- "wi-sean-kollman-concrete-hxmq56": {
-  "date": "2026-12-16",
-  "result": "no-photos",
-  "note": "Google listing 'Sean Kollman Concrete Services', 215 Marcoe St, North Fond du Lac, (920) 322-0262 matches; unclaimed, 5.0 on 1, Street View only"
- },
- "il-aldos-concrete-landscaping-5j51rs": {
-  "date": "2026-12-16",
-  "result": "no-photos",
-  "note": "Google listing matches (522 W Lincoln Ave, Belvidere, (815) 505-8739, 4.8 on 12) and still shows no website, but it is unclaimed with no By owner tab: every photo is a customer's (driveways, a paver patio with a seat wall). Customer photos were not used. Ricky's call whether happy-reviewer photos are fair game here; phone search found no site"
- },
- "ia-robert-l-smith-construction-mtpleasant": {
-  "date": "2026-12-16",
-  "result": "rebuilt",
-  "note": "4 owner photos from the By owner tab (5 exist, the pump truck pour has workers in it), wordmark, P36 light, trust block instead of reviews"
- },
- "ia-lynch-roofing-siding-w4e1du": {
-  "date": "2026-12-16",
-  "result": "no-photos",
-  "note": "Google listing 'Lynch Roofing & Siding Inc', 1900 Honey Creek Rd, Manchester, (563) 927-2882 matches; unclaimed, 5.0 on 4, no By owner tab"
- },
- "il-tjc-roofing-kqgnl7": {
-  "date": "2026-12-16",
-  "result": "no-photos",
-  "note": "Google listing 'TJC Roofing', 1728 Olive Rd, Homewood, (708) 772-1604 matches; unclaimed, 4.3 on 12, no By owner tab"
- },
- "ia-muller-plumbing-heating-iowa-city": {
-  "date": "2026-12-16",
-  "result": "no-photos",
-  "note": "Google listing matches (97 Commercial Dr, (319) 337-3312); the By owner tab holds one photo, the rough-in already on the page. Phone search found no site"
- },
- "ia-tile-pros-webstercity": {
-  "date": "2026-12-16",
-  "result": "rebuilt",
-  "note": "3 owner photos (box truck, shop sign, shop with pickup), real logo, P37. Trade corrected from flooring to plumbing, sewer and farm drainage per the lettering on their own trucks; HubSpot and the queue hook still say tile flooring"
- },
- "il-elby-smith-sawmill-m2v8dc": {
-  "date": "2026-12-17",
-  "result": "identity-unclear",
-  "note": "no Google listing; Maps returns only the town of Stronghurst"
- },
- "il-serranos-concrete-rockford": {
-  "date": "2026-12-17",
-  "result": "no-photos",
-  "note": "Google listing matches (1202 20th Ave, phone matches, 3.7 on 3); By owner holds one business card photo; Facebook page noted empty 2026-09-26"
- },
- "wi-primetime-roofing-fpfviu": {
-  "date": "2026-12-17",
-  "result": "identity-unclear",
-  "note": "no Sheboygan listing with (920) 287-8250; Maps returns Primetime namesakes with 859, 423, 574 and 734 numbers and Premier Roofing Sheboygan"
- },
- "wi-switlick-and-sons-athens": {
-  "date": "2026-12-17",
-  "result": "no-photos",
-  "note": "Google listing (1208 Mt View Ln, Athens, shows the alternate (715) 257-9081), unclaimed, 3.4 on 5, no photos"
- },
- "il-granite-style-design-8lquwv": {
-  "date": "2026-12-17",
-  "result": "no-photos",
-  "note": "Google listing matches (3111 N Rockwell St, phone matches, 5.0 on 5), unclaimed, no By owner tab"
- },
- "wi-alcar-roofing-la-crosse": {
-  "date": "2026-12-17",
-  "result": "no-photos",
-  "note": "Google listing (93 Copeland Ave, (608) 782-1133, the alternate number), unclaimed, 3.8 on 13, no By owner tab"
- },
- "il-rns-electric-washington-h6q3zn": {
-  "date": "2026-12-17",
-  "result": "rebuilt",
-  "note": "6 owner photos from By owner on the Google listing, real logo, 3 paraphrased reviews, P38 light with navy"
- },
- "ia-rubel-roofing-construction-6nihze": {
-  "date": "2026-12-17",
-  "result": "rebuilt",
-  "note": "3 owner photos from the Facebook page (Google By owner has only the business card), wordmark plus the card, 3 paraphrased reviews, P39 dark"
- },
- "ia-demmer-mechanical-dyersville": {
-  "date": "2026-12-17",
-  "result": "rebuilt",
-  "note": "5 owner photos and the logo from the Facebook page (Google listing matches, no By owner tab), 2 paraphrased reviews, P40 light"
- },
- "il-solar-heating-ac-peoria": {
-  "date": "2026-12-17",
-  "result": "has-site",
-  "note": "Google listing links solarheatingac.com (not opened) and is marked Temporarily closed, 3.0 on 14"
- },
- "ia-greg-wirth-electric-lucodo": {
-  "date": "2026-12-17",
-  "result": "no-photos",
-  "note": "Google listing matches (52576 160th St, Gilbert, phone matches, 4.6 on 9), no photo tabs; Facebook page noted dead"
- },
  "wi-brad-bowman-roofing-shawano": {
   "date": "2026-12-18",
   "result": "no-photos",
   "note": "Google listing 'Bowman Roofing' matches the page phone, 5.0 from 3, Street View only, no By owner tab; its Website button still points at the spam domain; no Facebook page found"
- },
- "ia-michael-painting-waterloo": {
-  "date": "2026-12-18",
-  "result": "no-photos",
-  "note": "Google listing matches (1008 Jefferson St, phone matches, 3.5 from 6), unclaimed, Street View only; no Facebook page found"
- },
- "il-molleck-electric-brimfield": {
-  "date": "2026-12-18",
-  "result": "no-photos",
-  "note": "Google listing matches (14926 W Winchester Dr, phone matches, 4.8 from 8), unclaimed, Street View only; no Facebook page found"
- },
- "ia-hinz-plumbing-w9r4tb": {
-  "date": "2026-12-18",
-  "result": "no-photos",
-  "note": "Google listing matches (21213 158th St, Anamosa, phone matches, 4.1 from 8), unclaimed, no photo tabs; no Facebook page found"
- },
- "ia-sgr-plumbing-heating-w8k5rd": {
-  "date": "2026-12-18",
-  "result": "no-photos",
-  "note": "Google listing at 15162 Rock Rd, Monticello shows (319) 465-4314 (the alternate number), 3.7 from 6, no photo tabs; the only Facebook page by that name is a South Wales company, not them"
- },
- "il-ja-fritch-and-sons-peoria": {
-  "date": "2026-12-18",
-  "result": "no-photos",
-  "note": "Google listing matches (1016 NE Adams St, phone matches, 4.2 from 5), unclaimed, Street View only; no Facebook page found"
- },
- "ia-rw-cardella-keokuk-k7m2vd": {
-  "date": "2026-12-18",
-  "result": "no-photos",
-  "note": "Google listing matches (411 Bank St, phone matches, 4.7 from 3), Street View only; no Facebook page found"
- },
- "ia-world-wide-construction-reasnor": {
-  "date": "2026-12-18",
-  "result": "no-photos",
-  "note": "Google By owner tab holds 2 photos, both already on the page, so still under 3; no Facebook page found; worldwideconstructionia.com on the listing gave a Chrome error page"
- },
- "ia-stufflebeem-llc-k3n7qa": {
-  "date": "2026-12-18",
-  "result": "identity-unclear",
-  "note": "Maps search for Stufflebeem electric in Centerville returned other electricians only, no listing by that name"
- },
- "ia-weber-construction-electric-wadena-k5m8zp": {
-  "date": "2026-12-18",
-  "result": "identity-unclear",
-  "note": "Maps returned Weber Electric Inc, Cedar Falls, (319) 277-5579: different town and phone, no Wadena listing"
- },
- "il-cover-electric-peoria": {
-  "date": "2026-12-18",
-  "result": "identity-unclear",
-  "note": "Maps search returned other Peoria electricians only (CO. Electric Inc. is not a name match confirmed by phone), no Cover Electric listing"
- },
- "ia-action-plus-plumbing-h3v8nr": {
-  "date": "2026-12-18",
-  "result": "identity-unclear",
-  "note": "Maps search returned other plumbers only, no Action Plus listing in Bondurant"
- },
- "wi-wisconsin-concrete-restoration-boscobel": {
-  "date": "2026-12-19",
-  "result": "rebuilt",
-  "note": "P41 light; 7 Facebook photos; identity settled by truck-door photo reading W.C.R. 608-375-4888"
- },
- "wi-thomson-heating-cooling-mtt7ps": {
-  "date": "2026-12-19",
-  "result": "rebuilt",
-  "note": "P42 dark; 8 Facebook photos, real logo, Google 4.8/26"
- },
- "ia-central-iowa-builders-jefferson": {
-  "date": "2026-12-19",
-  "result": "identity-unclear",
-  "note": "no Google listing by the name, no Facebook page"
- },
- "il-big-jims-tree-service-canton": {
-  "date": "2026-12-19",
-  "result": "identity-unclear",
-  "note": "two Google listings carry the name (Big Jim's Tree Service Inc and Big Jim's Tree Service)"
- },
- "wi-midwest-painting-service-madison": {
-  "date": "2026-12-19",
-  "result": "no-photos",
-  "note": "unclaimed listing, Street View only; Facebook page has a logo and one photo"
- },
- "ia-carpet-specialists-iowa-city": {
-  "date": "2026-12-19",
-  "result": "identity-unclear",
-  "note": "no Google listing by the name"
- },
- "il-mixer-insulation-quincy": {
-  "date": "2026-12-19",
-  "result": "no-photos",
-  "note": "unclaimed listing, no rating, Street View only; no Facebook page"
- },
- "ia-van-hemert-electrical-oskaloosa": {
-  "date": "2026-12-19",
-  "result": "identity-unclear",
-  "note": "no Google listing by the name"
- },
- "ia-superior-wood-floors-tile-fzi0sg": {
-  "date": "2026-12-19",
-  "result": "dormant",
-  "note": "Google marks it Temporarily closed; unclaimed, 4.0 from 2, Street View only"
- },
- "ia-jesco-painting-9y03gp": {
-  "date": "2026-12-19",
-  "result": "identity-unclear",
-  "note": "no Google listing by the name"
- },
- "ia-hartwig-plumbing-46ly39": {
-  "date": "2026-12-19",
-  "result": "identity-unclear",
-  "note": "no Marshalltown listing; Maps offers a Wisconsin namesake (262 number, hartwigmechanical.com)"
- },
- "landscaping-prescott-racine": {
-  "date": "2026-12-20",
-  "result": "rebuilt",
-  "note": "P43 light, 7 By owner photos of 149, wordmark, 4 paraphrased reviews"
- },
- "landscaping-anderson-council-bluffs": {
-  "date": "2026-12-20",
-  "result": "identity-unclear",
-  "note": "six Anderson lawn listings nationwide, none with (712) 828-5747; phone search finds nothing"
- },
- "il-kevin-daniels-painting-olobmk": {
-  "date": "2026-12-20",
-  "result": "has-site",
-  "note": "kevindanielspaintinganddrywall.com linked from the matching Google listing"
- },
- "il-budget-rooter-535r60": {
-  "date": "2026-12-20",
-  "result": "no-photos",
-  "note": "unclaimed listing, no photo tabs, no Facebook page"
- },
- "wi-pro-serve-painting-p4l1hc": {
-  "date": "2026-12-20",
-  "result": "no-photos",
-  "note": "unclaimed listing, Street View only, no Facebook page"
- },
- "wi-a-team-flooring-vjlffv": {
-  "date": "2026-12-20",
-  "result": "identity-unclear",
-  "note": "several A Team Flooring listings, none confirmed on (414) 202-0318"
- },
- "wi-double-d-resurfacing-milwaukee": {
-  "date": "2026-12-20",
-  "result": "identity-unclear",
-  "note": "no listing by the name; Maps offers Double D Home Services and Bowl Rite Resurfacing"
- },
- "il-papas-painting-drywall-lincoln": {
-  "date": "2026-12-20",
-  "result": "identity-unclear",
-  "note": "no Lincoln IL listing; Maps offers Papa's Painting LLC (248 number) and a Kentucky namesake"
- },
- "ia-midwest-pest-management-625dzl": {
-  "date": "2026-12-20",
-  "result": "identity-unclear",
-  "note": "several Midwest Pest listings, none matched by name"
- },
- "ia-pauley-sons-fammt9": {
-  "date": "2026-12-20",
-  "result": "identity-unclear",
-  "note": "no listing; Maps offers Pohl and Sons Painting, a 989 number"
- },
- "il-paint-productions-km5ojd": {
-  "date": "2026-12-20",
-  "result": "identity-unclear",
-  "note": "Paint Productions Inc, W Ridge Dr, Belvidere has a By owner tab but lists (815) 289-6016, page has (815) 544-4623"
- },
- "il-dewco-insulation-8uet11": {
-  "date": "2026-12-20",
-  "result": "no-photos",
-  "note": "unclaimed listing, Street View only, no Facebook page"
- },
- "il-foxs-repair-remodeling-freeport-r9x4bd": {
-  "date": "2026-12-21",
-  "result": "rebuilt",
-  "note": "9 Facebook photos (4-step tile shower sequence, finished basement bedroom, basement drywall, deck stair stringers, red entry door, block retaining wall), wordmark, P44 light"
- },
- "ia-freiburger-heating-cooling-dubuque": {
-  "date": "2026-12-21",
-  "result": "no-photos",
-  "note": "By owner is the logo only; Facebook has two distinct job photos among 42"
- },
- "il-triple-d-roofing-wyoming": {
-  "date": "2026-12-21",
-  "result": "has-site",
-  "note": "listing links https://www.tripledroofing.com/, live"
- },
- "ia-pinecrest-construction-hazleton": {
-  "date": "2026-12-21",
-  "result": "no-photos",
-  "note": "listing matches, unclaimed, no photo tabs"
- },
- "ia-voss-concrete-dexter": {
-  "date": "2026-12-21",
-  "result": "no-photos",
-  "note": "listing matches, unclaimed, no photo tabs"
- },
- "il-woltils-heating-cooling-kewanee": {
-  "date": "2026-12-21",
-  "result": "no-photos",
-  "note": "listing matches, unclaimed, Street View only"
- },
- "wi-kempen-masonry-pewaukee": {
-  "date": "2026-12-21",
-  "result": "identity-unclear",
-  "note": "two listings carry the name: Kempen Masonry at 524 Hickory St with the matching (414) 379-4674 and no reviews, and Kempen Masonry, Llc on Prospect Ave marked Permanently closed"
- },
- "il-til-masonry-des-plaines": {
-  "date": "2026-12-21",
-  "result": "identity-unclear",
-  "note": "no listing by the name; Maps offers other tuckpointing firms"
- },
- "il-mccoy-concrete-streator": {
-  "date": "2026-12-21",
-  "result": "identity-unclear",
-  "note": "no listing by the name; Maps offers Minnesota McCoy Concrete firms and Mc Coy Construction Co of Pontiac"
- },
- "il-forest-city-masonry-rockford": {
-  "date": "2026-12-21",
-  "result": "dormant",
-  "note": "listing matches (2314 Grant Ave, (815) 968-0583) but Google marks it Temporarily closed; unclaimed, Street View only"
  },
  "wi-covenant-carpentry-omro": {
   "date": "2026-12-21",
   "result": "identity-unclear",
   "note": "no listing by the name; namesakes in other states only"
  },
+ "wi-dons-concrete-racine": {
+  "date": "2026-12-15",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns other Racine concrete companies only"
+ },
+ "wi-double-d-resurfacing-milwaukee": {
+  "date": "2026-12-20",
+  "result": "identity-unclear",
+  "note": "no listing by the name; Maps offers Double D Home Services and Bowl Rite Resurfacing"
+ },
+ "wi-genteman-enterprises-plcodc": {
+  "date": "2026-12-15",
+  "result": "no-photos",
+  "note": "Google listing 'Genteman Enterprises LLC', W5241 Ridge Rd, Neillsville, (715) 937-5991 matches; 3.7 on 6, no photos of any kind"
+ },
+ "wi-hein-construction-de-pere": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'William A Hein Construction Co', 1700 E Matthew Dr, De Pere, (920) 336-9411 matches; unclaimed, 4.0 on 3, Street View only"
+ },
  "wi-jjs-roofing-construction-sturgeon-bay": {
   "date": "2026-12-21",
   "result": "identity-unclear",
   "note": "no listing by the name; Maps offers JJJ Roofing Llc, a (920) 939 number"
+ },
+ "wi-john-sheehan-construction-west-allis": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'John Sheehan Construction, Co.', 1353 S 119th St, West Allis, (414) 258-9838 matches; unclaimed, 4.3 on 6, Street View only"
+ },
+ "wi-jr-rogers-carpentry-plymouth": {
+  "date": "2026-12-22",
+  "result": "rebuilt",
+  "note": "P45 dark walnut, full-bleed footbridge hero, 6 By owner photos, wordmark; listing pin near Germantown, page keeps Plymouth"
+ },
+ "wi-kempen-masonry-pewaukee": {
+  "date": "2026-12-21",
+  "result": "identity-unclear",
+  "note": "two listings carry the name: Kempen Masonry at 524 Hickory St with the matching (414) 379-4674 and no reviews, and Kempen Masonry, Llc on Prospect Ave marked Permanently closed"
+ },
+ "wi-klunck-masonry-sheboygan": {
+  "date": "2026-12-16",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns D K Masonry, Ken Klemme Masonry and other Sheboygan masons only"
+ },
+ "wi-midwest-painting-service-madison": {
+  "date": "2026-12-19",
+  "result": "no-photos",
+  "note": "unclaimed listing, Street View only; Facebook page has a logo and one photo"
+ },
+ "wi-primetime-roofing-fpfviu": {
+  "date": "2026-12-17",
+  "result": "identity-unclear",
+  "note": "no Sheboygan listing with (920) 287-8250; Maps returns Primetime namesakes with 859, 423, 574 and 734 numbers and Premier Roofing Sheboygan"
+ },
+ "wi-pro-serve-painting-p4l1hc": {
+  "date": "2026-12-20",
+  "result": "no-photos",
+  "note": "unclaimed listing, Street View only, no Facebook page"
+ },
+ "wi-rich-weiler-construction-48cetj": {
+  "date": "2026-12-16",
+  "result": "identity-unclear",
+  "note": "no Google listing; Maps returns Trierweiler Construction and Supply of Marshfield, a different company with its own site"
+ },
+ "wi-sean-kollman-concrete-hxmq56": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'Sean Kollman Concrete Services', 215 Marcoe St, North Fond du Lac, (920) 322-0262 matches; unclaimed, 5.0 on 1, Street View only"
+ },
+ "wi-switlick-and-sons-athens": {
+  "date": "2026-12-17",
+  "result": "no-photos",
+  "note": "Google listing (1208 Mt View Ln, Athens, shows the alternate (715) 257-9081), unclaimed, 3.4 on 5, no photos"
+ },
+ "wi-t-and-t-builders-pound": {
+  "date": "2026-12-16",
+  "result": "no-photos",
+  "note": "Google listing 'T & T Builders', 10786 Wescott Lake Rd, Pound, (920) 897-3975 matches, 5.0 on 2, concrete contractor; the only listing photo is a sunset over the lake, not a job"
+ },
+ "wi-thomson-heating-cooling-mtt7ps": {
+  "date": "2026-12-19",
+  "result": "rebuilt",
+  "note": "P42 dark; 8 Facebook photos, real logo, Google 4.8/26"
+ },
+ "wi-wisconsin-concrete-restoration-boscobel": {
+  "date": "2026-12-19",
+  "result": "rebuilt",
+  "note": "P41 light; 7 Facebook photos; identity settled by truck-door photo reading W.C.R. 608-375-4888"
  }
 }
