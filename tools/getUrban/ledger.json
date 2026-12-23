@@ -2550,5 +2550,45 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 381420260052
+  },
+  "6088486123": {
+    "name": "Slattery's Automotive Services",
+    "slug": "wi-slatterys-automotive-services-verona",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854746318
+  },
+  "6082284292": {
+    "name": "189 Customs LLC",
+    "slug": "wi-189-customs-verona",
+    "vertical": "auto and trailer repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225468141
+  },
+  "6088453443": {
+    "name": "Sojo Blau Salon",
+    "slug": "wi-sojo-blau-salon-verona",
+    "vertical": "hair salon",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382227553016
+  },
+  "6082136281": {
+    "name": "Queen Bee Beauty",
+    "slug": "wi-queen-bee-beauty-verona",
+    "vertical": "beauty salon",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 382332307178
+  },
+  "6082794039": {
+    "name": "Koberle Hairworks",
+    "slug": "wi-koberle-hairworks-verona",
+    "vertical": "barber shop",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382332307179
   }
 }
