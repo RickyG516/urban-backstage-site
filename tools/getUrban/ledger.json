@@ -2678,5 +2678,45 @@
     "date": "2026-12-22",
     "site": "bad site",
     "hubspot": 381420263119
+  },
+  "6083343672": {
+    "name": "Main & Page Auto & Towing",
+    "slug": "wi-main-and-page-auto-and-towing-stoughton",
+    "vertical": "towing and auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382225471195
+  },
+  "6088735131": {
+    "name": "Melton Service LLC",
+    "slug": "wi-melton-service-stoughton",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 382226850497
+  },
+  "6088737950": {
+    "name": "Hair Social On Main",
+    "slug": "wi-hair-social-on-main-stoughton",
+    "vertical": "hair salon and barbering",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381854748387
+  },
+  "6088772887": {
+    "name": "Stoughton Hairstyling",
+    "slug": "wi-stoughton-hairstyling-stoughton",
+    "vertical": "hair salon",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381854748388
+  },
+  "6082126991": {
+    "name": "Dialed In Auto Repair LLC",
+    "slug": "wi-dialed-in-auto-repair-stoughton",
+    "vertical": "auto repair",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428238053
   }
 }
