@@ -6365,5 +6365,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "wi-stacys-house-of-styles-edgerton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | hair salon | no site: no website on Google listing (5.0, 34 reviews) | IG none | email none | HubSpot 382227558078",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-red-baron-tavern-edgerton": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/RedBaronBar/",
+  "note": "GET URBAN PROSPECT 2026-12-22 | pub and pizzeria | bad site: Facebook page only (4.6, 183 reviews) | IG none | email none | HubSpot 381420265164",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-the-swift-stop-bar-and-grill-edgerton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar and grill | no site: no website on Google listing (4.6, 160 reviews) | IG none | email none | HubSpot 381429653236",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-yettis-bar-and-grill-edgerton": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/yettisbarandgrill/",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar and grill | bad site: Facebook page only (4.5, 624 reviews) | IG none | email none | HubSpot 381854750426",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-showboat-burgers-and-beer-edgerton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-22 | burger bar | no site: no website on Google listing (4.4, 215 reviews) | IG none | email none | HubSpot 382225473213",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
