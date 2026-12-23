@@ -346,3 +346,9 @@ wi-evansville-barber-shop-evansville   # Get Urban barber shop, not a trade cont
 wi-allen-creek-coffeehouse-evansville   # Get Urban coffee shop, not a trade contractor
 wi-a-and-r-automotive-evansville   # Get Urban auto repair, not a trade contractor
 wi-viking-auto-stoughton   # Get Urban auto repair and used car sales, not a trade contractor
+ia-west-dubuque-tap-dubuque   # Get Urban bar and grill, not a trade contractor
+ia-northside-bar-dubuque   # Get Urban bar, not a trade contractor
+ia-linas-lounge-dubuque   # Get Urban bar, not a trade contractor
+ia-dennys-lux-club-dubuque   # Get Urban bar, not a trade contractor
+ia-hammerheads-bar-and-billiards-dubuque   # Get Urban bar and billiards, not a trade contractor
+il-hangry-hobos-pub-and-grub-east-dubuque   # Get Urban pub and grill, not a trade contractor

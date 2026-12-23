@@ -6277,5 +6277,53 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-west-dubuque-tap-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/burgerandfrieguys",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar and grill | no site: no website on Google listing (4.7, 485 reviews) | IG none | email none | HubSpot 381428238028",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-northside-bar-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/NorthsideBarDubuque",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar | no site: no website on Google listing (4.3, 134 reviews) | IG none | email none | HubSpot 381429652155",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-linas-lounge-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/linasloungedubuqueiowa",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar | no site: no website on Google listing (4.3, 76 reviews) | IG none | email none | HubSpot 381429652156",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-dennys-lux-club-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/dennysluxclub/",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar | bad site: Google listing website is only the Facebook page (4.6, 244 reviews) | IG none | email none | HubSpot 381420263117",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-hammerheads-bar-and-billiards-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/hammerheadsbar44",
+  "note": "GET URBAN PROSPECT 2026-12-22 | bar and billiards | no site: no website on Google listing (4.2, 210 reviews) | IG none | email none | HubSpot 381420263118",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-hangry-hobos-pub-and-grub-east-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/HangryHobosPubandGrub",
+  "note": "GET URBAN PROSPECT 2026-12-22 | pub and grill | bad site: the231barandgrill.com still titled 231 Bar & Grill, near-empty builder page, no tap-to-call phone, hours differ from Google (4.7, 247 reviews) | IG none | email none | HubSpot 381420263119",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

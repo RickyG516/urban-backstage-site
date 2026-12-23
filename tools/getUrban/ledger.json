@@ -2630,5 +2630,53 @@
     "date": "2026-12-22",
     "site": "no site",
     "hubspot": 382225469171
+  },
+  "5635569647": {
+    "name": "West Dubuque Tap",
+    "slug": "ia-west-dubuque-tap-dubuque",
+    "vertical": "bar and grill",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381428238028
+  },
+  "5635833039": {
+    "name": "The NorthSide Bar",
+    "slug": "ia-northside-bar-dubuque",
+    "vertical": "bar",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429652155
+  },
+  "5632313540": {
+    "name": "Lina's Lounge",
+    "slug": "ia-linas-lounge-dubuque",
+    "vertical": "bar",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381429652156
+  },
+  "5635570880": {
+    "name": "Denny's Lux Club",
+    "slug": "ia-dennys-lux-club-dubuque",
+    "vertical": "bar",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381420263117
+  },
+  "5635839809": {
+    "name": "Hammerhead's Bar & Billiards",
+    "slug": "ia-hammerheads-bar-and-billiards-dubuque",
+    "vertical": "bar and billiards",
+    "date": "2026-12-22",
+    "site": "no site",
+    "hubspot": 381420263118
+  },
+  "8155546194": {
+    "name": "Hangry Hobo's Pub & Grub",
+    "slug": "il-hangry-hobos-pub-and-grub-east-dubuque",
+    "vertical": "pub and grill",
+    "date": "2026-12-22",
+    "site": "bad site",
+    "hubspot": 381420263119
   }
 }
