@@ -6527,5 +6527,29 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "tree-service-greener-tree-care-hannibal": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/greenertreecarellc",
+  "note": "NIGHTLY 2026-12-23 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Quincy, IL\". IDENTITY: Google listing, Facebook page and BBB all (217) 316-4043. No Website button; greenertreecare.com, greenertreecarellc.com and greenerlawnstreeservice.com do not load. City: BBB and USDOT put them in Hannibal MO; a claims directory says Quincy IL and gives the name Greener Lawns Tree Service (also on an older truck) - confirm which town to use. PHOTOS: 9 from the Google By owner tab (of 51). Logo is the green lettering cropped off their truck. REVIEWS: 3 Google, verbatim (5.0 from 24). Owner name Mike from reviews, Harlow from a Hannibal community post. Facebook Photos tab not harvested (Google set was ample).",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-warland-tree-service-fort-dodge": {
+  "channel": "phone",
+  "fb": "",
+  "note": "NIGHTLY 2026-12-23 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Fort Dodge, IA\". IDENTITY: Google listing (515) 269-2088 with their own logo in the gallery; Fort Dodge from directory and community results (listing shows no street address). No Website button; warlandtreeservice.com does not load. Facebook searched, no matching page. PHOTOS: 9 from the Google By owner tab (of 17) plus their logo; one phone screenshot rejected. REVIEWS: 3 Google, verbatim (4.8 from 22). Owner name from reviews.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-gould-tree-milling-humboldt": {
+  "channel": "phone",
+  "fb": "",
+  "note": "NIGHTLY 2026-12-23 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Fort Dodge, IA\". IDENTITY: Google listing (515) 368-3102, 407 13th St SW Humboldt; their truck in their own photo carries the GOULD logo and ...3102. No Website button; gouldtreeandmilling.com and gouldtreeservice.com do not load. PHOTOS: 6 from the Google By owner tab (of 10) plus logo cropped off the truck (small). REJECTED: one photo of a Ground Workz Tree Service truck (Winterset company) that lists Tannor with this same number - ask how they are related before any call mentions it. REVIEWS: only 2 Google reviews used, verbatim (5.0 from 23). First name Tannor from the truck and reviews, confirm. Milling is inferred from the business name only.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
