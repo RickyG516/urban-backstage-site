@@ -931,3 +931,13 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **Photo download that worked in Claude in Chrome:** on the Maps tab, fetch the lh3 URLs at =w1600-h1600-k-no, join the blobs into one file with the byte sizes in its name, click one a[download]. One download per page load, several in a night, no prompt. Keep the helper in sessionStorage and eval it after each navigation.
 - Enrichment screens, none qualified (notes in status.json): Winegar, Rabalais, Widick, Woodhouse & Lee, Kuehl, P & K Termite, KVI, B & Sons, All-Wall, Borer, Don's Concrete.
 - Unused leads from tonight's scans, no Website button: Estlund Contracting (Fort Dodge, 5.0/20, (515) 745-4374), Hart's Tree Service (Clinton IA, 4.4/13), Cravatta's Tree Service (Clinton IA, 5.0/11).
+
+## 2026-12-23 mockup-enrichment: rebuilt 0, screened out 11, 1 held (Chrome window minimized)
+- **Chrome on the computer was reachable but its window was minimized** (innerWidth 0x0, outer 160x28). Maps place panels and Facebook text still read fine through JavaScript, but every screenshot and zoom timed out, resize_window did not restore it, and Facebook lazy lists render one item. No photo could be viewed or saved, so nothing was rebuilt.
+- Held for the next run: il-breckenkamp-painting-quincy. Identity passes on Google and Facebook (profile.php?id=100057038816777, 5410 S 24th St, 217-242-8610). 8 Facebook photos (2 from 2019, 2 from May 2020, 4 from Aug 2020), none on Google. Not in the ledger, so it is first in line.
+- no-photos (2): Hintermeister Electric (Davenport), Kenneth Janning and Sons (Carroll). Both listings match and neither has a gallery or a Facebook page.
+- identity-unclear (8): Lee Foundation Spraying (no listing), Plato Electric (listing phone 319-643-2171), T/R Painting (Maps returns a Washington state company), Wernimont Electric (Maps returns Wernimont Construction near Dubuque), Nova Painting (Maps returns Nava painting pros), B.B.S. Electric (listing phone 608-798-3944), Davenport Flooring (no listing), Snuff Um Out (listing phone 262-374-9371).
+- dormant (1): Mansfield Electric, Springfield IL. Google marks it Permanently closed.
+- Candidate pick: the queue file carries no last_touched dates (322 of 323 null), so the 21-day outreach check has nothing to read there. Conner Cuts and North Park were skipped on the 12-21 log entry.
+- The container cannot reach fbcdn.net (proxy 403), so Facebook photo URLs read from page HTML cannot be curled from the cloud side.
+- With a 0x0 viewport the photo list can still be read from the page HTML: match `"__typename":"Photo"` ids, then the first `"uri"` after each id.

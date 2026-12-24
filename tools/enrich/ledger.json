@@ -643,5 +643,60 @@
   "date": "2026-12-19",
   "result": "rebuilt",
   "note": "P41 light; 7 Facebook photos; identity settled by truck-door photo reading W.C.R. 608-375-4888"
+ },
+ "ia-hintermeister-electric-30kxyc": {
+  "date": "2026-12-23",
+  "result": "no-photos",
+  "note": "Listing matches (18351 110th Ave Davenport, 563-343-0251, 5.0 from 3) but has no photo gallery at all; no Facebook business page found."
+ },
+ "ia-kenneth-janning-sons-8yz0bc": {
+  "date": "2026-12-23",
+  "result": "no-photos",
+  "note": "Listing matches (18132 US-71 Carroll, 712-792-6416, 5.0 from 1) but has no photo gallery; no Facebook page found."
+ },
+ "ia-lee-foundation-spraying-insulation-gshdvb": {
+  "date": "2026-12-23",
+  "result": "identity-unclear",
+  "note": "Maps returns no listing by the name in Nashua."
+ },
+ "ia-plato-electric-x098ay": {
+  "date": "2026-12-23",
+  "result": "identity-unclear",
+  "note": "Maps shows Plato Electric Shop, 327 E Main St West Branch, phone 319-643-2171, not the page phone 319-643-5546. Unclaimed, one photo."
+ },
+ "ia-tr-painting-victor": {
+  "date": "2026-12-23",
+  "result": "identity-unclear",
+  "note": "Maps returns TR Painting LLC with a 360 area code (Washington), not the Victor IA business."
+ },
+ "ia-wernimont-electric-pomeroy": {
+  "date": "2026-12-23",
+  "result": "identity-unclear",
+  "note": "Maps returns Wernimont Construction, 563-599-8775, near Dubuque. No Pomeroy listing by the name."
+ },
+ "il-mansfield-electric-6jy0pj": {
+  "date": "2026-12-23",
+  "result": "dormant",
+  "note": "Google marks Mansfield Electric Co., 4425 N Peoria Rd Springfield (217-523-0811, matches) Permanently closed."
+ },
+ "il-nova-painting-rockford": {
+  "date": "2026-12-23",
+  "result": "identity-unclear",
+  "note": "Maps returns Nava painting pros (815-540-5822), a different company. No listing for Nova Painting and Decorating."
+ },
+ "wi-bbs-electric-cross-plains": {
+  "date": "2026-12-23",
+  "result": "identity-unclear",
+  "note": "Listing BBS Electric, 8250 W Mineral Point Rd Cross Plains, shows 608-798-3944, not the page phone 608-575-3304. Unclaimed, no photos."
+ },
+ "wi-davenport-flooring-eau-claire": {
+  "date": "2026-12-23",
+  "result": "identity-unclear",
+  "note": "Maps returns no listing by the name in Eau Claire (Davey Hardwood Floors only)."
+ },
+ "wi-snuff-um-out-0x7cey": {
+  "date": "2026-12-23",
+  "result": "identity-unclear",
+  "note": "Listing Snuff Um Out shows 262-374-9371, not the page phone 262-495-8736. One review, no photos."
  }
 }

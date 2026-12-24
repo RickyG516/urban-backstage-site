@@ -500,8 +500,8 @@
  "ia-hintermeister-electric-30kxyc": {
   "channel": "phone",
   "fb": "",
-  "note": "BBB, n49, BuildZoom, D&B all present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
-  "photos": "generated",
+  "note": "BBB, n49, BuildZoom, D&B all present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): no-photos. Listing matches (18351 110th Ave Davenport, 563-343-0251, 5.0 from 3) but has no photo gallery at all; no Facebook business page found. phone-only, no gallery 2026-12-23",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -600,8 +600,8 @@
  "ia-kenneth-janning-sons-8yz0bc": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
-  "photos": "generated",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): no-photos. Listing matches (18132 US-71 Carroll, 712-792-6416, 5.0 from 1) but has no photo gallery; no Facebook page found. phone-only, no gallery 2026-12-23",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -634,7 +634,7 @@
  "ia-lee-foundation-spraying-insulation-gshdvb": {
   "channel": "unknown",
   "fb": "",
-  "note": "",
+  "note": "ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): identity-unclear. Maps returns no listing by the name in Nashua.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -913,7 +913,7 @@
  "ia-plato-electric-x098ay": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): identity-unclear. Maps shows Plato Electric Shop, 327 E Main St West Branch, phone 319-643-2171, not the page phone 319-643-5546. Unclaimed, one photo.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1120,7 +1120,7 @@
  "ia-tr-painting-victor": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-18 (company 347220017894) | contact 554356756193 (Cory L Timm, Owner) | NO-WEBSITE FINDING, METHOD = search-index absence + domain-scoped search, NOT a live browser load (no Chrome and no in-app browser on this unattended run). (1) Plain name+city WebSearch returned only BBB, BuildZoom, a BBB category page and YellowPages - zero first-party domain. (2) Domain-scoped WebSearch: trpaintingllc.com = 'T&R Painting LLC' of KENTUCKY (namesake, different name and state); trpainting.com = 'Todd Robinson Painting' of Tumwater WASHINGTON (namesake); trpaintingiowa.com = no links. (3) BBB profile carries no 'Visit Website' button (pool signal 2026-09-15). Confidence HIGH. | REVENUE: Iowa contractor registration C142230 verified ACTIVE by BuildZoom as of June 2026; $25,000 surety bond on file; BuildZoom score 92 = top 32% of 39,764 Iowa licensed contractors; in business since 2/13/2017 (9 years); BBB Accredited A+ since 7/11/2024; 609 Williams St, Victor IA 52347. | CALL WARNINGS: two unrelated namesakes (KY and WA) - do not imply he has a site; the 11-25-2025 license date is a RENEWAL, not a start date. | PHONE ONLY - no Facebook page found.",
+  "note": "in HubSpot 2026-09-18 (company 347220017894) | contact 554356756193 (Cory L Timm, Owner) | NO-WEBSITE FINDING, METHOD = search-index absence + domain-scoped search, NOT a live browser load (no Chrome and no in-app browser on this unattended run). (1) Plain name+city WebSearch returned only BBB, BuildZoom, a BBB category page and YellowPages - zero first-party domain. (2) Domain-scoped WebSearch: trpaintingllc.com = 'T&R Painting LLC' of KENTUCKY (namesake, different name and state); trpainting.com = 'Todd Robinson Painting' of Tumwater WASHINGTON (namesake); trpaintingiowa.com = no links. (3) BBB profile carries no 'Visit Website' button (pool signal 2026-09-15). Confidence HIGH. | REVENUE: Iowa contractor registration C142230 verified ACTIVE by BuildZoom as of June 2026; $25,000 surety bond on file; BuildZoom score 92 = top 32% of 39,764 Iowa licensed contractors; in business since 2/13/2017 (9 years); BBB Accredited A+ since 7/11/2024; 609 Williams St, Victor IA 52347. | CALL WARNINGS: two unrelated namesakes (KY and WA) - do not imply he has a site; the 11-25-2025 license date is a RENEWAL, not a start date. | PHONE ONLY - no Facebook page found. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): identity-unclear. Maps returns TR Painting LLC with a 360 area code (Washington), not the Victor IA business.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1193,7 +1193,7 @@
  "ia-wernimont-electric-pomeroy": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-09 (company 345336523489) | contact 549150369512 (Milo Wernimont, Owner) | NO-WEBSITE VERIFIED LIVE IN CHROME 2026-09-09: wernimontelectric.com and wernimontelectricandconstruction.com both fail to resolve (browser error pages). BBB profile has NO 'Visit Website' button - same-session control profile DID show one. Presence is directory-only (Yellowpages, Manta, BuildZoom, CMac, TheBlueBook ProView). TheBlueBook ProView page is CAPTCHA-gated and could NOT be opened, so nothing is claimed about its contents. | REVENUE: started 1/1/2007 (19 yrs), BBB Accredited A+ since 8/17/2020, Class B Iowa electrical licence plus six further licences on file, TheBlueBook commercial-buyer listing, two phone lines. | NAMESAKE WARNING: 'Jason Wernimont Electric' of Linn Grove IA is a DIFFERENT owner and DOES have a live site. Do not conflate. | Alt phone (712) 468-2314. | PHONE ONLY - no Facebook page found.",
+  "note": "in HubSpot 2026-09-09 (company 345336523489) | contact 549150369512 (Milo Wernimont, Owner) | NO-WEBSITE VERIFIED LIVE IN CHROME 2026-09-09: wernimontelectric.com and wernimontelectricandconstruction.com both fail to resolve (browser error pages). BBB profile has NO 'Visit Website' button - same-session control profile DID show one. Presence is directory-only (Yellowpages, Manta, BuildZoom, CMac, TheBlueBook ProView). TheBlueBook ProView page is CAPTCHA-gated and could NOT be opened, so nothing is claimed about its contents. | REVENUE: started 1/1/2007 (19 yrs), BBB Accredited A+ since 8/17/2020, Class B Iowa electrical licence plus six further licences on file, TheBlueBook commercial-buyer listing, two phone lines. | NAMESAKE WARNING: 'Jason Wernimont Electric' of Linn Grove IA is a DIFFERENT owner and DOES have a live site. Do not conflate. | Alt phone (712) 468-2314. | PHONE ONLY - no Facebook page found. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): identity-unclear. Maps returns Wernimont Construction, 563-599-8775, near Dubuque. No Pomeroy listing by the name.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1331,7 +1331,7 @@
  "il-breckenkamp-painting-quincy": {
   "channel": "phone",
   "fb": true,
-  "note": "in HubSpot 2026-08-19 (company 340907598567, contact 537700738772) | BBB renders NO Visit Website button, control-verified | breckenkamppainting.com tested live in Chrome 2026-08-19 -> browser error page, dead | BBB A+, 16 yrs since 2010 | IUPAT union, Painters DC 58 signatory | Bluebook/Procore across 7 CSI divisions | sole proprietorship despite Inc in the name | address conflict: BBB 3820 Stonegate Rd vs Yelp 5410 S 24th St | no-website RE-VERIFIED 2026-08-21 in Chrome: breckenkamppainting.com = NXDOMAIN",
+  "note": "in HubSpot 2026-08-19 (company 340907598567, contact 537700738772) | BBB renders NO Visit Website button, control-verified | breckenkamppainting.com tested live in Chrome 2026-08-19 -> browser error page, dead | BBB A+, 16 yrs since 2010 | IUPAT union, Painters DC 58 signatory | Bluebook/Procore across 7 CSI divisions | sole proprietorship despite Inc in the name | address conflict: BBB 3820 Stonegate Rd vs Yelp 5410 S 24th St | no-website RE-VERIFIED 2026-08-21 in Chrome: breckenkamppainting.com = NXDOMAIN | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): QUALIFIES, NOT REBUILT. Identity passes on Google (5410 S 24th St Quincy, 217-242-8610, 3.0 from 2, no owner photos) and on Facebook (facebook.com/profile.php?id=100057038816777, same address and phone, 273 followers, 8 photos from 2019 and 2020). The Chrome window on the computer was minimized (0x0 viewport), so no photo could be viewed or saved. Left out of the enrichment ledger on purpose so the next run takes it first.",
   "photos": 0,
   "ready": false,
   "stage": "none"
@@ -1666,7 +1666,7 @@
  "il-mansfield-electric-6jy0pj": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): dormant. Google marks Mansfield Electric Co., 4425 N Peoria Rd Springfield (217-523-0811, matches) Permanently closed. CALL FLAG: confirm they are still operating before dialing.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1739,7 +1739,7 @@
  "il-nova-painting-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-08 (company 338635461308) | no website: owns NO domain at all, company email is on mac.com; novapainting.com and novapaintingdecorating.com loaded live in browser 2026-08-08 -> error pages; novapaintinginc.com no A record; BBB + NIBCA website fields blank; Blue Book shows 'Phone/Alt Phone' where peers show 'Phone Website' | no FB found, PHONE ONLY | revenue proof: union shop (PDC 30 employer list), bonded to $500,000 public/private, Blue Book since 2000, NIBCA member | phone from BBB, matched by Blue Book | THREE numbers in circulation: (815) 229-8780 primary, (815) 703-5226 alt, NIBCA prints 815.703-4836 | mailing PO Box 7413 Rockford 61126; address conflict vs Belvidere 5316 Waters Bend Dr | DO NOT RAISE: Rockford Chamber listing is dead; MBE flag is self-reported; Don Bunjes as owner is unconfirmed - ask for Jennifer; no headcount exists anywhere so don't guess their size",
+  "note": "in HubSpot 2026-08-08 (company 338635461308) | no website: owns NO domain at all, company email is on mac.com; novapainting.com and novapaintingdecorating.com loaded live in browser 2026-08-08 -> error pages; novapaintinginc.com no A record; BBB + NIBCA website fields blank; Blue Book shows 'Phone/Alt Phone' where peers show 'Phone Website' | no FB found, PHONE ONLY | revenue proof: union shop (PDC 30 employer list), bonded to $500,000 public/private, Blue Book since 2000, NIBCA member | phone from BBB, matched by Blue Book | THREE numbers in circulation: (815) 229-8780 primary, (815) 703-5226 alt, NIBCA prints 815.703-4836 | mailing PO Box 7413 Rockford 61126; address conflict vs Belvidere 5316 Waters Bend Dr | DO NOT RAISE: Rockford Chamber listing is dead; MBE flag is self-reported; Don Bunjes as owner is unconfirmed - ask for Jennifer; no headcount exists anywhere so don't guess their size | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): identity-unclear. Maps returns Nava painting pros (815-540-5822), a different company. No listing for Nova Painting and Decorating.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2196,7 +2196,7 @@
  "wi-bbs-electric-cross-plains": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-25 (company 348478615249) | No-website VERIFIED 2026-09-25 by the two-test method plus a live BBB profile fetch - search-based only, NO BROWSER on this unattended run. (1) Live BBB profile HTML fetched at pool add-time showed NO 'Visit Website' element (non-accredited profile). (2) Domain-scoped WebSearch on bbselectric.com and bbselectricinc.com returned ZERO links. (3) An unscoped search on the literal string 'bbselectric.com' RESOLVED the ambiguity that had held this row since 2026-09-24: the aggregator summaries citing 'www.bbselectric.com' actually resolve to bbs-electric.com, a DIFFERENT BBS Electric in QUINCY ILLINOIS founded by a man named Brad. Not Doug's. Confidence HIGH on website. Owner Doug Bowar per BBB and HomeAdvisor. REVENUE PROOF IS THE WEAK POINT: established approximately 2002 per Buzzfile/Manta - about 20 years - incorporated, BBB A+ with file opened 5/17/2016, fixed commercial address at 8250 W Mineral Point Rd; but directories estimate approximately 2 staff and approximately $213k revenue. A real long-running shop, but a small one. QUALIFY BUDGET EARLY. CALL WARNINGS: do not mention BBS Electric of Quincy IL. TWO phone numbers in circulation - BBB lists (608) 575-3304, directories use (608) 798-3944; confirm which is his. BuildZoom also lists a 'Bowar Daniel A' licence locally, likely a relative - do not confuse them. No Facebook page found: PHONE ONLY.",
+  "note": "in HubSpot 2026-09-25 (company 348478615249) | No-website VERIFIED 2026-09-25 by the two-test method plus a live BBB profile fetch - search-based only, NO BROWSER on this unattended run. (1) Live BBB profile HTML fetched at pool add-time showed NO 'Visit Website' element (non-accredited profile). (2) Domain-scoped WebSearch on bbselectric.com and bbselectricinc.com returned ZERO links. (3) An unscoped search on the literal string 'bbselectric.com' RESOLVED the ambiguity that had held this row since 2026-09-24: the aggregator summaries citing 'www.bbselectric.com' actually resolve to bbs-electric.com, a DIFFERENT BBS Electric in QUINCY ILLINOIS founded by a man named Brad. Not Doug's. Confidence HIGH on website. Owner Doug Bowar per BBB and HomeAdvisor. REVENUE PROOF IS THE WEAK POINT: established approximately 2002 per Buzzfile/Manta - about 20 years - incorporated, BBB A+ with file opened 5/17/2016, fixed commercial address at 8250 W Mineral Point Rd; but directories estimate approximately 2 staff and approximately $213k revenue. A real long-running shop, but a small one. QUALIFY BUDGET EARLY. CALL WARNINGS: do not mention BBS Electric of Quincy IL. TWO phone numbers in circulation - BBB lists (608) 575-3304, directories use (608) 798-3944; confirm which is his. BuildZoom also lists a 'Bowar Daniel A' licence locally, likely a relative - do not confuse them. No Facebook page found: PHONE ONLY. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): identity-unclear. Listing BBS Electric, 8250 W Mineral Point Rd Cross Plains, shows 608-798-3944, not the page phone 608-575-3304. Unclaimed, no photos.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2286,7 +2286,7 @@
  "wi-davenport-flooring-eau-claire": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-24 (company 348576132815) | No-website VERIFIED 2026-09-24 by the two-test method plus a live BBB profile fetch - no browser on this unattended run. (1) Plain WebSearch Davenport Flooring Eau Claire Wisconsin David Davenport returned only BBB, Yelp and YellowPages - no owned domain. (2) Domain-scoped WebSearch on davenportflooring.com returned exactly one result: a GoDaddy lander reading davenportflooring.com is for sale - Buy now for $899. (3) The live BBB profile fetch confirmed no Visit Website button. Confidence HIGH on the website finding. THE HOOK: his own name domain is parked for sale at $899. Owner Mr. David Davenport per BBB Business Management and Principal Contacts. REVENUE PROOF IS THE WEAK POINT: started 4/1/2008 (18 years per BBB) at a fixed address, 4505 Fuller Ave, but no review count, crew size, fleet or commercial work was found - treat him as an owner-operator until the call says otherwise. CALL WARNINGS: BBB rating is Not Rated (insufficient information, NOT complaints) so do NOT reference an A+; davenporthardwoodflooring.com is a different business, likely Davenport IA; and Davey Hardwood Floors on Silvermine Dr is a separate Eau Claire flooring company with a confusingly similar name. No Facebook page found - phone only.",
+  "note": "in HubSpot 2026-09-24 (company 348576132815) | No-website VERIFIED 2026-09-24 by the two-test method plus a live BBB profile fetch - no browser on this unattended run. (1) Plain WebSearch Davenport Flooring Eau Claire Wisconsin David Davenport returned only BBB, Yelp and YellowPages - no owned domain. (2) Domain-scoped WebSearch on davenportflooring.com returned exactly one result: a GoDaddy lander reading davenportflooring.com is for sale - Buy now for $899. (3) The live BBB profile fetch confirmed no Visit Website button. Confidence HIGH on the website finding. THE HOOK: his own name domain is parked for sale at $899. Owner Mr. David Davenport per BBB Business Management and Principal Contacts. REVENUE PROOF IS THE WEAK POINT: started 4/1/2008 (18 years per BBB) at a fixed address, 4505 Fuller Ave, but no review count, crew size, fleet or commercial work was found - treat him as an owner-operator until the call says otherwise. CALL WARNINGS: BBB rating is Not Rated (insufficient information, NOT complaints) so do NOT reference an A+; davenporthardwoodflooring.com is a different business, likely Davenport IA; and Davey Hardwood Floors on Silvermine Dr is a separate Eau Claire flooring company with a confusingly similar name. No Facebook page found - phone only. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): identity-unclear. Maps returns no listing by the name in Eau Claire (Davey Hardwood Floors only).",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2537,7 +2537,7 @@
  "wi-snuff-um-out-0x7cey": {
   "channel": "phone",
   "fb": "",
-  "note": "FB searched, no confident match | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "FB searched, no confident match | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHMENT SCREEN 2026-12-23 (mockup-enrichment): identity-unclear. Listing Snuff Um Out shows 262-374-9371, not the page phone 262-495-8736. One review, no photos.",
   "photos": "generated",
   "ready": false,
   "stage": "none"
