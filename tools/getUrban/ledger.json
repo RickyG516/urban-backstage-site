@@ -3318,5 +3318,45 @@
     "date": "2026-12-24",
     "site": "no site: no website on Google listing (5.0, 39 reviews)",
     "hubspot": 382225716980
+  },
+  "6083436976": {
+    "name": "Busy Bee Bakehouse",
+    "slug": "wi-busy-bee-bakehouse-reedsburg",
+    "vertical": "bakery",
+    "date": "2026-12-24",
+    "site": "no site: no website on Google listing, reviewers mention their Facebook posts (4.6, 36 reviews)",
+    "hubspot": 381856206554
+  },
+  "6085240808": {
+    "name": "Just One Pub & Grill",
+    "slug": "wi-just-one-pub-and-grill-reedsburg",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "bad site: Google website link is a spam directory page (poi.place) (4.7, 128 reviews)",
+    "hubspot": 382611946180
+  },
+  "6085248664": {
+    "name": "Donnie's Restaurant",
+    "slug": "wi-donnies-restaurant-reedsburg",
+    "vertical": "diner",
+    "date": "2026-12-24",
+    "site": "no site: no website on Google listing (4.3, 322 reviews)",
+    "hubspot": 382432249559
+  },
+  "2625676111": {
+    "name": "Bence Barbers",
+    "slug": "wi-bence-barber-oconomowoc",
+    "vertical": "barber",
+    "date": "2026-12-24",
+    "site": "no site: no website on Google listing (4.8, 133 reviews)",
+    "hubspot": 382603926241
+  },
+  "4144264114": {
+    "name": "The Bottom Line Bakeshop & Cafe",
+    "slug": "wi-the-bottom-line-bakeshop-and-cafe-oconomowoc",
+    "vertical": "cafe and bakery",
+    "date": "2026-12-24",
+    "site": "bad site: Google website link is Instagram only (4.4, 21 reviews)",
+    "hubspot": 382611944131
   }
 }

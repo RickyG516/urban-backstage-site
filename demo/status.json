@@ -7015,5 +7015,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "wi-busy-bee-bakehouse-reedsburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bakery | no site: no website on Google listing, reviewers mention their Facebook posts (4.6, 36 reviews) | IG none | email none | HubSpot 381856206554",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-just-one-pub-and-grill-reedsburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | bad site: Google website link is a spam directory page (poi.place) (4.7, 128 reviews) | IG none | email none | HubSpot 382611946180",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-donnies-restaurant-reedsburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | diner | no site: no website on Google listing (4.3, 322 reviews) | IG none | email none | HubSpot 382432249559",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-bence-barber-oconomowoc": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | barber | no site: no website on Google listing (4.8, 133 reviews) | IG none | email none | HubSpot 382603926241",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-the-bottom-line-bakeshop-and-cafe-oconomowoc": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | cafe and bakery | bad site: Google website link is Instagram only (4.4, 21 reviews) | IG none | email none | HubSpot 382611944131",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
