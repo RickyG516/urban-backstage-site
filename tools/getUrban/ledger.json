@@ -3542,5 +3542,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382611969768
+  },
+  "8158999990": {
+    "name": "Hink's Bar & Grill",
+    "slug": "il-hinks-bar-and-grill-sycamore",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432261859
+  },
+  "8159018597": {
+    "name": "Modern Mutt Spa",
+    "slug": "il-modern-mutt-spa-sycamore",
+    "vertical": "pet groomer",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611972805
+  },
+  "8159915516": {
+    "name": "Spider Tattooz 2",
+    "slug": "il-spider-tattooz-2-sycamore",
+    "vertical": "tattoo shop",
+    "date": "2026-12-24",
+    "site": "bad site: sites.google.com page",
+    "hubspot": 382225733326
+  },
+  "8157585646": {
+    "name": "Bob Schmidt Body Shop",
+    "slug": "il-bob-schmidt-body-shop-dekalb",
+    "vertical": "auto body",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611224296
+  },
+  "8157542412": {
+    "name": "A.H. Auto Repair",
+    "slug": "il-ah-auto-repair-dekalb",
+    "vertical": "tire shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611970770
   }
 }
