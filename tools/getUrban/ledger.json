@@ -3502,5 +3502,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382648619708
+  },
+  "8155616768": {
+    "name": "Loza's Complete Auto Repair",
+    "slug": "il-lozas-complete-auto-repair-rochelle",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432261832
+  },
+  "8155619200": {
+    "name": "Steve's Complete Automotive",
+    "slug": "il-steves-complete-automotive-rochelle",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432261833
+  },
+  "8155619096": {
+    "name": "Xpressions",
+    "slug": "il-xpressions-rochelle",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432261834
+  },
+  "8155622621": {
+    "name": "Alpha Studios",
+    "slug": "il-alpha-studios-rochelle",
+    "vertical": "barber shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432261835
+  },
+  "8155616001": {
+    "name": "Muddy's Micro Cafe",
+    "slug": "il-muddys-micro-cafe-rochelle",
+    "vertical": "coffee shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611969768
   }
 }
