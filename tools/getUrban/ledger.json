@@ -3358,5 +3358,45 @@
     "date": "2026-12-24",
     "site": "bad site: Google website link is Instagram only (4.4, 21 reviews)",
     "hubspot": 382611944131
+  },
+  "6083831399": {
+    "name": "Kelly's Coffee House",
+    "slug": "wi-kellys-coffee-house-richland-center",
+    "vertical": "cafe",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611950309
+  },
+  "6086473095": {
+    "name": "Turbos Bar & Grill",
+    "slug": "wi-turbos-bar-and-grill-richland-center",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382643222215
+  },
+  "6086473150": {
+    "name": "R & K Tire & Auto Services",
+    "slug": "wi-r-and-k-tire-and-auto-services-richland-center",
+    "vertical": "tire shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611935956
+  },
+  "6086490100": {
+    "name": "Creative Layers Hair & Nails",
+    "slug": "wi-creative-layers-hair-and-nails-richland-center",
+    "vertical": "salon",
+    "date": "2026-12-24",
+    "site": "facebook only",
+    "hubspot": 382643222216
+  },
+  "6086492333": {
+    "name": "Pine River Smoke Co",
+    "slug": "wi-pine-river-smoke-co-richland-center",
+    "vertical": "barbecue restaurant",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227797722
   }
 }

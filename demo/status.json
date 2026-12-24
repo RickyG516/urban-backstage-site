@@ -7055,5 +7055,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-kellys-coffee-house-richland-center": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | cafe | no site: no website on Google listing (4.7, 328 reviews) | IG none | email none | HubSpot 382611950309",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-turbos-bar-and-grill-richland-center": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | no site: no website on Google listing, signage says Hub City (4.6, 301 reviews) | IG none | email none | HubSpot 382643222215",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-r-and-k-tire-and-auto-services-richland-center": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | tire shop | no site: no website on Google listing, typographic page, no owner photos (5.0, 33 reviews) | IG none | email none | HubSpot 382611935956",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-creative-layers-hair-and-nails-richland-center": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/pages/Creative-Layers-Hair-Nail-Salon/260357059032",
+  "note": "GET URBAN PROSPECT 2026-12-24 | salon | bad site: Google website link is an old Facebook page (4.8, 65 reviews) | IG none | email none | HubSpot 382643222216",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-pine-river-smoke-co-richland-center": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | barbecue restaurant | no site: no website on Google listing, reviewer says Facebook only; dining room banner shows 608-647-0226 vs Google 608-649-2333 (4.6, 43 reviews) | IG none | email none | HubSpot 382227797722",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
