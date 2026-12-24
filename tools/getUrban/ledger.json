@@ -2958,5 +2958,45 @@
     "date": "2026-12-24",
     "site": "bad site: free Square builder subdomain",
     "hubspot": 381856894677
+  },
+  "2625601717": {
+    "name": "Lucky Mutts Bakery LLC",
+    "slug": "wi-lucky-mutts-bakery-oconomowoc",
+    "vertical": "pet bakery",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225699536
+  },
+  "2625679967": {
+    "name": "Christie's Automotive Repair",
+    "slug": "wi-christies-automotive-repair-oconomowoc",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 381856904900
+  },
+  "2625674267": {
+    "name": "Lake & Country Tire",
+    "slug": "wi-lake-and-country-tire-oconomowoc",
+    "vertical": "tire shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 381856904901
+  },
+  "2625425090": {
+    "name": "BMS Auto Repair",
+    "slug": "wi-bms-auto-repair-waukesha",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432231116
+  },
+  "2625445336": {
+    "name": "Rich's Barber Shop",
+    "slug": "wi-richs-barber-shop-waukesha",
+    "vertical": "barber shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225699537
   }
 }
