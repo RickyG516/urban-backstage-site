@@ -6775,5 +6775,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "wi-rileys-bar-and-grill-portage": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | no site: no website on Google listing (4.5, 314 reviews), a review mentions new owners | IG none | email none | HubSpot 382227782335",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-cottonwood-bar-and-grill-portage": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/CottonwoodBarAndGrill/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | bad site: Facebook page as website (4.4, 354 reviews), under new ownership | IG none | email none | HubSpot 381856195272",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-dannys-auto-repair-portage": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing (4.9, 58 reviews), typographic hero, one listing photo | IG none | email none | HubSpot 382611920600",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-salon-51-portage": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | salon | no site: no website on Google listing (4.8, 77 reviews) | IG none | email none | HubSpot 381856195273",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-two-dragon-auto-reconditioning-portage": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto body | no site: no website on Google listing (5.0, 37 reviews) | IG none | email none | HubSpot 381856195274",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

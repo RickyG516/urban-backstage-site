@@ -3078,5 +3078,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 381856912062
+  },
+  "6087421004": {
+    "name": "Riley's Bar & Grill",
+    "slug": "wi-rileys-bar-and-grill-portage",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227782335
+  },
+  "6087425917": {
+    "name": "Cottonwood Bar & Grill",
+    "slug": "wi-cottonwood-bar-and-grill-portage",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-24",
+    "site": "bad site",
+    "hubspot": 381856195272
+  },
+  "6086172991": {
+    "name": "Danny's Auto Repair",
+    "slug": "wi-dannys-auto-repair-portage",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611920600
+  },
+  "6087426655": {
+    "name": "Salon 51 & Day Spa",
+    "slug": "wi-salon-51-portage",
+    "vertical": "salons/barbers",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 381856195273
+  },
+  "6085661544": {
+    "name": "Two Dragon Auto Reconditioning",
+    "slug": "wi-two-dragon-auto-reconditioning-portage",
+    "vertical": "auto body",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 381856195274
   }
 }
