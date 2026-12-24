@@ -6639,5 +6639,21 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "wi-elizabeths-cafe-delavan": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100038169862",
+  "note": "GET URBAN PROSPECT 2026-12-24 | cafe | bad site: Google listing links only a Facebook profile (4.6, 1,492 reviews) | IG none | email none | HubSpot 382432227058",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-never-boxed-in-barbershop-lake-geneva": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | barber shop | bad site: Google listing links a free Square builder subdomain (4.9, 139 reviews) | IG none | email none | HubSpot 381856894677",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

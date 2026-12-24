@@ -2942,5 +2942,21 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382227062461
+  },
+  "2627283383": {
+    "name": "Elizabeth's Cafe",
+    "slug": "wi-elizabeths-cafe-delavan",
+    "vertical": "cafe",
+    "date": "2026-12-24",
+    "site": "bad site: Facebook profile only",
+    "hubspot": 382432227058
+  },
+  "2622158212": {
+    "name": "Never Boxed In Barbershop",
+    "slug": "wi-never-boxed-in-barbershop-lake-geneva",
+    "vertical": "barber shop",
+    "date": "2026-12-24",
+    "site": "bad site: free Square builder subdomain",
+    "hubspot": 381856894677
   }
 }
