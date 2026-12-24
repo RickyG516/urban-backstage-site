@@ -3422,5 +3422,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382225723084
+  },
+  "8156320815": {
+    "name": "Jeff Automotive",
+    "slug": "il-jeff-automotive-sterling",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611219135
+  },
+  "8156266445": {
+    "name": "Gisi's Garage & Muffler Center",
+    "slug": "il-gisis-garage-and-muffler-center-rock-falls",
+    "vertical": "auto repair and exhaust",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225726198
+  },
+  "8156323110": {
+    "name": "Rock*Star Donuts",
+    "slug": "il-rock-star-donuts-sterling",
+    "vertical": "donut shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227801828
+  },
+  "8155905472": {
+    "name": "Lisa's Brick House Bar & Grill",
+    "slug": "il-lisas-brick-house-bar-and-grill-sterling",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611957484
+  },
+  "8156254080": {
+    "name": "1st Avenue Barber Shop",
+    "slug": "il-1st-avenue-barber-shop-rock-falls",
+    "vertical": "barber shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611957485
   }
 }
