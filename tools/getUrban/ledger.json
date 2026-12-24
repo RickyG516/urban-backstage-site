@@ -3038,5 +3038,45 @@
     "date": "2026-12-24",
     "site": "bad site: Facebook profile only",
     "hubspot": 381856904928
+  },
+  "6083622474": {
+    "name": "Drevdahl Autobody",
+    "slug": "wi-drevdahl-autobody-beloit",
+    "vertical": "auto body",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 381856193266
+  },
+  "6083651338": {
+    "name": "Road Medic",
+    "slug": "wi-road-medic-beloit",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225703665
+  },
+  "6083649844": {
+    "name": "Eclipse Beauty Salon",
+    "slug": "wi-eclipse-beauty-beloit",
+    "vertical": "salons/barbers",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611198668
+  },
+  "6087501773": {
+    "name": "Morning Bloom",
+    "slug": "wi-morning-bloom-janesville",
+    "vertical": "restaurants/cafes/bars",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225703666
+  },
+  "6082998661": {
+    "name": "Ish'z Barbering Plus",
+    "slug": "wi-ishz-barbering-plus-beloit",
+    "vertical": "salons/barbers",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 381856912062
   }
 }
