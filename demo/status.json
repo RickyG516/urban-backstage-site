@@ -6695,5 +6695,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-hughes-automotive-waukesha": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/hughesautomotivewi",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | bad site: Google listing links only a Facebook page (5.0, 28 reviews) | IG none | email none | HubSpot 381856190177",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-tt-nails-and-spa-waukesha": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | nail salon | no site: Google listing has no website (4.7, 56 reviews) | IG none | email none | HubSpot 382227071681",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-paws-for-a-moment-pet-spa-and-boutique-waukesha": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/PawsforaMomentSpa",
+  "note": "GET URBAN PROSPECT 2026-12-24 | pet groomer | bad site: Google listing links only a Facebook page (4.7, 105 reviews) | IG none | email none | HubSpot 382432231146",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-wonderland-tap-waukesha": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar | no site: Google listing has no website (4.5, 153 reviews) | IG none | email none | HubSpot 381856190178",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-fluffys-tallboys-cantina-and-kitchen-waukesha": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=61583185310901",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | bad site: Google listing links only a Facebook profile (4.7, 40 reviews) | IG none | email none | HubSpot 381856904928",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

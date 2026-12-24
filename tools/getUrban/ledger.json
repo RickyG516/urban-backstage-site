@@ -2998,5 +2998,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382225699537
+  },
+  "2623495712": {
+    "name": "Hughes Automotive LLC",
+    "slug": "wi-hughes-automotive-waukesha",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "bad site: Facebook page only",
+    "hubspot": 381856190177
+  },
+  "2622784014": {
+    "name": "TT Nails and Spa",
+    "slug": "wi-tt-nails-and-spa-waukesha",
+    "vertical": "nail salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227071681
+  },
+  "2625653754": {
+    "name": "Paws for a Moment Pet Spa & Boutique",
+    "slug": "wi-paws-for-a-moment-pet-spa-and-boutique-waukesha",
+    "vertical": "pet groomer",
+    "date": "2026-12-24",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382432231146
+  },
+  "2625476788": {
+    "name": "Wonderland Tap",
+    "slug": "wi-wonderland-tap-waukesha",
+    "vertical": "bar",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 381856190178
+  },
+  "2622328210": {
+    "name": "Fluffy's TallBoys Cantina & Kitchen",
+    "slug": "wi-fluffys-tallboys-cantina-and-kitchen-waukesha",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "bad site: Facebook profile only",
+    "hubspot": 381856904928
   }
 }
