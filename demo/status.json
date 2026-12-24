@@ -6815,5 +6815,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-mane-stage-salon-beaver-dam": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/manestage",
+  "note": "GET URBAN PROSPECT 2026-12-24 | salon | bad site: Google listing links only to Facebook (4.9, 84 reviews) | IG none | email none | HubSpot 382611201758",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-riverside-tire-and-auto-beaver-dam": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing (4.8, 45 reviews), typographic hero | IG none | email none | HubSpot 382603914945",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-kritter-kuts-beaver-dam": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | pet groomer | bad site: Google listing links to an rpaw.net directory page (4.9, 56 reviews) | IG none | email none | HubSpot 381856196331",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-grandpas-bakery-beaver-dam": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/198uVdyUU2/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bakery | bad site: Google listing links only to a Facebook share link (4.8, 31 reviews) | IG none | email none | HubSpot 382611201759",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-the-dam-tavern-beaver-dam": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/TheDamTavern",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | bad site: Google listing links only to Facebook (4.8, 122 reviews) | IG none | email none | HubSpot 382225707735",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
