@@ -7386,5 +7386,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-the-ottawa-bakery-ottawa": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/theottawabakery630/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bakery | bad site: Google listing website is a Facebook page only (4.7, 287 reviews) | IG none | email none | HubSpot 382648625872",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-main-attraction-salon-ottawa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair salon | no site: no website on Google listing (4.9, 41 reviews) | IG none | email none | HubSpot 382611975866",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-ottawa-garage-ottawa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing, no hours posted (5.0, 16 reviews) | IG none | email none | HubSpot 382611226325",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-tpm-stems-ottawa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | florist | no site: no website on Google listing (4.7, 51 reviews) | IG none | email none | HubSpot 382649341636",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-bar-ottawa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | no site: no website on Google listing (4.8, 35 reviews) | IG none | email none | HubSpot 382225735361",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

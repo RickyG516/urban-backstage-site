@@ -3582,5 +3582,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382611970770
+  },
+  "8154332253": {
+    "name": "The Ottawa Bakery",
+    "slug": "il-the-ottawa-bakery-ottawa",
+    "vertical": "bakery",
+    "date": "2026-12-24",
+    "site": "bad site",
+    "hubspot": 382648625872
+  },
+  "8154310800": {
+    "name": "Main Attraction Salon",
+    "slug": "il-main-attraction-salon-ottawa",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611975866
+  },
+  "8152009406": {
+    "name": "The Ottawa Garage",
+    "slug": "il-the-ottawa-garage-ottawa",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611226325
+  },
+  "8154340870": {
+    "name": "TPM Stems",
+    "slug": "il-tpm-stems-ottawa",
+    "vertical": "florist",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382649341636
+  },
+  "8153249156": {
+    "name": "The Bar",
+    "slug": "il-the-bar-ottawa",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225735361
   }
 }
