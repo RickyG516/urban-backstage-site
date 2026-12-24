@@ -3622,5 +3622,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382225735361
+  },
+  "8159158397": {
+    "name": "Myrtle's Pie",
+    "slug": "il-myrtles-pie-princeton",
+    "vertical": "pie shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611975893
+  },
+  "8158758862": {
+    "name": "Markels Wholesale Tire",
+    "slug": "il-markels-wholesale-tire-princeton",
+    "vertical": "tire shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382648625898
+  },
+  "5632394899": {
+    "name": "Mardog's Grooming Room",
+    "slug": "il-mardogs-grooming-room-princeton",
+    "vertical": "pet groomer",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382649341675
+  },
+  "8158754075": {
+    "name": "Guys N Gals Salon",
+    "slug": "il-guys-n-gals-salon-princeton",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611974858
+  },
+  "8158789066": {
+    "name": "Miss Betsy's",
+    "slug": "il-miss-betsys-princeton",
+    "vertical": "donut shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611226346
   }
 }
