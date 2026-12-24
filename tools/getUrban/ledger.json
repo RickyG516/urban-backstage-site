@@ -2926,5 +2926,21 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 381856177866
+  },
+  "6083814630": {
+    "name": "The Walk In Barbershop",
+    "slug": "wi-the-walk-in-barbershop-janesville",
+    "vertical": "barber shop",
+    "date": "2026-12-24",
+    "site": "bad site: free GoDaddy builder subdomain",
+    "hubspot": 382227768033
+  },
+  "2622481043": {
+    "name": "Quality Auto Service And Tires",
+    "slug": "wi-quality-auto-service-and-tires-lake-geneva",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227062461
   }
 }
