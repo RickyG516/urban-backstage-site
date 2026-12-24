@@ -2894,5 +2894,21 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382225679072
+  },
+  "6087434884": {
+    "name": "Lilly Auto Care Center",
+    "slug": "wi-lilly-auto-care-center-janesville",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 381856173780
+  },
+  "6082998742": {
+    "name": "Power Paws Pet Salon",
+    "slug": "wi-power-paws-pet-salon-beloit",
+    "vertical": "pet groomer",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225682135
   }
 }
