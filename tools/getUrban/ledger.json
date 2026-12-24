@@ -3158,5 +3158,45 @@
     "date": "2026-12-24",
     "site": "facebook only",
     "hubspot": 382225707735
+  },
+  "6084484800": {
+    "name": "Devine Custom Truck & Auto",
+    "slug": "wi-devine-custom-truck-and-auto-baraboo",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227784386
+  },
+  "6084340800": {
+    "name": "Messy Mutts",
+    "slug": "wi-messy-mutts-baraboo",
+    "vertical": "pet groomers",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225707753
+  },
+  "6084482002": {
+    "name": "Munay Pastry Shop & Cafe",
+    "slug": "wi-munay-pastry-shop-and-cafe-baraboo",
+    "vertical": "cafes",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225707754
+  },
+  "6083569224": {
+    "name": "Zach's Bar & Grill",
+    "slug": "wi-zachs-bar-and-grill-baraboo",
+    "vertical": "bars and grills",
+    "date": "2026-12-24",
+    "site": "directory link",
+    "hubspot": 382611919590
+  },
+  "6083567870": {
+    "name": "Sylver Salon",
+    "slug": "wi-sylver-salon-baraboo",
+    "vertical": "salons/barbers",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382603914959
   }
 }
