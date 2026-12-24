@@ -6551,5 +6551,29 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-upnorth-treeworks-sarona": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/profile.php?id=100082317441273",
+  "note": "NIGHTLY 2026-12-24 build, GOLD. SOURCE: Google Maps no-website lead logged 2026-12-17. IDENTITY: Google listing and Facebook page both show (715) 645-2791, Sarona. No Website button. upnorthtreeworksllc.com is a GoDaddy \"Launching Soon\" placeholder with a contact form; upnorthtreeworks.com shows a Cloudflare block page to scripts (not opened in a browser). PHOTOS: 9 of 10 Google listing photos; logo cropped from their Facebook cover card (which also gives the owner name, services, licensed and insured). REVIEWS: 3 Google, verbatim (5.0 from 21). Do not say they have no web presence at all: they own the placeholder domain and use a Jobber booking link.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-snyders-trees-quad-cities": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/profile.php?id=61565846159781",
+  "note": "NIGHTLY 2026-12-24 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Galesburg, IL\". IDENTITY: Google listing and Facebook page both show (309) 558-7165; Facebook says \"Serving the Quad Cities and surrounding areas\" (no street address, so city is the service area; IL from the 309 number and map pin). No Website button; snyderstrees.com does not load. PHOTOS: 9 of 10 Google listing photos; logo is their Facebook profile picture. REVIEWS: 3 Google, verbatim (5.0 from 20). Owner name from reviews. Town chips on the page are Quad Cities neighbours, confirm which they cover.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-sunshine-tree-service-hopewell": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/profile.php?id=100082267040068",
+  "note": "NIGHTLY 2026-12-24 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Galesburg, IL\". IDENTITY: Google listing (309) 740-6517; Facebook search result of the same name in Hopewell, IL; their logo tile in the Google gallery carries the name. The Facebook page body did not load tonight, so the phone was NOT re-confirmed on Facebook. No Website button. PHOTOS: 8 Google listing photos plus logo. REVIEWS: 3 Google, verbatim (5.0 from 15). Owner name from reviews.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

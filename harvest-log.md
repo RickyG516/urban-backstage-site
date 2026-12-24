@@ -941,3 +941,12 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Candidate pick: the queue file carries no last_touched dates (322 of 323 null), so the 21-day outreach check has nothing to read there. Conner Cuts and North Park were skipped on the 12-21 log entry.
 - The container cannot reach fbcdn.net (proxy 403), so Facebook photo URLs read from page HTML cannot be curled from the cloud side.
 - With a 0x0 viewport the photo list can still be read from the page HTML: match `"__typename":"Photo"` ids, then the first `"uri"` after each id.
+
+## 2026-12-24 nightly: enriched 0, built 3 (3 spec GOLD)
+- Built wi-upnorth-treeworks-sarona (a logged 12-17 lead), il-snyders-trees-quad-cities and il-sunshine-tree-service-hopewell (Google Maps no-website scan, "tree service near Galesburg, IL").
+- **Chrome was minimized again** (innerWidth 0). The built-in pane, logged out, did the whole visual harvest: add `?hl=en` to Maps URLs (the pane opens in Italian; reject cookies once), collect `a[data-photo-index]` background URLs, `curl` them at `=w1600-h1600-k-no`, build a PIL contact sheet and view it. No screenshots or browser downloads needed. Facebook page search still works through text reads in Chrome.
+- **The Facebook cover card can be the logo source.** UpNorth's profile picture is a job photo; the cover carries the logo, owner name and service list.
+- Source A first: "roofing Minnesota" (~140, mostly businesses with sites; mn- not public) and "roofing Iowa free estimate" (~15). Crafted Roofing (crroofingandsiding.com, current). American Home Renovations (Bondurant, (515) 508-9739): listed domain americanhomereno.com did not answer curl; not opened on Maps, worth a look. Diaz Roofing and Mended Rose: Facebook pages not viewable logged out.
+- No photos: Oak Ridge Tree Solutions (5.0/35, unclaimed, Street View only).
+- Unopened no-website leads: Hanson's Tree Climbing Contractors (715) 586-4054, Absolute stump grinding (309) 643-2772, Gray's Lawn and Property (309) 371-6087, Pro Tree Service (618) 927-5526, Stew's Lawn Services (319) 753-1985, Mc Cabe Tree Services (319) 753-5905, Specialty Paint (Springfield IL, 5.0/14, claimed, no website, filed as a paint store).
+- Part 1: no never-screened BASE or PRIMED dial page left by note and ledger check, so nothing was re-screened. The pool, Source 2 and Source 3 were not worked (target met).
