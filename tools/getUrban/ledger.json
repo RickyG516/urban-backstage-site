@@ -3462,5 +3462,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382611957485
+  },
+  "8157615881": {
+    "name": "Raven Tattoo",
+    "slug": "il-raven-tattoo-dixon",
+    "vertical": "tattoo shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611955419
+  },
+  "7792458700": {
+    "name": "Sundae Funday",
+    "slug": "il-sundae-funday-rock-falls",
+    "vertical": "ice cream shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227802835
+  },
+  "8156262253": {
+    "name": "Aurelio's Bake Shop",
+    "slug": "il-aurelios-bake-shop-sterling",
+    "vertical": "bakery",
+    "date": "2026-12-24",
+    "site": "facebook only",
+    "hubspot": 382648619707
+  },
+  "8156260605": {
+    "name": "Loop Barber Shop",
+    "slug": "il-loop-barber-shop-rock-falls",
+    "vertical": "barber shop",
+    "date": "2026-12-24",
+    "site": "facebook only",
+    "hubspot": 382611960525
+  },
+  "8156261372": {
+    "name": "Krupted Rides",
+    "slug": "il-krupted-rides-rock-falls",
+    "vertical": "auto body and custom shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382648619708
   }
 }

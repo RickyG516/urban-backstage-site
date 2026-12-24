@@ -7266,5 +7266,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-raven-tattoo-dixon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | tattoo shop | no site: no website on Google listing, by appointment (4.9, 52 reviews) | IG none | email none | HubSpot 382611955419",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-sundae-funday-rock-falls": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | ice cream shop | no site: no website on Google listing, ice cream plus Mexican food (4.9, 87 reviews) | IG none | email none | HubSpot 382227802835",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-aurelios-bake-shop-sterling": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/cake71/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bakery | bad site: Google website link is a Facebook page (4.6, 176 reviews) | IG none | email none | HubSpot 382648619707",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-loop-barber-shop-rock-falls": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/The-Loop-Barber-Shop-252728378102243/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | barber shop | bad site: Google website link is a Facebook page, est. 1962 (4.9, 159 reviews) | IG none | email none | HubSpot 382611960525",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-krupted-rides-rock-falls": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto body and custom shop | no site: no website on Google listing, no hours posted (5.0, 10 reviews) | IG none | email none | HubSpot 382648619708",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
