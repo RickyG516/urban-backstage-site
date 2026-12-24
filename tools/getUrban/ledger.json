@@ -3278,5 +3278,45 @@
     "date": "2026-12-24",
     "site": "no site: no website on Google listing (5.0, 17 reviews), listing phone has 520 area code",
     "hubspot": 382611932909
+  },
+  "6083146221": {
+    "name": "Doghouse Autoworks LLC",
+    "slug": "wi-doghouse-autoworks-janesville",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site: no website on Google listing (5.0, 25 reviews)",
+    "hubspot": 382227792592
+  },
+  "2622157951": {
+    "name": "Spirit of Grooming",
+    "slug": "wi-spirit-of-grooming-walworth",
+    "vertical": "pet groomer",
+    "date": "2026-12-24",
+    "site": "bad site: Google website link is a directory listing (rpaw.net), listing hours garbled (4.8, 62 reviews)",
+    "hubspot": 382225716979
+  },
+  "2628129956": {
+    "name": "Salon Meraki",
+    "slug": "wi-salon-meraki-walworth",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "bad site: Google website link is a Vagaro booking page only (4.8, 18 reviews)",
+    "hubspot": 382432247485
+  },
+  "8153127601": {
+    "name": "Carvajal Tire And Repair",
+    "slug": "wi-carvajal-tire-and-repair-janesville",
+    "vertical": "tire shop",
+    "date": "2026-12-24",
+    "site": "no site: no website on Google listing (4.7, 37 reviews), 815 area code, storefront photo shows a 1702 address so confirm location",
+    "hubspot": 382227792594
+  },
+  "2624008999": {
+    "name": "Phoenix Salon",
+    "slug": "wi-phoenix-salon-walworth",
+    "vertical": "nail salon",
+    "date": "2026-12-24",
+    "site": "no site: no website on Google listing (5.0, 39 reviews)",
+    "hubspot": 382225716980
   }
 }

@@ -6975,5 +6975,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-doghouse-autoworks-janesville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing (5.0, 25 reviews) | IG none | email none | HubSpot 382227792592",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-spirit-of-grooming-walworth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | pet groomer | bad site: Google website link is a directory listing (rpaw.net), listing hours garbled (4.8, 62 reviews) | IG none | email none | HubSpot 382225716979",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-salon-meraki-walworth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair salon | bad site: Google website link is a Vagaro booking page only (4.8, 18 reviews) | IG none | email none | HubSpot 382432247485",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-carvajal-tire-and-repair-janesville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | tire shop | no site: no website on Google listing (4.7, 37 reviews), 815 area code, storefront photo shows a 1702 address so confirm location | IG none | email none | HubSpot 382227792594",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-phoenix-salon-walworth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | nail salon | no site: no website on Google listing (5.0, 39 reviews) | IG none | email none | HubSpot 382225716980",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
