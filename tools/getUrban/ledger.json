@@ -4446,5 +4446,45 @@
     "date": "2026-12-25",
     "site": "no site (4.5, 38 reviews)",
     "hubspot": 382432289481
+  },
+  "6416281981": {
+    "name": "Beek's Barber Shop",
+    "slug": "ia-beeks-barber-shop-pella",
+    "vertical": "salon and barber",
+    "date": "2026-12-25",
+    "site": "bad site: godaddysites.com subdomain (4.8, 68 reviews)",
+    "hubspot": 382696731341
+  },
+  "6417528316": {
+    "name": "Hayes Auto",
+    "slug": "ia-hayes-auto-marshalltown",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site (5.0, 25 reviews)",
+    "hubspot": 382612019904
+  },
+  "6417501571": {
+    "name": "Labor City Barber Shop",
+    "slug": "ia-labor-city-barber-shop-marshalltown",
+    "vertical": "salon and barber",
+    "date": "2026-12-25",
+    "site": "no site (4.5, 54 reviews)",
+    "hubspot": 382611250889
+  },
+  "6417529269": {
+    "name": "Scooter Tire & Auto Service",
+    "slug": "ia-scooter-tire-and-auto-service-marshalltown",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "no site (4.7, 47 reviews)",
+    "hubspot": 382225763002
+  },
+  "6418412491": {
+    "name": "East Side Diner",
+    "slug": "ia-east-side-diner-newton",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "no site (4.3, 118 reviews)",
+    "hubspot": 382648651512
   }
 }
