@@ -4542,5 +4542,45 @@
     "date": "2026-12-25",
     "site": "no site (4.9, 27 reviews)",
     "hubspot": 382611259106
+  },
+  "5638863539": {
+    "name": "Hermsen Automotive",
+    "slug": "ia-hermsen-automotive-tipton",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (5.0, 20 reviews)",
+    "hubspot": 382227842788
+  },
+  "5638861225": {
+    "name": "Epiphany Salon and Spa",
+    "slug": "ia-epiphany-salon-and-spa-tipton",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (5.0, 22 reviews)",
+    "hubspot": 382225773302
+  },
+  "3194655233": {
+    "name": "Kelchen's Kafe",
+    "slug": "ia-kelchens-kafe-monticello",
+    "vertical": "cafe",
+    "date": "2026-12-25",
+    "site": "no site: no website and no photos on Google listing (5.0, 20 reviews)",
+    "hubspot": 382432300743
+  },
+  "5636591429": {
+    "name": "Meant To Be With Flowers",
+    "slug": "ia-meant-to-be-with-flowers-dewitt",
+    "vertical": "florist",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.9, 38 reviews)",
+    "hubspot": 382611260143
+  },
+  "6412097554": {
+    "name": "The Barbershop on Broadway",
+    "slug": "ia-the-barbershop-on-broadway-fairfield",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "bad site: Google website link is a Booksy booking page only (4.8, 52 reviews)",
+    "hubspot": 382611260144
   }
 }
