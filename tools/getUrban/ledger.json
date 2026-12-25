@@ -3878,5 +3878,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382673821414
+  },
+  "8157540226": {
+    "name": "Teresa's Bakery",
+    "slug": "il-teresas-bakery-dekalb",
+    "vertical": "bakery",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611232497
+  },
+  "8157545211": {
+    "name": "Barb City Bagels",
+    "slug": "il-barb-city-bagels-dekalb",
+    "vertical": "cafe",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611232498
+  },
+  "7792225115": {
+    "name": "T & H Premium Auto Repair, LLC",
+    "slug": "il-t-and-h-premium-auto-repair-sycamore",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611986111
+  },
+  "8158954831": {
+    "name": "Dusty's Barbershop",
+    "slug": "il-dustys-barbershop-sycamore",
+    "vertical": "barber",
+    "date": "2026-12-24",
+    "site": "facebook directory page",
+    "hubspot": 382227816137
+  },
+  "8157645461": {
+    "name": "The Sharpfellas Barber Studio",
+    "slug": "il-the-sharpfellas-barber-studio-dekalb",
+    "vertical": "barber",
+    "date": "2026-12-24",
+    "site": "booking page only",
+    "hubspot": 382611986113
   }
 }

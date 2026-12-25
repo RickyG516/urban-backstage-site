@@ -7684,5 +7684,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-teresas-bakery-dekalb": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bakery | no site: no website on Google listing, cash only per reviews (4.7, 113 reviews) | IG none | email none | HubSpot 382611232497",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-barb-city-bagels-dekalb": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | cafe | no site: no website on Google listing (4.4, 398 reviews) | IG none | email none | HubSpot 382611232498",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-t-and-h-premium-auto-repair-sycamore": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing (4.9, 44 reviews) | IG none | email none | HubSpot 382611986111",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-dustys-barbershop-sycamore": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/pages/biz/barber_shop-sycamore-60178/Dustys-Barber-Shop",
+  "note": "GET URBAN PROSPECT 2026-12-24 | barber | bad site: Google links a Facebook directory page plus booking button only (4.8, 116 reviews) | IG none | email none | HubSpot 382227816137",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-sharpfellas-barber-studio-dekalb": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | barber | no site: booking button only on Google listing (5.0, 254 reviews) | IG none | email none | HubSpot 382611986113",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
