@@ -3798,5 +3798,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382611978971
+  },
+  "8152441700": {
+    "name": "Mt Carroll Cafe",
+    "slug": "il-mt-carroll-cafe-mount-carroll",
+    "vertical": "diner",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382648631010
+  },
+  "8152843324": {
+    "name": "Dixon's Tire Center",
+    "slug": "il-dixons-tire-center-dixon",
+    "vertical": "tire shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382673821380
+  },
+  "8152880471": {
+    "name": "Dion's Barbershop",
+    "slug": "il-dions-barbershop-dixon",
+    "vertical": "barber shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225740490
+  },
+  "2626076500": {
+    "name": "Canvas Salon Co.",
+    "slug": "wi-canvas-salon-co-williams-bay",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "bad site: free Square builder subdomain",
+    "hubspot": 382611230453
+  },
+  "2628123133": {
+    "name": "Eight Zero Nine Salon",
+    "slug": "wi-eight-zero-nine-salon-lake-geneva",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225740491
   }
 }

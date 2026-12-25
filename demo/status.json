@@ -7602,5 +7602,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-mt-carroll-cafe-mount-carroll": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | diner | no site: no website on Google listing (4.6, 325 reviews) | IG none | email none | HubSpot 382648631010",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-dixons-tire-center-dixon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | tire shop | no site: no website on Google listing (4.7, 128 reviews) | IG none | email none | HubSpot 382673821380",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-dions-barbershop-dixon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | barber shop | no site: no website on Google listing (4.8, 24 reviews) | IG none | email none | HubSpot 382225740490",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-canvas-salon-co-williams-bay": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair salon | bad site: Google website link is a free Square builder subdomain canvas-salon-co.square.site (4.8, 48 reviews) | IG none | email none | HubSpot 382611230453",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-eight-zero-nine-salon-lake-geneva": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair salon | no site: no website on Google listing (4.8, 18 reviews) | IG none | email none | HubSpot 382225740491",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
