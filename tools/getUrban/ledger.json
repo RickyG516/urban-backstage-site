@@ -5270,5 +5270,45 @@
     "date": "2026-12-25",
     "site": "No website on Google listing (5.0, 72 reviews)",
     "hubspot": 382756510413
+  },
+  "3098082324": {
+    "name": "Tony's Diner",
+    "slug": "il-tonys-diner-bloomington",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing, recently retooled and reopened (4.6, 1466 reviews)",
+    "hubspot": 382611289828
+  },
+  "3093070820": {
+    "name": "Ed's Tire Service",
+    "slug": "il-eds-tire-service-bloomington",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.9, 94 reviews)",
+    "hubspot": 382225806020
+  },
+  "3095852047": {
+    "name": "Love It Nails",
+    "slug": "il-love-it-nails-bloomington",
+    "vertical": "nail salon",
+    "date": "2026-12-25",
+    "site": "Facebook share link as website on Google listing (5.0, 71 reviews)",
+    "hubspot": 382225806021
+  },
+  "3098294436": {
+    "name": "Morris Avenue Garage",
+    "slug": "il-morris-avenue-garage-bloomington",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.9, 111 reviews)",
+    "hubspot": 382612080342
+  },
+  "6416765239": {
+    "name": "Van Donselaar Automotive",
+    "slug": "ia-van-donselaar-automotive-oskaloosa",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.8, 24 reviews)",
+    "hubspot": 382612079297
   }
 }

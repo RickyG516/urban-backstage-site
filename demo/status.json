@@ -9100,5 +9100,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-tonys-diner-bloomington": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Tonys.Diner16/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | diner | Facebook page as website on Google listing, recently retooled and reopened (4.6, 1466 reviews) | IG none | email none | HubSpot 382611289828",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-eds-tire-service-bloomington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tire shop | No website on Google listing (4.9, 94 reviews) | IG none | email none | HubSpot 382225806020",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-love-it-nails-bloomington": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1DTe6mTpov/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | nail salon | Facebook share link as website on Google listing (5.0, 71 reviews) | IG none | email none | HubSpot 382225806021",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-morris-avenue-garage-bloomington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | No website on Google listing (4.9, 111 reviews) | IG none | email none | HubSpot 382612080342",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-van-donselaar-automotive-oskaloosa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | No website on Google listing (4.8, 24 reviews) | IG none | email none | HubSpot 382612079297",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
