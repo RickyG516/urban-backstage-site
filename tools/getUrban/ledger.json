@@ -4406,5 +4406,45 @@
     "date": "2026-12-25",
     "site": "no site (5.0, 23 reviews)",
     "hubspot": 382225761006
+  },
+  "6414721970": {
+    "name": "Moon Locks Salon",
+    "slug": "ia-moon-locks-salon-fairfield",
+    "vertical": "salon and barber",
+    "date": "2026-12-25",
+    "site": "no site (5.0, 51 reviews)",
+    "hubspot": 382612018924
+  },
+  "6414729811": {
+    "name": "Palmer Muffler",
+    "slug": "ia-palmer-muffler-fairfield",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site (4.7, 51 reviews)",
+    "hubspot": 382225762025
+  },
+  "6418412617": {
+    "name": "Red Pride Cafe",
+    "slug": "ia-red-pride-cafe-newton",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "no site (4.7, 145 reviews)",
+    "hubspot": 382432289480
+  },
+  "6417922222": {
+    "name": "Sned's",
+    "slug": "ia-sneds-newton",
+    "vertical": "restaurant",
+    "date": "2026-12-25",
+    "site": "no site (4.5, 82 reviews)",
+    "hubspot": 382227834555
+  },
+  "6417926650": {
+    "name": "Jacobs Electric Motor & Auto",
+    "slug": "ia-jacobs-electric-motor-and-auto-newton",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site (4.5, 38 reviews)",
+    "hubspot": 382432289481
   }
 }
