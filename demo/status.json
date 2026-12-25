@@ -7884,5 +7884,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-sunshine-restaurant-savanna": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | breakfast restaurant | no site: no website on Google listing (4.5, 198 reviews) | IG none | email none | HubSpot 382612006594",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-outback-dee-zign-salon-and-spa-savanna": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair salon | no site: no website on Google listing (5.0, 17 reviews), typographic page | IG none | email none | HubSpot 382611242682",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-trendy-tulip-independence": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | florist | no site: no website on Google listing (4.9, 64 reviews) | IG none | email none | HubSpot 382612008635",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-buttermilk-cafe-independence": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/buttermilkcafe1/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | breakfast cafe | bad site: Facebook page only (4.5, 450 reviews) | IG none | email none | HubSpot 382612003554",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-odins-mark-tattoo-and-emporium-independence": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | tattoo shop | bad site: free Square site odins-mark-tattoo.square.site (5.0, 30 reviews), typographic page | IG none | email none | HubSpot 382648642289",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -4078,5 +4078,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382612003517
+  },
+  "8152730380": {
+    "name": "Sunshine Restaurant",
+    "slug": "il-sunshine-restaurant-savanna",
+    "vertical": "breakfast restaurant",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382612006594
+  },
+  "8152811829": {
+    "name": "Outback Dee-Zign Salon and Spa",
+    "slug": "il-outback-dee-zign-salon-and-spa-savanna",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611242682
+  },
+  "3193321577": {
+    "name": "The Trendy Tulip",
+    "slug": "ia-the-trendy-tulip-independence",
+    "vertical": "florist",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382612008635
+  },
+  "3193344285": {
+    "name": "Buttermilk Cafe",
+    "slug": "ia-buttermilk-cafe-independence",
+    "vertical": "breakfast cafe",
+    "date": "2026-12-24",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382612003554
+  },
+  "3193320056": {
+    "name": "Odin's Mark Tattoo and Emporium",
+    "slug": "ia-odins-mark-tattoo-and-emporium-independence",
+    "vertical": "tattoo shop",
+    "date": "2026-12-24",
+    "site": "bad site: free Square site",
+    "hubspot": 382648642289
   }
 }
