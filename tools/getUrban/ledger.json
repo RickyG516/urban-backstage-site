@@ -3918,5 +3918,45 @@
     "date": "2026-12-24",
     "site": "booking page only",
     "hubspot": 382611986113
+  },
+  "3094210283": {
+    "name": "Bold Brew House Co",
+    "slug": "il-bold-brew-house-co-macomb",
+    "vertical": "cafe",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611986136
+  },
+  "3095753058": {
+    "name": "Hometown Café",
+    "slug": "il-hometown-cafe-macomb",
+    "vertical": "diner",
+    "date": "2026-12-24",
+    "site": "facebook page only",
+    "hubspot": 382225742584
+  },
+  "3098332288": {
+    "name": "Swede's Auto Body",
+    "slug": "il-swedes-auto-body-macomb",
+    "vertical": "auto body",
+    "date": "2026-12-24",
+    "site": "facebook page only",
+    "hubspot": 382225742585
+  },
+  "3092528319": {
+    "name": "Rustic Charm Salon",
+    "slug": "il-rustic-charm-salon-macomb",
+    "vertical": "salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227816153
+  },
+  "7082007399": {
+    "name": "Junior's Full Service Garage",
+    "slug": "il-juniors-full-service-garage-macomb",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382673823452
   }
 }

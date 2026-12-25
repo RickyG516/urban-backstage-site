@@ -7724,5 +7724,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "il-bold-brew-house-co-macomb": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | cafe | no site: order online button only on Google listing (4.9, 179 reviews) | IG none | email none | HubSpot 382611986136",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-hometown-cafe-macomb": {
+  "channel": "phone",
+  "fb": "http://facebook.com/pages/category/Restaurant/Hometown-Caf%C3%A9-398932537486944/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | diner | bad site: Google links a Facebook category page only (4.3, 897 reviews) | IG none | email none | HubSpot 382225742584",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-swedes-auto-body-macomb": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100083234617137",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto body | bad site: Google links a Facebook profile only (5.0, 61 reviews) | IG none | email none | HubSpot 382225742585",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-rustic-charm-salon-macomb": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | salon | no site: no website on Google listing (5.0, 29 reviews) | IG none | email none | HubSpot 382227816153",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-juniors-full-service-garage-macomb": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing, sign reads JR's Garage (4.8, 267 reviews) | IG none | email none | HubSpot 382673823452",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
