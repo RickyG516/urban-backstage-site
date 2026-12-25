@@ -9060,5 +9060,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-autobody-pros-cedar-falls": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto body | No website on Google listing, no hours posted (4.8, 22 reviews) | IG none | email none | HubSpot 382612079331",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-goodlookin-salon-cedar-falls": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/GoodlookinSalon",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | Facebook page as website on Google listing, listing unclaimed (4.6, 78 reviews) | IG none | email none | HubSpot 382611288819",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-cooksey-automotive-oskaloosa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | No website on Google listing (4.8, 37 reviews) | IG none | email none | HubSpot 382612078273",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-rock-island-tap-oskaloosa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar | No website on Google listing (4.5, 273 reviews) | IG none | email none | HubSpot 382227873493",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-simcox-and-co-cedar-falls": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | No website on Google listing (5.0, 72 reviews) | IG none | email none | HubSpot 382756510413",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

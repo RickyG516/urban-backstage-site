@@ -5230,5 +5230,45 @@
     "date": "2026-12-25",
     "site": "Facebook page as website on Google listing (4.6, 498 reviews)",
     "hubspot": 382225798852
+  },
+  "3192665882": {
+    "name": "Autobody Pros LLC",
+    "slug": "ia-autobody-pros-cedar-falls",
+    "vertical": "auto body",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, no hours posted (4.8, 22 reviews)",
+    "hubspot": 382612079331
+  },
+  "3192665661": {
+    "name": "Goodlookin Salon",
+    "slug": "ia-goodlookin-salon-cedar-falls",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing, listing unclaimed (4.6, 78 reviews)",
+    "hubspot": 382611288819
+  },
+  "6416765115": {
+    "name": "Cooksey Automotive",
+    "slug": "ia-cooksey-automotive-oskaloosa",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.8, 37 reviews)",
+    "hubspot": 382612078273
+  },
+  "6416767625": {
+    "name": "Rock Island Tap",
+    "slug": "ia-rock-island-tap-oskaloosa",
+    "vertical": "bar",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.5, 273 reviews)",
+    "hubspot": 382227873493
+  },
+  "3195750595": {
+    "name": "Simcox & Co. Barbershop",
+    "slug": "ia-simcox-and-co-cedar-falls",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (5.0, 72 reviews)",
+    "hubspot": 382756510413
   }
 }
