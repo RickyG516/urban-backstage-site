@@ -8740,5 +8740,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-downtown-diner-knoxville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | diner | no website on Google listing (4.8, 257 reviews) | IG none | email none | HubSpot 382611271404",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-yummys-donut-palace-indianola": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | donut shop | no website on Google listing (4.8, 64 reviews) | IG none | email none | HubSpot 382648675054",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-indianola-barber-indianola": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | no website on Google listing, cash or check only per reviews (4.7, 74 reviews) | IG none | email none | HubSpot 382612053753",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-mishmash-eats-bake-shoppe-indianola": {
+  "channel": "FB page",
+  "fb": "https://m.facebook.com/mishmashsweettreats/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery and cafe | bad site: Google website link is a Facebook page m.facebook.com/mishmashsweettreats (4.7, 124 reviews) | IG none | email none | HubSpot 382227854071",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-k-and-k-auto-repair-indianola": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no website on Google listing (4.7, 41 reviews) | IG none | email none | HubSpot 382612054714",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

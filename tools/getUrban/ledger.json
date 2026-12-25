@@ -4910,5 +4910,45 @@
     "date": "2026-12-25",
     "site": "bad site: free Square builder subdomain sassy-sunflower.square.site (4.8, 16 reviews)",
     "hubspot": 382612051692
+  },
+  "6418282050": {
+    "name": "Downtown Diner",
+    "slug": "ia-downtown-diner-knoxville",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.8, 257 reviews)",
+    "hubspot": 382611271404
+  },
+  "5155524545": {
+    "name": "Yummy's Donut Palace",
+    "slug": "ia-yummys-donut-palace-indianola",
+    "vertical": "donut shop",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.8, 64 reviews)",
+    "hubspot": 382648675054
+  },
+  "5159613055": {
+    "name": "Indianola Barber",
+    "slug": "ia-indianola-barber-indianola",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "no website on Google listing, cash or check only per reviews (4.7, 74 reviews)",
+    "hubspot": 382612053753
+  },
+  "5159625175": {
+    "name": "Mishmash Eats Bake Shoppe",
+    "slug": "ia-mishmash-eats-bake-shoppe-indianola",
+    "vertical": "bakery and cafe",
+    "date": "2026-12-25",
+    "site": "bad site: Google website link is a Facebook page m.facebook.com/mishmashsweettreats (4.7, 124 reviews)",
+    "hubspot": 382227854071
+  },
+  "5159625054": {
+    "name": "K&K Auto Repair",
+    "slug": "ia-k-and-k-auto-repair-indianola",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.7, 41 reviews)",
+    "hubspot": 382612054714
   }
 }
