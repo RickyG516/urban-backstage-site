@@ -8116,5 +8116,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-old-30-garage-dewitt": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site (4.9, 87 reviews) | IG none | email none | HubSpot 382648648412",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-sunrise-cafe-dewitt": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | diner | no site (4.6, 594 reviews) | IG none | email none | HubSpot 382673834718",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-murphys-pub-dewitt": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/murphyspubdewitt/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar and grill | FB page only (4.7, 412 reviews) | IG none | email none | HubSpot 382225758953",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-summit-cafe-dewitt": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/thesummitdewitt",
+  "note": "GET URBAN PROSPECT 2026-12-25 | coffee shop | FB page only (4.9, 60 reviews) | IG none | email none | HubSpot 382673836740",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-jbl-nails-and-spa-muscatine": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | nail salon | no site (4.8, 132 reviews) | IG none | email none | HubSpot 382673833669",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

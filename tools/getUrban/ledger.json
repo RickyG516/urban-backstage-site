@@ -4286,5 +4286,45 @@
     "date": "2026-12-25",
     "site": "no site",
     "hubspot": 382648648396
+  },
+  "5636591466": {
+    "name": "Old 30 Garage LLC",
+    "slug": "ia-old-30-garage-dewitt",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382648648412
+  },
+  "5636599476": {
+    "name": "Sunrise Cafe",
+    "slug": "ia-sunrise-cafe-dewitt",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382673834718
+  },
+  "5636591454": {
+    "name": "Murphy's Pub",
+    "slug": "ia-murphys-pub-dewitt",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "facebook only",
+    "hubspot": 382225758953
+  },
+  "5636769470": {
+    "name": "The Summit Cafe",
+    "slug": "ia-the-summit-cafe-dewitt",
+    "vertical": "coffee shop",
+    "date": "2026-12-25",
+    "site": "facebook only",
+    "hubspot": 382673836740
+  },
+  "5632630756": {
+    "name": "JBL Nails and Spa",
+    "slug": "ia-jbl-nails-and-spa-muscatine",
+    "vertical": "nail salon",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382673833669
   }
 }
