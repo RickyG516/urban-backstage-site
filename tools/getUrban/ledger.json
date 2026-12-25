@@ -4214,5 +4214,37 @@
     "date": "2026-12-25",
     "site": "no site",
     "hubspot": 382612015811
+  },
+  "3198958453": {
+    "name": "Scorz Bar & Grill",
+    "slug": "ia-scorz-bar-and-grill-mount-vernon",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382225756914
+  },
+  "3198558663": {
+    "name": "White Tree Bakery",
+    "slug": "ia-white-tree-bakery-mount-vernon",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382612012765
+  },
+  "3198958678": {
+    "name": "Lynch Collision Center",
+    "slug": "ia-lynch-collision-center-mount-vernon",
+    "vertical": "auto body",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382612012766
+  },
+  "3198956862": {
+    "name": "Perfect Blend",
+    "slug": "ia-perfect-blend-mount-vernon",
+    "vertical": "gift shop",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382227829444
   }
 }

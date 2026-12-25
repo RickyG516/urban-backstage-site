@@ -8020,5 +8020,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-scorz-bar-and-grill-mount-vernon": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Scorz-Bar-Grill-156632327713716/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar and grill | bad site: Facebook page only (4.3, 264 reviews) | IG none | email none | HubSpot 382225756914",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-white-tree-bakery-mount-vernon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | no site (4.6, 55 reviews) | IG none | email none | HubSpot 382612012765",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-lynch-collision-center-mount-vernon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto body | no site (4.8, 29 reviews) | IG none | email none | HubSpot 382612012766",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-perfect-blend-mount-vernon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | gift shop | no site (5.0, 11 reviews) | IG none | email none | HubSpot 382227829444",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
