@@ -5190,5 +5190,45 @@
     "date": "2026-12-25",
     "site": "Facebook page as website on Google listing (4.7, 47 reviews)",
     "hubspot": 382611283652
+  },
+  "6412105020": {
+    "name": "Vandusseldorp Truck Shop",
+    "slug": "ia-vandusseldorp-truck-shop-clear-lake",
+    "vertical": "truck repair",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.6, 107 reviews)",
+    "hubspot": 382227867335
+  },
+  "6413573559": {
+    "name": "Elly's Lounge",
+    "slug": "ia-ellys-lounge-clear-lake",
+    "vertical": "bar",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.6, 43 reviews)",
+    "hubspot": 382745840337
+  },
+  "6414203389": {
+    "name": "Man Cave Cuts",
+    "slug": "ia-man-cave-cuts-clear-lake",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "GlossGenius booking page only as website (4.7, 14 reviews)",
+    "hubspot": 382648688372
+  },
+  "6415121205": {
+    "name": "Salon 6 Thirty Eight",
+    "slug": "ia-salon-6-thirty-eight-mason-city",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "GlossGenius booking page only as website (5.0, 43 reviews)",
+    "hubspot": 382227867336
+  },
+  "6412287162": {
+    "name": "Dave's Restaurant",
+    "slug": "ia-daves-restaurant-charles-city",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing (4.6, 498 reviews)",
+    "hubspot": 382225798852
   }
 }
