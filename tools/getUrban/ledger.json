@@ -4246,5 +4246,45 @@
     "date": "2026-12-25",
     "site": "no site",
     "hubspot": 382227829444
+  },
+  "5635170011": {
+    "name": "Becky's Bow Wow Boutique",
+    "slug": "ia-beckys-bow-wow-boutique-muscatine",
+    "vertical": "pet groomer",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382611246827
+  },
+  "5632617471": {
+    "name": "22 Truck & Auto",
+    "slug": "ia-22-truck-and-auto-muscatine",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382673834695
+  },
+  "5632630119": {
+    "name": "Riots & Rebelles Salon",
+    "slug": "ia-riots-and-rebelles-salon-muscatine",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382673834696
+  },
+  "5632648525": {
+    "name": "Pete's Tap",
+    "slug": "ia-petes-tap-muscatine",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382432285430
+  },
+  "5632603900": {
+    "name": "Meg's Vintage Collective",
+    "slug": "ia-megs-vintage-collective-muscatine",
+    "vertical": "vintage boutique",
+    "date": "2026-12-25",
+    "site": "no site",
+    "hubspot": 382648648396
   }
 }
