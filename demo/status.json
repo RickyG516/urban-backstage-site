@@ -9198,5 +9198,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-pfaffs-bakery-pontiac": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/100064061173868/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | Facebook page as website, no real website (4.8, 251 reviews) | IG none | email none | HubSpot 382756514504",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-pontiac-barber-shop-and-boutique-pontiac": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100089670997172",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | Facebook profile as website, no real website (5.0, 306 reviews) | IG none | email none | HubSpot 382763710175",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-madison-st-family-restaurant-pontiac": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | restaurant | No website on Google listing, listing unclaimed (4.4, 200 reviews) | IG none | email none | HubSpot 382227877592",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-studio-724-salon-pontiac": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | No website on Google listing (4.9, 53 reviews) | IG none | email none | HubSpot 382225809143",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-grays-garage-pontiac": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | truck repair | No website on Google listing (4.8, 78 reviews) | IG none | email none | HubSpot 382432333509",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

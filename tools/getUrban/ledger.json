@@ -5350,5 +5350,45 @@
     "date": "2026-12-25",
     "site": "No website on Google listing (4.5, 205 reviews)",
     "hubspot": 382756513478
+  },
+  "8158447957": {
+    "name": "Pfaff's Bakery",
+    "slug": "il-pfaffs-bakery-pontiac",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "Facebook page as website, no real website (4.8, 251 reviews)",
+    "hubspot": 382756514504
+  },
+  "7793642009": {
+    "name": "Pontiac Barber Shop and Boutique",
+    "slug": "il-pontiac-barber-shop-and-boutique-pontiac",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "Facebook profile as website, no real website (5.0, 306 reviews)",
+    "hubspot": 382763710175
+  },
+  "8158442755": {
+    "name": "Madison St. Family Restaurant",
+    "slug": "il-madison-st-family-restaurant-pontiac",
+    "vertical": "restaurant",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, listing unclaimed (4.4, 200 reviews)",
+    "hubspot": 382227877592
+  },
+  "8158441111": {
+    "name": "Studio 724 Salon",
+    "slug": "il-studio-724-salon-pontiac",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.9, 53 reviews)",
+    "hubspot": 382225809143
+  },
+  "8158446163": {
+    "name": "Gray's Garage, Inc.",
+    "slug": "il-grays-garage-pontiac",
+    "vertical": "truck repair",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.8, 78 reviews)",
+    "hubspot": 382432333509
   }
 }
