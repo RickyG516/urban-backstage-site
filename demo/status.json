@@ -8588,5 +8588,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-louies-custom-meats-and-more-clear-lake": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | butcher shop | no site: no website on Google listing (4.9, 199 reviews) | IG none | email none | HubSpot 382225779413",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-unique-boutique-clear-lake": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/uniqueboutiqueclearlake/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | boutique | bad site: Google website link is a Facebook page only (4.6, 10 reviews) | IG none | email none | HubSpot 382227848951",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-crazy-minnow-co-clear-lake": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bait and tackle shop | no site: no website on Google listing (4.6, 94 reviews) | IG none | email none | HubSpot 382612047553",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-trendz-parlor-charles-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | beauty salon | no site: no website on Google listing (5.0, 30 reviews) | IG none | email none | HubSpot 382709254844",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-charlies-auto-repair-mason-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing, no listing photos (4.7, 86 reviews) | IG none | email none | HubSpot 382611266272",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

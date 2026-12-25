@@ -612,3 +612,8 @@ ia-gramas-diner-webster-city   # Get Urban diner, not a trade contractor
 ia-the-barber-shop-webster-city   # Get Urban barber shop, not a trade contractor
 ia-salty-hair-co-boone   # Get Urban barber shop, not a trade contractor
 ia-arkland-tire-and-repair-webster-city   # Get Urban tire shop, not a trade contractor
+ia-louies-custom-meats-and-more-clear-lake   # Get Urban butcher shop, not a trade contractor
+ia-unique-boutique-clear-lake   # Get Urban boutique, not a trade contractor
+ia-crazy-minnow-co-clear-lake   # Get Urban bait and tackle shop, not a trade contractor
+ia-trendz-parlor-charles-city   # Get Urban beauty salon, not a trade contractor
+ia-charlies-auto-repair-mason-city   # Get Urban auto repair, not a trade contractor

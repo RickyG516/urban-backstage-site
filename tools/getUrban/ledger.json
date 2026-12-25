@@ -4758,5 +4758,45 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing (4.7, 41 reviews)",
     "hubspot": 382648668907
+  },
+  "6413576100": {
+    "name": "Louie's Custom Meats and More",
+    "slug": "ia-louies-custom-meats-and-more-clear-lake",
+    "vertical": "butcher shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.9, 199 reviews)",
+    "hubspot": 382225779413
+  },
+  "6413571417": {
+    "name": "Unique Boutique",
+    "slug": "ia-unique-boutique-clear-lake",
+    "vertical": "boutique",
+    "date": "2026-12-25",
+    "site": "bad site: Google website link is a Facebook page only (4.6, 10 reviews)",
+    "hubspot": 382227848951
+  },
+  "6413572248": {
+    "name": "Crazy Minnow Co",
+    "slug": "ia-crazy-minnow-co-clear-lake",
+    "vertical": "bait and tackle shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.6, 94 reviews)",
+    "hubspot": 382612047553
+  },
+  "6417151018": {
+    "name": "Trendz Parlor",
+    "slug": "ia-trendz-parlor-charles-city",
+    "vertical": "beauty salon",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (5.0, 30 reviews)",
+    "hubspot": 382709254844
+  },
+  "6414245655": {
+    "name": "Charlie's Auto Repair",
+    "slug": "ia-charlies-auto-repair-mason-city",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing, no listing photos (4.7, 86 reviews)",
+    "hubspot": 382611266272
   }
 }
