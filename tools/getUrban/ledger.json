@@ -5430,5 +5430,37 @@
     "date": "2026-12-25",
     "site": "Website link on Google goes to a Facebook profile (4.8, 156 reviews)",
     "hubspot": 382225820398
+  },
+  "2172231130": {
+    "name": "D's Diner",
+    "slug": "il-ds-diner-quincy",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, open Mon to Thu only (4.5, 392 reviews)",
+    "hubspot": 382763734772
+  },
+  "2172228007": {
+    "name": "SPAtacular Nails",
+    "slug": "il-spatacular-nails-quincy",
+    "vertical": "nail salon",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, posts lots of nail photos and a pedicure menu (4.7, 118 reviews)",
+    "hubspot": 382612820695
+  },
+  "2172282277": {
+    "name": "Booher Automotive and Align Services",
+    "slug": "il-booher-automotive-and-align-services-quincy",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, one business photo (4.7, 80 reviews)",
+    "hubspot": 382756528838
+  },
+  "9252346087": {
+    "name": "Gold Line Barbershop",
+    "slug": "il-gold-line-barbershop-quincy",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, listed phone is a 925 (California) number (4.7, 150 reviews)",
+    "hubspot": 382763734773
   }
 }
