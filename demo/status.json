@@ -7642,5 +7642,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-the-carriage-house-galesburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bakery | no site: no website on Google listing (4.8, 102 reviews) | IG none | email none | HubSpot 382225740531",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-cooks-and-company-galesburg": {
+  "channel": "fb",
+  "fb": "http://www.facebook.com/Cooks-and-Company-302346196005/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | florist and gift shop | bad site: Google website link is Facebook only (4.9, 129 reviews) | IG none | email none | HubSpot 382227814101",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-bloomgrens-auto-repair-galesburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing (4.7, 85 reviews) | IG none | email none | HubSpot 382432269011",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-pawlor-kewanee": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | pet groomer | no site: no website on Google listing (5.0, 40 reviews) | IG none | email none | HubSpot 382432269012",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-time-out-pub-and-grub-kewanee": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | no site: no website on Google listing (4.7, 81 reviews) | IG none | email none | HubSpot 382673821414",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

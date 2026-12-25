@@ -3838,5 +3838,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382225740491
+  },
+  "3093426111": {
+    "name": "The Carriage House",
+    "slug": "il-the-carriage-house-galesburg",
+    "vertical": "bakery",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225740531
+  },
+  "3093423433": {
+    "name": "Cooks & Company",
+    "slug": "il-cooks-and-company-galesburg",
+    "vertical": "florist and gift shop",
+    "date": "2026-12-24",
+    "site": "bad site: Facebook only",
+    "hubspot": 382227814101
+  },
+  "3093410906": {
+    "name": "Bloomgren's Auto Repair",
+    "slug": "il-bloomgrens-auto-repair-galesburg",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432269011
+  },
+  "8156309170": {
+    "name": "The Pawlor",
+    "slug": "il-the-pawlor-kewanee",
+    "vertical": "pet groomer",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432269012
+  },
+  "3097618275": {
+    "name": "Time Out Pub & Grub",
+    "slug": "il-time-out-pub-and-grub-kewanee",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382673821414
   }
 }
