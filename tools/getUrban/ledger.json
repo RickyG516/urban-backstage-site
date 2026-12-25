@@ -4990,5 +4990,45 @@
     "date": "2026-12-25",
     "site": "no website on Google listing (4.6, 66 reviews)",
     "hubspot": 382432312010
+  },
+  "3197520027": {
+    "name": "Bellezza Salon",
+    "slug": "ia-bellezza-salon-burlington",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing (4.9, 70 reviews)",
+    "hubspot": 382612058818
+  },
+  "3197509467": {
+    "name": "Taste & Seek",
+    "slug": "ia-taste-and-seek-burlington",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (5.0, 53 reviews)",
+    "hubspot": 382612057820
+  },
+  "3193722059": {
+    "name": "Boonies Bar And Grill",
+    "slug": "ia-boonies-bar-and-grill-fort-madison",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.8, 101 reviews)",
+    "hubspot": 382227857097
+  },
+  "3193721949": {
+    "name": "The Fort Diner",
+    "slug": "ia-the-fort-diner-fort-madison",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing (4.5, 449 reviews, cash only)",
+    "hubspot": 382648678075
+  },
+  "3193722672": {
+    "name": "Humburd Auto Service",
+    "slug": "ia-humburd-auto-service-fort-madison",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.8, 122 reviews)",
+    "hubspot": 382648678076
   }
 }

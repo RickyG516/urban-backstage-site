@@ -8820,5 +8820,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-bellezza-salon-burlington": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/bellezzasalonburlington/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | Facebook page as website on Google listing (4.9, 70 reviews) | IG none | email none | HubSpot 382612058818",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-taste-and-seek-burlington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | no website on Google listing (5.0, 53 reviews) | IG none | email none | HubSpot 382612057820",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-boonies-bar-and-grill-fort-madison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar and grill | no website on Google listing (4.8, 101 reviews) | IG none | email none | HubSpot 382227857097",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-fort-diner-fort-madison": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Jake-and-Walts-Fort-Diner-1178475858980501",
+  "note": "GET URBAN PROSPECT 2026-12-25 | diner | Facebook page as website on Google listing (4.5, 449 reviews, cash only) | IG none | email none | HubSpot 382648678075",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-humburd-auto-service-fort-madison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no website on Google listing (4.8, 122 reviews) | IG none | email none | HubSpot 382648678076",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
