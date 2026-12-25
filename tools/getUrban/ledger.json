@@ -5390,5 +5390,45 @@
     "date": "2026-12-25",
     "site": "No website on Google listing (4.8, 78 reviews)",
     "hubspot": 382432333509
+  },
+  "3095736076": {
+    "name": "Sam's Import Auto Repair",
+    "slug": "il-sams-import-auto-repair-peoria",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "Website link on Google goes to a Facebook page, no real site (4.8, 161 reviews)",
+    "hubspot": 382227888837
+  },
+  "3092318859": {
+    "name": "House of Handsome",
+    "slug": "il-house-of-handsome-peoria",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, owner replies to reviews (5.0, 197 reviews)",
+    "hubspot": 382612091614
+  },
+  "3096885990": {
+    "name": "Riley's Vegan Sweets and Eats",
+    "slug": "il-rileys-vegan-sweets-and-eats-peoria",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "Website link on Google goes to a Facebook page (5.0, 30 reviews)",
+    "hubspot": 382612814576
+  },
+  "3096746321": {
+    "name": "The Clipp Joint",
+    "slug": "il-the-clipp-joint-peoria",
+    "vertical": "pet groomer",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, no business photos (4.5, 122 reviews)",
+    "hubspot": 382756525776
+  },
+  "3092536104": {
+    "name": "Super Auto Repair New and Used Tires",
+    "slug": "il-super-auto-repair-new-and-used-tires-east-peoria",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "Website link on Google goes to a Facebook profile (4.8, 156 reviews)",
+    "hubspot": 382225820398
   }
 }

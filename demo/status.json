@@ -9238,5 +9238,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-sams-import-auto-repair-peoria": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/Samsimportautorepair/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | Website link on Google goes to a Facebook page, no real site (4.8, 161 reviews) | IG none | email none | HubSpot 382227888837",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-house-of-handsome-peoria": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | No website on Google listing, owner replies to reviews (5.0, 197 reviews) | IG none | email none | HubSpot 382612091614",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-rileys-vegan-sweets-and-eats-peoria": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/rileyscupcakeandcoffeelounge/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | Website link on Google goes to a Facebook page (5.0, 30 reviews) | IG none | email none | HubSpot 382612814576",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-clipp-joint-peoria": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet groomer | No website on Google listing, no business photos (4.5, 122 reviews) | IG none | email none | HubSpot 382756525776",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-super-auto-repair-new-and-used-tires-east-peoria": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100078275481830",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tire shop | Website link on Google goes to a Facebook profile (4.8, 156 reviews) | IG none | email none | HubSpot 382225820398",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
