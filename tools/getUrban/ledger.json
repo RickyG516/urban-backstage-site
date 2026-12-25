@@ -3742,5 +3742,61 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382611976948
+  },
+  "5632359694": {
+    "name": "The Coffee Chop",
+    "slug": "ia-the-coffee-chop-dubuque",
+    "vertical": "coffee shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611228376
+  },
+  "5635569734": {
+    "name": "Happy's Place",
+    "slug": "ia-happys-place-dubuque",
+    "vertical": "bar and grill / banquet hall",
+    "date": "2026-12-24",
+    "site": "bad site",
+    "hubspot": 382611228377
+  },
+  "5635573000": {
+    "name": "Sunshine Family Restaurant West",
+    "slug": "ia-sunshine-family-restaurant-west-dubuque",
+    "vertical": "breakfast restaurant",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611978970
+  },
+  "5637444653": {
+    "name": "Dirty Ernie's",
+    "slug": "ia-dirty-ernies-farley",
+    "vertical": "bar",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432265941
+  },
+  "5637443613": {
+    "name": "Delaney's Ice Cream Shoppe",
+    "slug": "ia-delaneys-ice-cream-shoppe-farley",
+    "vertical": "ice cream shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225737421
+  },
+  "5635575071": {
+    "name": "Zoro's Gyros",
+    "slug": "ia-zoros-gyros-dubuque",
+    "vertical": "gyro restaurant",
+    "date": "2026-12-24",
+    "site": "bad site",
+    "hubspot": 382225737422
+  },
+  "5635522353": {
+    "name": "The Barn",
+    "slug": "ia-the-barn-sherrill",
+    "vertical": "bar and grill / catering",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611978971
   }
 }

@@ -7546,5 +7546,61 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-the-coffee-chop-dubuque": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=61574676802767",
+  "note": "GET URBAN PROSPECT 2026-12-24 | coffee shop | no site: no website on Google listing (4.8, 22 reviews) | IG none | email none | HubSpot 382611228376",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-happys-place-dubuque": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1D9NhVkFxL/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill / banquet hall | bad site: Google website link is a Facebook share link only (4.6, 278 reviews) | IG none | email none | HubSpot 382611228377",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-sunshine-family-restaurant-west-dubuque": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=61562673156056",
+  "note": "GET URBAN PROSPECT 2026-12-24 | breakfast restaurant | no site: no website on Google listing (4.4, 763 reviews) | IG none | email none | HubSpot 382611978970",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-dirty-ernies-farley": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar | no site: no website on Google listing (4.6, 189 reviews), no Facebook page found | IG none | email none | HubSpot 382432265941",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-delaneys-ice-cream-shoppe-farley": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/best.ice.cream.Farley.Iowa.delaneys.ice.cream.shop",
+  "note": "GET URBAN PROSPECT 2026-12-24 | ice cream shop | no site: no website on Google listing (4.9, 89 reviews) | IG none | email none | HubSpot 382225737421",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-zoros-gyros-dubuque": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/zorosgyrosdubuque/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | gyro restaurant | bad site: Google website link is Facebook only (4.6, 666 reviews) | IG none | email none | HubSpot 382225737422",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-barn-sherrill": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100063708060467",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill / catering | no site: no website on Google listing (4.6, 397 reviews) | IG none | email none | HubSpot 382611978971",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
