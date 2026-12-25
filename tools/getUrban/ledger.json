@@ -4326,5 +4326,45 @@
     "date": "2026-12-25",
     "site": "no site",
     "hubspot": 382673833669
+  },
+  "8152440777": {
+    "name": "Charlies II",
+    "slug": "il-charlies-ii-mount-carroll",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "no site (4.7, 39 reviews)",
+    "hubspot": 382611248862
+  },
+  "3193344879": {
+    "name": "Mike's Auto Service",
+    "slug": "ia-mikes-auto-service-independence",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site (4.7, 66 reviews)",
+    "hubspot": 382225760984
+  },
+  "3193343217": {
+    "name": "Plush Salon and Spa",
+    "slug": "ia-plush-salon-independence",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "Facebook only (4.8, 67 reviews)",
+    "hubspot": 382648650443
+  },
+  "3194622868": {
+    "name": "Grounds and Goodies",
+    "slug": "ia-grounds-and-goodies-anamosa",
+    "vertical": "coffee shop",
+    "date": "2026-12-25",
+    "site": "no site (4.7, 101 reviews)",
+    "hubspot": 382673839846
+  },
+  "3194625071": {
+    "name": "Automotive Services, Inc.",
+    "slug": "ia-automotive-services-inc-anamosa",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "no site (4.6, 76 reviews)",
+    "hubspot": 382673837817
   }
 }

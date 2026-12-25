@@ -8156,5 +8156,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "il-charlies-ii-mount-carroll": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar and grill | no site (4.7, 39 reviews) | IG none | email none | HubSpot 382611248862",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-mikes-auto-service-independence": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site (4.7, 66 reviews) | IG none | email none | HubSpot 382225760984",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-plush-salon-independence": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/plushsalonspaindee",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | Facebook only (4.8, 67 reviews) | IG none | email none | HubSpot 382648650443",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-grounds-and-goodies-anamosa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | coffee shop | no site (4.7, 101 reviews) | IG none | email none | HubSpot 382673839846",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-automotive-services-inc-anamosa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tire shop | no site (4.6, 76 reviews) | IG none | email none | HubSpot 382673837817",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
