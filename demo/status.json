@@ -8460,5 +8460,53 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-ars-auto-repair-mendota": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing (4.8, 96 reviews) | IG none | email none | HubSpot 382611262199",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-florencia-tire-service-mendota": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tire shop | no site: no website on Google listing (4.7, 66 reviews) | IG none | email none | HubSpot 382432302829",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-expressions-salon-mendota": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | no site: no website on Google listing (4.9, 34 reviews) | IG none | email none | HubSpot 382225776326",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-bogeys-barber-shop-mendota": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | no site: no website on Google listing (4.8, 72 reviews) | IG none | email none | HubSpot 382432302830",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-a-dippity-doggie-spa-peru": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet groomer | no site: no website on Google listing (4.7, 60 reviews) | IG none | email none | HubSpot 382612041450",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-dougies-barbershop-peru": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100064694241756",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | bad site: Google website link is a Facebook profile only (4.8, 53 reviews) | IG none | email none | HubSpot 382612040410",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -4630,5 +4630,53 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing (4.6, 203 reviews)",
     "hubspot": 382225775315
+  },
+  "8155382412": {
+    "name": "ARS Auto Repair Inc",
+    "slug": "il-ars-auto-repair-mendota",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.8, 96 reviews)",
+    "hubspot": 382611262199
+  },
+  "8155381968": {
+    "name": "Florencia Tire Service",
+    "slug": "il-florencia-tire-service-mendota",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.7, 66 reviews)",
+    "hubspot": 382432302829
+  },
+  "8158306033": {
+    "name": "Expressions Salon",
+    "slug": "il-expressions-salon-mendota",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.9, 34 reviews)",
+    "hubspot": 382225776326
+  },
+  "8159159405": {
+    "name": "Bogey's Barber Shop on the Lakeside",
+    "slug": "il-bogeys-barber-shop-mendota",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.8, 72 reviews)",
+    "hubspot": 382432302830
+  },
+  "8152208020": {
+    "name": "A Dippity Doggie Spa",
+    "slug": "il-a-dippity-doggie-spa-peru",
+    "vertical": "pet groomer",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.7, 60 reviews)",
+    "hubspot": 382612041450
+  },
+  "8157808149": {
+    "name": "Dougie's Barbershop",
+    "slug": "il-dougies-barbershop-peru",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "bad site: Google website link is a Facebook profile only (4.8, 53 reviews)",
+    "hubspot": 382612040410
   }
 }
