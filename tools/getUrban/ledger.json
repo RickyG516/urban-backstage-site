@@ -4718,5 +4718,45 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing, listing photos are stock only (4.6, 57 reviews)",
     "hubspot": 382648668898
+  },
+  "5152120817": {
+    "name": "Weather or Naut",
+    "slug": "ia-weather-or-naut-boone",
+    "vertical": "breakfast shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing, no hours listed (4.8, 27 reviews)",
+    "hubspot": 382648668906
+  },
+  "5154084148": {
+    "name": "Grama's Diner",
+    "slug": "ia-gramas-diner-webster-city",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing, window decal points to Facebook (4.5, 11 reviews)",
+    "hubspot": 382611265240
+  },
+  "5158320595": {
+    "name": "The Barber Shop",
+    "slug": "ia-the-barber-shop-webster-city",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.8, 52 reviews)",
+    "hubspot": 382432305883
+  },
+  "5153725167": {
+    "name": "Salty Hair Co.",
+    "slug": "ia-salty-hair-co-boone",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "bad site: Google website link is a GlossGenius booking page only (4.9, 132 reviews)",
+    "hubspot": 382612046526
+  },
+  "5158324686": {
+    "name": "Arkland Tire & Repair",
+    "slug": "ia-arkland-tire-and-repair-webster-city",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.7, 41 reviews)",
+    "hubspot": 382648668907
   }
 }

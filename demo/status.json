@@ -8548,5 +8548,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-weather-or-naut-boone": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | breakfast shop | no site: no website on Google listing, no hours listed (4.8, 27 reviews) | IG none | email none | HubSpot 382648668906",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-gramas-diner-webster-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | diner | no site: no website on Google listing, window decal points to Facebook (4.5, 11 reviews) | IG none | email none | HubSpot 382611265240",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-barber-shop-webster-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | no site: no website on Google listing (4.8, 52 reviews) | IG none | email none | HubSpot 382432305883",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-salty-hair-co-boone": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | bad site: Google website link is a GlossGenius booking page only (4.9, 132 reviews) | IG none | email none | HubSpot 382612046526",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-arkland-tire-and-repair-webster-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tire shop | no site: no website on Google listing (4.7, 41 reviews) | IG none | email none | HubSpot 382648668907",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
