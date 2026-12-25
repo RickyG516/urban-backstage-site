@@ -8052,5 +8052,29 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-kc-tree-service-harvey": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/profile.php?id=100090918604164",
+  "note": "NIGHTLY 2026-12-25 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Ottumwa, IA\". IDENTITY: Google listing, Facebook page and their own bucket boom all (641) 660-7521; 1369 216th Pl, Harvey IA on both listing and page. No Website button; kctreeservice.com is a parked page, two other spellings do not resolve. PHOTOS: 8 job and firewood photos from the Google listing gallery (10 viewed; a black log-grapple semi left out because it shows no KC lettering). Logo is their Facebook profile picture (about 200px). Facebook Photos tab not harvested. REVIEWS: 3 Google, verbatim (5.0 from 15). Owner first name Ben from a review, confirm.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-winkyi-painting-remodeling-urbandale": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/profile.php?id=100072469485305",
+  "note": "NIGHTLY 2026-12-25 build, GOLD. SOURCE: Google Maps no-website scan, \"painters near Marshalltown, IA\". IDENTITY: Google listing (515) 809-7938 and the same number on their business card and Facebook cover. Google address is 4124 73rd St, Urbandale; Facebook says Des Moines 50316 - confirm town. No Website button. Facebook lists wkprllc.com, which did not resolve on 2026-12-25 (ERR_NAME_NOT_RESOLVED); two other spellings also do not load. PHOTOS: 6 from the Google listing gallery (10 viewed; before/after shots with hand writing and one house flying a flag left out). Logo is the emblem cropped from their card photo. Facebook Photos tab not harvested. REVIEWS: 3 Google, verbatim (5.0 from 15). Owner name Win from the card and reviews.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-santos-concrete-monroe": {
+  "channel": "phone",
+  "fb": "",
+  "note": "NIGHTLY 2026-12-25 build, GOLD. SOURCE: Google Maps no-website scan, \"concrete contractor near Freeport, IL\". IDENTITY: Google listing (608) 214-9558, 1506 31st Ave, Monroe WI, shop sign in the gallery reads SANTOS CONCRETE LLC. No Website button; santosconcretellc.com is SITE NOT FOUND, santosconcrete.com is a domain for sale. Facebook page search for Santos Concrete Monroe WI: no matching page. PHOTOS: 6 from the Google listing gallery (11 viewed; 4 watermarked Second Crop Creative and a ready-mix supplier truck left out). Uploader not separated per photo (the gallery has a By owner filter, not checked). Logo is a small crop of the shop sign. REVIEWS: 3 Google, verbatim (4.6 from 29). One 1-star review on the listing about a driveway surface: do not bring up reviews as flawless.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
