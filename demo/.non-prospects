@@ -592,3 +592,7 @@ ia-meant-to-be-with-flowers-dewitt   # Get Urban florist, not a trade contractor
 ia-the-barbershop-on-broadway-fairfield   # Get Urban barber shop, not a trade contractor
 ia-pangs-asian-bistro-grinnell   # Get Urban restaurant, not a trade contractor
 ia-the-funk-lounge-pella   # Get Urban bar, not a trade contractor
+wi-a-and-b-auto-east-troy   # Get Urban auto repair, not a trade contractor
+wi-east-troy-bodyworks-east-troy   # Get Urban auto body, not a trade contractor
+wi-sammys-place-east-troy   # Get Urban bar, not a trade contractor
+wi-al-smiths-saloon-east-troy   # Get Urban bar, not a trade contractor
