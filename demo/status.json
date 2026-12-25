@@ -8348,5 +8348,29 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-1st-impressions-grinnell": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | salon and barber | no site: no website on Google listing, Booksy booking link only (4.7, 47 reviews) | IG none | email none | HubSpot 382648662717",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-carolyns-clips-marshalltown": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/carolyn.s.clips.professional.grooming",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet groomer | bad site: Google listing website is a Facebook page only (4.9, 33 reviews) | IG none | email none | HubSpot 382612033246",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-r-and-m-auto-newton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing, shop sign shows (641) 521-4893 (4.9, 27 reviews) | IG none | email none | HubSpot 382611259106",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

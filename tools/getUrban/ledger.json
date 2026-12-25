@@ -4518,5 +4518,29 @@
     "date": "2026-12-25",
     "site": "no site (4.9, 18 reviews)",
     "hubspot": 382696741598
+  },
+  "6412361515": {
+    "name": "1st Impressions",
+    "slug": "ia-1st-impressions-grinnell",
+    "vertical": "salon and barber",
+    "date": "2026-12-25",
+    "site": "no site, Booksy link only (4.7, 47 reviews)",
+    "hubspot": 382648662717
+  },
+  "5152152809": {
+    "name": "Carolyn's Clips",
+    "slug": "ia-carolyns-clips-marshalltown",
+    "vertical": "pet groomer",
+    "date": "2026-12-25",
+    "site": "Facebook page only (4.9, 33 reviews)",
+    "hubspot": 382612033246
+  },
+  "6418312218": {
+    "name": "R And M Auto",
+    "slug": "ia-r-and-m-auto-newton",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site (4.9, 27 reviews)",
+    "hubspot": 382611259106
   }
 }
