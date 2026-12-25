@@ -105,7 +105,7 @@
  "ia-besco-electric-oskaloosa": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-17 (company 353134636788) | No-website VERIFIED 2026-10-17, search-based only — unattended scheduled run, NO BROWSER. METHOD: (1) BBB INDIVIDUAL profile 0664-32098959 fetched live this session — 'Visit Website' button ABSENT (profile page, not a category page). (2) domain-scoped WebSearch across bescoelectric.com, bescoelectricinc.com, besco-electric.com, bescoelectricia.com and bescoinsulation.com returned ZERO links; bescoelectric.com is the one Manta lists as theirs and it has zero search presence and returns ROBOTS_DISALLOWED on a direct fetch — dead or parked. bescoelectrical.com IS live but is Besco Electrical of Charlotte NORTH CAROLINA, a different company. (3) open WebSearch on name + city + state + owner surfaced only aggregators (BBB, Birdeye, Manta, MapQuest, Yelp) and no owned site. CONFIDENCE MEDIUM on no-website — lowered from high by the Wix risk below. ** UNRESOLVED: bescoelectricllc.wixsite.com/my-site-2 EXISTS as a URL. The default 'my-site-2' path suggests an unpublished draft, THREE fetch attempts across two sessions all returned client errors, and a domain-scoped search of wixsite.com for this business returned nothing, so it is not indexed. It could not be read, so a live Wix page is not fully ruled out. If he says 'we started something online', this is it. ** OWNERS: Tim Besco, Owner AND Christian Ray, Owner (BBB Business Management + Principal Contact). REVENUE PROOF: 43 years, started 1/13/1983; TWO Oskaloosa locations (205 A Ave E and 227 S M St per BBB Find-a-Location); two owners; 10 Google reviews at 4.7 average; two revenue lines (electrical AND insulation); BBB A+. CONFLICT: Manta claims 1-4 employees and under $500k revenue — weighted low because the same listing has the founding year wrong (1974 vs 1983) and lists a dead website, but it is a real risk. DO NOT RAISE: Yelp carries a 'BESCO ELECTRIC - CLOSED' entry at 717 N E St, a THIRD address, probably a stale vacated-location listing but unconfirmed — say nothing implying they are closed or shrinking; same-name Besco Electrical in Charlotte NC; founding-year conflict 1983 vs 1974, so ask rather than assert; entity-name ambiguity, BBB says 'Besco Electric & Insulation' while directories say 'Besco Electric LLC', possibly a successor; Iowa SOS status NOT checked (form-driven app, no browser). Phone source: the BBB profile above, corroborated by Google listing data and Manta. PHONE ONLY, no Facebook found. | 2026-10-26 ENRICHED PRIMED->BRONZE: REAL = 4 verbatim Google reviews (Michael H., Sharon H., Verla K., Daniel L.; listing 'Besco Electric LLC', 205 A Ave E Oskaloosa, (641) 673-5259, 4.7 from 9 reviews, one 2-star from 4 years ago exists). PLACEHOLDER = logo badge, photos (listing has no usable photos). RESOLVED: the Google Website button points at bescoelectricllc.wixsite.com/my-site-2 which returns a Wix 404 'page not found' (checked 2026-10-26, three URL variants), so they have no working website; opener: the site on their Google listing does not load. Google shows the listing 'Temporarily closed': do not imply anything about that, ask. DO NOT SAY: all reviews are five stars.",
+  "note": "in HubSpot 2026-10-17 (company 353134636788) | No-website VERIFIED 2026-10-17, search-based only — unattended scheduled run, NO BROWSER. METHOD: (1) BBB INDIVIDUAL profile 0664-32098959 fetched live this session — 'Visit Website' button ABSENT (profile page, not a category page). (2) domain-scoped WebSearch across bescoelectric.com, bescoelectricinc.com, besco-electric.com, bescoelectricia.com and bescoinsulation.com returned ZERO links; bescoelectric.com is the one Manta lists as theirs and it has zero search presence and returns ROBOTS_DISALLOWED on a direct fetch — dead or parked. bescoelectrical.com IS live but is Besco Electrical of Charlotte NORTH CAROLINA, a different company. (3) open WebSearch on name + city + state + owner surfaced only aggregators (BBB, Birdeye, Manta, MapQuest, Yelp) and no owned site. CONFIDENCE MEDIUM on no-website — lowered from high by the Wix risk below. ** UNRESOLVED: bescoelectricllc.wixsite.com/my-site-2 EXISTS as a URL. The default 'my-site-2' path suggests an unpublished draft, THREE fetch attempts across two sessions all returned client errors, and a domain-scoped search of wixsite.com for this business returned nothing, so it is not indexed. It could not be read, so a live Wix page is not fully ruled out. If he says 'we started something online', this is it. ** OWNERS: Tim Besco, Owner AND Christian Ray, Owner (BBB Business Management + Principal Contact). REVENUE PROOF: 43 years, started 1/13/1983; TWO Oskaloosa locations (205 A Ave E and 227 S M St per BBB Find-a-Location); two owners; 10 Google reviews at 4.7 average; two revenue lines (electrical AND insulation); BBB A+. CONFLICT: Manta claims 1-4 employees and under $500k revenue — weighted low because the same listing has the founding year wrong (1974 vs 1983) and lists a dead website, but it is a real risk. DO NOT RAISE: Yelp carries a 'BESCO ELECTRIC - CLOSED' entry at 717 N E St, a THIRD address, probably a stale vacated-location listing but unconfirmed — say nothing implying they are closed or shrinking; same-name Besco Electrical in Charlotte NC; founding-year conflict 1983 vs 1974, so ask rather than assert; entity-name ambiguity, BBB says 'Besco Electric & Insulation' while directories say 'Besco Electric LLC', possibly a successor; Iowa SOS status NOT checked (form-driven app, no browser). Phone source: the BBB profile above, corroborated by Google listing data and Manta. PHONE ONLY, no Facebook found. | 2026-10-26 ENRICHED PRIMED->BRONZE: REAL = 4 verbatim Google reviews (Michael H., Sharon H., Verla K., Daniel L.; listing 'Besco Electric LLC', 205 A Ave E Oskaloosa, (641) 673-5259, 4.7 from 9 reviews, one 2-star from 4 years ago exists). PLACEHOLDER = logo badge, photos (listing has no usable photos). RESOLVED: the Google Website button points at bescoelectricllc.wixsite.com/my-site-2 which returns a Wix 404 'page not found' (checked 2026-10-26, three URL variants), so they have no working website; opener: the site on their Google listing does not load. Google shows the listing 'Temporarily closed': do not imply anything about that, ask. DO NOT SAY: all reviews are five stars. | FB-SEARCH 2026-12-25: none",
   "photos": 0,
   "ready": true,
   "stage": "none"
@@ -213,7 +213,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-06",
   "fb": "",
-  "note": "no FB page exists | ENRICHED 2026-10-06 BRONZE: identity gate - Google Maps 'Certified Pest Control', 2361 265th St Oskaloosa; GBP phone is (641) 295-0700, page phone (641) 673-8740. BBB lists 295-0700 as the ALTERNATE phone and Yelp lists 673-8740 at the same 265th St address - same business, owner Beth Brown, BBB A+ since 2005, started 2003. REAL: 4.8 from 10 Google reviews, 3 quoted verbatim (Tony S. ~2025 Pella, called 2 others first, in touch with Seth within hours; Faith W. ~2022 ants gone; Lynnette L. ~2024). Only sub-5 is a 3-star 'Meh'. GBP shows 'Add a photo' - no gallery; the 2026-08-04 'Atomic Pest Control' storefront is gone and nothing replaced it. No FB page. PLACEHOLDER: logo (CPC monogram), one work tile (seasonal.svg marked stock). CALL FLAG: Google shows 295-0700 - confirm which line they answer. | phone-only, no gallery 2026-12-24 (mockup-enrichment: listing matches (641-673-8740, 4.8 from 10, unclaimed), no photos; status note says no Facebook page exists)",
+  "note": "no FB page exists | ENRICHED 2026-10-06 BRONZE: identity gate - Google Maps 'Certified Pest Control', 2361 265th St Oskaloosa; GBP phone is (641) 295-0700, page phone (641) 673-8740. BBB lists 295-0700 as the ALTERNATE phone and Yelp lists 673-8740 at the same 265th St address - same business, owner Beth Brown, BBB A+ since 2005, started 2003. REAL: 4.8 from 10 Google reviews, 3 quoted verbatim (Tony S. ~2025 Pella, called 2 others first, in touch with Seth within hours; Faith W. ~2022 ants gone; Lynnette L. ~2024). Only sub-5 is a 3-star 'Meh'. GBP shows 'Add a photo' - no gallery; the 2026-08-04 'Atomic Pest Control' storefront is gone and nothing replaced it. No FB page. PLACEHOLDER: logo (CPC monogram), one work tile (seasonal.svg marked stock). CALL FLAG: Google shows 295-0700 - confirm which line they answer. | phone-only, no gallery 2026-12-24 (mockup-enrichment: listing matches (641-673-8740, 4.8 from 10, unclaimed), no photos; status note says no Facebook page exists) | FB-SEARCH 2026-12-25: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -223,7 +223,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-01",
   "fb": "",
-  "note": "in HubSpot 2026-08-11 | no website | 5.0 stars across 118 reviews, zero below five | no Facebook page, PHONE-FIRST | Maquoketa market wide open | 20/20 SEO winnability, flag for day-30 upsell | ENRICHED 2026-10-01 BRONZE (Chrome): identity gate PASSED on GBP 'Chris Ihrig Lawn Care and Snow Removal LLC', 309 S Otto St Maquoketa, (563) 321-0444. REAL: 3 own job photos off the GBP (striped lawn = hero; red mulch bed with block edging = GBP 'Inside' tile; backyard mulched beds = photo 1 on reviewer John C's review of a mulching job), 3 verbatim Google reviews (Kayla F., Cindy R., Kathy M. - Kathy's is an excerpt marked with an ellipsis). PLACEHOLDER: logo (CI monogram, data-placeholder=logo, swap-notice present). Pool palette kept - no clean logo; the only logo seen is a partial on his camo trailer in a GBP photo (green house mark), so ask for the file. CORRECTED: Google now shows 5.0 from 41 reviews, not 118 - the 118/119 figure is Birdeye's cross-platform aggregate. Hero, trust strip and meta rewritten to the Google count. Removed an unsourced reviewer quote ('Responsible, honest, timely...') that was not found in the Google reviews. NEW HOOK: KMAQ (2025-03-04) reports the City of Maquoketa approved mowing bids with Chris Ihrig lawn care & snow removal llc. Still no FB business page.",
+  "note": "in HubSpot 2026-08-11 | no website | 5.0 stars across 118 reviews, zero below five | no Facebook page, PHONE-FIRST | Maquoketa market wide open | 20/20 SEO winnability, flag for day-30 upsell | ENRICHED 2026-10-01 BRONZE (Chrome): identity gate PASSED on GBP 'Chris Ihrig Lawn Care and Snow Removal LLC', 309 S Otto St Maquoketa, (563) 321-0444. REAL: 3 own job photos off the GBP (striped lawn = hero; red mulch bed with block edging = GBP 'Inside' tile; backyard mulched beds = photo 1 on reviewer John C's review of a mulching job), 3 verbatim Google reviews (Kayla F., Cindy R., Kathy M. - Kathy's is an excerpt marked with an ellipsis). PLACEHOLDER: logo (CI monogram, data-placeholder=logo, swap-notice present). Pool palette kept - no clean logo; the only logo seen is a partial on his camo trailer in a GBP photo (green house mark), so ask for the file. CORRECTED: Google now shows 5.0 from 41 reviews, not 118 - the 118/119 figure is Birdeye's cross-platform aggregate. Hero, trust strip and meta rewritten to the Google count. Removed an unsourced reviewer quote ('Responsible, honest, timely...') that was not found in the Google reviews. NEW HOOK: KMAQ (2025-03-04) reports the City of Maquoketa approved mowing bids with Chris Ihrig lawn care & snow removal llc. Still no FB business page. | FB-SEARCH 2026-12-25: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -284,7 +284,7 @@
  "ia-dan-gorman-construction-tde74u": {
   "channel": "phone",
   "fb": "",
-  "note": "no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-SEARCH 2026-12-25: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -300,7 +300,7 @@
  "ia-de-ronde-flooring-mf5xka": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-SEARCH 2026-12-25: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -310,7 +310,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-09",
   "fb": "",
-  "note": "in HubSpot 2026-10-01 (company 349845049067) | No-website VERIFIED 2026-10-01, NO live browser on this unattended run, three tests: (1) domain-scoped WebSearch(allowed_domains:[deanslightbox.com]) returned ZERO links; (2) plain WebSearch on name + city + owner returned 10 results, ALL third-party (BBB, thebluebook.com, Yahoo Local, YellowPages, Procore, Yelp, DexKnows, Manta, wcfcourier) with no first-party domain; (3) BBB profile carries no 'Visit Website' button, against pool-builder control profiles in the same session that DID show one. Confidence HIGH. | Owner Jeff Soash, President, from BBB + thebluebook iProView; founded by father Dean Soash 1977, Dean now semi-retired. | Revenue proof: 49 years, since 1/1/1977, same name same town. BBB Accredited since 1/31/2011. Listed on thebluebook.com AND Procore's contractor network, both commercial-GC-facing, so they bid real commercial subcontract work. Four service lines incl. fiber/low-voltage and their own trencher = capital equipment, multiple crews. | Phone (319) 352-1036 from the BBB profile. Address 217 W Bremer Ave, consistent across BBB, Yelp, Manta. No alt phones, no address conflict. | No Facebook found, phone only. | CALL WARNING: founder Dean Soash ran a write-in campaign for Waverly mayor and sat 18 years on planning & zoning. Do not open with local politics. Address Jeff, not Dean. | Pack P11 / layout L-A / palette tin-slate #949da2 (grey band). Bespoke electrical scene, variant 1, rest-state patched. | ENRICHED 2026-10-09 BRONZE (Chrome): Google listing 'Dean's Light Box Inc' 217 W Bremer Ave Waverly, (319) 352-1036 - name, city, phone match. Real: 3 verbatim Google reviews, 5.0 from 8 (Brian P. 2026 'I found my electrician for my home', Michelle W. 2025 emergency call answered within 2 hrs, Michelle R. 2024 'saved us money more than once'); reviews name Jeff and his crew. Placeholders: logo (initials), work-row drawings. No owner photos on GBP (street view only), no FB business page found (FB search returns only unrelated Dean's pages). Fixed double-escaped &amp;mdash; on the page. | phone-only, no gallery 2026-12-22: listing (217 W Bremer Ave, 5.0/8, phone matches) is unclaimed with no By owner tab",
+  "note": "in HubSpot 2026-10-01 (company 349845049067) | No-website VERIFIED 2026-10-01, NO live browser on this unattended run, three tests: (1) domain-scoped WebSearch(allowed_domains:[deanslightbox.com]) returned ZERO links; (2) plain WebSearch on name + city + owner returned 10 results, ALL third-party (BBB, thebluebook.com, Yahoo Local, YellowPages, Procore, Yelp, DexKnows, Manta, wcfcourier) with no first-party domain; (3) BBB profile carries no 'Visit Website' button, against pool-builder control profiles in the same session that DID show one. Confidence HIGH. | Owner Jeff Soash, President, from BBB + thebluebook iProView; founded by father Dean Soash 1977, Dean now semi-retired. | Revenue proof: 49 years, since 1/1/1977, same name same town. BBB Accredited since 1/31/2011. Listed on thebluebook.com AND Procore's contractor network, both commercial-GC-facing, so they bid real commercial subcontract work. Four service lines incl. fiber/low-voltage and their own trencher = capital equipment, multiple crews. | Phone (319) 352-1036 from the BBB profile. Address 217 W Bremer Ave, consistent across BBB, Yelp, Manta. No alt phones, no address conflict. | No Facebook found, phone only. | CALL WARNING: founder Dean Soash ran a write-in campaign for Waverly mayor and sat 18 years on planning & zoning. Do not open with local politics. Address Jeff, not Dean. | Pack P11 / layout L-A / palette tin-slate #949da2 (grey band). Bespoke electrical scene, variant 1, rest-state patched. | ENRICHED 2026-10-09 BRONZE (Chrome): Google listing 'Dean's Light Box Inc' 217 W Bremer Ave Waverly, (319) 352-1036 - name, city, phone match. Real: 3 verbatim Google reviews, 5.0 from 8 (Brian P. 2026 'I found my electrician for my home', Michelle W. 2025 emergency call answered within 2 hrs, Michelle R. 2024 'saved us money more than once'); reviews name Jeff and his crew. Placeholders: logo (initials), work-row drawings. No owner photos on GBP (street view only), no FB business page found (FB search returns only unrelated Dean's pages). Fixed double-escaped &amp;mdash; on the page. | phone-only, no gallery 2026-12-22: listing (217 W Bremer Ave, 5.0/8, phone matches) is unclaimed with no By owner tab | FB-SEARCH 2026-12-25: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -386,7 +386,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-09-29",
   "fb": "",
-  "note": "in HubSpot 2026-09-21 (company 347865781953) | contact 555802069710 (Steve Dulin, owner) | NO-WEBSITE VERIFIED 2026-09-21 by the TWO-TEST method, NO BROWSER on this unattended run: (1) plain WebSearch 'Dulin Contracting Okoboji Iowa plumbing' returned zero first-party domains - only Houzz, Nextdoor, Trane's dealer locator, BBB, the classet.org apprenticeship registry, Birdeye, BuildZoom, Homeyou and the Spirit Lake Chamber directory; (2) domain-scoped WebSearch across dulincontracting.com / dulincontractinginc.com / dulinplumbing.com returned ZERO links on all three. Original signal: website field blank in the PHCC of Iowa member directory. Their listed contact email is a consumer ISP address (mchsi.com), which corroborates no owned domain. Confidence HIGH. | REVENUE PROOF STRONG: established 1998 by Steven Dulin (28 yrs), factory-supported Trane dealer (id 417406), STATE-REGISTERED APPRENTICESHIP PROGRAM Iowa #2023-IA-116814 which requires a real crew and a journeyman ratio, PHCC of Iowa Contractor Member, Iowa Great Lakes Association and Spirit Lake Chamber member, 5.0 across 6 reviews. Review volume thin, every other signal strong. | CALL WARNING: trade scope genuinely ambiguous across sources (Trane=HVAC, PHCC=plumbing-heating-cooling, BBB=heating and air, some aggregators=general contractor) - ask, do not assert. PHCC source page misspells the city 'Okaboji'; that is a directory typo, not a second location. No Facebook page - phone only. | ENRICHED 2026-09-29 - BRONZE: 3 verbatim Google reviews (Chris S. excerpt, Leah & Steven J., Jerry F.) + 5.0/5 badge (identity gate: name + Okoboji + (712) 320-2220 match GBP). GBP has no photos; FB is an auto-generated 'Unofficial Page' carrying a different number (712) 332-5480. Logo = 'DC' monogram placeholder. Gallery stays generated diagrams, disclosed in the swap notice. | phone-only, no gallery 2026-12-24 (mockup-enrichment: listing Dulin Contracting Inc matches (1204 Eloise St, 712-320-2220, 5.0 from 5, claimed), only image is a Street View style house shot; no Facebook page found)",
+  "note": "in HubSpot 2026-09-21 (company 347865781953) | contact 555802069710 (Steve Dulin, owner) | NO-WEBSITE VERIFIED 2026-09-21 by the TWO-TEST method, NO BROWSER on this unattended run: (1) plain WebSearch 'Dulin Contracting Okoboji Iowa plumbing' returned zero first-party domains - only Houzz, Nextdoor, Trane's dealer locator, BBB, the classet.org apprenticeship registry, Birdeye, BuildZoom, Homeyou and the Spirit Lake Chamber directory; (2) domain-scoped WebSearch across dulincontracting.com / dulincontractinginc.com / dulinplumbing.com returned ZERO links on all three. Original signal: website field blank in the PHCC of Iowa member directory. Their listed contact email is a consumer ISP address (mchsi.com), which corroborates no owned domain. Confidence HIGH. | REVENUE PROOF STRONG: established 1998 by Steven Dulin (28 yrs), factory-supported Trane dealer (id 417406), STATE-REGISTERED APPRENTICESHIP PROGRAM Iowa #2023-IA-116814 which requires a real crew and a journeyman ratio, PHCC of Iowa Contractor Member, Iowa Great Lakes Association and Spirit Lake Chamber member, 5.0 across 6 reviews. Review volume thin, every other signal strong. | CALL WARNING: trade scope genuinely ambiguous across sources (Trane=HVAC, PHCC=plumbing-heating-cooling, BBB=heating and air, some aggregators=general contractor) - ask, do not assert. PHCC source page misspells the city 'Okaboji'; that is a directory typo, not a second location. No Facebook page - phone only. | ENRICHED 2026-09-29 - BRONZE: 3 verbatim Google reviews (Chris S. excerpt, Leah & Steven J., Jerry F.) + 5.0/5 badge (identity gate: name + Okoboji + (712) 320-2220 match GBP). GBP has no photos; FB is an auto-generated 'Unofficial Page' carrying a different number (712) 332-5480. Logo = 'DC' monogram placeholder. Gallery stays generated diagrams, disclosed in the swap notice. | phone-only, no gallery 2026-12-24 (mockup-enrichment: listing Dulin Contracting Inc matches (1204 Eloise St, 712-320-2220, 5.0 from 5, claimed), only image is a Street View style house shot; no Facebook page found) | FB-SEARCH 2026-12-25: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -421,7 +421,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-09-30",
   "fb": "",
-  "note": "in HubSpot 2026-09-14 (company 346716708546) | contact 552086697693 (Ryan Wilson, Owner) | NO-WEBSITE FINDING: BBB profile renders NO 'Visit Website' button (2026-09-07, re-confirmed 2026-09-14 against a same-session control). Domains tested in a live Chrome session 2026-09-14: exiraplumbing.com, exiraplumbingheating.com and exiraplumbingheatingelectrical.com ALL fail to resolve. RE-CHECKED 2026-09-16: domain-scoped search returned zero indexed pages on all three, and a full name search surfaced only Nextdoor, BBB, Yelp, YellowPages, Manta, BuildZoom, getvibrato and the Audubon County official directory - no company site. *** TODAY'S CHECK WAS NOT BROWSER-BASED *** - Chrome extension offline and the in-app browser pane was auto-declined on this scheduled run; today's evidence is search-index absence. The authoritative browser verification is the 2026-09-14 one. | REVENUE: BBB Accredited since 8/27/2001 (25 years accredited), A+ rating; holds an Electrical Contractor licence plus seven more with the Iowa licensing board; plumbing, heating, air conditioning and electrical from one shop at 112 Factory St, Exira IA 50076; listed in both the Audubon County and City of Exira official directories; ~4 employees. | AGE CONFLICT - DO NOT QUOTE A FOUNDING YEAR ON THE CALL: BBB records 72 years in business (est. 1954) and the LLC dates to 1999, but a directory aggregator prints 'established 1986'. Unresolved. Let him say it. | NAME CAVEAT: Ryan Wilson is the BBB-listed owner; BuildZoom associates 'Dennis L Adkins' with the business, likely a prior owner or licence holder. Lead with Ryan, confirm on the call. | PHONE ONLY - Nextdoor page only, no Facebook page found. | ENRICHED 2026-09-30 - BRONZE: identity gate PASSED on Google Maps ('Exira Plumbing Heating & Electrical', 112 Factory St Exira, (712) 268-5367). 3 verbatim Google reviews (Asbjorn, Ronda S., George P.), 4.9 from 14. No business FB page found; GBP has Street View only, no photos. Placeholders: logo (EP monogram), 3 work tiles. | phone-only, no gallery 2026-12-24 (mockup-enrichment: listing matches (112 Factory St, 712-268-5367, 4.9 from 14, unclaimed, Website row is the county directory), Street View only; no Facebook page found)",
+  "note": "in HubSpot 2026-09-14 (company 346716708546) | contact 552086697693 (Ryan Wilson, Owner) | NO-WEBSITE FINDING: BBB profile renders NO 'Visit Website' button (2026-09-07, re-confirmed 2026-09-14 against a same-session control). Domains tested in a live Chrome session 2026-09-14: exiraplumbing.com, exiraplumbingheating.com and exiraplumbingheatingelectrical.com ALL fail to resolve. RE-CHECKED 2026-09-16: domain-scoped search returned zero indexed pages on all three, and a full name search surfaced only Nextdoor, BBB, Yelp, YellowPages, Manta, BuildZoom, getvibrato and the Audubon County official directory - no company site. *** TODAY'S CHECK WAS NOT BROWSER-BASED *** - Chrome extension offline and the in-app browser pane was auto-declined on this scheduled run; today's evidence is search-index absence. The authoritative browser verification is the 2026-09-14 one. | REVENUE: BBB Accredited since 8/27/2001 (25 years accredited), A+ rating; holds an Electrical Contractor licence plus seven more with the Iowa licensing board; plumbing, heating, air conditioning and electrical from one shop at 112 Factory St, Exira IA 50076; listed in both the Audubon County and City of Exira official directories; ~4 employees. | AGE CONFLICT - DO NOT QUOTE A FOUNDING YEAR ON THE CALL: BBB records 72 years in business (est. 1954) and the LLC dates to 1999, but a directory aggregator prints 'established 1986'. Unresolved. Let him say it. | NAME CAVEAT: Ryan Wilson is the BBB-listed owner; BuildZoom associates 'Dennis L Adkins' with the business, likely a prior owner or licence holder. Lead with Ryan, confirm on the call. | PHONE ONLY - Nextdoor page only, no Facebook page found. | ENRICHED 2026-09-30 - BRONZE: identity gate PASSED on Google Maps ('Exira Plumbing Heating & Electrical', 112 Factory St Exira, (712) 268-5367). 3 verbatim Google reviews (Asbjorn, Ronda S., George P.), 4.9 from 14. No business FB page found; GBP has Street View only, no photos. Placeholders: logo (EP monogram), 3 work tiles. | phone-only, no gallery 2026-12-24 (mockup-enrichment: listing matches (112 Factory St, 712-268-5367, 4.9 from 14, unclaimed, Website row is the county directory), Street View only; no Facebook page found) | FB-SEARCH 2026-12-25: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -2285,7 +2285,8 @@
    "t2_sent": "2026-12-17",
    "auto_reply_t2": "2026-12-17",
    "t3_staged": "2026-12-23",
-   "t3_style": "specific-fact"
+   "t3_style": "specific-fact",
+   "t3_skipped": "2026-12-25"
   }
  },
  "wi-davenport-flooring-eau-claire": {
@@ -3023,7 +3024,8 @@
   "enrich_level": "GOLD",
   "fb_dm": {
    "staged": "2026-12-24",
-   "variant": "A"
+   "variant": "A",
+   "skipped": "2026-12-25"
   }
  },
  "ia-lackeys-tree-service-davenport": {
@@ -3059,7 +3061,7 @@
    "t2_staged": "2026-12-16",
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-16",
-   "t3_staged": "2026-12-24",
+   "t3_staged": "2026-12-25",
    "t3_style": "specific-fact"
   }
  },
@@ -3088,7 +3090,7 @@
    "t2_staged": "2026-12-16",
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-16",
-   "t3_staged": "2026-12-24",
+   "t3_staged": "2026-12-25",
    "t3_style": "specific-fact"
   }
  },
@@ -3117,7 +3119,7 @@
    "t2_staged": "2026-12-16",
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-16",
-   "t3_staged": "2026-12-24",
+   "t3_staged": "2026-12-25",
    "t3_style": "specific-fact"
   }
  },
@@ -4478,7 +4480,8 @@
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-16",
    "t3_staged": "2026-12-23",
-   "t3_style": "specific-fact"
+   "t3_style": "specific-fact",
+   "t3_skipped": "2026-12-25"
   }
  },
  "ia-james-concrete-waverly": {
@@ -4631,7 +4634,8 @@
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-16",
    "t3_staged": "2026-12-23",
-   "t3_style": "specific-fact"
+   "t3_style": "specific-fact",
+   "t3_skipped": "2026-12-25"
   }
  },
  "ia-grace-electric-grinnell": {
@@ -4879,7 +4883,7 @@
   "ready": true,
   "stage": "none",
   "enrich_level": "GOLD",
-  "note": "in HubSpot (company 378236952265, contact 615319360191 'Cory', both created 2026-12-08; first name from Google reviews, last name unknown) | SOURCE: Google Maps no-website scan 'tree service near Eau Claire, WI' run 2026-12-08 (listing has no Website button). Built 2026-12-08 as a spec mockup, GOLD. IDENTITY: Google listing 'Funks tree services & landscaping', 1100 Hathaway St, Platteville WI 53818, (608) 504-1527, 4.8 from 39, 'Add website' (none); their pickup in the listing photos is lettered 'Funk's Tree Services & Landscaping 608-504-1527'. Google search on the phone and name finds Birdeye, Yelp, snowlawn.net and local Facebook group posts only: no website. Facebook: no business page found in the search results (fb left blank). REAL: logo = the tree-and-chainsaws mark cropped from the pickup door (small source, soft); 62 of 268 listing photos harvested and all looked at; 10 gallery photos + hero. Rejected: a car-wash sign, a gas station canopy, a car dealership lot, a dumpster with another company's name, and flower-bed close-ups. 3 verbatim Google reviews (Timothy Huber, Jacki Thomas, Lorie Rule). Colours: ash-mist grey palette (their door mark is black, so nothing to sample). Area chips beyond Platteville are an assumption labelled 'call to check'. DO NOT SAY: years in business, licensed, insured, prices, landscaping specifics beyond 'landscaping'."
+  "note": "in HubSpot (company 378236952265, contact 615319360191 'Cory', both created 2026-12-08; first name from Google reviews, last name unknown) | SOURCE: Google Maps no-website scan 'tree service near Eau Claire, WI' run 2026-12-08 (listing has no Website button). Built 2026-12-08 as a spec mockup, GOLD. IDENTITY: Google listing 'Funks tree services & landscaping', 1100 Hathaway St, Platteville WI 53818, (608) 504-1527, 4.8 from 39, 'Add website' (none); their pickup in the listing photos is lettered 'Funk's Tree Services & Landscaping 608-504-1527'. Google search on the phone and name finds Birdeye, Yelp, snowlawn.net and local Facebook group posts only: no website. Facebook: no business page found in the search results (fb left blank). REAL: logo = the tree-and-chainsaws mark cropped from the pickup door (small source, soft); 62 of 268 listing photos harvested and all looked at; 10 gallery photos + hero. Rejected: a car-wash sign, a gas station canopy, a car dealership lot, a dumpster with another company's name, and flower-bed close-ups. 3 verbatim Google reviews (Timothy Huber, Jacki Thomas, Lorie Rule). Colours: ash-mist grey palette (their door mark is black, so nothing to sample). Area chips beyond Platteville are an assumption labelled 'call to check'. DO NOT SAY: years in business, licensed, insured, prices, landscaping specifics beyond 'landscaping'. | FB-SEARCH 2026-12-25: none"
  },
  "wi-boomtown-tree-service-park-falls": {
   "channel": "phone",
@@ -6648,10 +6652,14 @@
  "ia-gould-tree-milling-humboldt": {
   "channel": "phone",
   "fb": "https://www.facebook.com/profile.php?id=61565024584586",
-  "note": "NIGHTLY 2026-12-23 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Fort Dodge, IA\". IDENTITY: Google listing (515) 368-3102, 407 13th St SW Humboldt; their truck in their own photo carries the GOULD logo and ...3102. No Website button; gouldtreeandmilling.com and gouldtreeservice.com do not load. PHOTOS: 6 from the Google By owner tab (of 10) plus logo cropped off the truck (small). REJECTED: one photo of a Ground Workz Tree Service truck (Winterset company) that lists Tannor with this same number - ask how they are related before any call mentions it. REVIEWS: only 2 Google reviews used, verbatim (5.0 from 23). First name Tannor from the truck and reviews, confirm. Milling is inferred from the business name only. | FB-SEARCH 2026-12-24: matched",
+  "note": "NIGHTLY 2026-12-23 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Fort Dodge, IA\". IDENTITY: Google listing (515) 368-3102, 407 13th St SW Humboldt; their truck in their own photo carries the GOULD logo and ...3102. No Website button; gouldtreeandmilling.com and gouldtreeservice.com do not load. PHOTOS: 6 from the Google By owner tab (of 10) plus logo cropped off the truck (small). REJECTED: one photo of a Ground Workz Tree Service truck (Winterset company) that lists Tannor with this same number - ask how they are related before any call mentions it. REVIEWS: only 2 Google reviews used, verbatim (5.0 from 23). First name Tannor from the truck and reviews, confirm. Milling is inferred from the business name only. | FB-SEARCH 2026-12-24: matched | FB-DM 2026-12-25: Facebook shows 2420 Ohio Ave and an April 2026 post says the in-town shop was given up; mockup still shows 407 13th St SW, fix before sending the link.",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2026-12-25",
+   "variant": "A"
+  }
  },
  "wi-upnorth-treeworks-sarona": {
   "channel": "phone",
@@ -6662,7 +6670,8 @@
   "stage": "none",
   "fb_dm": {
    "staged": "2026-12-24",
-   "variant": "C"
+   "variant": "C",
+   "skipped": "2026-12-25"
   }
  },
  "il-snyders-trees-quad-cities": {
@@ -6674,16 +6683,21 @@
   "stage": "none",
   "fb_dm": {
    "staged": "2026-12-24",
-   "variant": "B"
+   "variant": "B",
+   "skipped": "2026-12-25"
   }
  },
  "il-sunshine-tree-service-hopewell": {
   "channel": "phone",
   "fb": "https://www.facebook.com/profile.php?id=100082267040068",
-  "note": "NIGHTLY 2026-12-24 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Galesburg, IL\". IDENTITY: Google listing (309) 740-6517; Facebook search result of the same name in Hopewell, IL; their logo tile in the Google gallery carries the name. The Facebook page body did not load tonight, so the phone was NOT re-confirmed on Facebook. No Website button. PHOTOS: 8 Google listing photos plus logo. REVIEWS: 3 Google, verbatim (5.0 from 15). Owner name from reviews.",
+  "note": "NIGHTLY 2026-12-24 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Galesburg, IL\". IDENTITY: Google listing (309) 740-6517; Facebook search result of the same name in Hopewell, IL; their logo tile in the Google gallery carries the name. The Facebook page body did not load tonight, so the phone was NOT re-confirmed on Facebook. No Website button. PHOTOS: 8 Google listing photos plus logo. REVIEWS: 3 Google, verbatim (5.0 from 15). Owner name from reviews. | FB-DM 2026-12-25: identity re-confirmed on the Facebook page (name, Hopewell IL, 309-740-6517), Message button present.",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2026-12-25",
+   "variant": "B"
+  }
  },
  "wi-russo-automotive-specialties-lake-geneva": {
   "channel": "phone",
@@ -8059,12 +8073,16 @@
   "note": "NIGHTLY 2026-12-25 build, GOLD. SOURCE: Google Maps no-website scan, \"tree service near Ottumwa, IA\". IDENTITY: Google listing, Facebook page and their own bucket boom all (641) 660-7521; 1369 216th Pl, Harvey IA on both listing and page. No Website button; kctreeservice.com is a parked page, two other spellings do not resolve. PHOTOS: 8 job and firewood photos from the Google listing gallery (10 viewed; a black log-grapple semi left out because it shows no KC lettering). Logo is their Facebook profile picture (about 200px). Facebook Photos tab not harvested. REVIEWS: 3 Google, verbatim (5.0 from 15). Owner first name Ben from a review, confirm.",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2026-12-25",
+   "variant": "C"
+  }
  },
  "ia-winkyi-painting-remodeling-urbandale": {
   "channel": "facebook_dm",
   "fb": "https://www.facebook.com/profile.php?id=100072469485305",
-  "note": "NIGHTLY 2026-12-25 build, GOLD. SOURCE: Google Maps no-website scan, \"painters near Marshalltown, IA\". IDENTITY: Google listing (515) 809-7938 and the same number on their business card and Facebook cover. Google address is 4124 73rd St, Urbandale; Facebook says Des Moines 50316 - confirm town. No Website button. Facebook lists wkprllc.com, which did not resolve on 2026-12-25 (ERR_NAME_NOT_RESOLVED); two other spellings also do not load. PHOTOS: 6 from the Google listing gallery (10 viewed; before/after shots with hand writing and one house flying a flag left out). Logo is the emblem cropped from their card photo. Facebook Photos tab not harvested. REVIEWS: 3 Google, verbatim (5.0 from 15). Owner name Win from the card and reviews.",
+  "note": "NIGHTLY 2026-12-25 build, GOLD. SOURCE: Google Maps no-website scan, \"painters near Marshalltown, IA\". IDENTITY: Google listing (515) 809-7938 and the same number on their business card and Facebook cover. Google address is 4124 73rd St, Urbandale; Facebook says Des Moines 50316 - confirm town. No Website button. Facebook lists wkprllc.com, which did not resolve on 2026-12-25 (ERR_NAME_NOT_RESOLVED); two other spellings also do not load. PHOTOS: 6 from the Google listing gallery (10 viewed; before/after shots with hand writing and one house flying a flag left out). Logo is the emblem cropped from their card photo. Facebook Photos tab not harvested. REVIEWS: 3 Google, verbatim (5.0 from 15). Owner name Win from the card and reviews. | FB-DM 2026-12-25: not staged, Facebook page shows Des Moines 50316, not Urbandale; name and phone match but city does not.",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -8072,7 +8090,7 @@
  "wi-santos-concrete-monroe": {
   "channel": "phone",
   "fb": "",
-  "note": "NIGHTLY 2026-12-25 build, GOLD. SOURCE: Google Maps no-website scan, \"concrete contractor near Freeport, IL\". IDENTITY: Google listing (608) 214-9558, 1506 31st Ave, Monroe WI, shop sign in the gallery reads SANTOS CONCRETE LLC. No Website button; santosconcretellc.com is SITE NOT FOUND, santosconcrete.com is a domain for sale. Facebook page search for Santos Concrete Monroe WI: no matching page. PHOTOS: 6 from the Google listing gallery (11 viewed; 4 watermarked Second Crop Creative and a ready-mix supplier truck left out). Uploader not separated per photo (the gallery has a By owner filter, not checked). Logo is a small crop of the shop sign. REVIEWS: 3 Google, verbatim (4.6 from 29). One 1-star review on the listing about a driveway surface: do not bring up reviews as flawless.",
+  "note": "NIGHTLY 2026-12-25 build, GOLD. SOURCE: Google Maps no-website scan, \"concrete contractor near Freeport, IL\". IDENTITY: Google listing (608) 214-9558, 1506 31st Ave, Monroe WI, shop sign in the gallery reads SANTOS CONCRETE LLC. No Website button; santosconcretellc.com is SITE NOT FOUND, santosconcrete.com is a domain for sale. Facebook page search for Santos Concrete Monroe WI: no matching page. PHOTOS: 6 from the Google listing gallery (11 viewed; 4 watermarked Second Crop Creative and a ready-mix supplier truck left out). Uploader not separated per photo (the gallery has a By owner filter, not checked). Logo is a small crop of the shop sign. REVIEWS: 3 Google, verbatim (4.6 from 29). One 1-star review on the listing about a driveway surface: do not bring up reviews as flawless. | FB-SEARCH 2026-12-25: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
