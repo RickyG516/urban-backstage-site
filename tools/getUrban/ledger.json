@@ -3958,5 +3958,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382673823452
+  },
+  "5633826148": {
+    "name": "Ryan's Complete Auto and Truck Repair",
+    "slug": "ia-ryans-complete-auto-and-truck-repair-decorah",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382648638151
+  },
+  "5633824748": {
+    "name": "Leon's Auto + Truck Repair",
+    "slug": "ia-leons-auto-and-truck-repair-decorah",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432276162
+  },
+  "5636442194": {
+    "name": "Main Street Stylist",
+    "slug": "ia-main-street-stylist-decorah",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611237612
+  },
+  "5633824542": {
+    "name": "The Barber",
+    "slug": "ia-the-barber-decorah",
+    "vertical": "barber",
+    "date": "2026-12-24",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382611995348
+  },
+  "5632771161": {
+    "name": "V Nails and Spa",
+    "slug": "ia-v-nails-and-spa-decorah",
+    "vertical": "nail salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227820239
   }
 }

@@ -7764,5 +7764,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-ryans-complete-auto-and-truck-repair-decorah": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing, no business photos (4.8, 70 reviews) | IG none | email none | HubSpot 382648638151",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-leons-auto-and-truck-repair-decorah": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing, no business photos (4.7, 44 reviews) | IG none | email none | HubSpot 382432276162",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-main-street-stylist-decorah": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair salon | no site: no website on Google listing (5.0, 50 reviews) | IG none | email none | HubSpot 382611237612",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-barber-decorah": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/dannyatthesalon",
+  "note": "GET URBAN PROSPECT 2026-12-24 | barber | bad site: Google website link is Facebook page dannyatthesalon, appointment only (4.9, 31 reviews) | IG none | email none | HubSpot 382611995348",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-v-nails-and-spa-decorah": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | nail salon | no site: no website on Google listing, recent reviews mixed (4.5, 207 reviews) | IG none | email none | HubSpot 382227820239",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
