@@ -7980,5 +7980,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-baker-meister-elkhorn": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/bakermeister",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | bad site: Facebook page only (4.7, 315 reviews) | IG none | email none | HubSpot 382227829434",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-ketchpaws-barber-shop-elkhorn": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | no site (4.7, 260 reviews) | IG none | email none | HubSpot 382611245756",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-varney-automotive-elkhorn": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site (4.9, 40 reviews) | IG none | email none | HubSpot 382225756891",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-salon-67-elkhorn": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair and nail salon | no site (4.7, 52 reviews) | IG none | email none | HubSpot 382612016873",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-under-hill-truck-and-auto-repair-mount-vernon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | truck and auto repair | no site (4.9, 104 reviews) | IG none | email none | HubSpot 382612015811",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
