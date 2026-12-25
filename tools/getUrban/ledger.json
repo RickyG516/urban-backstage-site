@@ -3662,5 +3662,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382611226346
+  },
+  "6083264148": {
+    "name": "Shelly's Hair Care",
+    "slug": "wi-shellys-hair-care-prairie-du-chien",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227810034
+  },
+  "6083262225": {
+    "name": "Jim's Bar",
+    "slug": "wi-jims-bar-prairie-du-chien",
+    "vertical": "bar",
+    "date": "2026-12-24",
+    "site": "X profile only",
+    "hubspot": 382649342705
+  },
+  "6088756046": {
+    "name": "Horseshoe Tavern",
+    "slug": "wi-horseshoe-tavern-prairie-du-chien",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225736436
+  },
+  "6083932142": {
+    "name": "Howie's Repair",
+    "slug": "wi-howies-repair-reedsburg",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611228347
+  },
+  "6087687600": {
+    "name": "E&C Quality Collision Repair",
+    "slug": "wi-e-and-c-quality-collision-repair-reedsburg",
+    "vertical": "auto body",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611228348
   }
 }
