@@ -8628,5 +8628,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-hair-forum-for-men-and-women-charles-city": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/hairforumcc/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | beauty salon | bad site: Google website link is a Facebook page only (4.6, 55 reviews) | IG none | email none | HubSpot 382612047566",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-emerald-ink-mason-city": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100091842311325",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tattoo and piercing | bad site: Google website link is a Facebook profile only (4.9, 56 reviews) | IG none | email none | HubSpot 382225779424",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-mohawk-grooming-mason-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet groomer | no site: no website or hours on Google listing (4.6, 54 reviews) | IG none | email none | HubSpot 382612045541",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-barbers-four-charles-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | no site: no website, hours or photos on Google listing (4.9, 33 reviews) | IG none | email none | HubSpot 382612045542",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-rollin-on-auto-repair-charles-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto and diesel repair | no site: no website on Google listing (5.0, 15 reviews) | IG none | email none | HubSpot 382227849925",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

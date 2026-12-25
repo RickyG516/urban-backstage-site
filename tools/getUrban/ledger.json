@@ -4798,5 +4798,45 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing, no listing photos (4.7, 86 reviews)",
     "hubspot": 382611266272
+  },
+  "6412287606": {
+    "name": "Hair Forum For Men & Women",
+    "slug": "ia-hair-forum-for-men-and-women-charles-city",
+    "vertical": "beauty salon",
+    "date": "2026-12-25",
+    "site": "bad site: Google website link is a Facebook page only (4.6, 55 reviews)",
+    "hubspot": 382612047566
+  },
+  "6414203357": {
+    "name": "Emerald Ink",
+    "slug": "ia-emerald-ink-mason-city",
+    "vertical": "tattoo and piercing",
+    "date": "2026-12-25",
+    "site": "bad site: Google website link is a Facebook profile only (4.9, 56 reviews)",
+    "hubspot": 382225779424
+  },
+  "6415832805": {
+    "name": "Mohawk Grooming",
+    "slug": "ia-mohawk-grooming-mason-city",
+    "vertical": "pet groomer",
+    "date": "2026-12-25",
+    "site": "no site: no website or hours on Google listing (4.6, 54 reviews)",
+    "hubspot": 382612045541
+  },
+  "6412281643": {
+    "name": "Barbers Four",
+    "slug": "ia-barbers-four-charles-city",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "no site: no website, hours or photos on Google listing (4.9, 33 reviews)",
+    "hubspot": 382612045542
+  },
+  "6412619236": {
+    "name": "Rollin' On Auto Repair",
+    "slug": "ia-rollin-on-auto-repair-charles-city",
+    "vertical": "auto and diesel repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (5.0, 15 reviews)",
+    "hubspot": 382227849925
   }
 }
