@@ -8860,5 +8860,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-pride-and-groom-burlington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet groomer | no website on Google listing (4.9, 41 reviews) | IG none | email none | HubSpot 382612060901",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-fm-ink-fort-madison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tattoo and piercing | no website on Google listing (4.7, 136 reviews, by appointment) | IG none | email none | HubSpot 382709264090",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-dunkin-garage-and-towing-fort-madison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair and towing | no website on Google listing (4.8, 64 reviews) | IG none | email none | HubSpot 382709264091",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-goodies-galore-burlington": {
+  "channel": "fb",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | custom cake bakery | Facebook page as website on Google listing (5.0, 19 reviews) | IG none | email none | HubSpot 382709264092",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-cottage-cafe-fort-madison": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/pages/biz/52627-9406/The-Cottage-Cafe/121359974541587/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | diner | Facebook page as website on Google listing (4.4, 379 reviews, cash only) | IG none | email none | HubSpot 382709259968",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
