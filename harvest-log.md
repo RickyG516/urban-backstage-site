@@ -950,3 +950,16 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - No photos: Oak Ridge Tree Solutions (5.0/35, unclaimed, Street View only).
 - Unopened no-website leads: Hanson's Tree Climbing Contractors (715) 586-4054, Absolute stump grinding (309) 643-2772, Gray's Lawn and Property (309) 371-6087, Pro Tree Service (618) 927-5526, Stew's Lawn Services (319) 753-1985, Mc Cabe Tree Services (319) 753-5905, Specialty Paint (Springfield IL, 5.0/14, claimed, no website, filed as a paint store).
 - Part 1: no never-screened BASE or PRIMED dial page left by note and ledger check, so nothing was re-screened. The pool, Source 2 and Source 3 were not worked (target met).
+
+## 2026-12-24 mockup-enrichment: rebuilt 2, screened out 8
+- Rebuilt il-breckenkamp-painting-quincy (P48, dark, navy and cyan sampled from the real sign, full-bleed octagon ceiling hero). The held candidate from 12-23. 8 Facebook photos: finished octagon cove ceiling (hero), the same ceiling under scaffold, lobby and locker corridor, two-tier housing unit finished and mid-spray, finished drywall, textured dining room ceiling, red house exterior. Real logo is the sign photo. Google is 3.0 from 2, so no reviews section.
+- Rebuilt wi-sterr-contracting-mayville (P47, LIGHT, split hero on the portrait shot of the Sterr-lettered excavator). 6 of 56 Facebook photos: tank risers with the excavator, tanks at a new home, sand fill for a mound, finished seeded mound, lids at grade, stone bed trench. Wordmark. No reviews anywhere, so the licence numbers from the Facebook page carry the trust section.
+- **Sterr has no Google listing (Maps returns Sterr Dairy), so identity came from Facebook.** The 11-02 note said the page showed no phone; Contact info (`/directory_contact_info`) now shows 414-550-1670 and the Zion Church Rd address. Flagged in status.json.
+- no-photos (4): Dulin Contracting (Okoboji), Exira Plumbing Heating & Electrical, Hoddy Gates Electrical, Certified Pest Control. All four listings match on phone; none has a gallery or a Facebook page.
+- identity-unclear (4): BDM Carpentry (Maps returns B&B carpentry), Flooring Images, Mark's Pump Sales (Maps returns Brad's Pump), Mark's Tree Care (Maps returns a Texas company).
+- Chrome on the computer was visible tonight (1536x695). A Messenger chat popup was open on Facebook and was left alone.
+- **Facebook full-size photos without a download:** click the grid thumbnail with JS, read `img[data-visualcompletion="media-vc-image"]` (src and natural size), `history.back()`. Then show that URL alone in a fixed overlay sized natural/1.25 and zoom with save_to_disk at scale 1. A fetch of `/photo/?fbid=` does not contain the image URL.
+- **Hide the page before a zoom save on Facebook.** Set `visibility:hidden` on every `body > *` and `visibility:visible` on the overlay. Without it a blurred Facebook layer bled into the lower right of the first saves, and those were cropped.
+- **Zoom `scale` shrinks the saved file too,** not only the preview. Scale 0.6 saved 576px files. Use scale 1 for anything kept.
+- An inline `grid-column:span 2` on a gallery tile forces a second column on phones. Put the span in a class and reset it in the mobile query.
+- Facebook wipes `window.name`, so re-store the Maps helper after any Facebook visit.

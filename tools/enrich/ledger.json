@@ -698,5 +698,55 @@
   "date": "2026-12-23",
   "result": "identity-unclear",
   "note": "Listing Snuff Um Out shows 262-374-9371, not the page phone 262-495-8736. One review, no photos."
+ },
+ "il-breckenkamp-painting-quincy": {
+  "date": "2026-12-24",
+  "result": "rebuilt",
+  "note": "P48 dark, navy and cyan sampled from the real sign, full-bleed octagon ceiling hero, 8 Facebook photos, real sign logo; Google listing has no owner photos"
+ },
+ "wi-sterr-contracting-mayville": {
+  "date": "2026-12-24",
+  "result": "rebuilt",
+  "note": "P47 LIGHT, split hero with the Sterr-lettered excavator, 6 Facebook photos, wordmark; no Google listing, identity taken from the Facebook page (name, Mayville address, 414-550-1670)"
+ },
+ "ia-dulin-contracting-okoboji": {
+  "date": "2026-12-24",
+  "result": "no-photos",
+  "note": "listing Dulin Contracting Inc matches (1204 Eloise St, 712-320-2220, 5.0 from 5, claimed), only image is a Street View style house shot; no Facebook page found"
+ },
+ "wi-bdm-carpentry-muskego": {
+  "date": "2026-12-24",
+  "result": "identity-unclear",
+  "note": "Maps returns B&B carpentry, Muskego, 262-895-4753, marked closed; no BDM listing"
+ },
+ "ia-exira-plumbing-heating-electrical": {
+  "date": "2026-12-24",
+  "result": "no-photos",
+  "note": "listing matches (112 Factory St, 712-268-5367, 4.9 from 14, unclaimed, Website row is the county directory), Street View only; no Facebook page found"
+ },
+ "ia-flooring-images-waterloo": {
+  "date": "2026-12-24",
+  "result": "identity-unclear",
+  "note": "Maps returns other flooring stores only, no listing by the name"
+ },
+ "ia-hoddy-gates-electrical-central-city": {
+  "date": "2026-12-24",
+  "result": "no-photos",
+  "note": "listing Hoddy Gates Electrical Services Inc matches (3555 Shaw Rd, 319-854-7436, 5.0 from 3, unclaimed), no photos; no Facebook page found"
+ },
+ "ia-marks-pump-sales-sutherland": {
+  "date": "2026-12-24",
+  "result": "identity-unclear",
+  "note": "Maps returns Brad's Pump Sales & Services, 116 Pine St, 712-446-3430, a different name and phone"
+ },
+ "ia-marks-tree-care-durango-t7v3qm": {
+  "date": "2026-12-24",
+  "result": "identity-unclear",
+  "note": "Maps returns Marks Tree Service, a Texas company with an 682 number and its own site"
+ },
+ "ia-certified-pest-control-sf35ug": {
+  "date": "2026-12-24",
+  "result": "no-photos",
+  "note": "listing matches (641-673-8740, 4.8 from 10, unclaimed), no photos; status note says no Facebook page exists"
  }
 }
