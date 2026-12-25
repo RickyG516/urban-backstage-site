@@ -4950,5 +4950,45 @@
     "date": "2026-12-25",
     "site": "no website on Google listing (4.7, 41 reviews)",
     "hubspot": 382612054714
+  },
+  "6418425622": {
+    "name": "Hometown Market Meats & Deli",
+    "slug": "ia-hometown-market-meats-and-deli-knoxville",
+    "vertical": "deli and meat market",
+    "date": "2026-12-25",
+    "site": "bad site: free Square builder subdomain hometownmeats.square.site (4.6, 106 reviews)",
+    "hubspot": 382648676050
+  },
+  "6418287030": {
+    "name": "Advance Transmission Auto Center",
+    "slug": "ia-advance-transmission-auto-center-knoxville",
+    "vertical": "transmission and auto repair",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.9, 38 reviews)",
+    "hubspot": 382611272390
+  },
+  "3193852036": {
+    "name": "Jefferson Street Grill",
+    "slug": "ia-jefferson-street-grill-mount-pleasant",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "bad site: free Wix subdomain jeffersonstreetgri.wixsite.com (4.6, 307 reviews)",
+    "hubspot": 382225784555
+  },
+  "3192192200": {
+    "name": "The Hungry Rooster",
+    "slug": "ia-the-hungry-rooster-mount-pleasant",
+    "vertical": "breakfast and lunch diner",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.5, 62 reviews)",
+    "hubspot": 382227855063
+  },
+  "3192176705": {
+    "name": "Yeily Gordita's Mexican Food Truck",
+    "slug": "ia-yeily-gorditas-mexican-food-truck-mount-pleasant",
+    "vertical": "Mexican food truck",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.6, 66 reviews)",
+    "hubspot": 382432312010
   }
 }
