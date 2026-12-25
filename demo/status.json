@@ -7964,5 +7964,21 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-tipton-family-restaurant-tipton": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/tiptonfamilyrestaurant/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | family restaurant | bad site: Facebook page only (4.6, 648 reviews) | IG none | email none | HubSpot 382225754855",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-two-scoops-ice-cream-shop-anamosa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | ice cream shop | no site: no website on Google listing (4.9, 88 reviews) | IG none | email none | HubSpot 382432282348",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
