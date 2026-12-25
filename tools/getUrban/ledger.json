@@ -4038,5 +4038,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382227820280
+  },
+  "3093422886": {
+    "name": "Jimmy's Tire & Auto Services",
+    "slug": "il-jimmys-tire-and-auto-services-galesburg",
+    "vertical": "tire shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382673832655
+  },
+  "3093424275": {
+    "name": "Glory Days Corner Barber Shop",
+    "slug": "il-glory-days-corner-barber-shop-galesburg",
+    "vertical": "barber shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382612005595
+  },
+  "3097618328": {
+    "name": "Gustavo's Mexican Grill",
+    "slug": "il-gustavos-mexican-grill-kewanee",
+    "vertical": "Mexican restaurant",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225752780
+  },
+  "3098535754": {
+    "name": "Tank's Auto Body, L.L.C.",
+    "slug": "il-tanks-auto-body-kewanee",
+    "vertical": "auto body",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432280259
+  },
+  "8159060029": {
+    "name": "Mount Carroll Pub",
+    "slug": "il-mount-carroll-pub-mount-carroll",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382612003517
   }
 }
