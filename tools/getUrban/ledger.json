@@ -3998,5 +3998,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382227820239
+  },
+  "3192836658": {
+    "name": "Ma & Pa's Diner",
+    "slug": "ia-ma-and-pas-diner-oelwein",
+    "vertical": "diner",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382225748698
+  },
+  "3192839221": {
+    "name": "Oelwein Family Restaurant",
+    "slug": "ia-oelwein-family-restaurant-oelwein",
+    "vertical": "family restaurant",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611999470
+  },
+  "3192831079": {
+    "name": "Allure salon and spa",
+    "slug": "ia-allure-salon-and-spa-oelwein",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432276214
+  },
+  "3192831416": {
+    "name": "The Kokomo",
+    "slug": "ia-the-kokomo-oelwein",
+    "vertical": "hair and tanning salon",
+    "date": "2026-12-24",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382648639162
+  },
+  "3194101105": {
+    "name": "Black Bird Coffeehouse",
+    "slug": "ia-black-bird-coffeehouse-oelwein",
+    "vertical": "coffee shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382227820280
   }
 }

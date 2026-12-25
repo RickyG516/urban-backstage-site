@@ -7804,5 +7804,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-ma-and-pas-diner-oelwein": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | diner | no site: no website on Google listing (4.6, 372 reviews) | IG none | email none | HubSpot 382225748698",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-oelwein-family-restaurant-oelwein": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | family restaurant | no site: no website on Google listing (4.5, 226 reviews) | IG none | email none | HubSpot 382611999470",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-allure-salon-and-spa-oelwein": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair salon | no site: no website on Google listing (4.9, 43 reviews) | IG none | email none | HubSpot 382432276214",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-kokomo-oelwein": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/thekokomo2831416/",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair and tanning salon | bad site: Google website link is Facebook page thekokomo2831416 (4.7, 109 reviews) | IG none | email none | HubSpot 382648639162",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-black-bird-coffeehouse-oelwein": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | coffee shop | no site: no website on Google listing (4.6, 56 reviews) | IG none | email none | HubSpot 382227820280",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
