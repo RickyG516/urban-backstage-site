@@ -5150,5 +5150,45 @@
     "date": "2026-12-25",
     "site": "Facebook page as website on Google listing (4.9, 39 reviews)",
     "hubspot": 382612065006
+  },
+  "3196533880": {
+    "name": "Washington Discount Tire",
+    "slug": "ia-washington-discount-tire-washington",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.5, 153 reviews)",
+    "hubspot": 382648687348
+  },
+  "3199309292": {
+    "name": "The Coffee Corner",
+    "slug": "ia-the-coffee-corner-washington",
+    "vertical": "cafe",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing (4.8, 57 reviews)",
+    "hubspot": 382432322274
+  },
+  "3196536366": {
+    "name": "Looking Glass",
+    "slug": "ia-looking-glass-washington",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing, no hours posted (4.8, 76 reviews)",
+    "hubspot": 382612072155
+  },
+  "3198637002": {
+    "name": "Pierce Auto Body",
+    "slug": "ia-pierce-auto-body-washington",
+    "vertical": "auto body",
+    "date": "2026-12-25",
+    "site": "no website and no hours on Google listing (4.9, 21 reviews)",
+    "hubspot": 382745839332
+  },
+  "3194611613": {
+    "name": "Off The Top Barber Shop",
+    "slug": "ia-off-the-top-barber-shop-washington",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing (4.7, 47 reviews)",
+    "hubspot": 382611283652
   }
 }

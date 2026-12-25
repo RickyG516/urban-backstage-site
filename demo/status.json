@@ -8980,5 +8980,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-washington-discount-tire-washington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tire shop | no website on Google listing (4.5, 153 reviews) | IG none | email none | HubSpot 382648687348",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-coffee-corner-washington": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/thecoffeecorner.ia/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | cafe | Facebook page as website on Google listing (4.8, 57 reviews) | IG none | email none | HubSpot 382432322274",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-looking-glass-washington": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/LookingGlassinWashington/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | Facebook page as website on Google listing, no hours posted (4.8, 76 reviews) | IG none | email none | HubSpot 382612072155",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-pierce-auto-body-washington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto body | no website and no hours on Google listing (4.9, 21 reviews) | IG none | email none | HubSpot 382745839332",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-off-the-top-barber-shop-washington": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/jqthebarber/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | Facebook page as website on Google listing (4.7, 47 reviews) | IG none | email none | HubSpot 382611283652",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
