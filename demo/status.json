@@ -7506,5 +7506,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-tailored-brews-savanna": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | coffee shop | no site: no website on Google listing (4.9, 71 reviews) | IG none | email none | HubSpot 382611228369",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-hawgdogs-savanna": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/hawgdogs",
+  "note": "GET URBAN PROSPECT 2026-12-24 | bar and grill | bad site: Google listing links to Facebook page only (4.6, 243 reviews) | IG none | email none | HubSpot 382227811011",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-river-hair-savanna": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | hair salon | bad site: Google listing links to a Facebook category page only (5.0, 37 reviews) | IG none | email none | HubSpot 382649343688",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-northwest-body-co-mount-carroll": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto body and towing | no site: no website on Google listing (4.8, 23 reviews) | IG none | email none | HubSpot 382648627912",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-mount-carroll-garage-mount-carroll": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-24 | auto repair | no site: no website on Google listing (5.0, 11 reviews) | IG none | email none | HubSpot 382611976948",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -3702,5 +3702,45 @@
     "date": "2026-12-24",
     "site": "no site",
     "hubspot": 382611228348
+  },
+  "8156329966": {
+    "name": "Tailored Brews",
+    "slug": "il-tailored-brews-savanna",
+    "vertical": "coffee shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611228369
+  },
+  "8152732661": {
+    "name": "Hawgdogs",
+    "slug": "il-hawgdogs-savanna",
+    "vertical": "bar and grill",
+    "date": "2026-12-24",
+    "site": "Facebook only",
+    "hubspot": 382227811011
+  },
+  "8155657168": {
+    "name": "River Hair",
+    "slug": "il-river-hair-savanna",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "Facebook only",
+    "hubspot": 382649343688
+  },
+  "8152441932": {
+    "name": "Northwest Body Co.",
+    "slug": "il-northwest-body-co-mount-carroll",
+    "vertical": "auto body and towing",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382648627912
+  },
+  "8156778883": {
+    "name": "Mount Carroll Garage",
+    "slug": "il-mount-carroll-garage-mount-carroll",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382611976948
   }
 }
