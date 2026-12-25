@@ -5070,5 +5070,45 @@
     "date": "2026-12-25",
     "site": "Facebook page as website on Google listing (4.4, 379 reviews, cash only)",
     "hubspot": 382709259968
+  },
+  "3195242991": {
+    "name": "Stan's Pastry Shop",
+    "slug": "ia-stans-pastry-shop-keokuk",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "Facebook page as website on Google listing (4.8, 188 reviews)",
+    "hubspot": 382227862203
+  },
+  "3195242919": {
+    "name": "Keokuk Automotive",
+    "slug": "ia-keokuk-automotive-keokuk",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.6, 52 reviews), sign says Keokuk Auto and Exhaust 524-3288",
+    "hubspot": 382611278581
+  },
+  "3195249372": {
+    "name": "Chintz's Bar & Grill",
+    "slug": "ia-chintzs-bar-and-grill-keokuk",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.4, 246 reviews)",
+    "hubspot": 382648683195
+  },
+  "3195244774": {
+    "name": "Hair Designers",
+    "slug": "ia-hair-designers-keokuk",
+    "vertical": "hair and nail salon",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.9, 29 reviews)",
+    "hubspot": 382612066035
+  },
+  "3195242218": {
+    "name": "The Animal House",
+    "slug": "ia-the-animal-house-keokuk",
+    "vertical": "pet store",
+    "date": "2026-12-25",
+    "site": "no website on Google listing (4.7, 189 reviews)",
+    "hubspot": 382612066036
   }
 }

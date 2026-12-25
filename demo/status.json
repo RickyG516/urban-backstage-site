@@ -8900,5 +8900,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-stans-pastry-shop-keokuk": {
+  "channel": "fb",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | Facebook page as website on Google listing (4.8, 188 reviews) | IG none | email none | HubSpot 382227862203",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-keokuk-automotive-keokuk": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no website on Google listing (4.6, 52 reviews), sign says Keokuk Auto and Exhaust 524-3288 | IG none | email none | HubSpot 382611278581",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-chintzs-bar-and-grill-keokuk": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar and grill | no website on Google listing (4.4, 246 reviews) | IG none | email none | HubSpot 382648683195",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-hair-designers-keokuk": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair and nail salon | no website on Google listing (4.9, 29 reviews) | IG none | email keokukhairdesigners@outlook.com | HubSpot 382612066035",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-animal-house-keokuk": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet store | no website on Google listing (4.7, 189 reviews) | IG none | email none | HubSpot 382612066036",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
