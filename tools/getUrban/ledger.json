@@ -4366,5 +4366,45 @@
     "date": "2026-12-25",
     "site": "no site (4.6, 76 reviews)",
     "hubspot": 382673837817
+  },
+  "5638861234": {
+    "name": "Shannon's Barber Shop",
+    "slug": "ia-shannons-barber-shop-tipton",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "Facebook only (4.9, 29 reviews)",
+    "hubspot": 382225761005
+  },
+  "5638868023": {
+    "name": "Fortunato's Finest",
+    "slug": "ia-fortunatos-finest-tipton",
+    "vertical": "coffee shop",
+    "date": "2026-12-25",
+    "site": "no site (4.8, 42 reviews)",
+    "hubspot": 382432288453
+  },
+  "6412360410": {
+    "name": "Precision Automotive and Exhaust",
+    "slug": "ia-precision-automotive-and-exhaust-grinnell",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site (4.7, 42 reviews)",
+    "hubspot": 382432288454
+  },
+  "6412360049": {
+    "name": "Vonda's Flowers and Gifts",
+    "slug": "ia-vondas-flowers-and-gifts-grinnell",
+    "vertical": "florist",
+    "date": "2026-12-25",
+    "site": "no site (4.9, 60 reviews)",
+    "hubspot": 382227832560
+  },
+  "3199750969": {
+    "name": "Tidy Tails Pet Salon",
+    "slug": "ia-tidy-tails-pet-salon-anamosa",
+    "vertical": "pet groomer",
+    "date": "2026-12-25",
+    "site": "no site (5.0, 23 reviews)",
+    "hubspot": 382225761006
   }
 }

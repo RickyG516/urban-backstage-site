@@ -8196,5 +8196,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-shannons-barber-shop-tipton": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/shannonsbarbershoptipton/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | Facebook only (4.9, 29 reviews) | IG none | email none | HubSpot 382225761005",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-fortunatos-finest-tipton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | coffee shop | no site (4.8, 42 reviews) | IG none | email none | HubSpot 382432288453",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-precision-automotive-and-exhaust-grinnell": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site (4.7, 42 reviews) | IG none | email none | HubSpot 382432288454",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-vondas-flowers-and-gifts-grinnell": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | florist | no site (4.9, 60 reviews) | IG none | email none | HubSpot 382227832560",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-tidy-tails-pet-salon-anamosa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet groomer | no site (5.0, 23 reviews) | IG none | email none | HubSpot 382225761006",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
