@@ -8700,5 +8700,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-main-street-donuts-ottumwa": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/pages/Main-Street-Donuts/298647633670099",
+  "note": "GET URBAN PROSPECT 2026-12-25 | donut shop | bad site: Google website link is a Facebook profile only (4.7, 353 reviews) | IG none | email none | HubSpot 382611269366",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-waynes-tire-ottumwa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tire shop | no site: no website on Google listing, few photos (4.9, 129 reviews) | IG none | email none | HubSpot 382709256915",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-henrys-auto-care-ottumwa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing (4.9, 36 reviews) | IG none | email none | HubSpot 382227852003",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-freds-muffler-shop-oskaloosa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | muffler and exhaust shop | no site: no website on Google listing, family owned since 1963 per sign (4.8, 93 reviews) | IG none | email none | HubSpot 382225781483",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-sassy-sunflower-ottumwa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | boutique and coffee | bad site: free Square builder subdomain sassy-sunflower.square.site (4.8, 16 reviews) | IG none | email none | HubSpot 382612051692",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

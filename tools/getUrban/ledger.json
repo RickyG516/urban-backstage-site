@@ -4870,5 +4870,45 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing, reopened at new downtown spot (4.9, 92 reviews)",
     "hubspot": 382612051679
+  },
+  "6416827777": {
+    "name": "Main Street Donuts",
+    "slug": "ia-main-street-donuts-ottumwa",
+    "vertical": "donut shop",
+    "date": "2026-12-25",
+    "site": "bad site: Google website link is a Facebook profile only (4.7, 353 reviews)",
+    "hubspot": 382611269366
+  },
+  "6416828471": {
+    "name": "Wayne's Tire",
+    "slug": "ia-waynes-tire-ottumwa",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing, few photos (4.9, 129 reviews)",
+    "hubspot": 382709256915
+  },
+  "6419804579": {
+    "name": "Henry's Auto Care",
+    "slug": "ia-henrys-auto-care-ottumwa",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.9, 36 reviews)",
+    "hubspot": 382227852003
+  },
+  "6416739406": {
+    "name": "Fred's Muffler Shop",
+    "slug": "ia-freds-muffler-shop-oskaloosa",
+    "vertical": "muffler and exhaust shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing, family owned since 1963 per sign (4.8, 93 reviews)",
+    "hubspot": 382225781483
+  },
+  "6415752171": {
+    "name": "Sassy Sunflower",
+    "slug": "ia-sassy-sunflower-ottumwa",
+    "vertical": "boutique and coffee",
+    "date": "2026-12-25",
+    "site": "bad site: free Square builder subdomain sassy-sunflower.square.site (4.8, 16 reviews)",
+    "hubspot": 382612051692
   }
 }
