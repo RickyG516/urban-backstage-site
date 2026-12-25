@@ -4118,5 +4118,45 @@
     "date": "2026-12-24",
     "site": "bad site: free Square site",
     "hubspot": 382648642289
+  },
+  "3194653168": {
+    "name": "Darrell's A Family Tradition",
+    "slug": "ia-darrells-a-family-tradition-monticello",
+    "vertical": "breakfast restaurant",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382432282305
+  },
+  "3194656342": {
+    "name": "Cone Shoppe",
+    "slug": "ia-cone-shoppe-monticello",
+    "vertical": "ice cream shop",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382612009701
+  },
+  "3194655100": {
+    "name": "Lux Salon & Spa",
+    "slug": "ia-lux-salon-and-spa-monticello",
+    "vertical": "hair and nail salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382612009702
+  },
+  "3194654327": {
+    "name": "Hughes Garage & Auto Sales",
+    "slug": "ia-hughes-garage-and-auto-sales-monticello",
+    "vertical": "auto repair",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382673829609
+  },
+  "2628123786": {
+    "name": "Wavelengths Salon",
+    "slug": "wi-wavelengths-salon-walworth",
+    "vertical": "hair salon",
+    "date": "2026-12-24",
+    "site": "no site",
+    "hubspot": 382612009703
   }
 }
