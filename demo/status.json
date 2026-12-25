@@ -8316,5 +8316,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-jodis-touch-hair-salon-fairfield": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/jodistouch5/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | salon and barber | bad site: Google listing website is a Facebook page only (4.7, 79 reviews) | IG none | email none | HubSpot 382648661740",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-hideaway-pub-fairfield": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar and grill | no site: no website on Google listing (4.3, 172 reviews) | IG none | email none | HubSpot 382227841725",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-van-essen-auto-repair-pella": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing (4.9, 16 reviews) | IG none | email none | HubSpot 382611259079",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-big-bear-mobile-repair-pella": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | truck repair | no site: no website on Google listing (4.9, 18 reviews) | IG none | email none | HubSpot 382696741598",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

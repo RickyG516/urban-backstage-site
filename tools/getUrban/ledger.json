@@ -4486,5 +4486,37 @@
     "date": "2026-12-25",
     "site": "no site (4.3, 118 reviews)",
     "hubspot": 382648651512
+  },
+  "6414728879": {
+    "name": "Jodi's Touch Hair Salon",
+    "slug": "ia-jodis-touch-hair-salon-fairfield",
+    "vertical": "salon and barber",
+    "date": "2026-12-25",
+    "site": "Facebook page only (4.7, 79 reviews)",
+    "hubspot": 382648661740
+  },
+  "6414515060": {
+    "name": "The Hideaway Pub",
+    "slug": "ia-the-hideaway-pub-fairfield",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "no site (4.3, 172 reviews)",
+    "hubspot": 382227841725
+  },
+  "6416283461": {
+    "name": "Van Essen Auto Repair",
+    "slug": "ia-van-essen-auto-repair-pella",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site (4.9, 16 reviews)",
+    "hubspot": 382611259079
+  },
+  "6417808774": {
+    "name": "Big Bear Mobile Repair",
+    "slug": "ia-big-bear-mobile-repair-pella",
+    "vertical": "truck repair",
+    "date": "2026-12-25",
+    "site": "no site (4.9, 18 reviews)",
+    "hubspot": 382696741598
   }
 }
