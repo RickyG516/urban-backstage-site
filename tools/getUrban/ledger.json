@@ -4678,5 +4678,45 @@
     "date": "2026-12-25",
     "site": "bad site: Google website link is a Facebook profile only (4.8, 53 reviews)",
     "hubspot": 382612040410
+  },
+  "5154323473": {
+    "name": "Trend Setters",
+    "slug": "ia-trend-setters-boone",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.8, 43 reviews)",
+    "hubspot": 382612044498
+  },
+  "5159540340": {
+    "name": "The Daily Boss",
+    "slug": "ia-the-daily-boss-boone",
+    "vertical": "coffee shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.9, 57 reviews)",
+    "hubspot": 382612045560
+  },
+  "5158329803": {
+    "name": "C & C American Tap",
+    "slug": "ia-c-and-c-american-tap-webster-city",
+    "vertical": "bar",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.4, 100 reviews)",
+    "hubspot": 382227847899
+  },
+  "5154324009": {
+    "name": "K & J Auto Repair",
+    "slug": "ia-k-and-j-auto-repair-boone",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.6, 39 reviews)",
+    "hubspot": 382612045561
+  },
+  "5158325555": {
+    "name": "Timm's Auto Body",
+    "slug": "ia-timms-auto-body-webster-city",
+    "vertical": "auto body",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing, listing photos are stock only (4.6, 57 reviews)",
+    "hubspot": 382648668898
   }
 }
