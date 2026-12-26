@@ -9702,5 +9702,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-affordable-family-pet-grooming-fond-du-lac": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet groomer | bad site: Google listing links affordablefamilypet.top, a spam style .top domain (4.9, 237 reviews) | IG none | email none | HubSpot 382612119267",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-darboy-barbershop-appleton": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/darboybarbershop/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | bad site: Google listing links Facebook only (4.3, 268 reviews) | IG none | email none | HubSpot 382612119268",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-the-auto-gal-oshkosh": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing (5.0, 34 reviews) | IG none | email none | HubSpot 382763755209",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-oasis-restaurant-fond-du-lac": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/OasisRestaurant.FDL",
+  "note": "GET URBAN PROSPECT 2026-12-25 | diner | bad site: Google listing links Facebook only (4.3, 1199 reviews) | IG none | email none | HubSpot 382225855193",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

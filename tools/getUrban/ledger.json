@@ -5854,5 +5854,37 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing (4.9, 69 reviews)",
     "hubspot": 382756561596
+  },
+  "9209260554": {
+    "name": "Affordable Family Pet Grooming",
+    "slug": "wi-affordable-family-pet-grooming-fond-du-lac",
+    "vertical": "pet groomer",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links affordablefamilypet.top, a spam style .top domain (4.9, 237 reviews)",
+    "hubspot": 382612119267
+  },
+  "9208406726": {
+    "name": "Darboy Barbershop",
+    "slug": "wi-darboy-barbershop-appleton",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.3, 268 reviews)",
+    "hubspot": 382612119268
+  },
+  "9202306666": {
+    "name": "The Auto Gal",
+    "slug": "wi-the-auto-gal-oshkosh",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (5.0, 34 reviews)",
+    "hubspot": 382763755209
+  },
+  "9209071111": {
+    "name": "Oasis Restaurant",
+    "slug": "wi-oasis-restaurant-fond-du-lac",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.3, 1199 reviews)",
+    "hubspot": 382225855193
   }
 }
