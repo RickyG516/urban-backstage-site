@@ -10054,5 +10054,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-auto-pro-repair-wisconsin-rapids": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site: no website on Google listing (4.8, 76 reviews) | IG none | email none | HubSpot 382227933931",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-dales-auto-body-and-collision-wisconsin-rapids": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto body | no site: no website on Google listing (4.8, 29 reviews) | IG none | email none | HubSpot 382432389823",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-barber-shoppe-wisconsin-rapids": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber shop | bad site: Google website link is a wiscohealthwellness.com directory listing (4.8, 165 reviews) | IG none | email none | HubSpot 382612904662",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-zest-bakery-and-coffeehouse-stevens-point": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/zeststevenspoint",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | bad site: Facebook only (4.7, 459 reviews) | IG none | email none | HubSpot 382225868536",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-stevens-automotive-wisconsin-rapids": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | tire shop | no site: no website on Google listing (4.7, 45 reviews) | IG none | email none | HubSpot 382756574931",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

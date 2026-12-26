@@ -6206,5 +6206,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382225867482
+  },
+  "7154236202": {
+    "name": "Auto Pro Repair",
+    "slug": "wi-auto-pro-repair-wisconsin-rapids",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382227933931
+  },
+  "7154212460": {
+    "name": "Dale's Auto Body & Collision",
+    "slug": "wi-dales-auto-body-and-collision-wisconsin-rapids",
+    "vertical": "auto body",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432389823
+  },
+  "7154231848": {
+    "name": "Barber Shoppe",
+    "slug": "wi-barber-shoppe-wisconsin-rapids",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "bad site: directory listing link",
+    "hubspot": 382612904662
+  },
+  "7153446185": {
+    "name": "Zest Bakery and Coffeehouse",
+    "slug": "wi-zest-bakery-and-coffeehouse-stevens-point",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook only",
+    "hubspot": 382225868536
+  },
+  "7154211818": {
+    "name": "Stevens Automotive",
+    "slug": "wi-stevens-automotive-wisconsin-rapids",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756574931
   }
 }
