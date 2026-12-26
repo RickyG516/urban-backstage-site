@@ -6286,5 +6286,45 @@
     "date": "2026-12-26",
     "site": "bad site: Facebook only",
     "hubspot": 382784801502
+  },
+  "5073220090": {
+    "name": "Precision Automotive",
+    "slug": "mn-precision-automotive-rochester",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site: no website on Google listing",
+    "hubspot": 382225870565
+  },
+  "5072822181": {
+    "name": "Rochester Auto Service",
+    "slug": "mn-rochester-auto-service-rochester",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site: no website on Google listing",
+    "hubspot": 382784815842
+  },
+  "5072823200": {
+    "name": "St Mary's Barbers",
+    "slug": "mn-st-marys-barbers-rochester",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "no site: no website on Google listing",
+    "hubspot": 382793585359
+  },
+  "5072268024": {
+    "name": "Freddy's Bakery",
+    "slug": "mn-freddys-bakery-rochester",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382756576970
+  },
+  "5072921901": {
+    "name": "Rochester Grooming Center",
+    "slug": "mn-rochester-grooming-center-rochester",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "no site: no website on Google listing",
+    "hubspot": 382612906713
   }
 }

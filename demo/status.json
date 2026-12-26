@@ -10134,5 +10134,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mn-precision-automotive-rochester": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site: no website on Google listing (4.7, 134 reviews) | IG none | email none | HubSpot 382225870565",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-rochester-auto-service-rochester": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site: no website on Google listing (5.0, 39 reviews) | IG none | email none | HubSpot 382784815842",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-st-marys-barbers-rochester": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | no site: no website on Google listing (5.0, 21 reviews) | IG none | email none | HubSpot 382793585359",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-freddys-bakery-rochester": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/p/Freddys-Bakery-Caf%C3%A9-61565891453509/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | bad site: Facebook page only (4.8, 81 reviews) | IG none | email none | HubSpot 382756576970",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-rochester-grooming-center-rochester": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | pet groomer | no site: no website on Google listing (4.7, 109 reviews) | IG none | email none | HubSpot 382612906713",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
