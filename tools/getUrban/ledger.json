@@ -7222,5 +7222,45 @@
     "date": "2026-12-26",
     "site": "none",
     "hubspot": 382854786771
+  },
+  "4025648615": {
+    "name": "Glur's Tavern",
+    "slug": "ne-glurs-tavern-columbus",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382756611776
+  },
+  "4026063051": {
+    "name": "Batter & Beyond",
+    "slug": "ne-batter-and-beyond-columbus",
+    "vertical": "bakery and cafe",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382820927186
+  },
+  "5312301930": {
+    "name": "Jack of All Fades Barbershop, Salon and Spa",
+    "slug": "ne-jack-of-all-fades-barbershop-columbus",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "bad site: Vagaro booking page only",
+    "hubspot": 382227970765
+  },
+  "4022708055": {
+    "name": "Chrome N' Steel Truck & Trailer Repair",
+    "slug": "ne-chrome-n-steel-truck-and-trailer-repair-columbus",
+    "vertical": "truck repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225906392
+  },
+  "4025645699": {
+    "name": "Loxx Salon",
+    "slug": "ne-loxx-salon-columbus",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382820927187
   }
 }

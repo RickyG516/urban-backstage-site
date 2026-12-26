@@ -11070,5 +11070,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ne-glurs-tavern-columbus": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Glurs-Tavern-1140944119",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | bad site: Google listing links to Facebook page only (4.5, 442 reviews) | IG none | email none | HubSpot 382756611776",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-batter-and-beyond-columbus": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery and cafe | no website on Google listing (4.9, 60 reviews) | IG none | email none | HubSpot 382820927186",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-jack-of-all-fades-barbershop-columbus": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | bad site: Google listing links to Vagaro booking page only (4.9, 163 reviews) | IG none | email none | HubSpot 382227970765",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-chrome-n-steel-truck-and-trailer-repair-columbus": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | truck repair | no website on Google listing (4.8, 26 reviews) | IG none | email none | HubSpot 382225906392",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-loxx-salon-columbus": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon | no website on Google listing, no hours listed (4.9, 47 reviews) | IG none | email none | HubSpot 382820927187",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
