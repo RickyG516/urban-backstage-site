@@ -6086,5 +6086,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382612129479
+  },
+  "7159522319": {
+    "name": "Decadent Desserts",
+    "slug": "wi-decadent-desserts-schofield",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "free builder subdomain",
+    "hubspot": 382612130496
+  },
+  "7155746179": {
+    "name": "The Grooming Hall",
+    "slug": "wi-the-grooming-hall-rothschild",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612894396
+  },
+  "7156105734": {
+    "name": "Serena's Badass Barbershop",
+    "slug": "wi-serenas-badass-barbershop-wausau",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612894397
+  },
+  "7157220963": {
+    "name": "Polka-Dotted Pie",
+    "slug": "wi-polka-dotted-pie-merrill",
+    "vertical": "bakery and cafe",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612901596
+  },
+  "5342322196": {
+    "name": "L&F Auto Repair",
+    "slug": "wi-l-and-f-auto-repair-wausau",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432386802
   }
 }
