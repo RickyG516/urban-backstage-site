@@ -11270,5 +11270,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ne-delight-donuts-lexington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | no website on Google listing (4.9, 224 reviews) | IG none | email none | HubSpot 382432432878",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-farmers-cafe-lexington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | diner | Facebook page is the only website on Google listing (4.6, 232 reviews) | IG none | email none | HubSpot 382612962008",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-black-diamond-auto-lexington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.6, 49 reviews) | IG none | email none | HubSpot 382227979967",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-daena-nails-lexington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | nail salon | no website on Google listing (4.8, 52 reviews) | IG none | email none | HubSpot 382756620007",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-aguilar-tires-lexington": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | tire shop | no website on Google listing (4.9, 24 reviews) | IG none | email none | HubSpot 382227979968",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -7422,5 +7422,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382225915596
+  },
+  "3083245223": {
+    "name": "Delight Donuts",
+    "slug": "ne-delight-donuts-lexington",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432432878
+  },
+  "3083247222": {
+    "name": "Farmer's Cafe",
+    "slug": "ne-farmers-cafe-lexington",
+    "vertical": "diner",
+    "date": "2026-12-26",
+    "site": "facebook only",
+    "hubspot": 382612962008
+  },
+  "3083249978": {
+    "name": "Black Diamond Auto",
+    "slug": "ne-black-diamond-auto-lexington",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382227979967
+  },
+  "3087464134": {
+    "name": "Daena Nails",
+    "slug": "ne-daena-nails-lexington",
+    "vertical": "nail salon",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756620007
+  },
+  "3086510073": {
+    "name": "Aguilar Tires",
+    "slug": "ne-aguilar-tires-lexington",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382227979968
   }
 }
