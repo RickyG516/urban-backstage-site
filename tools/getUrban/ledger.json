@@ -5886,5 +5886,45 @@
     "date": "2026-12-25",
     "site": "bad site: Google listing links Facebook only (4.3, 1199 reviews)",
     "hubspot": 382225855193
+  },
+  "9204861158": {
+    "name": "Integrity Automotive Diagnostics & Repair",
+    "slug": "wi-integrity-automotive-diagnostics-and-repair-neenah",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (5.0, 126 reviews)",
+    "hubspot": 382756562627
+  },
+  "9207227777": {
+    "name": "Salon Enbrosia",
+    "slug": "wi-salon-enbrosia-neenah",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links a Vagaro booking page only, no hours listed (4.9, 125 reviews)",
+    "hubspot": 382612879083
+  },
+  "9205443410": {
+    "name": "Saucy Kitchen",
+    "slug": "wi-saucy-kitchen-neenah",
+    "vertical": "specialty food shop",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.8, 30 reviews)",
+    "hubspot": 382432378576
+  },
+  "9207251211": {
+    "name": "Neenah Main Auto Body",
+    "slug": "wi-neenah-main-auto-body-neenah",
+    "vertical": "auto body and towing",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.7, 105 reviews)",
+    "hubspot": 382784797400
+  },
+  "9202150777": {
+    "name": "bellaRuth studio",
+    "slug": "wi-bellaruth-studio-neenah",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "bad site: no website on Google listing, bellaruthstudio.com on the door does not resolve (4.8, 60 reviews)",
+    "hubspot": 382432378577
   }
 }

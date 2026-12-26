@@ -9734,5 +9734,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-integrity-automotive-diagnostics-and-repair-neenah": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing (5.0, 126 reviews) | IG none | email none | HubSpot 382756562627",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-salon-enbrosia-neenah": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | bad site: Google listing links a Vagaro booking page only, no hours listed (4.9, 125 reviews) | IG none | email none | HubSpot 382612879083",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-saucy-kitchen-neenah": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/pM2TuGHvmaB5BBEQ/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | specialty food shop | bad site: Google listing links Facebook only (4.8, 30 reviews) | IG none | email none | HubSpot 382432378576",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-neenah-main-auto-body-neenah": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto body and towing | no site: no website on Google listing (4.7, 105 reviews) | IG none | email none | HubSpot 382784797400",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-bellaruth-studio-neenah": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | bad site: no website on Google listing, bellaruthstudio.com on the door does not resolve (4.8, 60 reviews) | IG none | email none | HubSpot 382432378577",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
