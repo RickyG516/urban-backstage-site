@@ -11150,5 +11150,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ne-kens-auto-service-center-grand-island": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.7, 514 reviews) | IG none | email none | HubSpot 382227975927",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-zigs-four-wheel-drive-grand-island": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.8, 92 reviews) | IG none | email none | HubSpot 382612954815",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-railside-barbershop-grand-island": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/profile.php?id=61551762830707",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | bad site: Google listing links to Facebook profile only (5.0, 337 reviews) | IG none | email none | HubSpot 382756616917",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-indulge-salon-and-spa-grand-island": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/indulgesalonspa",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon | bad site: Google listing links to Facebook page only (4.8, 296 reviews) | IG none | email none | HubSpot 382432429800",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-beverly-cake-shop-grand-island": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | no website on Google listing (4.8, 134 reviews) | IG none | email none | HubSpot 382612168432",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -7302,5 +7302,45 @@
     "date": "2026-12-26",
     "site": "bad site: Square booking page only",
     "hubspot": 382225907440
+  },
+  "3083846751": {
+    "name": "Ken's Auto Service Center",
+    "slug": "ne-kens-auto-service-center-grand-island",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382227975927
+  },
+  "3083811177": {
+    "name": "Zig's Four Wheel Drive",
+    "slug": "ne-zigs-four-wheel-drive-grand-island",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612954815
+  },
+  "4029152791": {
+    "name": "Railside Barbershop",
+    "slug": "ne-railside-barbershop-grand-island",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook only",
+    "hubspot": 382756616917
+  },
+  "3083846968": {
+    "name": "Indulge Salon & Spa",
+    "slug": "ne-indulge-salon-and-spa-grand-island",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook only",
+    "hubspot": 382432429800
+  },
+  "3086752269": {
+    "name": "Beverly Cake Shop",
+    "slug": "ne-beverly-cake-shop-grand-island",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612168432
   }
 }
