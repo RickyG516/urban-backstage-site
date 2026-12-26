@@ -10910,5 +10910,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-carlisle-automotive-repair-creston": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.3, 56 reviews) | IG none | email none | HubSpot 382225901252",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-willys-bar-and-grill-creston": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Willys-Bar-Grill-108533571388934/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | bad site: Facebook page only (4.5, 240 reviews) | IG none | email none | HubSpot 382227965638",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-adams-street-espresso-creston": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | cafe | bad site: free Square builder subdomain adams-st-espresso.square.site (4.7, 184 reviews) | IG none | email none | HubSpot 382820931265",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-hot-air-brewing-creston": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/hotairbrewing",
+  "note": "GET URBAN PROSPECT 2026-12-26 | brewery | bad site: Facebook page only (4.8, 60 reviews) | IG @hotairbrewing | email hotairbrewing@gmail.com | HubSpot 382227965639",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-hair-house-creston": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon | no website and no hours on Google listing (4.8, 58 reviews) | IG none | email none | HubSpot 382225901253",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

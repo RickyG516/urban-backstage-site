@@ -7062,5 +7062,45 @@
     "date": "2026-12-26",
     "site": "none",
     "hubspot": 382227964602
+  },
+  "6417820025": {
+    "name": "Carlisle Automotive Repair Inc",
+    "slug": "ia-carlisle-automotive-repair-creston",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382225901252
+  },
+  "6417825014": {
+    "name": "Willy's Bar and Grill",
+    "slug": "ia-willys-bar-and-grill-creston",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382227965638
+  },
+  "6417825353": {
+    "name": "Adams Street Espresso",
+    "slug": "ia-adams-street-espresso-creston",
+    "vertical": "cafe",
+    "date": "2026-12-26",
+    "site": "bad site: free Square builder subdomain",
+    "hubspot": 382820931265
+  },
+  "6417828981": {
+    "name": "Hot Air Brewing",
+    "slug": "ia-hot-air-brewing-creston",
+    "vertical": "brewery",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382227965639
+  },
+  "6417828551": {
+    "name": "Hair House",
+    "slug": "ia-hair-house-creston",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382225901253
   }
 }
