@@ -9590,5 +9590,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-morris-bakery-morris": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | no site: no website on Google listing (4.5, 399 reviews) | IG none | email none | HubSpot 382756559552",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-letty-maes-tea-room-morris": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/LettyMaesTeaRoom/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tea room / cafe | bad site: Google listing links Facebook only (4.8, 355 reviews) | IG none | email none | HubSpot 382612876002",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-hideout-two-morris": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar and grill | no site: no website on Google listing (4.7, 200 reviews), veteran owned | IG none | email none | HubSpot 382432375489",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-tonys-pitstop-auto-repair-and-tire-morris": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing (4.4, 117 reviews) | IG none | email none | HubSpot 382225853137",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-rachels-hair-studio-morris": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | salons/barbers | no site: no website on Google listing (4.8, 45 reviews) | IG none | email none | HubSpot 382612117226",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

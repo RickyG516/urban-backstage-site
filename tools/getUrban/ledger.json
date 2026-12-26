@@ -5742,5 +5742,45 @@
     "date": "2026-12-25",
     "site": "bad site: Google listing links Facebook only (4.8, 114 reviews)",
     "hubspot": 382432369385
+  },
+  "8159421031": {
+    "name": "Morris Bakery",
+    "slug": "il-morris-bakery-morris",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.5, 399 reviews)",
+    "hubspot": 382756559552
+  },
+  "8154161370": {
+    "name": "Letty Mae's Tea Room",
+    "slug": "il-letty-maes-tea-room-morris",
+    "vertical": "tea room / cafe",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.8, 355 reviews)",
+    "hubspot": 382612876002
+  },
+  "8152870521": {
+    "name": "The Hideout Two",
+    "slug": "il-the-hideout-two-morris",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.7, 200 reviews), veteran owned",
+    "hubspot": 382432375489
+  },
+  "8159424100": {
+    "name": "Tony's Pitstop Auto Repair & Tire",
+    "slug": "il-tonys-pitstop-auto-repair-and-tire-morris",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.4, 117 reviews)",
+    "hubspot": 382225853137
+  },
+  "8157105003": {
+    "name": "Rachel's Hair Studio",
+    "slug": "il-rachels-hair-studio-morris",
+    "vertical": "salons/barbers",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.8, 45 reviews)",
+    "hubspot": 382612117226
   }
 }
