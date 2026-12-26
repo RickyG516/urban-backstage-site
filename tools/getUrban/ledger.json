@@ -5566,5 +5566,45 @@
     "date": "2026-12-25",
     "site": "No website on Google listing (4.8, 64 reviews)",
     "hubspot": 382763755244
+  },
+  "3093575025": {
+    "name": "Canton Family Restaurant",
+    "slug": "il-canton-family-restaurant-canton",
+    "vertical": "family restaurant",
+    "date": "2026-12-25",
+    "site": "Google listing website points to cantonhousedorchester.com, an unrelated domain (4.5, 1,126 reviews)",
+    "hubspot": 382432362182
+  },
+  "3096474711": {
+    "name": "Just Teaz'n",
+    "slug": "il-just-teazn-canton",
+    "vertical": "hair and nail salon",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.8, 85 reviews)",
+    "hubspot": 382612844243
+  },
+  "3096478040": {
+    "name": "K C Sales Inc",
+    "slug": "il-k-c-sales-inc-canton",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.5, 56 reviews)",
+    "hubspot": 382612106958
+  },
+  "3092677766": {
+    "name": "Just Donuts LLC",
+    "slug": "il-just-donuts-llc-canton",
+    "vertical": "donut shop",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (5.0, 29 reviews)",
+    "hubspot": 382763757286
+  },
+  "3094357005": {
+    "name": "Don and Nancy's Cafe LLC",
+    "slug": "il-don-and-nancys-cafe-llc-canton",
+    "vertical": "cafe",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, reviewers say cash only (4.7, 183 reviews)",
+    "hubspot": 382612106961
   }
 }
