@@ -6718,5 +6718,45 @@
     "date": "2026-12-26",
     "site": "no website on Google listing",
     "hubspot": 382225887958
+  },
+  "7128990070": {
+    "name": "T NAILS",
+    "slug": "ia-t-nails-storm-lake",
+    "vertical": "nail salon",
+    "date": "2026-12-26",
+    "site": "Facebook profile only",
+    "hubspot": 382793602763
+  },
+  "7122133838": {
+    "name": "Delight Donuts",
+    "slug": "ia-delight-donuts-storm-lake",
+    "vertical": "donut shop",
+    "date": "2026-12-26",
+    "site": "no website on Google listing",
+    "hubspot": 382756594408
+  },
+  "7125806803": {
+    "name": "Sisters Mainstreet Cafe",
+    "slug": "ia-sisters-mainstreet-cafe-spencer",
+    "vertical": "breakfast cafe",
+    "date": "2026-12-26",
+    "site": "directory link only (poi.place)",
+    "hubspot": 382612924091
+  },
+  "7125802337": {
+    "name": "5:13 Bar",
+    "slug": "ia-5-13-bar-spencer",
+    "vertical": "bar",
+    "date": "2026-12-26",
+    "site": "no website on Google listing",
+    "hubspot": 382432408256
+  },
+  "7125808623": {
+    "name": "Toad's Roadhouse Coffee",
+    "slug": "ia-toads-roadhouse-coffee-spencer",
+    "vertical": "coffee shop",
+    "date": "2026-12-26",
+    "site": "Facebook page only",
+    "hubspot": 382225887984
   }
 }

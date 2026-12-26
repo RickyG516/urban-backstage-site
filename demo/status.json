@@ -10566,5 +10566,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-t-nails-storm-lake": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | nail salon | Google website link is a Facebook profile only (4.7, 259 reviews) | IG none | email none | HubSpot 382793602763",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-delight-donuts-storm-lake": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | donut shop | no website on Google listing (4.7, 28 reviews) | IG none | email none | HubSpot 382756594408",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-sisters-mainstreet-cafe-spencer": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | breakfast cafe | Google website link is a poi.place directory page, cash or check only (4.8, 73 reviews) | IG none | email none | HubSpot 382612924091",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-5-13-bar-spencer": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar | no website on Google listing, no hours listed (4.7, 90 reviews) | IG none | email none | HubSpot 382432408256",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-toads-roadhouse-coffee-spencer": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/ToadsRoadhouseCoffee/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | coffee shop | Google website link is Facebook only (4.8, 49 reviews) | IG none | email none | HubSpot 382225887984",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

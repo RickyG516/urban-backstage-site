@@ -857,3 +857,8 @@ ia-le-mars-barbershop-le-mars   # Get Urban barber shop, not a trade contractor
 ia-piece-of-cake-le-mars   # Get Urban bakery, not a trade contractor
 ia-mantrap-le-mars   # Get Urban hair salon, not a trade contractor
 ia-performance-tire-le-mars   # Get Urban tire shop, not a trade contractor
+ia-t-nails-storm-lake   # Get Urban nail salon, not a trade contractor
+ia-delight-donuts-storm-lake   # Get Urban donut shop, not a trade contractor
+ia-sisters-mainstreet-cafe-spencer   # Get Urban breakfast cafe, not a trade contractor
+ia-5-13-bar-spencer   # Get Urban bar, not a trade contractor
+ia-toads-roadhouse-coffee-spencer   # Get Urban coffee shop, not a trade contractor
