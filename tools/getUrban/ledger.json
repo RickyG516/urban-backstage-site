@@ -6910,5 +6910,45 @@
     "date": "2026-12-26",
     "site": "booking page only",
     "hubspot": 382820921026
+  },
+  "7158754456": {
+    "name": "Buttons Bakery and Boutique",
+    "slug": "wi-buttons-bakery-and-boutique-mondovi",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382756602563
+  },
+  "7158559292": {
+    "name": "Dazzle Pet Grooming",
+    "slug": "wi-dazzle-pet-grooming-eau-claire",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382225897156
+  },
+  "7155145555": {
+    "name": "Tim's Auto Care Center",
+    "slug": "wi-tims-auto-care-center-eau-claire",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382820924143
+  },
+  "7158746764": {
+    "name": "Rod's Repair",
+    "slug": "wi-rods-repair-eau-claire",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382612155090
+  },
+  "7155145441": {
+    "name": "Bullseye Auto Sales and Service",
+    "slug": "wi-bullseye-auto-sales-and-service-eau-claire",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382612155091
   }
 }
