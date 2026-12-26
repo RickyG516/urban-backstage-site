@@ -10534,5 +10534,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-le-mars-barbershop-le-mars": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber shop | no website on Google listing (4.5, 41 reviews) | IG none | email none | HubSpot 382756594376",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-piece-of-cake-le-mars": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/pieceofcakeiowa",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | Google website link is Facebook only (4.7, 29 reviews) | IG none | email none | HubSpot 382612921045",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-mantrap-le-mars": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | hair salon | no website on Google listing (4.9, 30 reviews) | IG none | email none | HubSpot 382612146934",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-performance-tire-le-mars": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | tire shop | no website on Google listing (4.6, 122 reviews) | IG none | email none | HubSpot 382225887958",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

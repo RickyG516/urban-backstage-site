@@ -6686,5 +6686,37 @@
     "date": "2026-12-26",
     "site": "no website on Google listing",
     "hubspot": 382756593357
+  },
+  "7125464398": {
+    "name": "Le Mars Barbershop",
+    "slug": "ia-le-mars-barbershop-le-mars",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "no website on Google listing",
+    "hubspot": 382756594376
+  },
+  "7125416046": {
+    "name": "Piece of Cake",
+    "slug": "ia-piece-of-cake-le-mars",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "Facebook page only",
+    "hubspot": 382612921045
+  },
+  "7125465721": {
+    "name": "Mantrap",
+    "slug": "ia-mantrap-le-mars",
+    "vertical": "hair salon",
+    "date": "2026-12-26",
+    "site": "no website on Google listing",
+    "hubspot": 382612146934
+  },
+  "7125467995": {
+    "name": "Performance Tire",
+    "slug": "ia-performance-tire-le-mars",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "no website on Google listing",
+    "hubspot": 382225887958
   }
 }

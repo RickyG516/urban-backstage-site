@@ -853,3 +853,7 @@ ia-k-and-n-auto-repair-sioux-city   # Get Urban auto repair, not a trade contrac
 ia-greenville-barber-shop-sioux-city   # Get Urban barber shop, not a trade contractor
 ia-mais-sioux-city   # Get Urban hair salon, not a trade contractor
 ia-alignment-pros-sioux-city   # Get Urban alignment and auto repair, not a trade contractor
+ia-le-mars-barbershop-le-mars   # Get Urban barber shop, not a trade contractor
+ia-piece-of-cake-le-mars   # Get Urban bakery, not a trade contractor
+ia-mantrap-le-mars   # Get Urban hair salon, not a trade contractor
+ia-performance-tire-le-mars   # Get Urban tire shop, not a trade contractor
