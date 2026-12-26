@@ -9894,5 +9894,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-elmers-service-garage-stevens-point": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site: no website on Google listing (4.8, 65 reviews) | IG none | email none | HubSpot 382612893400",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-stellar-diesel-stevens-point": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | diesel truck repair | no site: no website on Google listing (4.8, 23 reviews) | IG none | email none | HubSpot 382612896495",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-point-of-beauty-stevens-point": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | hair and nail salon | bad site: no website on Google listing, pointofbeautysalon.com on their card does not resolve (4.8, 75 reviews) | IG none | email none | HubSpot 382612900585",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-trendsetters-act-ii-stevens-point": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | hair salon and tanning | bad site: Google website link is a wiscohealthwellness.com directory listing (4.9, 80 reviews) | IG none | email none | HubSpot 382612129478",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-varga-service-center-stevens-point": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site: no website on Google listing, no listing photos (4.8, 21 reviews) | IG none | email none | HubSpot 382612129479",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
