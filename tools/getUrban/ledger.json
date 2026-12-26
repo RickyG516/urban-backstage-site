@@ -7102,5 +7102,45 @@
     "date": "2026-12-26",
     "site": "none",
     "hubspot": 382225901253
+  },
+  "7126234851": {
+    "name": "BARR TIRE Automotive Service Center",
+    "slug": "ia-barr-tire-automotive-service-center-red-oak",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382227965672
+  },
+  "7126234752": {
+    "name": "Centennial Barber Shop",
+    "slug": "ia-centennial-barber-shop-red-oak",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "bad site: spam directory link",
+    "hubspot": 382225901283
+  },
+  "7126235593": {
+    "name": "Williams Recreation Parlor",
+    "slug": "ia-williams-recreation-parlor-red-oak",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382756606695
+  },
+  "7126232572": {
+    "name": "Hip Clips & Nails",
+    "slug": "ia-hip-clips-and-nails-red-oak",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382756606696
+  },
+  "7123571040": {
+    "name": "Firehouse Mexican Bar and Grill",
+    "slug": "ia-firehouse-mexican-bar-and-grill-red-oak",
+    "vertical": "Mexican restaurant",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382612942541
   }
 }

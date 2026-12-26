@@ -10950,5 +10950,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-barr-tire-automotive-service-center-red-oak": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | tire shop | no website on Google listing (4.8, 136 reviews) | IG none | email none | HubSpot 382227965672",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-centennial-barber-shop-red-oak": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | bad site: Google listing links to a spam directory page (4.8, 53 reviews) | IG none | email none | HubSpot 382225901283",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-williams-recreation-parlor-red-oak": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | no website on Google listing (4.7, 68 reviews) | IG none | email none | HubSpot 382756606695",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-hip-clips-and-nails-red-oak": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon | no website on Google listing (4.9, 60 reviews) | IG none | email none | HubSpot 382756606696",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-firehouse-mexican-bar-and-grill-red-oak": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1FLi3iy1mS/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | Mexican restaurant | bad site: Facebook page only (4.7, 29 reviews) | IG none | email none | HubSpot 382612942541",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
