@@ -6838,5 +6838,45 @@
     "date": "2026-12-26",
     "site": "free Square builder subdomain",
     "hubspot": 382225893069
+  },
+  "7128281588": {
+    "name": "Golden Auto Repair",
+    "slug": "ia-golden-auto-repair-council-bluffs",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382225894135
+  },
+  "7123221088": {
+    "name": "Montang Body Shop",
+    "slug": "ia-montang-body-shop-council-bluffs",
+    "vertical": "auto body",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382820922047
+  },
+  "7123100551": {
+    "name": "Furvana Dog Grooming",
+    "slug": "ia-furvana-dog-grooming-council-bluffs",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382820920045
+  },
+  "7123226804": {
+    "name": "3rd Base Bar and Grill",
+    "slug": "ia-3rd-base-bar-and-grill-council-bluffs",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382432413423
+  },
+  "7122565388": {
+    "name": "Kikker's Bar & Grill",
+    "slug": "ia-kikkers-bar-and-grill-council-bluffs",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382432413424
   }
 }
