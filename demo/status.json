@@ -10646,5 +10646,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-v-and-h-tire-denison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | tire shop | no website on Google listing, no hours listed (4.6, 40 reviews) | IG none | email none | HubSpot 382820917986",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-chad-preuls-west-end-repair-denison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing, no usable photos, typographic page (5.0, 11 reviews) | IG none | email none | HubSpot 382227958465",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-farmhouse-and-flowers-atlantic": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | florist | website link is a free Square subdomain, atlantic-farmhouse-flowers.square.site (5.0, 30 reviews) | IG none | email none | HubSpot 382612929246",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-flour-mill-atlantic": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | restaurant | no website on Google listing, listed as The Flour Mill - Atlantic (4.7, 58 reviews) | IG none | email none | HubSpot 382432412376",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-coffeegirl-atlantic": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | coffee shop | website link is a free Square subdomain, coffeegirliowa.square.site (4.8, 113 reviews) | IG none | email none | HubSpot 382225893069",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
