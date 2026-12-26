@@ -7022,5 +7022,45 @@
     "date": "2026-12-26",
     "site": "facebook only",
     "hubspot": 382612937459
+  },
+  "6083721040": {
+    "name": "Kimpton Truck Service Inc",
+    "slug": "wi-kimpton-truck-service-tomah",
+    "vertical": "truck repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382612157153
+  },
+  "6083777077": {
+    "name": "Bold Impressions Salon",
+    "slug": "wi-bold-impressions-salon-tomah",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "booking page only",
+    "hubspot": 382612938434
+  },
+  "6083777070": {
+    "name": "Bowties & Butterflies Grooming Salon",
+    "slug": "wi-bowties-and-butterflies-grooming-salon-tomah",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382225900221
+  },
+  "6085672711": {
+    "name": "Tammy's Plate & Catering",
+    "slug": "wi-tammys-plate-and-catering-tomah",
+    "vertical": "diner and bakery",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382756605660
+  },
+  "6083777486": {
+    "name": "Love is in the Hair Salon & Spa",
+    "slug": "wi-love-is-in-the-hair-salon-and-spa-tomah",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382227964602
   }
 }
