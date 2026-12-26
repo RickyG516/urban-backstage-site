@@ -6126,5 +6126,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382432386802
+  },
+  "6087823660": {
+    "name": "Ken's Barber Shop",
+    "slug": "wi-kens-barber-shop-la-crosse",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook only",
+    "hubspot": 382612130549
+  },
+  "6087909133": {
+    "name": "Ka Lia's Kitchen",
+    "slug": "wi-ka-lias-kitchen-la-crosse",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook only",
+    "hubspot": 382612898528
+  },
+  "6087695539": {
+    "name": "K H Grooming",
+    "slug": "wi-k-h-grooming-onalaska",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225867475
+  },
+  "6087810668": {
+    "name": "Andys Auto Service",
+    "slug": "wi-andys-auto-service-onalaska",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432388798
+  },
+  "6087875400": {
+    "name": "Nelson's Auto Care",
+    "slug": "wi-nelsons-auto-care-la-crosse",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382227932908
   }
 }

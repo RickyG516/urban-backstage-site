@@ -9974,5 +9974,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "wi-kens-barber-shop-la-crosse": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/KensApptBarberShop/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber shop | bad site: Google website link is a Facebook page only (4.9, 129 reviews) | IG none | email none | HubSpot 382612130549",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-ka-lias-kitchen-la-crosse": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/kaliaskitchen",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | bad site: Google website link is a Facebook page only (4.8, 97 reviews) | IG none | email none | HubSpot 382612898528",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-k-h-grooming-onalaska": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | pet groomer | no site: no website or hours on Google listing (4.5, 88 reviews) | IG none | email none | HubSpot 382225867475",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-andys-auto-service-onalaska": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site: no website on Google listing (4.8, 51 reviews) | IG none | email none | HubSpot 382432388798",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-nelsons-auto-care-la-crosse": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site: no website on Google listing (4.8, 38 reviews) | IG none | email none | HubSpot 382227932908",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
