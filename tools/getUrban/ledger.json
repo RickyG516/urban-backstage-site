@@ -6878,5 +6878,37 @@
     "date": "2026-12-26",
     "site": "none",
     "hubspot": 382432413424
+  },
+  "7152106055": {
+    "name": "Crust & Crumb Baking Company",
+    "slug": "wi-crust-and-crumb-baking-company-chippewa-falls",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382612931275
+  },
+  "7157231781": {
+    "name": "Garnet's Barber Shop",
+    "slug": "wi-garnets-barber-shop-chippewa-falls",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "spam directory link",
+    "hubspot": 382612931276
+  },
+  "7152328565": {
+    "name": "Pritchard Tire & Auto Repair",
+    "slug": "wi-pritchard-tire-and-auto-repair-menomonie",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382756600508
+  },
+  "7156648265": {
+    "name": "M J and Company Hair Parlor",
+    "slug": "wi-m-j-and-company-hair-parlor-menomonie",
+    "vertical": "hair salon",
+    "date": "2026-12-26",
+    "site": "booking page only",
+    "hubspot": 382820921026
   }
 }
