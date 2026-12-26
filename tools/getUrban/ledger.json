@@ -5462,5 +5462,45 @@
     "date": "2026-12-25",
     "site": "No website on Google listing, listed phone is a 925 (California) number (4.7, 150 reviews)",
     "hubspot": 382763734773
+  },
+  "7034594604": {
+    "name": "Boba for Life",
+    "slug": "il-boba-for-life-bloomington",
+    "vertical": "bubble tea cafe",
+    "date": "2026-12-25",
+    "site": "Website is only a free Square ordering subdomain, listed phone is a 703 (Virginia) number (4.5, 386 reviews)",
+    "hubspot": 382612829898
+  },
+  "3098283615": {
+    "name": "Grosso's Garage",
+    "slug": "il-grossos-garage-bloomington",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, no business photos (4.8, 100 reviews)",
+    "hubspot": 382612827881
+  },
+  "3095854083": {
+    "name": "Kevin Nails by Mike",
+    "slug": "il-kevin-nails-by-mike-bloomington",
+    "vertical": "nail salon",
+    "date": "2026-12-25",
+    "site": "Website link is only a JotForm booking form (4.9, 576 reviews)",
+    "hubspot": 382227898099
+  },
+  "8156733773": {
+    "name": "The 318 Restaurant",
+    "slug": "il-the-318-restaurant-streator",
+    "vertical": "burger restaurant",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, only a Clover online ordering link (4.6, 166 reviews)",
+    "hubspot": 382612100829
+  },
+  "8156726820": {
+    "name": "Kangley Inn",
+    "slug": "il-kangley-inn-streator",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.7, 178 reviews)",
+    "hubspot": 382756537080
   }
 }
