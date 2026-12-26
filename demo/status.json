@@ -11030,5 +11030,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ne-jim-and-connies-blair-bakery-blair": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | no website on Google listing (4.8, 359 reviews) | IG none | email none | HubSpot 382227968728",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-just-marys-blair": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/justmarysbarandgrill/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | bad site: Google listing links to Facebook page only (4.6, 180 reviews) | IG none | email none | HubSpot 382225904356",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-olsen-auto-services-blair": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.7, 135 reviews) | IG none | email none | HubSpot 382820932325",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-textures-salon-and-nail-spa-blair": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon | bad site: Google listing links only to a Vagaro booking page (4.9, 73 reviews) | IG none | email none | HubSpot 382854786770",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-hair-designs-unlimited-blair": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon | no website on Google listing, no listing photos, typographic page (4.7, 19 reviews) | IG none | email none | HubSpot 382854786771",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

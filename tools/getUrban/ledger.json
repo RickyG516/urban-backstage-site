@@ -7182,5 +7182,45 @@
     "date": "2026-12-26",
     "site": "bad site: booking page only",
     "hubspot": 382612160240
+  },
+  "4024263839": {
+    "name": "Jim and Connie's Blair Bakery",
+    "slug": "ne-jim-and-connies-blair-bakery-blair",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382227968728
+  },
+  "4024269956": {
+    "name": "Just Mary's",
+    "slug": "ne-just-marys-blair",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382225904356
+  },
+  "4024269552": {
+    "name": "Olsen Auto Services",
+    "slug": "ne-olsen-auto-services-blair",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382820932325
+  },
+  "4024265066": {
+    "name": "Textures Salon & Nail Spa",
+    "slug": "ne-textures-salon-and-nail-spa-blair",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "bad site: booking page only",
+    "hubspot": 382854786770
+  },
+  "4024269637": {
+    "name": "Hair Designs Unlimited",
+    "slug": "ne-hair-designs-unlimited-blair",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382854786771
   }
 }
