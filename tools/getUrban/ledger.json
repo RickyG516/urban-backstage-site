@@ -6446,5 +6446,45 @@
     "date": "2026-12-26",
     "site": "bad site: Facebook page only",
     "hubspot": 382612915923
+  },
+  "5073778848": {
+    "name": "R&R Truck Repair",
+    "slug": "mn-r-and-r-truck-repair-albert-lea",
+    "vertical": "truck repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225883849
+  },
+  "5073735469": {
+    "name": "Nancy's Cafe",
+    "slug": "mn-nancys-cafe-albert-lea",
+    "vertical": "cafe",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612917949
+  },
+  "5073771555": {
+    "name": "Diana's Diner",
+    "slug": "mn-dianas-diner-albert-lea",
+    "vertical": "diner",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382227949292
+  },
+  "5074374860": {
+    "name": "Alicia Bakery",
+    "slug": "mn-alicia-bakery-austin",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756589287
+  },
+  "5073739336": {
+    "name": "Bill & Mark's Barber Shop",
+    "slug": "mn-bill-and-marks-barber-shop-albert-lea",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382820904644
   }
 }

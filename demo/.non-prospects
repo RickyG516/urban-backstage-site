@@ -823,3 +823,8 @@ mn-ottos-bakery-and-coffee-shop-byron   # Get Urban bakery, not a trade contract
 mn-brazils-barber-shop-faribault   # Get Urban barber, not a trade contractor
 mn-vintage-auto-full-service-faribault   # Get Urban tire shop, not a trade contractor
 mn-good-day-coffee-faribault   # Get Urban cafe, not a trade contractor
+mn-r-and-r-truck-repair-albert-lea   # Get Urban truck repair, not a trade contractor
+mn-nancys-cafe-albert-lea   # Get Urban cafe, not a trade contractor
+mn-dianas-diner-albert-lea   # Get Urban diner, not a trade contractor
+mn-alicia-bakery-austin   # Get Urban bakery, not a trade contractor
+mn-bill-and-marks-barber-shop-albert-lea   # Get Urban barber, not a trade contractor
