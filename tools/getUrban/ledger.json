@@ -7382,5 +7382,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382612955890
+  },
+  "3082244302": {
+    "name": "Full Circle Bakery Cafe",
+    "slug": "ne-full-circle-bakery-cafe-kearney",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612959981
+  },
+  "3084553227": {
+    "name": "The Church Key",
+    "slug": "ne-the-church-key-kearney",
+    "vertical": "bar",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612961979
+  },
+  "3082388436": {
+    "name": "Tiny Paws Grooming",
+    "slug": "ne-tiny-paws-grooming-kearney",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612171472
+  },
+  "3084558686": {
+    "name": "Lethal Injection Diesel Service",
+    "slug": "ne-lethal-injection-diesel-service-kearney",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225915595
+  },
+  "3082337858": {
+    "name": "Replays Hair & Beard Parlor",
+    "slug": "ne-replays-hair-and-beard-parlor-kearney",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225915596
   }
 }
