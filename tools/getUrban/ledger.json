@@ -6950,5 +6950,37 @@
     "date": "2026-12-26",
     "site": "none",
     "hubspot": 382612155091
+  },
+  "7157239905": {
+    "name": "Sweeney's Pub & Grub",
+    "slug": "wi-sweeneys-pub-and-grub-chippewa-falls",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382612156095
+  },
+  "7152886303": {
+    "name": "Bresina's Hometown Bar & Grill",
+    "slug": "wi-bresinas-hometown-bar-and-grill-chippewa-falls",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382820926199
+  },
+  "7158617977": {
+    "name": "Elite Cuts Barber Salon",
+    "slug": "wi-elite-cuts-barber-salon-chippewa-falls",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "booking page only",
+    "hubspot": 382612934358
+  },
+  "7158615766": {
+    "name": "Four Corners",
+    "slug": "wi-four-corners-chippewa-falls",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "facebook only",
+    "hubspot": 382227961587
   }
 }
