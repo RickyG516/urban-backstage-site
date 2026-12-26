@@ -808,3 +808,8 @@ mn-rochester-auto-service-rochester   # Get Urban auto repair, not a trade contr
 mn-st-marys-barbers-rochester   # Get Urban barber, not a trade contractor
 mn-freddys-bakery-rochester   # Get Urban bakery, not a trade contractor
 mn-rochester-grooming-center-rochester   # Get Urban pet groomer, not a trade contractor
+mn-the-shed-winona   # Get Urban bar and grill, not a trade contractor
+mn-flowers-on-broadway-winona   # Get Urban florist, not a trade contractor
+mn-amys-nails-winona   # Get Urban nail salon, not a trade contractor
+mn-green-thumb-artistry-winona   # Get Urban plant and gift shop, not a trade contractor
+mn-hei-n-low-winona   # Get Urban bar, not a trade contractor

@@ -10174,5 +10174,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mn-the-shed-winona": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | no site: no website on Google listing (4.6, 366 reviews) | IG none | email none | HubSpot 382225870574",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-flowers-on-broadway-winona": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Flowers-on-Broadway-147540315277886/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | florist | bad site: Facebook page only (4.6, 75 reviews) | IG none | email none | HubSpot 382784815854",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-amys-nails-winona": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | nail salon | no site: no website on Google listing (4.9, 300 reviews) | IG none | email none | HubSpot 382227935988",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-green-thumb-artistry-winona": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Green-Thumb-Artistry-1871477213100294/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | plant and gift shop | bad site: Facebook page only (5.0, 21 reviews) | IG none | email none | HubSpot 382756576977",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-hei-n-low-winona": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/19w2JsWkzw/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar | bad site: Facebook page only (4.6, 195 reviews) | IG none | email none | HubSpot 382756576978",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
