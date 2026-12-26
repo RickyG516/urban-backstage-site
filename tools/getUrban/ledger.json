@@ -6406,5 +6406,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382432402107
+  },
+  "5074510931": {
+    "name": "Wagner's Lunch",
+    "slug": "mn-wagners-lunch-owatonna",
+    "vertical": "diner",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382820902616
+  },
+  "5077752778": {
+    "name": "Otto's Bakery & Coffee Shop",
+    "slug": "mn-ottos-bakery-and-coffee-shop-byron",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382612914932
+  },
+  "5073343343": {
+    "name": "Brazil's Barber Shop",
+    "slug": "mn-brazils-barber-shop-faribault",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756588218
+  },
+  "5073238148": {
+    "name": "Vintage Auto full service",
+    "slug": "mn-vintage-auto-full-service-faribault",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612914933
+  },
+  "5075817538": {
+    "name": "Good Day Coffee",
+    "slug": "mn-good-day-coffee-faribault",
+    "vertical": "cafe",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382612915923
   }
 }

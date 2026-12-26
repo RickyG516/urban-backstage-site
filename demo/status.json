@@ -10254,5 +10254,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mn-wagners-lunch-owatonna": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/wagnerslunch/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | diner | bad site: Facebook page only, cash only (4.8, 373 reviews) | IG none | email none | HubSpot 382820902616",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-ottos-bakery-and-coffee-shop-byron": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/OttosBakeryCoffeeShop/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | bad site: Facebook page only, cash only (4.7, 252 reviews) | IG none | email none | HubSpot 382612914932",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-brazils-barber-shop-faribault": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | no site (4.9, 92 reviews) | IG none | email none | HubSpot 382756588218",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-vintage-auto-full-service-faribault": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | tire shop | no site (4.8, 37 reviews) | IG none | email none | HubSpot 382612914933",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-good-day-coffee-faribault": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/gooddaycoffee/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | cafe | bad site: Facebook page only (4.8, 83 reviews) | IG none | email none | HubSpot 382612915923",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
