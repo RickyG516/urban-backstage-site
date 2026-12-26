@@ -5782,5 +5782,37 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing (4.8, 45 reviews)",
     "hubspot": 382612117226
+  },
+  "8159422351": {
+    "name": "New Generation Tire and Auto",
+    "slug": "il-new-generation-tire-and-auto-morris",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "bad site: no website on Google listing, newgenerationtire.com on their sign does not load (4.7, 89 reviews)",
+    "hubspot": 382784798429
+  },
+  "8159414411": {
+    "name": "Mindy Nails Spa",
+    "slug": "il-mindy-nails-spa-morris",
+    "vertical": "nail salon",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.6, 31 reviews)",
+    "hubspot": 382612876018
+  },
+  "3094524399": {
+    "name": "Vazquez Auto & Tire, Inc.",
+    "slug": "il-vazquez-auto-and-tire-normal",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.5, 20 reviews)",
+    "hubspot": 382756559558
+  },
+  "3095323214": {
+    "name": "Sunflower Nails and Spa",
+    "slug": "il-sunflower-nails-and-spa-normal",
+    "vertical": "nail salon",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.3, 29 reviews)",
+    "hubspot": 382756559559
   }
 }
