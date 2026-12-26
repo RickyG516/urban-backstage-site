@@ -5926,5 +5926,45 @@
     "date": "2026-12-25",
     "site": "bad site: no website on Google listing, bellaruthstudio.com on the door does not resolve (4.8, 60 reviews)",
     "hubspot": 382432378577
+  },
+  "9207220306": {
+    "name": "Mihm's Charcoal Grill",
+    "slug": "wi-mihms-charcoal-grill-menasha",
+    "vertical": "burger grill",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links a Facebook profile only (4.7, 2201 reviews)",
+    "hubspot": 382756562662
+  },
+  "9207257421": {
+    "name": "McLovin Your Pet Spa & Boarding",
+    "slug": "wi-mclovin-your-pet-spa-and-boarding-menasha",
+    "vertical": "pet groomer",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.5, 168 reviews)",
+    "hubspot": 382227922672
+  },
+  "9207227711": {
+    "name": "Trisha's Hair and Nails",
+    "slug": "wi-trishas-hair-and-nails-menasha",
+    "vertical": "hair and nail salon",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.9, 43 reviews)",
+    "hubspot": 382227922673
+  },
+  "9205705687": {
+    "name": "Black Thorn Tattoo",
+    "slug": "wi-black-thorn-tattoo-menasha",
+    "vertical": "tattoo shop",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Instagram only, no hours listed (5.0, 51 reviews)",
+    "hubspot": 382784803549
+  },
+  "9204861568": {
+    "name": "Wilzke's Pub",
+    "slug": "wi-wilzkes-pub-menasha",
+    "vertical": "bar",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.8, 99 reviews)",
+    "hubspot": 382612121290
   }
 }

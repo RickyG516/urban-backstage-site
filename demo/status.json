@@ -9774,5 +9774,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-mihms-charcoal-grill-menasha": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100092409561334",
+  "note": "GET URBAN PROSPECT 2026-12-25 | burger grill | bad site: Google listing links a Facebook profile only (4.7, 2201 reviews) | IG none | email none | HubSpot 382756562662",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-mclovin-your-pet-spa-and-boarding-menasha": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/McLovinSpa/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | pet groomer | bad site: Google listing links Facebook only (4.5, 168 reviews) | IG none | email none | HubSpot 382227922672",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-trishas-hair-and-nails-menasha": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/trishashairandnails",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair and nail salon | bad site: Google listing links Facebook only (4.9, 43 reviews) | IG none | email none | HubSpot 382227922673",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-black-thorn-tattoo-menasha": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tattoo shop | bad site: Google listing links Instagram only, no hours listed (5.0, 51 reviews) | IG blackthorn.wi | email none | HubSpot 382784803549",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-wilzkes-pub-menasha": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar | no site: no website on Google listing (4.8, 99 reviews) | IG none | email none | HubSpot 382612121290",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
