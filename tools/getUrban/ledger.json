@@ -5502,5 +5502,29 @@
     "date": "2026-12-25",
     "site": "No website on Google listing (4.7, 178 reviews)",
     "hubspot": 382756537080
+  },
+  "8156728002": {
+    "name": "Time-Out Ice Cream",
+    "slug": "il-time-out-ice-cream-streator",
+    "vertical": "ice cream shop",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, reviewers say cash only (4.6, 87 reviews)",
+    "hubspot": 382612102845
+  },
+  "8154191895": {
+    "name": "Blue Eyed Rascal Baking Co.",
+    "slug": "il-blue-eyed-rascal-baking-co-streator",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "Website link is only a Facebook page (4.8, 46 reviews)",
+    "hubspot": 382225833694
+  },
+  "8156734818": {
+    "name": "Broadway Pub",
+    "slug": "il-broadway-pub-streator",
+    "vertical": "bar and grill",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.7, 128 reviews)",
+    "hubspot": 382756539098
   }
 }

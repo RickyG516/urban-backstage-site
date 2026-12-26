@@ -9350,5 +9350,29 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-time-out-ice-cream-streator": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | ice cream shop | No website on Google listing, reviewers say cash only (4.6, 87 reviews) | IG none | email none | HubSpot 382612102845",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-blue-eyed-rascal-baking-co-streator": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/blueeyedrascalbakery",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | Website link is only a Facebook page (4.8, 46 reviews) | IG none | email none | HubSpot 382225833694",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-broadway-pub-streator": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bar and grill | No website on Google listing (4.7, 128 reviews) | IG none | email none | HubSpot 382756539098",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
