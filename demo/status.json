@@ -9374,5 +9374,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-cottage-corner-restaurant-monmouth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | diner | No website on Google listing, reviewers say cash only (4.6, 447 reviews) | IG none | email none | HubSpot 382756543177",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-maple-city-family-restaurant-monmouth": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Maple-City-Restaurant-104221084548169/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | family restaurant | Website link is only a Facebook page (4.6, 400 reviews) | IG none | email none | HubSpot 382612843215",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-taste-of-africa-monmouth": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1A275diy1n/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | African restaurant | Website link is only a Facebook share link (4.9, 184 reviews) | IG none | email none | HubSpot 382227904236",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-detroit-and-9th-monmouth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | No website on Google listing (4.9, 37 reviews) | IG none | email none | HubSpot 382227904237",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-jones-auto-center-monmouth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | No website on Google listing (4.8, 64 reviews) | IG none | email none | HubSpot 382763755244",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

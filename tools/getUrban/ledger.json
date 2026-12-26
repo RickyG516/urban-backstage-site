@@ -5526,5 +5526,45 @@
     "date": "2026-12-25",
     "site": "No website on Google listing (4.7, 128 reviews)",
     "hubspot": 382756539098
+  },
+  "3097342680": {
+    "name": "Cottage Corner Restaurant",
+    "slug": "il-cottage-corner-restaurant-monmouth",
+    "vertical": "diner",
+    "date": "2026-12-25",
+    "site": "No website on Google listing, reviewers say cash only (4.6, 447 reviews)",
+    "hubspot": 382756543177
+  },
+  "3097343313": {
+    "name": "Maple City Family Restaurant",
+    "slug": "il-maple-city-family-restaurant-monmouth",
+    "vertical": "family restaurant",
+    "date": "2026-12-25",
+    "site": "Website link is only a Facebook page (4.6, 400 reviews)",
+    "hubspot": 382612843215
+  },
+  "3098819003": {
+    "name": "Taste of Africa",
+    "slug": "il-taste-of-africa-monmouth",
+    "vertical": "African restaurant",
+    "date": "2026-12-25",
+    "site": "Website link is only a Facebook share link (4.9, 184 reviews)",
+    "hubspot": 382227904236
+  },
+  "3095361760": {
+    "name": "Detroit & 9th",
+    "slug": "il-detroit-and-9th-monmouth",
+    "vertical": "hair salon",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.9, 37 reviews)",
+    "hubspot": 382227904237
+  },
+  "3097348339": {
+    "name": "Jones Auto Center",
+    "slug": "il-jones-auto-center-monmouth",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "No website on Google listing (4.8, 64 reviews)",
+    "hubspot": 382763755244
   }
 }
