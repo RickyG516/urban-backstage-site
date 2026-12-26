@@ -9454,5 +9454,61 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-top-shelf-auto-repair-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/Topshelfautorepair/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site or bad site: Google listing website is only a Facebook page (4.6, 77 reviews) | IG none | email none | HubSpot 382756545220",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-kim-nails-dyersville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | nail salon | no site or bad site: No website on Google listing (5.0, 17 reviews) | IG none | email none | HubSpot 382612847290",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-auto-accessory-and-install-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/autoaccessoryandinstall",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto accessories and audio | no site or bad site: No website on Google listing (4.1, 15 reviews) | IG none | email none | HubSpot 382612844247",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-dub-city-vintage-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61594066815417",
+  "note": "GET URBAN PROSPECT 2026-12-25 | vintage clothing store | no site or bad site: Website is a free netlify.app subdomain, new shop (5.0, 6 reviews) | IG none | email none | HubSpot 382612842227",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-lotus-rising-healing-arts-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/LotusRisingArts",
+  "note": "GET URBAN PROSPECT 2026-12-25 | massage therapist | no site or bad site: Website link is only a Square booking page, no hours listed (5.0, 6 reviews) | IG none | email none | HubSpot 382225839832",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-absolute-salon-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | hair salon | no site or bad site: No website on Google listing, no hours or photos posted (4.9, 10 reviews) | IG none | email none | HubSpot 382612106962",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-vibe-dyersville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tea and boba shop | no site or bad site: No website on Google listing, no photos posted (4.4, 14 reviews) | IG none | email none | HubSpot 382432362185",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
