@@ -9814,5 +9814,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-ace-auto-service-manitowoc": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing, unclaimed (4.8, 151 reviews) | IG none | email none | HubSpot 382784808673",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-kraken-cuts-hair-parlor-manitowoc": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | no site: no website on Google listing (4.8, 74 reviews) | IG none | email none | HubSpot 382612123323",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-hmong-delights-bakeshop-sheboygan": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=61576899947358",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | bad site: Facebook profile only (4.9, 39 reviews) | IG none | email none | HubSpot 382432380650",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-shavers-stylists-sheboygan": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | no site: no website on Google listing, unclaimed (4.8, 65 reviews) | IG none | email none | HubSpot 382432380651",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-the-upper-yard-manitowoc": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | cafe | bad site: Instagram only (4.9, 58 reviews) | IG @theupperyard | email none | HubSpot 382432380652",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

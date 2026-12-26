@@ -5966,5 +5966,45 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing (4.8, 99 reviews)",
     "hubspot": 382612121290
+  },
+  "9206863833": {
+    "name": "Ace Auto Service",
+    "slug": "wi-ace-auto-service-manitowoc",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing, unclaimed (4.8, 151 reviews)",
+    "hubspot": 382784808673
+  },
+  "9203165902": {
+    "name": "Kraken Cuts Hair Parlor",
+    "slug": "wi-kraken-cuts-hair-parlor-manitowoc",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.8, 74 reviews)",
+    "hubspot": 382612123323
+  },
+  "9204002710": {
+    "name": "Hmong Delights Bakeshop",
+    "slug": "wi-hmong-delights-bakeshop-sheboygan",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "bad site: Facebook profile only (4.9, 39 reviews)",
+    "hubspot": 382432380650
+  },
+  "9204586361": {
+    "name": "Shaver's Stylists",
+    "slug": "wi-shavers-stylists-sheboygan",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing, unclaimed (4.8, 65 reviews)",
+    "hubspot": 382432380651
+  },
+  "9208883767": {
+    "name": "The Upper Yard",
+    "slug": "wi-the-upper-yard-manitowoc",
+    "vertical": "cafe",
+    "date": "2026-12-25",
+    "site": "bad site: Instagram only (4.9, 58 reviews)",
+    "hubspot": 382432380652
   }
 }
