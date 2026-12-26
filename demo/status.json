@@ -9662,5 +9662,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-greasy-fingers-barber-shop-appleton": {
+  "channel": "fb",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | barber shop | bad site: Google listing links Facebook only (4.9, 384 reviews) | IG none | email none | HubSpot 382227920623",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-trigales-bakery-appleton": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/people/Panaderia-y-Pasteleria-Trigales/100063593172091/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | bad site: Google listing links Facebook only (4.5, 224 reviews) | IG none | email none | HubSpot 382225855170",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-hill-top-bakery-kaukauna": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/HillTopBakeryKaukauna/",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | bad site: Google listing links Facebook only (4.8, 260 reviews) | IG none | email none | HubSpot 382612119247",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-simons-auto-service-oshkosh": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing (4.7, 99 reviews) | IG none | email none | HubSpot 382763754230",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-marks-tire-and-auto-services-oshkosh": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | tire shop | no site: no website on Google listing (4.9, 69 reviews) | IG none | email none | HubSpot 382756561596",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

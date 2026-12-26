@@ -5814,5 +5814,45 @@
     "date": "2026-12-25",
     "site": "bad site: Google listing links Facebook only (4.3, 29 reviews)",
     "hubspot": 382756559559
+  },
+  "9202574106": {
+    "name": "Greasy Fingers Barber Shop",
+    "slug": "wi-greasy-fingers-barber-shop-appleton",
+    "vertical": "barber shop",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.9, 384 reviews)",
+    "hubspot": 382227920623
+  },
+  "9208307970": {
+    "name": "Trigales Bakery",
+    "slug": "wi-trigales-bakery-appleton",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.5, 224 reviews)",
+    "hubspot": 382225855170
+  },
+  "9207661771": {
+    "name": "Hill Top Bakery",
+    "slug": "wi-hill-top-bakery-kaukauna",
+    "vertical": "bakery",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.8, 260 reviews)",
+    "hubspot": 382612119247
+  },
+  "9203030677": {
+    "name": "Simon's Auto Service",
+    "slug": "wi-simons-auto-service-oshkosh",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.7, 99 reviews)",
+    "hubspot": 382763754230
+  },
+  "9202353604": {
+    "name": "Mark's Tire & Auto Services",
+    "slug": "wi-marks-tire-and-auto-services-oshkosh",
+    "vertical": "tire shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.9, 69 reviews)",
+    "hubspot": 382756561596
   }
 }
