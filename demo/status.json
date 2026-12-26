@@ -10606,5 +10606,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-jerrys-auto-services-carroll": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.4, 113 reviews) | IG none | email none | HubSpot 382225892045",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-hair-biz-carroll": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | hair salon | no website on Google listing, no usable photos, typographic page (4.5, 45 reviews) | IG none | email none | HubSpot 382756597481",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-brothers-on-main-carroll": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | no website on Google listing (4.5, 256 reviews) | IG none | email none | HubSpot 382612927190",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-mcs-country-cafe-carroll": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | diner | no website on Google listing (4.4, 291 reviews) | IG none | email none | HubSpot 382820916985",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-skis-sandwich-shop-carroll": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/skissandwichshop/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | sandwich shop | Google website link is Facebook only (4.8, 109 reviews) | IG none | email none | HubSpot 382432411355",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
