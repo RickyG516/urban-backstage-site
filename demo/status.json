@@ -9510,5 +9510,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "il-dougs-automotive-lasalle": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | auto repair | no site: no website on Google listing (4.7, 42 reviews) | IG none | email none | HubSpot 382432368325",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-lasalle-mexican-bakery-lasalle": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | bakery | no site: no website on Google listing (4.6, 75 reviews) | IG none | email none | HubSpot 382227913431",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-luscious-moi-salon-lasalle": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/lusciousmoi",
+  "note": "GET URBAN PROSPECT 2026-12-25 | salons/barbers | bad site: Google listing links Facebook only (4.8, 51 reviews) | IG none | email none | HubSpot 382225846979",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-tonys-barber-shop-peru": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | salons/barbers | no site: no website on Google listing (5.0, 81 reviews), cash and local check only | IG none | email none | HubSpot 382756552409",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-shays-hair-studio-peru": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-25 | salons/barbers | no site: no website on Google listing (4.7, 38 reviews) | IG none | email none | HubSpot 382612112113",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
