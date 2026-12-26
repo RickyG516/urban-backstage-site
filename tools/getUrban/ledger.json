@@ -6486,5 +6486,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382820904644
+  },
+  "5073695044": {
+    "name": "Mocha & Mini",
+    "slug": "mn-mocha-and-mini-albert-lea",
+    "vertical": "donut shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612917958
+  },
+  "5074331924": {
+    "name": "South Main Auto Services",
+    "slug": "mn-south-main-auto-services-austin",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382227949299
+  },
+  "5073968446": {
+    "name": "Dusty's Bar & Lounge",
+    "slug": "mn-dustys-bar-and-lounge-austin",
+    "vertical": "bar",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225883857
+  },
+  "5072000573": {
+    "name": "Furtastic Grooming",
+    "slug": "mn-furtastic-grooming-owatonna",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382612143829
+  },
+  "5074138005": {
+    "name": "Finholdt Repair",
+    "slug": "mn-finholdt-repair-owatonna",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432403191
   }
 }

@@ -10334,5 +10334,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "mn-mocha-and-mini-albert-lea": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | donut shop | no site (4.6, 94 reviews) | IG none | email none | HubSpot 382612917958",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-south-main-auto-services-austin": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/100067845955420",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | bad site: Facebook page only (4.8, 89 reviews) | IG none | email none | HubSpot 382227949299",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-dustys-bar-and-lounge-austin": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar | no site (4.6, 110 reviews) | IG none | email none | HubSpot 382225883857",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-furtastic-grooming-owatonna": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/FurtasticGroomingOwatonna/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | pet groomer | bad site: Facebook page only (5.0, 25 reviews) | IG none | email none | HubSpot 382612143829",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-finholdt-repair-owatonna": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site (4.8, 37 reviews) | IG none | email none | HubSpot 382432403191",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
