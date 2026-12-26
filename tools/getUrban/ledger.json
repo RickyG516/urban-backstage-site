@@ -6166,5 +6166,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382227932908
+  },
+  "6083726378": {
+    "name": "Stroh's Barber Shop",
+    "slug": "wi-strohs-barber-shop-tomah",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612131519
+  },
+  "6085670425": {
+    "name": "Gina's Hair Studio",
+    "slug": "wi-ginas-hair-studio-tomah",
+    "vertical": "hair salon",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432388806
+  },
+  "6083724171": {
+    "name": "Paul's Tire",
+    "slug": "wi-pauls-tire-tomah",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756573901
+  },
+  "6082690408": {
+    "name": "GO's Auto Repair",
+    "slug": "wi-gos-auto-repair-sparta",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756573902
+  },
+  "6083993500": {
+    "name": "Doggie Zen & Den",
+    "slug": "wi-doggie-zen-and-den-holmen",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225867482
   }
 }
