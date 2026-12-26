@@ -6982,5 +6982,45 @@
     "date": "2026-12-26",
     "site": "facebook only",
     "hubspot": 382227961587
+  },
+  "6082692887": {
+    "name": "Top Cut Barbershop & Salon",
+    "slug": "wi-top-cut-barbershop-and-salon-sparta",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "booking page only",
+    "hubspot": 382432418492
+  },
+  "6083662244": {
+    "name": "Kurt's Shop",
+    "slug": "wi-kurts-shop-sparta",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382612937458
+  },
+  "6088555000": {
+    "name": "Blue Collar Bar & Grill",
+    "slug": "wi-blue-collar-bar-and-grill-sparta",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382227963630
+  },
+  "6082692080": {
+    "name": "Rite Spot Bar & Grill",
+    "slug": "wi-rite-spot-bar-and-grill-sparta",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382820928210
+  },
+  "6086333046": {
+    "name": "Davey's Auto Repair",
+    "slug": "wi-daveys-auto-repair-sparta",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "facebook only",
+    "hubspot": 382612937459
   }
 }
