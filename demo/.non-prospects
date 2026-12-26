@@ -798,3 +798,8 @@ wi-dales-auto-body-and-collision-wisconsin-rapids   # Get Urban auto body, not a
 wi-barber-shoppe-wisconsin-rapids   # Get Urban barber shop, not a trade contractor
 wi-zest-bakery-and-coffeehouse-stevens-point   # Get Urban bakery, not a trade contractor
 wi-stevens-automotive-wisconsin-rapids   # Get Urban tire shop, not a trade contractor
+wi-central-cafe-marshfield   # Get Urban diner, not a trade contractor
+wi-the-kitchen-table-marshfield   # Get Urban breakfast cafe, not a trade contractor
+wi-heritage-auto-body-marshfield   # Get Urban auto body, not a trade contractor
+wi-puppy-parlor-marshfield   # Get Urban pet groomer, not a trade contractor
+wi-t-bone-bar-and-grill-marshfield   # Get Urban bar and grill, not a trade contractor

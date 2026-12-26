@@ -10094,5 +10094,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-central-cafe-marshfield": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | diner | no site: no website on Google listing (4.6, 749 reviews) | IG none | email none | HubSpot 382612132565",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-the-kitchen-table-marshfield": {
+  "channel": "fb",
+  "fb": "https://m.facebook.com/pages/category/American-Restaurant/The-Kitchen-Table-119072238106693/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | breakfast cafe | bad site: old Facebook page only (4.8, 444 reviews) | IG none | email none | HubSpot 382225869524",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-heritage-auto-body-marshfield": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto body | no site: no website on Google listing (5.0, 48 reviews) | IG none | email none | HubSpot 382784809698",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-puppy-parlor-marshfield": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | pet groomer | no site: no website or hours on Google listing (5.0, 20 reviews) | IG none | email none | HubSpot 382612905660",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-t-bone-bar-and-grill-marshfield": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/pages/T-Bones-Bar-Grill/132141830170537",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | bad site: Facebook only (4.6, 135 reviews) | IG none | email none | HubSpot 382784801502",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

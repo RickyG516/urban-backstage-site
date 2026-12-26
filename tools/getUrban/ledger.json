@@ -6246,5 +6246,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382756574931
+  },
+  "7158981661": {
+    "name": "Central Cafe",
+    "slug": "wi-central-cafe-marshfield",
+    "vertical": "diner",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612132565
+  },
+  "7153872601": {
+    "name": "The Kitchen Table",
+    "slug": "wi-the-kitchen-table-marshfield",
+    "vertical": "breakfast cafe",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook only",
+    "hubspot": 382225869524
+  },
+  "7153848809": {
+    "name": "Heritage Auto Body LLC",
+    "slug": "wi-heritage-auto-body-marshfield",
+    "vertical": "auto body",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382784809698
+  },
+  "7158981430": {
+    "name": "Puppy Parlor",
+    "slug": "wi-puppy-parlor-marshfield",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612905660
+  },
+  "7158981717": {
+    "name": "T-Bone Bar & Grill",
+    "slug": "wi-t-bone-bar-and-grill-marshfield",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook only",
+    "hubspot": 382784801502
   }
 }
