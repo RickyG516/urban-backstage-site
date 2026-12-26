@@ -7262,5 +7262,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382820927187
+  },
+  "4023706764": {
+    "name": "MJ's Gelato & More",
+    "slug": "ne-mjs-gelato-and-more-norfolk",
+    "vertical": "ice cream and boba shop",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook page only",
+    "hubspot": 382612164328
+  },
+  "4023790409": {
+    "name": "The Harbor Bar",
+    "slug": "ne-harbor-bar-norfolk",
+    "vertical": "bar",
+    "date": "2026-12-26",
+    "site": "bad site: Instagram only",
+    "hubspot": 382612950714
+  },
+  "4027503866": {
+    "name": "Brad's Repair Inc.",
+    "slug": "ne-brads-repair-inc-norfolk",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756612813
+  },
+  "4023794785": {
+    "name": "The Hairitage",
+    "slug": "ne-the-hairitage-norfolk",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "bad site: directory listing only",
+    "hubspot": 382432425693
+  },
+  "4023790230": {
+    "name": "Cutz And Styles by Juliette Gourdét LLC",
+    "slug": "ne-cutz-and-styles-by-juliette-gourdet-norfolk",
+    "vertical": "salon and barber",
+    "date": "2026-12-26",
+    "site": "bad site: Square booking page only",
+    "hubspot": 382225907440
   }
 }

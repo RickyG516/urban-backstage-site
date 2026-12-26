@@ -11110,5 +11110,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ne-mjs-gelato-and-more-norfolk": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1BNrDpKZ2x/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | ice cream and boba shop | bad site: Google listing links to a Facebook share link only (4.9, 140 reviews) | IG none | email none | HubSpot 382612164328",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-harbor-bar-norfolk": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar | bad site: Google listing links to Instagram only (4.4, 227 reviews) | IG @dudesharborbar | email none | HubSpot 382612950714",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-brads-repair-inc-norfolk": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.6, 31 reviews) | IG none | email none | HubSpot 382756612813",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-the-hairitage-norfolk": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon | bad site: Google listing links to a directory listing only (4.9, 45 reviews) | IG none | email none | HubSpot 382432425693",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-cutz-and-styles-by-juliette-gourdet-norfolk": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon and barber | bad site: Google listing links to Square booking page only (4.9, 50 reviews) | IG none | email none | HubSpot 382225907440",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
