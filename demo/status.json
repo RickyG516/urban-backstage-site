@@ -10374,5 +10374,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mn-modern-garage-mankato": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site (4.7, 62 reviews) | IG none | email none | HubSpot 382820904694",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-2-pins-bakery-mankato": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/728226787529499/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | Facebook page only (4.9, 56 reviews) | IG none | email 507bakery@gmail.com (printed on their business card) | HubSpot 382612917999",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-seraphim-studios-mankato": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | free Square booking subdomain seraphim-studios.square.site (5.0, 62 reviews) | IG none | email none | HubSpot 382756590310",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-dans-barber-shop-mankato": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | no site (4.7, 140 reviews) | IG none | email none | HubSpot 382820904695",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-macs-for-hair-mankato": {
+  "channel": "fb",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | Facebook profile only linked on Google (4.7, 72 reviews) | IG none | email none | HubSpot 382227950304",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

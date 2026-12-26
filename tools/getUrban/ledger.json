@@ -6526,5 +6526,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382432403191
+  },
+  "5073453239": {
+    "name": "Modern Garage",
+    "slug": "mn-modern-garage-mankato",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382820904694
+  },
+  "5074694850": {
+    "name": "2 Pins Bakery",
+    "slug": "mn-2-pins-bakery-mankato",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "facebook only",
+    "hubspot": 382612917999
+  },
+  "5077797178": {
+    "name": "Seraphim Studios",
+    "slug": "mn-seraphim-studios-mankato",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "square.site booking page",
+    "hubspot": 382756590310
+  },
+  "5073455427": {
+    "name": "Dan's Barber Shop",
+    "slug": "mn-dans-barber-shop-mankato",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382820904695
+  },
+  "3202952055": {
+    "name": "Mac's For Hair",
+    "slug": "mn-macs-for-hair-mankato",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "facebook profile only",
+    "hubspot": 382227950304
   }
 }
