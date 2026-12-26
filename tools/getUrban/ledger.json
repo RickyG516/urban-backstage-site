@@ -5702,5 +5702,45 @@
     "date": "2026-12-25",
     "site": "no site: no website on Google listing (4.7, 38 reviews)",
     "hubspot": 382612112113
+  },
+  "8152234770": {
+    "name": "Don Smith Auto Repair",
+    "slug": "il-don-smith-auto-repair-peru",
+    "vertical": "auto repair",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.9, 41 reviews)",
+    "hubspot": 382225848033
+  },
+  "8152009669": {
+    "name": "The Sunken Ship Tattoo",
+    "slug": "il-the-sunken-ship-tattoo-lasalle",
+    "vertical": "tattoo shop",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.7, 77 reviews), cash only sign",
+    "hubspot": 382756553435
+  },
+  "8157808251": {
+    "name": "Petals By Peyton",
+    "slug": "il-petals-by-peyton-lasalle",
+    "vertical": "florist",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.8, 67 reviews)",
+    "hubspot": 382612859611
+  },
+  "8152009743": {
+    "name": "Speakeasy on 1st",
+    "slug": "il-speakeasy-on-1st-lasalle",
+    "vertical": "bar",
+    "date": "2026-12-25",
+    "site": "no site: no website on Google listing (4.7, 45 reviews)",
+    "hubspot": 382612866778
+  },
+  "8152500010": {
+    "name": "Culture Barbershop",
+    "slug": "il-culture-barbershop-peru",
+    "vertical": "salons/barbers",
+    "date": "2026-12-25",
+    "site": "bad site: Google listing links Facebook only (4.8, 114 reviews)",
+    "hubspot": 382432369385
   }
 }
