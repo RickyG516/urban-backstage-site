@@ -7342,5 +7342,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382612168432
+  },
+  "4024636731": {
+    "name": "Karnes Auto Repair",
+    "slug": "ne-karnes-auto-repair-hastings",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225913569
+  },
+  "4028343875": {
+    "name": "Seasons Downtown",
+    "slug": "ne-seasons-downtown-hastings",
+    "vertical": "gift shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432430812
+  },
+  "4024601000": {
+    "name": "West Coast Cutz",
+    "slug": "ne-west-coast-cutz-hastings",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "bad site: Facebook only",
+    "hubspot": 382756617914
+  },
+  "4024624499": {
+    "name": "Hair Design Team & Nails",
+    "slug": "ne-hair-design-team-and-nails-hastings",
+    "vertical": "nail salon",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432430813
+  },
+  "4024629899": {
+    "name": "Kelly's Alignment & Brakes",
+    "slug": "ne-kellys-alignment-and-brakes-hastings",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612955890
   }
 }

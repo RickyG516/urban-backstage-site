@@ -11190,5 +11190,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ne-karnes-auto-repair-hastings": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.7, 86 reviews) | IG none | email none | HubSpot 382225913569",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-seasons-downtown-hastings": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | gift shop | no website on Google listing (4.7, 54 reviews) | IG none | email none | HubSpot 382432430812",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-west-coast-cutz-hastings": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/share/18beAuMZeD/",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | bad site: Google listing links to a Facebook share link only (4.9, 85 reviews) | IG none | email none | HubSpot 382756617914",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-hair-design-team-and-nails-hastings": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | nail salon | no website on Google listing (5.0, 73 reviews) | IG none | email none | HubSpot 382432430813",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-kellys-alignment-and-brakes-hastings": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.9, 44 reviews) | IG none | email none | HubSpot 382612955890",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
