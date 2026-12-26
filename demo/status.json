@@ -10494,5 +10494,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-jitters-sioux-city": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/pages/Jitters/315665640633",
+  "note": "GET URBAN PROSPECT 2026-12-26 | donut and coffee shop | Facebook page only (4.5, 443 reviews) | IG none | email none | HubSpot 382612920023",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-k-and-n-auto-repair-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website, unclaimed Google listing (4.5, 85 reviews) | IG none | email none | HubSpot 382225886937",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-greenville-barber-shop-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber shop | no website on Google listing (4.5, 58 reviews) | IG none | email none | HubSpot 382612920024",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-mais-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | hair salon | no website on Google listing (4.7, 76 reviews) | IG none | email none | HubSpot 382612920025",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-alignment-pros-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | alignment and auto repair | no website on Google listing (4.8, 58 reviews) | IG none | email none | HubSpot 382756593357",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
