@@ -10414,5 +10414,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mo-west-end-bar-and-grill-hannibal": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | Instagram only (4.6, 108 reviews) | IG thewestendbarandgrill | email none | HubSpot 382225884878",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-safety-lane-auto-services-hannibal": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no site (4.4, 128 reviews) | IG none | email none | HubSpot 382756590320",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-the-powder-room-hannibal": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon and boutique | free Square subdomain the-powder-room-213.square.site (4.9, 41 reviews) | IG none | email none | HubSpot 382820905662",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-hannibal-paint-and-body-shop-hannibal": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto body | no site, no listing photos (4.9, 18 reviews) | IG none | email none | HubSpot 382612144837",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-tipsy-bricks-bar-hannibal": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar | free builder subdomain tipsy-bricks-bar.keeq.io (4.4, 91 reviews) | IG none | email none | HubSpot 382612144838",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

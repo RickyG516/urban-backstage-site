@@ -6566,5 +6566,45 @@
     "date": "2026-12-26",
     "site": "facebook profile only",
     "hubspot": 382227950304
+  },
+  "5737193367": {
+    "name": "West End Bar & Grill",
+    "slug": "mo-west-end-bar-and-grill-hannibal",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "instagram only",
+    "hubspot": 382225884878
+  },
+  "5732210029": {
+    "name": "Safety Lane Auto Services",
+    "slug": "mo-safety-lane-auto-services-hannibal",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756590320
+  },
+  "5732210700": {
+    "name": "The Powder Room",
+    "slug": "mo-the-powder-room-hannibal",
+    "vertical": "salon and boutique",
+    "date": "2026-12-26",
+    "site": "square.site page",
+    "hubspot": 382820905662
+  },
+  "5732210828": {
+    "name": "Hannibal Paint & Body Shop",
+    "slug": "mo-hannibal-paint-and-body-shop-hannibal",
+    "vertical": "auto body",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612144837
+  },
+  "5732316150": {
+    "name": "Tipsy Bricks Bar",
+    "slug": "mo-tipsy-bricks-bar-hannibal",
+    "vertical": "bar",
+    "date": "2026-12-26",
+    "site": "keeq.io free builder page",
+    "hubspot": 382612144838
   }
 }
