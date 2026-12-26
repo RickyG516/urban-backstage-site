@@ -7142,5 +7142,45 @@
     "date": "2026-12-26",
     "site": "bad site: Facebook page only",
     "hubspot": 382612942541
+  },
+  "4027198115": {
+    "name": "Patino's Barbershop",
+    "slug": "ne-patinos-barbershop-fremont",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382820931289
+  },
+  "4027211110": {
+    "name": "Silver Dollar Lounge",
+    "slug": "ne-silver-dollar-lounge-fremont",
+    "vertical": "bar",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382820929254
+  },
+  "4027210330": {
+    "name": "Freeway Car Care Center",
+    "slug": "ne-freeway-car-care-center-fremont",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382225903321
+  },
+  "4027219595": {
+    "name": "Petersen Body Shop, Inc.",
+    "slug": "ne-petersen-body-shop-inc-fremont",
+    "vertical": "auto body",
+    "date": "2026-12-26",
+    "site": "none",
+    "hubspot": 382432421563
+  },
+  "4027206215": {
+    "name": "Fremont Nail and Spa",
+    "slug": "ne-fremont-nail-and-spa-fremont",
+    "vertical": "nail salon",
+    "date": "2026-12-26",
+    "site": "bad site: booking page only",
+    "hubspot": 382612160240
   }
 }

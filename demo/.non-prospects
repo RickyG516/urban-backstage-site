@@ -910,3 +910,8 @@ ia-centennial-barber-shop-red-oak   # Get Urban barber, not a trade contractor
 ia-williams-recreation-parlor-red-oak   # Get Urban bar and grill, not a trade contractor
 ia-hip-clips-and-nails-red-oak   # Get Urban salon, not a trade contractor
 ia-firehouse-mexican-bar-and-grill-red-oak   # Get Urban Mexican restaurant, not a trade contractor
+ne-patinos-barbershop-fremont   # Get Urban barber, not a trade contractor
+ne-silver-dollar-lounge-fremont   # Get Urban bar, not a trade contractor
+ne-freeway-car-care-center-fremont   # Get Urban auto repair, not a trade contractor
+ne-petersen-body-shop-inc-fremont   # Get Urban auto body, not a trade contractor
+ne-fremont-nail-and-spa-fremont   # Get Urban nail salon, not a trade contractor
