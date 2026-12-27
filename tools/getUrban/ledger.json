@@ -7534,5 +7534,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382854797002
+  },
+  "4022284708": {
+    "name": "Larry's Tire & Service Inc.",
+    "slug": "ne-larrys-tire-and-service-inc-beatrice",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756621044
+  },
+  "4022283029": {
+    "name": "Maxson's",
+    "slug": "ne-maxsons-beatrice",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382854797022
+  },
+  "4022232230": {
+    "name": "Sunrise Bakery",
+    "slug": "ne-sunrise-bakery-beatrice",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612173502
+  },
+  "4022303065": {
+    "name": "Micheal J's Bar and Grill",
+    "slug": "ne-micheal-js-bar-and-grill-beatrice",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382227981018
+  },
+  "4022284422": {
+    "name": "Paw Prints Boarding & Grooming",
+    "slug": "ne-paw-prints-boarding-and-grooming-beatrice",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612966083
   }
 }
