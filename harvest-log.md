@@ -983,3 +983,13 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **A zoom save catches the mouse pointer** when the image is wider than where the pointer rests. Hover at the far right bottom corner before saving anything wider than about 750px.
 - Photo list indexes shift between loads of a Facebook photos tab (83, then 78 anchors on the same page). Store the list and grab by photo id in the same visit.
 - Facebook photos on these three pages top out at 960px on the long side (ToonCo's newer ones are 1440x1800). Arched portrait tiles, a 440px band and a split hero all carry that.
+
+## 2026-12-26 mockup-enrichment: rebuilt 0, screened out 12
+- Nothing qualified. All 12 came from the pages under 3 real photos that were outside the ledger; each already carried an older screening note, and a fresh look at Google and Facebook found nothing new.
+- no-photos (10): Shaffer Plumbing & Heating, Blaze Electric, Sewell Brothers Tree Experts, Willis Electric, Masterpiece Painting, Grimm Electric, Jeff George Plumbing, McNeal's Refrigeration, Allen House, AAA Tree & Stump. Listings match on phone; galleries are empty or Street View only, and none has a Facebook page with job photos.
+- identity-unclear (2): Neuman's Insulation (Maps returns a Pennsylvania company), Boehm Electrical (listing phone 309-963-4803).
+- **Blaze Electric now has 3 owner photos on Google, all of the shop, the sign and the truck.** No job photos, and the Facebook page is still under the Ziegler name with Ziegler lettering in every shot, so nothing there was used.
+- **Sewell Brothers' Facebook gallery is stock forest photos and clip art.** The page matches on address and phone; there is still no Google listing.
+- Skipped on fb_dm dates inside 21 days: Dolan Concrete, Mann Construction, Cordes Heating, North Park Heating, Conner Cuts.
+- A place panel screen that reads the h1, phone, address, Website row, claim state and photo tab labels in one call can be kept in window.name and run with eval after each Maps search; 12 listings took three calls.
+- The ledger now covers nearly every page under 3 real photos. Until Facebook pages or galleries grow, or the 60-day window reopens the oldest entries in February, runs will find little.
