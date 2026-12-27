@@ -11310,5 +11310,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ne-the-car-clinic-york": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (5.0, 240 reviews) | IG none | email none | HubSpot 382612965105",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-macks-golden-grounds-york": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/macksgoldengrounds",
+  "note": "GET URBAN PROSPECT 2026-12-26 | cafe | Google website link is Facebook only (4.7, 321 reviews) | IG none | email none | HubSpot 382225917630",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-genes-york": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | no website on Google listing, no photos (4.9, 35 reviews) | IG none | email none | HubSpot 382612172524",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-pawsitive-pet-care-york": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | pet groomer | no website on Google listing (5.0, 19 reviews) | IG none | email none | HubSpot 382612172525",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-white-buffalo-bison-club-york": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | no website on Google listing (4.3, 60 reviews) | IG none | email none | HubSpot 382756621028",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -7462,5 +7462,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382227979968
+  },
+  "4029086800": {
+    "name": "The Car Clinic",
+    "slug": "ne-the-car-clinic-york",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612965105
+  },
+  "4027456073": {
+    "name": "Mack's Golden Grounds",
+    "slug": "ne-macks-golden-grounds-york",
+    "vertical": "cafe",
+    "date": "2026-12-26",
+    "site": "facebook only",
+    "hubspot": 382225917630
+  },
+  "4023624040": {
+    "name": "Gene's",
+    "slug": "ne-genes-york",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612172524
+  },
+  "4023667418": {
+    "name": "Pawsitive Pet Care",
+    "slug": "ne-pawsitive-pet-care-york",
+    "vertical": "pet groomer",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612172525
+  },
+  "4027456520": {
+    "name": "White Buffalo Bison Club",
+    "slug": "ne-white-buffalo-bison-club-york",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756621028
   }
 }

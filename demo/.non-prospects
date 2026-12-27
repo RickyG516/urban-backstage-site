@@ -950,3 +950,8 @@ ne-farmers-cafe-lexington   # Get Urban diner, not a trade contractor
 ne-black-diamond-auto-lexington   # Get Urban auto repair, not a trade contractor
 ne-daena-nails-lexington   # Get Urban nail salon, not a trade contractor
 ne-aguilar-tires-lexington   # Get Urban tire shop, not a trade contractor
+ne-the-car-clinic-york   # Get Urban auto repair, not a trade contractor
+ne-macks-golden-grounds-york   # Get Urban cafe, not a trade contractor
+ne-genes-york   # Get Urban barber, not a trade contractor
+ne-pawsitive-pet-care-york   # Get Urban pet groomer, not a trade contractor
+ne-white-buffalo-bison-club-york   # Get Urban bar and grill, not a trade contractor
