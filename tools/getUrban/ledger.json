@@ -7694,5 +7694,37 @@
     "date": "2026-12-26",
     "site": "no site (Google booking only)",
     "hubspot": 382227984078
+  },
+  "8162325513": {
+    "name": "Adam's Bar & Grill",
+    "slug": "mo-adams-bar-and-grill-st-joseph",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "facebook only",
+    "hubspot": 382756625091
+  },
+  "6605822800": {
+    "name": "Beemer's Muffler Center",
+    "slug": "mo-beemers-muffler-center-maryville",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382432438006
+  },
+  "6605825311": {
+    "name": "Classic Cuts Barber Shop",
+    "slug": "mo-classic-cuts-barbershop-maryville",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612970192
+  },
+  "6605622069": {
+    "name": "Total Image Tanning & Hair Salon",
+    "slug": "mo-total-image-tanning-and-hair-salon-maryville",
+    "vertical": "hair salon",
+    "date": "2026-12-26",
+    "site": "square booking only",
+    "hubspot": 382227985082
   }
 }

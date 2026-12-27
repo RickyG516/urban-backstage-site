@@ -11542,5 +11542,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mo-adams-bar-and-grill-st-joseph": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100063488982635",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bar and grill | Facebook page only as website (4.6, 1159 reviews) | IG none | email none | HubSpot 382756625091",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-beemers-muffler-center-maryville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.8, 218 reviews) | IG none | email none | HubSpot 382432438006",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-classic-cuts-barbershop-maryville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber shop | no website on Google listing (4.9, 96 reviews) | IG none | email none | HubSpot 382612970192",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-total-image-tanning-and-hair-salon-maryville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | hair salon | Square booking page only as website (4.9, 53 reviews), tanning line (660) 562-3330 | IG none | email none | HubSpot 382227985082",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
