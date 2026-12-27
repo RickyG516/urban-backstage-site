@@ -7502,5 +7502,37 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382756621028
+  },
+  "5635821218": {
+    "name": "Daykin Insurance Agency",
+    "slug": "ia-daykin-insurance-agency-dubuque",
+    "vertical": "insurance agency",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225917632
+  },
+  "5635826313": {
+    "name": "Berger Benefit Connections",
+    "slug": "ia-berger-benefit-connections-dubuque",
+    "vertical": "insurance agency",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756621029
+  },
+  "5636901391": {
+    "name": "Affordable Tax Service",
+    "slug": "ia-affordable-tax-service-dubuque",
+    "vertical": "tax preparation",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612172528
+  },
+  "5638763231": {
+    "name": "Epworth Family Chiropractic",
+    "slug": "ia-epworth-family-chiropractic-epworth",
+    "vertical": "chiropractor",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382854797002
   }
 }

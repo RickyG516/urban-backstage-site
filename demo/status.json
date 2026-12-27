@@ -11350,5 +11350,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-daykin-insurance-agency-dubuque": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100063757187412",
+  "note": "GET URBAN PROSPECT 2026-12-26 | insurance agency | no site or bad site: no website on Google listing (5.0, 6 reviews) | IG none | email none | HubSpot 382225917632",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-berger-benefit-connections-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | insurance agency | no site or bad site: no website on Google listing, listing unclaimed (4.8, 6 reviews) | IG none | email none | HubSpot 382756621029",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-affordable-tax-service-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | tax preparation | no site or bad site: no website on Google listing (4.2, 6 reviews) | IG none | email none | HubSpot 382612172528",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-epworth-family-chiropractic-epworth": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | chiropractor | no site or bad site: no website on Google listing (5.0, 7 reviews) | IG none | email none | HubSpot 382854797002",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
