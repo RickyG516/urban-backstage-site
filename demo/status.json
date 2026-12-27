@@ -11422,5 +11422,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ne-evelyns-bakery-south-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | bakery | no website on Google listing (4.4, 258 reviews) | IG none | email none | HubSpot 382612967151",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-menas-garage-south-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | auto repair | no website on Google listing (4.8, 38 reviews) | IG none | email none | HubSpot 382612966120",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-crystal-cafe-south-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | diner | website link is an openmenu.com directory page only (4.4, 949 reviews) | IG none | email none | HubSpot 382612173536",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-port-station-south-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | salon | no website on Google listing (4.9, 23 reviews) | IG none | email none | HubSpot 382879694535",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ne-jv-barber-and-beauty-south-sioux-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-26 | barber | no website on Google listing, no photos, 310 area code phone (4.7, 47 reviews) | IG none | email none | HubSpot 382225917683",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

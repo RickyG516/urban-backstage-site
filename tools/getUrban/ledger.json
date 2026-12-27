@@ -7574,5 +7574,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382612966083
+  },
+  "4024122599": {
+    "name": "Evelyn's Bakery",
+    "slug": "ne-evelyns-bakery-south-sioux-city",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612967151
+  },
+  "7125220979": {
+    "name": "Menas Garage LLC",
+    "slug": "ne-menas-garage-south-sioux-city",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612966120
+  },
+  "4024945471": {
+    "name": "Crystal Cafe",
+    "slug": "ne-crystal-cafe-south-sioux-city",
+    "vertical": "diner",
+    "date": "2026-12-26",
+    "site": "bad site: openmenu.com directory link",
+    "hubspot": 382612173536
+  },
+  "4024946770": {
+    "name": "Port Station",
+    "slug": "ne-port-station-south-sioux-city",
+    "vertical": "salon",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382879694535
+  },
+  "3108729872": {
+    "name": "JV Barber and Beauty",
+    "slug": "ne-jv-barber-and-beauty-south-sioux-city",
+    "vertical": "barber",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225917683
   }
 }

@@ -964,3 +964,8 @@ ne-maxsons-beatrice   # Get Urban barber, not a trade contractor
 ne-sunrise-bakery-beatrice   # Get Urban bakery, not a trade contractor
 ne-micheal-js-bar-and-grill-beatrice   # Get Urban bar and grill, not a trade contractor
 ne-paw-prints-boarding-and-grooming-beatrice   # Get Urban pet groomer, not a trade contractor
+ne-evelyns-bakery-south-sioux-city   # Get Urban bakery, not a trade contractor
+ne-menas-garage-south-sioux-city   # Get Urban auto repair, not a trade contractor
+ne-crystal-cafe-south-sioux-city   # Get Urban diner, not a trade contractor
+ne-port-station-south-sioux-city   # Get Urban salon, not a trade contractor
+ne-jv-barber-and-beauty-south-sioux-city   # Get Urban barber, not a trade contractor
