@@ -7614,5 +7614,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382225917683
+  },
+  "4028737788": {
+    "name": "Southards Auto Body Repair",
+    "slug": "ne-southards-auto-body-repair-nebraska-city",
+    "vertical": "auto body",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382612174534
+  },
+  "4027135424": {
+    "name": "The Downtowner",
+    "slug": "ne-the-downtowner-nebraska-city",
+    "vertical": "diner",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382879694568
+  },
+  "4028739926": {
+    "name": "West Central Bar",
+    "slug": "ne-west-central-bar-nebraska-city",
+    "vertical": "bar and grill",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756623055
+  },
+  "4023271189": {
+    "name": "BSE Performance & Repair",
+    "slug": "ne-bse-performance-and-repair-nebraska-city",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382879694569
+  },
+  "4027130061": {
+    "name": "Dinty Moore's",
+    "slug": "ne-dinty-moores-nebraska-city",
+    "vertical": "bar",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756623056
   }
 }
