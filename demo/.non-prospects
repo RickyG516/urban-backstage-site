@@ -974,3 +974,8 @@ ne-the-downtowner-nebraska-city   # Get Urban diner, not a trade contractor
 ne-west-central-bar-nebraska-city   # Get Urban bar and grill, not a trade contractor
 ne-bse-performance-and-repair-nebraska-city   # Get Urban auto repair, not a trade contractor
 ne-dinty-moores-nebraska-city   # Get Urban bar, not a trade contractor
+mo-turner-automotive-st-joseph   # Get Urban auto repair, not a trade contractor
+mo-millers-tire-st-joseph   # Get Urban tire shop, not a trade contractor
+mo-woodbine-family-salon-st-joseph   # Get Urban hair salon, not a trade contractor
+mo-gold-n-glaze-donut-and-coffee-st-joseph   # Get Urban bakery, not a trade contractor
+mo-sho-me-stylz-st-joseph   # Get Urban barber shop, not a trade contractor

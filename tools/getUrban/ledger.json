@@ -7654,5 +7654,45 @@
     "date": "2026-12-26",
     "site": "no site",
     "hubspot": 382756623056
+  },
+  "8168680862": {
+    "name": "Turner Automotive",
+    "slug": "mo-turner-automotive-st-joseph",
+    "vertical": "auto repair",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382225919734
+  },
+  "8162381005": {
+    "name": "Miller's Tire",
+    "slug": "mo-millers-tire-st-joseph",
+    "vertical": "tire shop",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382756624100
+  },
+  "8166890504": {
+    "name": "Woodbine Family Salon",
+    "slug": "mo-woodbine-family-salon-st-joseph",
+    "vertical": "hair salon",
+    "date": "2026-12-26",
+    "site": "no site",
+    "hubspot": 382879696612
+  },
+  "8162323568": {
+    "name": "Gold-N-Glaze Donut & Coffee",
+    "slug": "mo-gold-n-glaze-donut-and-coffee-st-joseph",
+    "vertical": "bakery",
+    "date": "2026-12-26",
+    "site": "no site (order online link only)",
+    "hubspot": 382879697641
+  },
+  "8162595079": {
+    "name": "Sho Me Stylz",
+    "slug": "mo-sho-me-stylz-st-joseph",
+    "vertical": "barber shop",
+    "date": "2026-12-26",
+    "site": "no site (Google booking only)",
+    "hubspot": 382227984078
   }
 }
