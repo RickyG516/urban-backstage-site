@@ -144,7 +144,7 @@
     },
     {
       "slug": "after-the-holidays-haul-away",
-      "status": "todo",
+      "status": "drafted",
       "title": "After the holidays: hauling away what the new stuff replaced",
       "service_page": "/junk-removal/",
       "target_keyword": "furniture removal Dubuque",
@@ -152,7 +152,9 @@
       "months": [
         12,
         1
-      ]
+      ],
+      "draft": "2026-12-28-after-the-holidays-haul-away.md",
+      "drafted_on": "2026-12-28"
     },
     {
       "slug": "old-appliance-removal-dubuque",
