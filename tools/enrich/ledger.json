@@ -838,5 +838,65 @@
   "date": "2026-12-26",
   "result": "identity-unclear",
   "note": "listing Boehm Electrical Contractors, 34675 IL-9 Mackinaw, shows 309-963-4803, not the page phone 309-231-8364; unclaimed, no photos"
+ },
+ "ia-vant-hof-concrete-sioux-center": {
+  "date": "2026-12-27",
+  "result": "has-site",
+  "note": "Google listing Van't Hof Concrete, 1245 N Main Ave, 712-722-3630, links vanthofconcrete.com; 3.5 from 2"
+ },
+ "wi-midwest-home-improvements-eau-claire": {
+  "date": "2026-12-27",
+  "result": "has-site",
+  "note": "homeimprovementseauclairewi.com is live (General Contractor in Eau Claire, publishes 715-894-1120); Google listing shows the same 894 number, no reviews"
+ },
+ "ia-punelli-heating-air-nqzju1": {
+  "date": "2026-12-27",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name; Maps returns Service Legends and Bell Brothers"
+ },
+ "il-pikuza-electric-moline": {
+  "date": "2026-12-27",
+  "result": "dormant",
+  "note": "Google listing is retitled Not now and marked Permanently closed"
+ },
+ "wi-johnson-tree-care-monona": {
+  "date": "2026-12-27",
+  "result": "has-site",
+  "note": "Google listing Johnson Tree Care LLC, 608-259-9078, links johnsontreecarellc.com"
+ },
+ "ia-torkelson-plumbing-heating-4r9a11": {
+  "date": "2026-12-27",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name; Maps returns Nelson Plumbing Heating and Elec, 641-585-5016"
+ },
+ "ia-tree-cutters-council-bluffs-t4x9pb": {
+  "date": "2026-12-27",
+  "result": "has-site",
+  "note": "treecutterscb.pro is live and publishes 712-355-1032; no Google listing found by name"
+ },
+ "ia-energy-management-network-vjit5t": {
+  "date": "2026-12-27",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name or the phone"
+ },
+ "ia-js-paint-powerwash-42vrxg": {
+  "date": "2026-12-27",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name; Maps returns J's Xterior, J's Painting LLC and Jim Heskje, all different phones"
+ },
+ "wi-poss-painting-muskego": {
+  "date": "2026-12-27",
+  "result": "no-photos",
+  "note": "Google listing Poss Painting Co, Lakeview Dr, 414-425-5760 matches; unclaimed, no reviews, Street View only. The Facebook page Poss Painting (posspainting123) is a different business with an 859 number"
+ },
+ "wi-peaveys-painting-union-grove": {
+  "date": "2026-12-27",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name (Maps returns Peppey Painting); the Facebook page still returns content not available"
+ },
+ "ia-jj-tree-service-dubuque": {
+  "date": "2026-12-27",
+  "result": "identity-unclear",
+  "note": "no Dubuque listing; Maps returns namesakes with 306 and 402 numbers"
  }
 }

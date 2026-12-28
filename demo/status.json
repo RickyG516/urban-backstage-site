@@ -411,7 +411,7 @@
  "ia-energy-management-network-vjit5t": {
   "channel": "phone",
   "fb": "",
-  "note": "page says Des Moines metro; they are in Williams, IA | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: no matching Google listing (Maps returns Energy Management Consultants, Fennimore WI).",
+  "note": "page says Des Moines metro; they are in Williams, IA | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: no matching Google listing (Maps returns Energy Management Consultants, Fennimore WI). | 2026-12-27 enrichment screen: identity-unclear: no Google listing by the name or the phone",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -574,7 +574,7 @@
  "ia-jj-tree-service-dubuque": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-04 | no website, no FB, no owner name found - directory listings only | LOCAL to Dubuque | ENRICHMENT ATTEMPT 2026-10-22 - DROPPED: no Maps listing: search returns Trees Plus, Kutsch's, Dubuque Tree Service (1.0/2), none match name/phone (563) 583-7547. Nothing harvestable.",
+  "note": "in HubSpot 2026-08-04 | no website, no FB, no owner name found - directory listings only | LOCAL to Dubuque | ENRICHMENT ATTEMPT 2026-10-22 - DROPPED: no Maps listing: search returns Trees Plus, Kutsch's, Dubuque Tree Service (1.0/2), none match name/phone (563) 583-7547. Nothing harvestable. | 2026-12-27 enrichment screen: identity-unclear: no Dubuque listing; Maps returns namesakes with 306 and 402 numbers",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -582,7 +582,7 @@
  "ia-js-paint-powerwash-42vrxg": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: no matching Google listing (Maps returns J's Xterior and Jim Heskje, different phones).",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: no matching Google listing (Maps returns J's Xterior and Jim Heskje, different phones). | 2026-12-27 enrichment screen: identity-unclear: no Google listing by the name; Maps returns J's Xterior, J's Painting LLC and Jim Heskje, all different phones",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -921,7 +921,7 @@
  "ia-punelli-heating-air-nqzju1": {
   "channel": "fb",
   "fb": "https://www.facebook.com/104458022953046/",
-  "note": "FB: only result, exact business name | ENRICHMENT ATTEMPT 2026-09-26 - DROPPED: fb field points at an auto-generated 'Unofficial Page' with no content; Maps search on name+phone returns Prybil Heating & Air (different company).",
+  "note": "FB: only result, exact business name | ENRICHMENT ATTEMPT 2026-09-26 - DROPPED: fb field points at an auto-generated 'Unofficial Page' with no content; Maps search on name+phone returns Prybil Heating & Air (different company). | 2026-12-27 enrichment screen: identity-unclear: no Google listing by the name; Maps returns Service Legends and Bell Brothers",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1112,7 +1112,7 @@
  "ia-torkelson-plumbing-heating-4r9a11": {
   "channel": "fb",
   "fb": "https://www.facebook.com/165462856813089/",
-  "note": "FB: only result, exact business name | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHMENT ATTEMPT 2026-09-27 - DROPPED: fb field points at an auto-generated 'Unofficial Page' (0 followers, only a 2018 Tupperware event) - carries (641) 585-5445 but no content; no GBP (Maps returned Nelson Plumbing Heating & Elec and North Iowa Plumbing Heating). Nothing harvestable.",
+  "note": "FB: only result, exact business name | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHMENT ATTEMPT 2026-09-27 - DROPPED: fb field points at an auto-generated 'Unofficial Page' (0 followers, only a 2018 Tupperware event) - carries (641) 585-5445 but no content; no GBP (Maps returned Nelson Plumbing Heating & Elec and North Iowa Plumbing Heating). Nothing harvestable. | 2026-12-27 enrichment screen: identity-unclear: no Google listing by the name; Maps returns Nelson Plumbing Heating and Elec, 641-585-5016",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1128,7 +1128,7 @@
  "ia-tree-cutters-council-bluffs-t4x9pb": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-07 (company 338481182457) | added 2026-08-05 | no website, no Facebook page found | 5.0 across 132 reviews | BBB A+ accredited since 2017 | 16-county area IA+NE | cash/check only | phone from BBB profile | 2026-10-07: NOW HAS WEBSITES - treecutterscb.pro and tree-cutters.vercel.app both list (712) 355-1032 (Sep 2026). Not a no-website prospect any more; re-qualify before dialing.",
+  "note": "in HubSpot 2026-08-07 (company 338481182457) | added 2026-08-05 | no website, no Facebook page found | 5.0 across 132 reviews | BBB A+ accredited since 2017 | 16-county area IA+NE | cash/check only | phone from BBB profile | 2026-10-07: NOW HAS WEBSITES - treecutterscb.pro and tree-cutters.vercel.app both list (712) 355-1032 (Sep 2026). Not a no-website prospect any more; re-qualify before dialing. | 2026-12-27 enrichment screen: has-site: treecutterscb.pro is live and publishes 712-355-1032; no Google listing found by name",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1154,7 +1154,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-09-22",
   "fb": "https://www.facebook.com/vhconcrete/",
-  "note": "in HubSpot 2026-09-09 (company 345413033718) | contact 549195911867 (Randy Van't Hof, President) | NO-WEBSITE VERIFIED LIVE IN CHROME 2026-09-09: vanthofconcrete.com AND www.vanthofconcrete.com both resolve but serve a bare hosting-default page whose entire body is '404 / Page not found!'; vanthofconcreteinc.com does not resolve (browser error page). BBB profile has NO 'Visit Website' button - control profile loaded in the SAME session (Will's Way Consolidated, Iowa City) DID show the button, so the absence is real, not a scrape artifact. Sioux Center Chamber directory listing carries no website field either. | REVENUE: incorporated 4/25/1989 (37 yrs), BBB Accredited A+ since 6/23/2003, moved into a larger Highway 75 facility in 2019 (nwestiowa.com), ~60-mile radius across four counties, Procore contractor-network listing. | ADDRESS CONFLICT: BBB and Chamber now both say 1245 N Main Ave; Yelp and older directories still print 369 6th Ave NW, which is the pre-2019 address. Use 1245 N Main Ave. | FB https://www.facebook.com/vhconcrete/ + IG @vanthofconcrete. | ENRICHED 2026-09-22 (BRONZE): real logo pulled from Facebook (facebook.com/vhconcrete, via graph.facebook.com/vhconcrete/picture) and used in nav, accent recolored to sampled brand red #c46259 (lightened off logo red for contrast, was pool blue #4c9bcd) with brand-colors:sampled marker. Reviews placeholder: GBP shows only 3.5/2 at the confirmed address (1245 N Main Ave) — below the 3-review floor, so left as labelled placeholder, not real. Photos placeholder: GBP gallery is Street-View-only (no owner photos), FB gated further content behind login wall after cover photo (which shows a third-party-branded APEX CONCRETE PUMPING truck, so was not used). Existing generated-SVG gallery (motion.svg/radius.svg/texture.svg) left as-is per MOCKUP-BASELINE (SVG art is not stock, no placeholder marker needed). swap-notice addressed to Randy Van't Hof (confirmed owner/president) asking him to send a reviews link and job photos. | FB-DM 2026-10-21: skipped - vanthofconcrete.com now serves a live WordPress site (no longer the 404 the hook assumed). Not a no-website prospect.",
+  "note": "in HubSpot 2026-09-09 (company 345413033718) | contact 549195911867 (Randy Van't Hof, President) | NO-WEBSITE VERIFIED LIVE IN CHROME 2026-09-09: vanthofconcrete.com AND www.vanthofconcrete.com both resolve but serve a bare hosting-default page whose entire body is '404 / Page not found!'; vanthofconcreteinc.com does not resolve (browser error page). BBB profile has NO 'Visit Website' button - control profile loaded in the SAME session (Will's Way Consolidated, Iowa City) DID show the button, so the absence is real, not a scrape artifact. Sioux Center Chamber directory listing carries no website field either. | REVENUE: incorporated 4/25/1989 (37 yrs), BBB Accredited A+ since 6/23/2003, moved into a larger Highway 75 facility in 2019 (nwestiowa.com), ~60-mile radius across four counties, Procore contractor-network listing. | ADDRESS CONFLICT: BBB and Chamber now both say 1245 N Main Ave; Yelp and older directories still print 369 6th Ave NW, which is the pre-2019 address. Use 1245 N Main Ave. | FB https://www.facebook.com/vhconcrete/ + IG @vanthofconcrete. | ENRICHED 2026-09-22 (BRONZE): real logo pulled from Facebook (facebook.com/vhconcrete, via graph.facebook.com/vhconcrete/picture) and used in nav, accent recolored to sampled brand red #c46259 (lightened off logo red for contrast, was pool blue #4c9bcd) with brand-colors:sampled marker. Reviews placeholder: GBP shows only 3.5/2 at the confirmed address (1245 N Main Ave) — below the 3-review floor, so left as labelled placeholder, not real. Photos placeholder: GBP gallery is Street-View-only (no owner photos), FB gated further content behind login wall after cover photo (which shows a third-party-branded APEX CONCRETE PUMPING truck, so was not used). Existing generated-SVG gallery (motion.svg/radius.svg/texture.svg) left as-is per MOCKUP-BASELINE (SVG art is not stock, no placeholder marker needed). swap-notice addressed to Randy Van't Hof (confirmed owner/president) asking him to send a reviews link and job photos. | FB-DM 2026-10-21: skipped - vanthofconcrete.com now serves a live WordPress site (no longer the 404 the hook assumed). Not a no-website prospect. | 2026-12-27 enrichment screen: has-site: Google listing Van't Hof Concrete, 1245 N Main Ave, 712-722-3630, links vanthofconcrete.com; 3.5 from 2",
   "photos": "stock-placeholder",
   "ready": true,
   "stage": "none",
@@ -1764,7 +1764,7 @@
  "il-pikuza-electric-moline": {
   "channel": "fb",
   "fb": "https://www.facebook.com/pikuzaelectric/",
-  "note": "in HubSpot 2026-08-04 | CORRECTED 2026-08-25: pikuzaelectric.com is LIVE and PARKED - unbranded electrician lead-gen page, banner states 'Parked domain... no affiliation with prior owner or business', all CTAs dial (833) 763-0280 not their (309) 762-0819. Prior note said only that the GBP site 404s; that understated the hook. Old pikuzaelectric.business.site still 404s. Verified in Chrome 2026-08-25. | 188 permits, BuildZoom top 16% of IL contractors | ENRICHMENT ATTEMPT 2026-09-26 - DROPPED, BUSINESS MAY BE CLOSED: the Google listing that carries Pikuza's reviews (Sue B. naming Ed) is now titled 'Not now' and marked PERMANENTLY CLOSED; FB page last posted ~2019, photos from 2016, domain lapsed/parked. Logo + 4 photos were harvested and NOT shipped. Confirm they are still operating before dialling or enriching.",
+  "note": "in HubSpot 2026-08-04 | CORRECTED 2026-08-25: pikuzaelectric.com is LIVE and PARKED - unbranded electrician lead-gen page, banner states 'Parked domain... no affiliation with prior owner or business', all CTAs dial (833) 763-0280 not their (309) 762-0819. Prior note said only that the GBP site 404s; that understated the hook. Old pikuzaelectric.business.site still 404s. Verified in Chrome 2026-08-25. | 188 permits, BuildZoom top 16% of IL contractors | ENRICHMENT ATTEMPT 2026-09-26 - DROPPED, BUSINESS MAY BE CLOSED: the Google listing that carries Pikuza's reviews (Sue B. naming Ed) is now titled 'Not now' and marked PERMANENTLY CLOSED; FB page last posted ~2019, photos from 2016, domain lapsed/parked. Logo + 4 photos were harvested and NOT shipped. Confirm they are still operating before dialling or enriching. | 2026-12-27 enrichment screen: dormant: Google listing is retitled Not now and marked Permanently closed",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2393,7 +2393,7 @@
  "wi-johnson-tree-care-monona": {
   "channel": "fb",
   "fb": "https://www.facebook.com/p/Johnson-Tree-Care-100063249816940/",
-  "note": "in HubSpot 2026-08-04 | no website - BBB website field points to a Twitter account | address varies across directories | 2026-09-26 - NO LONGER A NO-WEBSITE PROSPECT: FB page links johnsontreecarellc.com, which now serves a live branded site ('Johnson Tree Care | ISA Certified Arborist & Tree Services Madison, WI'). Pull from the dial queue / recast as website-build pitch.",
+  "note": "in HubSpot 2026-08-04 | no website - BBB website field points to a Twitter account | address varies across directories | 2026-09-26 - NO LONGER A NO-WEBSITE PROSPECT: FB page links johnsontreecarellc.com, which now serves a live branded site ('Johnson Tree Care | ISA Certified Arborist & Tree Services Madison, WI'). Pull from the dial queue / recast as website-build pitch. | 2026-12-27 enrichment screen: has-site: Google listing Johnson Tree Care LLC, 608-259-9078, links johnsontreecarellc.com",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2443,7 +2443,7 @@
  "wi-midwest-home-improvements-eau-claire": {
   "channel": "fb",
   "fb": "https://www.facebook.com/midwest-home-improvements-852692311503490",
-  "note": "EXCLUDED FROM CRM - HAS A REAL LIVE FULL WEBSITE (homeimprovementseauclairewi.com verified live, 14+ services, testimonials) | site phone (715) 894-1120 differs from mockup | DO NOT SEND mockup",
+  "note": "EXCLUDED FROM CRM - HAS A REAL LIVE FULL WEBSITE (homeimprovementseauclairewi.com verified live, 14+ services, testimonials) | site phone (715) 894-1120 differs from mockup | DO NOT SEND mockup | 2026-12-27 enrichment screen: has-site: homeimprovementseauclairewi.com is live (General Contractor in Eau Claire, publishes 715-894-1120); Google listing shows the same 894 number, no reviews",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2467,7 +2467,7 @@
  "wi-peaveys-painting-union-grove": {
   "channel": "fb",
   "fb": "https://www.facebook.com/peaveyspainting/",
-  "note": "in HubSpot 2026-08-04 | no website - BBB website field points to a FB profile | log home restoration/staining specialty | USDOT 4401822, since 2013 | RE-VERIFIED 2026-08-25 (Chrome): peaveyspainting.com does not resolve - browser error page, no site. This matters because the ORIGINAL finding rested only on 'BBB website field points to a FB profile', a signal the engine has since measured as unreliable (wrong 2/2 on 2026-08-18). Finding now stands on a direct browser check, not the BBB button. | ENRICHMENT ATTEMPT 2026-09-27 - DROPPED: no Google Business Profile (Maps returned only Pegasus Painting, a union hall and Sommers Painting); FB page facebook.com/peaveyspainting now returns 'This content isn't available right now' - page deleted or restricted. Nothing harvestable. Re-verify the business is still operating before dialing. | ENRICHMENT ATTEMPT 2026-10-21 - FB page still returns content not available. Nothing harvestable.",
+  "note": "in HubSpot 2026-08-04 | no website - BBB website field points to a FB profile | log home restoration/staining specialty | USDOT 4401822, since 2013 | RE-VERIFIED 2026-08-25 (Chrome): peaveyspainting.com does not resolve - browser error page, no site. This matters because the ORIGINAL finding rested only on 'BBB website field points to a FB profile', a signal the engine has since measured as unreliable (wrong 2/2 on 2026-08-18). Finding now stands on a direct browser check, not the BBB button. | ENRICHMENT ATTEMPT 2026-09-27 - DROPPED: no Google Business Profile (Maps returned only Pegasus Painting, a union hall and Sommers Painting); FB page facebook.com/peaveyspainting now returns 'This content isn't available right now' - page deleted or restricted. Nothing harvestable. Re-verify the business is still operating before dialing. | ENRICHMENT ATTEMPT 2026-10-21 - FB page still returns content not available. Nothing harvestable. | 2026-12-27 enrichment screen: identity-unclear: no Google listing by the name (Maps returns Peppey Painting); the Facebook page still returns content not available",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -2493,8 +2493,8 @@
  "wi-poss-painting-muskego": {
   "channel": "phone",
   "fb": false,
-  "note": "in HubSpot 2026-08-19 (company 340950972110, contact 537700657870) | BBB renders NO Visit Website button | posspainting.com tested live in Chrome 2026-08-19 -> REDIRECTS TO /lander AND SERVES A PARKED-DOMAIN PAGE with ad tiles - he owns the domain and it is parked | founded 1954, 72 years, LLC inc 2005 | two Muskego locations | no review volume anywhere - do not assume how busy they are | no-website RE-VERIFIED 2026-08-21 in Chrome: posspainting.com redirects to /lander = PARKED DOMAIN (strong hook) | 2026-10-12 - enrichment: Google shows 'Poss Painting Co' Lakeview Dr (414) 425-5760, 0 reviews; a second listing 'Poss Painting Contractors, Llc.' S82w12877 Acker Dr is marked Permanently closed. Nothing harvestable.",
-  "photos": 0,
+  "note": "in HubSpot 2026-08-19 (company 340950972110, contact 537700657870) | BBB renders NO Visit Website button | posspainting.com tested live in Chrome 2026-08-19 -> REDIRECTS TO /lander AND SERVES A PARKED-DOMAIN PAGE with ad tiles - he owns the domain and it is parked | founded 1954, 72 years, LLC inc 2005 | two Muskego locations | no review volume anywhere - do not assume how busy they are | no-website RE-VERIFIED 2026-08-21 in Chrome: posspainting.com redirects to /lander = PARKED DOMAIN (strong hook) | 2026-10-12 - enrichment: Google shows 'Poss Painting Co' Lakeview Dr (414) 425-5760, 0 reviews; a second listing 'Poss Painting Contractors, Llc.' S82w12877 Acker Dr is marked Permanently closed. Nothing harvestable. | phone-only, no gallery 2026-12-27 | 2026-12-27 enrichment screen: no-photos: Google listing Poss Painting Co, Lakeview Dr, 414-425-5760 matches; unclaimed, no reviews, Street View only. The Facebook page Poss Painting (posspainting123) is a different business with an 859 number",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },

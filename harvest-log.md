@@ -993,3 +993,13 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Skipped on fb_dm dates inside 21 days: Dolan Concrete, Mann Construction, Cordes Heating, North Park Heating, Conner Cuts.
 - A place panel screen that reads the h1, phone, address, Website row, claim state and photo tab labels in one call can be kept in window.name and run with eval after each Maps search; 12 listings took three calls.
 - The ledger now covers nearly every page under 3 real photos. Until Facebook pages or galleries grow, or the 60-day window reopens the oldest entries in February, runs will find little.
+
+## 2026-12-27 mockup-enrichment: rebuilt 0, screened out 12
+- Nothing qualified. The 12 were the pages under 3 real photos, outside the ledger, whose last screen was oldest (September and October notes, or none).
+- has-site (4): Van't Hof Concrete (the Google listing now links vanthofconcrete.com), Midwest Home Improvements (homeimprovementseauclairewi.com, 715-894-1120, which is also the listing phone; the page carries 715-833-1120), Johnson Tree Care (johnsontreecarellc.com on the listing), Tree Cutters (treecutterscb.pro, live, same phone).
+- identity-unclear (6): Punelli Heating, Torkelson Plumbing (Maps returns Nelson Plumbing), Energy Management Network, J's Paint and Powerwash, Peaveys Painting (Facebook page still unavailable), J and J Tree Service (namesakes with 306 and 402 numbers).
+- no-photos (1): Poss Painting. Listing matches on phone, Street View only. The Facebook page "Poss Painting" (posspainting123) is a different painter with an 859 number.
+- dormant (1): Pikuza Electric, still Permanently closed on Google.
+- Skipped on fb_dm dates inside 21 days or a warm reply: Dolan Concrete, Mann Construction, Cordes Heating, North Park Heating, Conner Cuts.
+- 37 pages under 3 real photos remain outside the ledger. Every one already carries a December screening note or a closed or has-site flag. Chrome was visible (1920x1080).
+- A browser_batch holding only javascript_tool calls failed twice with "Couldn't determine which page this action targets". Chaining two or three searches inside one javascript_tool call works and stays under the timeout.
