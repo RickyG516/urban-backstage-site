@@ -11574,5 +11574,29 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-moondog-music-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100063717672614",
+  "note": "GET URBAN PROSPECT 2026-12-27 | record store | no site: no website on Google listing, moondogmusic.com is a parked for-sale domain (4.6, 346 reviews) | IG none | email none | HubSpot 382964897466",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-its-brittany-birch-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/ItsBrittanyBirch",
+  "note": "GET URBAN PROSPECT 2026-12-27 | massage therapist | bad site: Square booking page only, blank hero (5.0, 8 reviews); all listing photos show people or stock flyers, typographic page | IG none | email none | HubSpot 382613021394",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-eternal-glow-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-27 | day spa | bad site: Square booking page only, service menu throws an error, Google listing unclaimed (4.4, 13 reviews); no listing photos, typographic page | IG none | email none | HubSpot 382228036311",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -7726,5 +7726,29 @@
     "date": "2026-12-26",
     "site": "square booking only",
     "hubspot": 382227985082
+  },
+  "5635837041": {
+    "name": "Moondog Music",
+    "slug": "ia-moondog-music-dubuque",
+    "vertical": "record store",
+    "date": "2026-12-27",
+    "site": "no site",
+    "hubspot": 382964897466
+  },
+  "5635641242": {
+    "name": "It's Brittany Birch - Massage & Esthetics",
+    "slug": "ia-its-brittany-birch-dubuque",
+    "vertical": "massage therapist",
+    "date": "2026-12-27",
+    "site": "square booking only",
+    "hubspot": 382613021394
+  },
+  "5632581717": {
+    "name": "Eternal Glow",
+    "slug": "ia-eternal-glow-dubuque",
+    "vertical": "day spa",
+    "date": "2026-12-27",
+    "site": "square booking only",
+    "hubspot": 382228036311
   }
 }
