@@ -11598,5 +11598,37 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "tree-service-4-state-neosho-mo": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/profile.php?id=61574128875455",
+  "note": "REBUILD PITCH 2026-12-28 (nightly), GOLD. Current site: https://4statetreeservicejoplin.com. SOURCE: Facebook Ad Library, active ad seen 2026-12-28 (search 'tree service Missouri free estimate', ad links to Facebook); also in the prospect pool (Neosho). IDENTITY: their site, Facebook page and Google listing all (417) 389-5562. WHY REBUILD (seen 2026-12-28): home page says both 'since 2011' and 'over 35 years'; fonts fail to load because they point at an insecure staging host (paytonl26.sg-host.com); large empty gap under the hero with a tiny image; service graphics with text baked into the photos. WHAT IMPROVED: one-screen emergency headline with tap-to-call, their photos shown clean, services and reviews in plain text, phone layout. PHOTOS: 8 job photos and the logo from their own site (gallery and about pages); Google listing opened (cover is a street view), Facebook Photos tab holds only 3 items, not used. REVIEWS: 3 verbatim from their site's testimonials page (2 labelled there as Google). Google 5.0 from 6. Contact first name Robert from reviews, confirm. Their footer credits EMM Advertising, so they already pay an agency. DO NOT SAY the '35 years' figure.",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target"
+ },
+ "tree-service-kaufmans-jackson-mo": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/profile.php?id=61571133542438",
+  "note": "NIGHTLY 2026-12-28 build, GOLD. SOURCE: Facebook Ad Library, active ad seen 2026-12-28 ('tree service Missouri free estimate'). IDENTITY: Facebook page and Google listing both (573) 576-8679; page gives Jackson, MO 63755. No Website button on the listing, no website on the page, three domain spellings do not answer. PHOTOS: 8 owner photos from the Google listing gallery, all viewed; Facebook Photos tab viewed (same kind of work), not downloaded. LOGO: the emblem from their Facebook profile picture. REVIEWS: 3 Google, verbatim (5.0 from 11); Facebook 100% recommend (8). Owner first name Justin from a review, confirm. DO NOT SAY a founding year (none published).",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-ed-conlee-sons-concrete-elmwood": {
+  "channel": "phone",
+  "fb": "",
+  "note": "NIGHTLY 2026-12-28 build, GOLD. SOURCE: unopened no-website lead from the 12-25 Maps scan. IDENTITY: Google listing 'Ed Conlee Sons Concrete Inc', 16206 W May Rd, Elmwood, (309) 696-2010. No Website button; three domain spellings do not answer; Facebook page search: no matching page. PHOTOS: 6 job photos and the logo (says Since 1955) from the listing gallery, all 7 viewed. REVIEWS: 3 Google, verbatim (4.8 from 17). Ryan Conlee named in reviews, role not confirmed. Single-source identity (Google only).",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-lasher-concrete-machesney-park": {
+  "channel": "phone",
+  "fb": "",
+  "note": "NIGHTLY 2026-12-28 build, BRONZE (logo is a labelled placeholder). SOURCE: unopened no-website lead from the 12-25 Maps scan. IDENTITY: Google listing 'Lasher Concrete', 1414 Roosevelt Rd, Machesney Park, (815) 633-2951; the listing gallery shows a work truck lettered Lasher Concrete. No website on the listing; two domain spellings do not answer; Facebook page search: no matching page. PHOTOS: 6 of 8 listing photos (plow truck and one prep shot left out). The truck door sign is too blurry to use as a logo. REVIEWS: 3 Google, verbatim (4.9 from 7); one by a reviewer named Lasher left out. No owner name. Single-source identity (Google only).",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

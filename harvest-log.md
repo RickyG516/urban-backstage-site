@@ -1003,3 +1003,9 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Skipped on fb_dm dates inside 21 days or a warm reply: Dolan Concrete, Mann Construction, Cordes Heating, North Park Heating, Conner Cuts.
 - 37 pages under 3 real photos remain outside the ledger. Every one already carries a December screening note or a closed or has-site flag. Chrome was visible (1920x1080).
 - A browser_batch holding only javascript_tool calls failed twice with "Couldn't determine which page this action targets". Chaining two or three searches inside one javascript_tool call works and stays under the timeout.
+
+## 2026-12-28 nightly: enriched 0, built 4 (2 spec GOLD, 1 rebuild GOLD, 1 spec BRONZE)
+- Built tree-service-4-state-neosho-mo (rebuild pitch, photos from 4statetreeservicejoplin.com), tree-service-kaufmans-jackson-mo, il-ed-conlee-sons-concrete-elmwood, il-lasher-concrete-machesney-park. Missouri tree services use the tree-service- prefix so the link is public without a new Access rule.
+- Part 1: no never-screened BASE or PRIMED dial page left, nothing re-screened.
+- Screened and skipped: Stief's Tree Care (treeservicesstlouis.com, current), ArborWrx (Wix site, current), Ridgeline Land Management (ridgelinelm.com), Flannel Landworks (flannel-landworks.com, current; FB number differs from the listing), The Other Guys Construction (theotherguysconstructionil.com, new), Optimal Home Improvement (has site), Big Boys Landscape (bigboysllc.com, not opened), River Valley Floor Shield (rvifs.com), Concrete Creations of Wisconsin (has site), Old Cap Coatings (oldcapcoatings.com), Hyperion Construction (hyperionconstructionllc.com, not opened), JL Tree Service California MO (52% recommend, skipped), Lambright's Tree Service (listing has a Website button, not opened).
+- Chrome allowed one blob download, then silently blocked the rest. Google listing gallery URLs plus curl at =w1600-h1600-k-no worked from the desktop for every Maps photo.
