@@ -1018,3 +1018,12 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Loomis also has a new Facebook page (2 followers, logo and cover only, bio says "fill out a request on our website"). No job photos on it or on Google.
 - Skipped on fb_dm dates inside 21 days or a warm reply: Dolan Concrete, Mann Construction, Cordes Heating, North Park Heating, Conner Cuts. R and B Painting is declined and was left alone.
 - 20 pages under 3 real photos remain outside the ledger, all screened on 12-10 or later. A navigate plus one javascript_tool read per listing inside a single browser_batch works; 8 listings went through in one call.
+
+## 2026-12-29 nightly: enriched 0, built 3 (3 spec GOLD)
+- Built ia-cravattas-tree-service-clinton, ia-harts-tree-service-mccausland and ia-rick-hernandez-painting-marshalltown, all from leads logged by the 12-23 and 12-25 scans.
+- Source A first: "fencing Nebraska", "tree service Illinois free estimate", "concrete Indiana free estimate". Skipped LTS Tree Experts (current site, ltstreeexpert.com). Been Fencing LLC (Elm Creek NE, 308-627-2092, no site listed) is an unopened lead; ne- is not confirmed public.
+- Screened, not built: Estlund Contracting (no gallery), Lambright's Tree (has Website button), Specialty Paint (Street View only). Unopened leads with galleries: Family Roots Tree (641) 919-7307, Hanson's Tree Climbing (715) 586-4054, Mr. G's Painting (641) 691-1192.
+- **19 BASE pages still carried no screening note** (August and September builds); 12-24 onward said none were left. 7 screened tonight, none qualified. The other 12 are next.
+- **bigjimstreeservice.com is a parked lead-grab page** and Big Jim's Google listing still links it.
+- Pool: not worked (target met).
+- Gallery download: fetch each lh3 URL at =w1600-h1600-k-no in the Maps tab, join into one .bin with a JSON size header, one a[download] per page load. A helper stored in sessionStorage did not survive Maps navigation; define it in the same call.
