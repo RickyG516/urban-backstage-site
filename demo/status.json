@@ -557,7 +557,7 @@
  "ia-jeff-george-plumbing-burlington": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-05 (company 350587258617) | No-website VERIFIED 2026-10-05, unattended run, no browser: (1) BBB profile carries no Visit Website button; (2) domain-scoped WebSearch on jeffgeorgeplumbing.com, jeffgeorgeplumbingllc.com and georgeplumbing.com returned ZERO links; (3) plain WebSearch returned only unrelated Burlington VT/NC/Ontario plumbers and Roto-Rooter. CONFIDENCE HIGH. Owner Jeff W. George (BBB). Revenue proof: started 1/1/1997, 29 years in Burlington, A+ BBB rating. Alt phone (319) 572-1461. CALL WARNING: unresolved accreditation conflict (pool note said accredited 4/2026, 2026-10-05 BBB read says not accredited, A+ either way) and zero reviews found anywhere - do not open on a review-gap angle. Phone source: bbb.org/us/ia/burlington/profile/plumber/jeff-george-plumbing-0664-32058004. Generated assets only, 0 real photos. | ENRICHED 2026-12-09 PRIMED -> BRONZE (Claude in Chrome): Google listing 'Jeff George Plumbing', Plumber, (319) 752-8554 (matches the page), Burlington; 3.4 from 22 reviews, no website, no photos. Reviews now real, verbatim from Google: Amy Martin (a year ago), Donna Acord (8 years ago), Dale Alison (6 years ago). Logo and work-row photos remain labelled placeholders; swap-notice rewritten to say so. Facebook page search 'Jeff George Plumbing Burlington': no matching page. CALL WARNING: Google average is 3.4 with several 1-star reviews (slow drain fix, service fee complaints): do not open on his rating; the page shows no score. | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (319-752-8554, 3.4 from 22), no photos; no Facebook page found)",
+  "note": "in HubSpot 2026-10-05 (company 350587258617) | No-website VERIFIED 2026-10-05, unattended run, no browser: (1) BBB profile carries no Visit Website button; (2) domain-scoped WebSearch on jeffgeorgeplumbing.com, jeffgeorgeplumbingllc.com and georgeplumbing.com returned ZERO links; (3) plain WebSearch returned only unrelated Burlington VT/NC/Ontario plumbers and Roto-Rooter. CONFIDENCE HIGH. Owner Jeff W. George (BBB). Revenue proof: started 1/1/1997, 29 years in Burlington, A+ BBB rating. Alt phone (319) 572-1461. CALL WARNING: unresolved accreditation conflict (pool note said accredited 4/2026, 2026-10-05 BBB read says not accredited, A+ either way) and zero reviews found anywhere - do not open on a review-gap angle. Phone source: bbb.org/us/ia/burlington/profile/plumber/jeff-george-plumbing-0664-32058004. Generated assets only, 0 real photos. | ENRICHED 2026-12-09 PRIMED -> BRONZE (Claude in Chrome): Google listing 'Jeff George Plumbing', Plumber, (319) 752-8554 (matches the page), Burlington; 3.4 from 22 reviews, no website, no photos. Reviews now real, verbatim from Google: Amy Martin (a year ago), Donna Acord (8 years ago), Dale Alison (6 years ago). Logo and work-row photos remain labelled placeholders; swap-notice rewritten to say so. Facebook page search 'Jeff George Plumbing Burlington': no matching page. CALL WARNING: Google average is 3.4 with several 1-star reviews (slow drain fix, service fee complaints): do not open on his rating; the page shows no score. | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (319-752-8554, 3.4 from 22), no photos; no Facebook page found) | FB-SEARCH 2026-12-29: none",
   "photos": "none",
   "ready": true,
   "stage": "none",
@@ -592,7 +592,7 @@
   "enrich_level": "PRIMED",
   "enriched": "2026-09-29",
   "fb": "",
-  "note": "in HubSpot 2026-09-29 (company 349191961309) | No-website VERIFIED 2026-09-29, NO live browser on this unattended run, method was three tests: (1) live fetch of the full BBB profile HTML - a tel: link and a 'Write a Review' link are present and there is NO 'Visit Website' element anywhere on the page, absence confirmed directly; (2) plain WebSearch 'Keeling Tree Service Mason City Iowa Kevin Keeling' returned only aggregators - BBB, BuildZoom, Yelp, YellowPages, Homeyou, Manta, chamberofcommerce.com, 2findlocal, CMac - zero first-party domain; (3) domain-scoped WebSearch on keelingtreeservice.com and keelingtree.com returned no links for either. Confidence HIGH. | Owner Kevin Keeling, from BBB Business Management, corroborated by a Manta listing filed under his personal name at the same address and by a customer review naming 'Kevin and his crew'. | Revenue proof: 22 years trading (established 2004), ~3 staff per directories, 4.3 stars from 6 reviews, and a review describing a tree taken down in 3 hours in pouring rain, which evidences a rigging crew rather than one man with a chainsaw. | Phone (641) 424-1617 from the BBB profile, matched on chamberofcommerce.com, CMac and YellowPages. | No Facebook page found - PHONE ONLY. | CALL WARNINGS: Iowa contractor registration C126126 shows EXPIRED 02-15-2023 - Iowa tree work does not generally require one and the Yelp listing was updated July 2025, so this is probably a lapsed registration on a trading business, but it is NOT confirmed and must not be raised; namesakes at 4901 W State St Rockford IL and in Bristow OK, do not cite their history back to him; BBB 'Not Rated' means insufficient information, not a bad rating. | ENRICHMENT ATTEMPT 2026-09-29 - DROPPED: GBP 4.4/7 has no phone to match, is flagged 'This place may be closed', and one 5-star is from a 'Billy Keeling' (family). Not shippable. | 2026-12-10 screen: Google Maps 'Keeling Tree Service.', 19074 Nettle Ave, Mason City, unclaimed, flagged 'This place may be closed', no phone on the listing, 4.4 from 7 (one 'Never heard back' review), Street View only. Nothing harvestable; check the business is still trading before dialling. Still PRIMED. | 2026-12-28 enrichment screen (Maps): identity-unclear: listing has no phone to match, unclaimed, 4.4 from 7, no By owner photos.",
+  "note": "in HubSpot 2026-09-29 (company 349191961309) | No-website VERIFIED 2026-09-29, NO live browser on this unattended run, method was three tests: (1) live fetch of the full BBB profile HTML - a tel: link and a 'Write a Review' link are present and there is NO 'Visit Website' element anywhere on the page, absence confirmed directly; (2) plain WebSearch 'Keeling Tree Service Mason City Iowa Kevin Keeling' returned only aggregators - BBB, BuildZoom, Yelp, YellowPages, Homeyou, Manta, chamberofcommerce.com, 2findlocal, CMac - zero first-party domain; (3) domain-scoped WebSearch on keelingtreeservice.com and keelingtree.com returned no links for either. Confidence HIGH. | Owner Kevin Keeling, from BBB Business Management, corroborated by a Manta listing filed under his personal name at the same address and by a customer review naming 'Kevin and his crew'. | Revenue proof: 22 years trading (established 2004), ~3 staff per directories, 4.3 stars from 6 reviews, and a review describing a tree taken down in 3 hours in pouring rain, which evidences a rigging crew rather than one man with a chainsaw. | Phone (641) 424-1617 from the BBB profile, matched on chamberofcommerce.com, CMac and YellowPages. | No Facebook page found - PHONE ONLY. | CALL WARNINGS: Iowa contractor registration C126126 shows EXPIRED 02-15-2023 - Iowa tree work does not generally require one and the Yelp listing was updated July 2025, so this is probably a lapsed registration on a trading business, but it is NOT confirmed and must not be raised; namesakes at 4901 W State St Rockford IL and in Bristow OK, do not cite their history back to him; BBB 'Not Rated' means insufficient information, not a bad rating. | ENRICHMENT ATTEMPT 2026-09-29 - DROPPED: GBP 4.4/7 has no phone to match, is flagged 'This place may be closed', and one 5-star is from a 'Billy Keeling' (family). Not shippable. | 2026-12-10 screen: Google Maps 'Keeling Tree Service.', 19074 Nettle Ave, Mason City, unclaimed, flagged 'This place may be closed', no phone on the listing, 4.4 from 7 (one 'Never heard back' review), Street View only. Nothing harvestable; check the business is still trading before dialling. Still PRIMED. | 2026-12-28 enrichment screen (Maps): identity-unclear: listing has no phone to match, unclaimed, 4.4 from 7, no By owner photos. | FB-SEARCH 2026-12-29: none",
   "photos": "generated",
   "ready": true,
   "stage": "none"
@@ -649,8 +649,8 @@
  },
  "ia-loomis-plumbing-west-union": {
   "channel": "phone",
-  "fb": "",
-  "note": "in HubSpot 2026-10-03 (company 350183931579) | No-website VERIFIED 2026-10-03, search-based only - unattended run, NO BROWSER. (1) BBB profile has no Visit Website button. (2) Domain-scoped WebSearch across loomisplumbing.com / loomisplumbingandheating.com / loomisph.com / loomisplumbingheating.com returned ZERO links. (3) Extended WebSearch on name + city + owner surfaced only BBB, Nextdoor, BuildZoom, D&B, Birdeye, YellowPages, whodoyou, Manta, licensed.contractors and a Rheem dealer locator - no first-party domain. Confidence HIGH. OWNER: Bill (William) Loomis per BBB Business Management, corroborated on licensed.contractors. REVENUE PROOF: started 7/1/2002 (24 yrs); BBB ACCREDITED since 5/26/2008 with an A+ rating - 18 straight years of paid accreditation, which also proves the business is actively trading; D&B profile exists; 11-county NE Iowa service area off one shop; three trades under one roof (plumbing, HVAC, appliance). CALL WARNINGS: only 1 public review exists (Birdeye, 5 stars) so do NOT use a review-gap opener - lead with 24 years and the A+; ADDRESS CONFLICT, BBB/Birdeye say 211 S Vine St but licensed.contractors says 116 W Franklin St, so ask rather than assert; do not open with his military service or the Gene Perry purchase (public, but his story to tell). | 2026-10-12 - enrichment spare, not built: Google listing 'Loomis Plumbing & Heating' 211 S Vine St West Union (563) 422-5869 matches but has 0 reviews and only Street View; no FB page. HOOK: the listing's Website button opens loomisplumbing.com, a hosting company's default 'UNDER CONSTRUCTION' page - a dead placeholder site, still effectively no website. | 2026-12-10 screen (Claude in Chrome + curl): Google Maps 'Loomis Plumbing & Heating', 211 S Vine St, West Union IA, (563) 422-5869 = the page phone; unclaimed, no reviews, Street View only. The listing's Website button points to loomisplumbing.com, which serves a hosting company's default 'UNDER CONSTRUCTION ... Attention Webmaster: This is your current default homepage' page over http, and a certificate error over https. Still no real website: the spec pitch stands and this is the opener. Nothing harvestable; still PRIMED. | 2026-12-28 enrichment screen (Maps): has-site: loomisplumbing.com now serves a live multi-page site (was a host default page); listing (563) 422-5869 matches; new Facebook page has logo and cover only.",
+  "fb": "https://www.facebook.com/profile.php?id=61597195440911",
+  "note": "in HubSpot 2026-10-03 (company 350183931579) | No-website VERIFIED 2026-10-03, search-based only - unattended run, NO BROWSER. (1) BBB profile has no Visit Website button. (2) Domain-scoped WebSearch across loomisplumbing.com / loomisplumbingandheating.com / loomisph.com / loomisplumbingheating.com returned ZERO links. (3) Extended WebSearch on name + city + owner surfaced only BBB, Nextdoor, BuildZoom, D&B, Birdeye, YellowPages, whodoyou, Manta, licensed.contractors and a Rheem dealer locator - no first-party domain. Confidence HIGH. OWNER: Bill (William) Loomis per BBB Business Management, corroborated on licensed.contractors. REVENUE PROOF: started 7/1/2002 (24 yrs); BBB ACCREDITED since 5/26/2008 with an A+ rating - 18 straight years of paid accreditation, which also proves the business is actively trading; D&B profile exists; 11-county NE Iowa service area off one shop; three trades under one roof (plumbing, HVAC, appliance). CALL WARNINGS: only 1 public review exists (Birdeye, 5 stars) so do NOT use a review-gap opener - lead with 24 years and the A+; ADDRESS CONFLICT, BBB/Birdeye say 211 S Vine St but licensed.contractors says 116 W Franklin St, so ask rather than assert; do not open with his military service or the Gene Perry purchase (public, but his story to tell). | 2026-10-12 - enrichment spare, not built: Google listing 'Loomis Plumbing & Heating' 211 S Vine St West Union (563) 422-5869 matches but has 0 reviews and only Street View; no FB page. HOOK: the listing's Website button opens loomisplumbing.com, a hosting company's default 'UNDER CONSTRUCTION' page - a dead placeholder site, still effectively no website. | 2026-12-10 screen (Claude in Chrome + curl): Google Maps 'Loomis Plumbing & Heating', 211 S Vine St, West Union IA, (563) 422-5869 = the page phone; unclaimed, no reviews, Street View only. The listing's Website button points to loomisplumbing.com, which serves a hosting company's default 'UNDER CONSTRUCTION ... Attention Webmaster: This is your current default homepage' page over http, and a certificate error over https. Still no real website: the spec pitch stands and this is the opener. Nothing harvestable; still PRIMED. | 2026-12-28 enrichment screen (Maps): has-site: loomisplumbing.com now serves a live multi-page site (was a host default page); listing (563) 422-5869 matches; new Facebook page has logo and cover only. | FB-SEARCH 2026-12-29: matched, name, West Union and (563) 422-5869. FB-DM 2026-12-29: not staged, the page links loomisplumbing.com and it is a live, complete website today.",
   "photos": "generated",
   "ready": true,
   "stage": "none"
@@ -1052,7 +1052,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-09-29",
   "fb": "",
-  "note": "in HubSpot 2026-09-26 (company 348671975121) | No-website VERIFIED 2026-09-26 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) LIVE web_fetch of the full BBB profile HTML (bbb.org/us/ia/anamosa/profile/plumber/shaffer-plumbing-heating-0664-32031804): confirmed directly that no 'Visit Website' element and no Additional Websites field exists on the page. (2) Domain-scoped WebSearch across shafferplumbing.com / shafferplumbingheating.com / shafferplumbingandheating.com / shafferph.com: only hit was shafferplumbing.com, which is Ray A. Shaffer Inc of PENNSYLVANIA, merged into Carney Plumbing Heating & Cooling, 215 area code - not this business. (3) Plain WebSearch of name + city + owner at pool add time: zero first-party domain, only Nextdoor/Yahoo/Yelp/YP/Manta/BuildZoom/HvacHQ. CONTROL at add time: Affordable Heating & Cooling (same town) and Matula Masonry both DID render a Visit Website button, so the absence is real not a scrape artifact. Confidence HIGH. Owners Michael (Mike) and Nancy Shaffer per BBB Business Management; Nancy is the listed Principal AND Customer Contact. REVENUE PROOF: 45 years, started 6/1/1981, sole proprietorship, holds BOTH Iowa plumbing and Iowa mechanical licences, on the Iowa CIOWTS certified septic-installer roster, commercial shop address at 803 N Division Ct. CALL WARNINGS: BBB rating is 'Not Rated' (thin file, not negative) so do not cite a BBB rating; the PA namesake owns shafferplumbing.com and has been absorbed into another company - do not imply his name is gone unless he raises it. | ENRICHED 2026-09-29 - BRONZE: 3 verbatim Google reviews (Pattar E., Susan C., Tyler H.) + honest 4.4/18 badge (identity gate: name + Anamosa + (319) 462-2795 match GBP). GBP has NO photos (no owner uploads, no review photos). Logo = 'SP' monogram placeholder; FB is an auto-generated 'Unofficial Page' only. Gallery stays generated diagrams, disclosed in the swap notice. NOTE: listing carries two 1-star + one 2-star reviews about unreturned calls / late arrival / fees. | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (803 N Division St, 319-462-2795, 4.4 from 19, unclaimed), no photos of any kind; no Facebook page by the name)",
+  "note": "in HubSpot 2026-09-26 (company 348671975121) | No-website VERIFIED 2026-09-26 by the three-test method, search+fetch only - NO BROWSER on this unattended run. (1) LIVE web_fetch of the full BBB profile HTML (bbb.org/us/ia/anamosa/profile/plumber/shaffer-plumbing-heating-0664-32031804): confirmed directly that no 'Visit Website' element and no Additional Websites field exists on the page. (2) Domain-scoped WebSearch across shafferplumbing.com / shafferplumbingheating.com / shafferplumbingandheating.com / shafferph.com: only hit was shafferplumbing.com, which is Ray A. Shaffer Inc of PENNSYLVANIA, merged into Carney Plumbing Heating & Cooling, 215 area code - not this business. (3) Plain WebSearch of name + city + owner at pool add time: zero first-party domain, only Nextdoor/Yahoo/Yelp/YP/Manta/BuildZoom/HvacHQ. CONTROL at add time: Affordable Heating & Cooling (same town) and Matula Masonry both DID render a Visit Website button, so the absence is real not a scrape artifact. Confidence HIGH. Owners Michael (Mike) and Nancy Shaffer per BBB Business Management; Nancy is the listed Principal AND Customer Contact. REVENUE PROOF: 45 years, started 6/1/1981, sole proprietorship, holds BOTH Iowa plumbing and Iowa mechanical licences, on the Iowa CIOWTS certified septic-installer roster, commercial shop address at 803 N Division Ct. CALL WARNINGS: BBB rating is 'Not Rated' (thin file, not negative) so do not cite a BBB rating; the PA namesake owns shafferplumbing.com and has been absorbed into another company - do not imply his name is gone unless he raises it. | ENRICHED 2026-09-29 - BRONZE: 3 verbatim Google reviews (Pattar E., Susan C., Tyler H.) + honest 4.4/18 badge (identity gate: name + Anamosa + (319) 462-2795 match GBP). GBP has NO photos (no owner uploads, no review photos). Logo = 'SP' monogram placeholder; FB is an auto-generated 'Unofficial Page' only. Gallery stays generated diagrams, disclosed in the swap notice. NOTE: listing carries two 1-star + one 2-star reviews about unreturned calls / late arrival / fees. | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (803 N Division St, 319-462-2795, 4.4 from 19, unclaimed), no photos of any kind; no Facebook page by the name) | FB-SEARCH 2026-12-29: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -1104,7 +1104,7 @@
  "ia-tlc-tree-service-fort-dodge": {
   "channel": "phone",
   "fb": null,
-  "note": "in HubSpot 2026-10-02 (company 350133007060) | No-website VERIFIED 2026-10-02, NO live browser on this unattended run, three tests: (1) domain-scoped WebSearch(allowed_domains:[tlctreeserviceia.com, tlctreeservice.com]) returned ZERO links; (2) plain WebSearch on name+city+owner returned only BBB, YellowPages, a Yelp category page, FMCSA SAFER, truckingdatabase.com, treeserviceshq.com and Wikipedia -- no first-party domain; (3) the business's own published contact address is luketlctree@aol.com, an AOL address, which corroborates it. Confidence HIGH. arborprotreeservices.com in the results is a COMPETITOR, not them -- matters because TLC's FMCSA DBA is 'Arbor Services'. REVENUE PROOF, strongest of this batch: FMCSA SAFER USDOT 2115870 ACTIVE as of 09/30/2026, 8 POWER UNITS and 2 drivers, MCS-150 refiled 03/05/2026, cargo classes Construction and DEBRIS, 6 roadside inspections in 24 months, 0 crashes. Started 1/1/2005, 21 years. Legal entity TLC CONSTRUCTION & TREE SERVICE LLC. PHONE CONFLICT: (515) 955-8178 from truckingdatabase.com/companies/dot/2115870 is the local Iowa number and the primary; (409) 291-3307 appears on BOTH the BBB profile and the FMCSA snapshot but is a Texas area code and likely a stale filing. Try 515 first. DO NOT RAISE the FMCSA safety data: driver out-of-service rate is 50% (3 of 6) against a 6.67% national average. No Facebook page found -- phone only. | ENRICHMENT ATTEMPT 2026-10-09 - FLAG: Google shows 'Tlc Tree Service .' at 416 N 18th St Fort Dodge marked PERMANENTLY CLOSED (no phone on the listing to match). Confirm the business is still operating before dialing. | 2026-12-10 screen: Maps search returned namesakes in other states only (207 and 405 numbers); no Fort Dodge listing. Still PRIMED. | 2026-12-28 enrichment screen (Maps): dormant: Fort Dodge listing at 416 N 18th St is marked Permanently closed, no phone.",
+  "note": "in HubSpot 2026-10-02 (company 350133007060) | No-website VERIFIED 2026-10-02, NO live browser on this unattended run, three tests: (1) domain-scoped WebSearch(allowed_domains:[tlctreeserviceia.com, tlctreeservice.com]) returned ZERO links; (2) plain WebSearch on name+city+owner returned only BBB, YellowPages, a Yelp category page, FMCSA SAFER, truckingdatabase.com, treeserviceshq.com and Wikipedia -- no first-party domain; (3) the business's own published contact address is luketlctree@aol.com, an AOL address, which corroborates it. Confidence HIGH. arborprotreeservices.com in the results is a COMPETITOR, not them -- matters because TLC's FMCSA DBA is 'Arbor Services'. REVENUE PROOF, strongest of this batch: FMCSA SAFER USDOT 2115870 ACTIVE as of 09/30/2026, 8 POWER UNITS and 2 drivers, MCS-150 refiled 03/05/2026, cargo classes Construction and DEBRIS, 6 roadside inspections in 24 months, 0 crashes. Started 1/1/2005, 21 years. Legal entity TLC CONSTRUCTION & TREE SERVICE LLC. PHONE CONFLICT: (515) 955-8178 from truckingdatabase.com/companies/dot/2115870 is the local Iowa number and the primary; (409) 291-3307 appears on BOTH the BBB profile and the FMCSA snapshot but is a Texas area code and likely a stale filing. Try 515 first. DO NOT RAISE the FMCSA safety data: driver out-of-service rate is 50% (3 of 6) against a 6.67% national average. No Facebook page found -- phone only. | ENRICHMENT ATTEMPT 2026-10-09 - FLAG: Google shows 'Tlc Tree Service .' at 416 N 18th St Fort Dodge marked PERMANENTLY CLOSED (no phone on the listing to match). Confirm the business is still operating before dialing. | 2026-12-10 screen: Maps search returned namesakes in other states only (207 and 405 numbers); no Fort Dodge listing. Still PRIMED. | 2026-12-28 enrichment screen (Maps): dormant: Fort Dodge listing at 416 N 18th St is marked Permanently closed, no phone. | FB-SEARCH 2026-12-29: none, the only TLC Tree Service result is a Forest Lake, MN company.",
   "photos": 0,
   "ready": true,
   "stage": "none"
@@ -1532,7 +1532,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-06",
   "fb": "",
-  "note": "in HubSpot 2026-08-28 (company 342484306653) | contact 542394083005 Bob Miller | no-website VERIFIED live in Chrome 2026-08-28: grimmelectric.com is an unrelated Tooele UTAH electrician (801-979-7886), grimmbldg.com is unrelated Grimm Building Materials of Troy NY est 1879, grimmelectricinc.com and grimm-electric.com dead, BBB has no website | revenue: IBEW Local 34/NECA signatory, listed in 3 separate directory sections while ~30 of ~35 neighbours print a website, in business since 1981 | owner name single-sourced to aggregators + an ICC docket - confirm on the call | IL SOS and IDFPR are CAPTCHA-gated, corporate status unverified | DO NOT MENTION founder Milt Grimm died 24 Dec 2020 | ENRICHED 2026-10-06 BRONZE: identity gate passed on Google Maps (Grimm Electric Inc, 308 S Plum Ave, Morton IL, (309) 266-7012 = page phone; listing unclaimed, 'Add website'). REAL: 4.3 from 9 Google reviews, 3 quoted verbatim (Tonya E. ~2022 - names Bob, Ameren underground line, quote truncated by Maps limited view and cut with an ellipsis; Christopher F. ~2020 used them at both his businesses; Peggy D. ~2019). Two negatives exist (Kortney S. 1-star 2020 over a $100 minimum charge with no work done; Michael S. 3-star 2019 on parts mark-up) - not quoted, know them before the call. No photos on the listing (Street View only); no FB business page found (Google search returns only personal profiles + community-group threads). PLACEHOLDER: logo (GE monogram), two work tiles (motion.svg, texture.svg marked stock). | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (308 S Plum Ave, 309-266-7012, 4.3 from 9, unclaimed), Street View only; no Facebook page found)",
+  "note": "in HubSpot 2026-08-28 (company 342484306653) | contact 542394083005 Bob Miller | no-website VERIFIED live in Chrome 2026-08-28: grimmelectric.com is an unrelated Tooele UTAH electrician (801-979-7886), grimmbldg.com is unrelated Grimm Building Materials of Troy NY est 1879, grimmelectricinc.com and grimm-electric.com dead, BBB has no website | revenue: IBEW Local 34/NECA signatory, listed in 3 separate directory sections while ~30 of ~35 neighbours print a website, in business since 1981 | owner name single-sourced to aggregators + an ICC docket - confirm on the call | IL SOS and IDFPR are CAPTCHA-gated, corporate status unverified | DO NOT MENTION founder Milt Grimm died 24 Dec 2020 | ENRICHED 2026-10-06 BRONZE: identity gate passed on Google Maps (Grimm Electric Inc, 308 S Plum Ave, Morton IL, (309) 266-7012 = page phone; listing unclaimed, 'Add website'). REAL: 4.3 from 9 Google reviews, 3 quoted verbatim (Tonya E. ~2022 - names Bob, Ameren underground line, quote truncated by Maps limited view and cut with an ellipsis; Christopher F. ~2020 used them at both his businesses; Peggy D. ~2019). Two negatives exist (Kortney S. 1-star 2020 over a $100 minimum charge with no work done; Michael S. 3-star 2019 on parts mark-up) - not quoted, know them before the call. No photos on the listing (Street View only); no FB business page found (Google search returns only personal profiles + community-group threads). PLACEHOLDER: logo (GE monogram), two work tiles (motion.svg, texture.svg marked stock). | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (308 S Plum Ave, 309-266-7012, 4.3 from 9, unclaimed), Street View only; no Facebook page found) | FB-SEARCH 2026-12-29: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -2003,7 +2003,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-03",
   "fb": "",
-  "note": " | ENRICHED 2026-10-03 -> BRONZE. IDENTITY: Google listing 'Willis Electric Inc', 3205 E Rene Ave, Chillicothe, (309) 579-2926 = page; BBB profile (A+, accredited 7/1/2025) same address and phone, President Phyllis A Willis, owner Lou Ann Willis Harms, business started 10/25/1993 (page said 'since 1994' / '32 Years' - corrected to 1993). No-website: Google listing has no website, BBB has no Visit Website link. REAL: 3 verbatim Google review excerpts (C. S. 2020 names Don; a 2022 reviewer with only a username; Jennifer L. 2023), 4.3 from 10 - Maps limited view would not expand, quotes cut at the truncation point. PLACEHOLDER: logo (WE monogram - the only logo found is a 200x22 letterhead strip on BBB, red/green/blue wire W, too small to use), first and last work tiles. No business FB page (only mentions on community pages: Chillicothe Veterans Memorial lighting, IVC Tackle Cancer sponsor). Colours left on the pool palette. | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (3205 E Rene Ave, 309-579-2926, 4.3 from 10, unclaimed), Street View only; no Facebook page found)",
+  "note": " | ENRICHED 2026-10-03 -> BRONZE. IDENTITY: Google listing 'Willis Electric Inc', 3205 E Rene Ave, Chillicothe, (309) 579-2926 = page; BBB profile (A+, accredited 7/1/2025) same address and phone, President Phyllis A Willis, owner Lou Ann Willis Harms, business started 10/25/1993 (page said 'since 1994' / '32 Years' - corrected to 1993). No-website: Google listing has no website, BBB has no Visit Website link. REAL: 3 verbatim Google review excerpts (C. S. 2020 names Don; a 2022 reviewer with only a username; Jennifer L. 2023), 4.3 from 10 - Maps limited view would not expand, quotes cut at the truncation point. PLACEHOLDER: logo (WE monogram - the only logo found is a 200x22 letterhead strip on BBB, red/green/blue wire W, too small to use), first and last work tiles. No business FB page (only mentions on community pages: Chillicothe Veterans Memorial lighting, IVC Tackle Cancer sponsor). Colours left on the pool palette. | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (3205 E Rene Ave, 309-579-2926, 4.3 from 10, unclaimed), Street View only; no Facebook page found) | FB-SEARCH 2026-12-29: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -2621,7 +2621,7 @@
  "wi-wisconsin-concrete-restoration-boscobel": {
   "channel": "phone",
   "fb": "https://www.facebook.com/WCRNISM/",
-  "note": "in HubSpot 2026-09-23 (company 348086174432) | No-website VERIFIED 2026-09-23 by the two-test method plus a sister-business check, search-based only - no browser on this unattended run. (1) Plain WebSearch 'Wisconsin Concrete Restoration Boscobel silo repair Rick Howell' returned only BBB, Facebook, Yelp, Kompass and claimspages - zero first-party domain. (2) Domain-scoped WebSearch across wisconsinconcreterestoration.com / northeastsilo.com / wcrsilo.com / nesilo.com returned ZERO links. (3) A third search on the sister operation 'Northeast Silo Manufacturing' Boscobel also surfaced no owned domain, closing the loophole that the silo-manufacturing side might carry a site covering both. Only web presence is the shared Facebook page facebook.com/WCRNISM. Confidence HIGH. Owner Rick Howell per BBB Business Management. REVENUE PROOF: started 8/1991 - 35 years - Wisconsin corporation, BBB A+ accredited, runs two operations out of the yard at 611 Superior St (restoration plus Northeast Silo Manufacturing Co.), and ag-structure restoration is equipment-heavy staging-and-hoisting work, not a one-truck trade. CALL WARNINGS: Boscobel holds at least two other silo businesses - Midwest Silo Company of Boscobel WI Inc (505 E Prairie St) and MidWest Silo & Jetcrete LLC - so confirm 611 Superior St; and the Facebook page is shared between the two Howell businesses. | ENRICHMENT ATTEMPT 2026-09-24 - DROPPED at identity gate: FB page facebook.com/WCRNISM ('Wisconsin Concrete Restoration Co / Northeast Silo Manufacturing Co', Boscobel) lists (563) 419-4280 and jensonriley08@gmail.com, not (608) 375-4888 - phone does not match; 0 FB reviews. Stays BASE until the number is reconciled. | ENRICHMENT ATTEMPT 2026-09-29 - DROPPED at identity gate: FB page WCRNISM lists (563) 419-4280 (and a personal gmail), not (608) 375-4888; 0 FB reviews; no Google Business Profile. | REBUILT 2026-12-19 by mockup-enrichment: 7 real owner photos (Facebook page WCRNISM), wordmark, no reviews exist so a public-record block stands in, style-pack P41. IDENTITY RECONCILED: the page own truck-door photo reads W.C.R. 608-375-4888 beside N.E. IA. SILO 800-866-7327, so the Facebook page is this business even though its contact field lists (563) 419-4280. Services now match the truck lettering: Jetcrete silo relining, barnwall resurfacing, house basement resurfacing, commercial buildings. No Google listing found by name.",
+  "note": "in HubSpot 2026-09-23 (company 348086174432) | No-website VERIFIED 2026-09-23 by the two-test method plus a sister-business check, search-based only - no browser on this unattended run. (1) Plain WebSearch 'Wisconsin Concrete Restoration Boscobel silo repair Rick Howell' returned only BBB, Facebook, Yelp, Kompass and claimspages - zero first-party domain. (2) Domain-scoped WebSearch across wisconsinconcreterestoration.com / northeastsilo.com / wcrsilo.com / nesilo.com returned ZERO links. (3) A third search on the sister operation 'Northeast Silo Manufacturing' Boscobel also surfaced no owned domain, closing the loophole that the silo-manufacturing side might carry a site covering both. Only web presence is the shared Facebook page facebook.com/WCRNISM. Confidence HIGH. Owner Rick Howell per BBB Business Management. REVENUE PROOF: started 8/1991 - 35 years - Wisconsin corporation, BBB A+ accredited, runs two operations out of the yard at 611 Superior St (restoration plus Northeast Silo Manufacturing Co.), and ag-structure restoration is equipment-heavy staging-and-hoisting work, not a one-truck trade. CALL WARNINGS: Boscobel holds at least two other silo businesses - Midwest Silo Company of Boscobel WI Inc (505 E Prairie St) and MidWest Silo & Jetcrete LLC - so confirm 611 Superior St; and the Facebook page is shared between the two Howell businesses. | ENRICHMENT ATTEMPT 2026-09-24 - DROPPED at identity gate: FB page facebook.com/WCRNISM ('Wisconsin Concrete Restoration Co / Northeast Silo Manufacturing Co', Boscobel) lists (563) 419-4280 and jensonriley08@gmail.com, not (608) 375-4888 - phone does not match; 0 FB reviews. Stays BASE until the number is reconciled. | ENRICHMENT ATTEMPT 2026-09-29 - DROPPED at identity gate: FB page WCRNISM lists (563) 419-4280 (and a personal gmail), not (608) 375-4888; 0 FB reviews; no Google Business Profile. | REBUILT 2026-12-19 by mockup-enrichment: 7 real owner photos (Facebook page WCRNISM), wordmark, no reviews exist so a public-record block stands in, style-pack P41. IDENTITY RECONCILED: the page own truck-door photo reads W.C.R. 608-375-4888 beside N.E. IA. SILO 800-866-7327, so the Facebook page is this business even though its contact field lists (563) 419-4280. Services now match the truck lettering: Jetcrete silo relining, barnwall resurfacing, house basement resurfacing, commercial buildings. No Google listing found by name. | FB-DM 2026-12-29: not staged, the Facebook contact field still shows (563) 419-4280, not the (608) 375-4888 on the mockup; Ricky to decide.",
   "photos": "real",
   "ready": true,
   "stage": "none",
@@ -2687,7 +2687,7 @@
  "il-central-illinois-tree-service-east-peoria": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-23 (company 355409984247, contact 575460081346 David Knaak) | from prospect pool (strong, BBB) | NO-WEBSITE: BBB profile shows no Visit Website button (control profiles showed it), plain WebSearch 2026-10-22 found no first-party domain; Google Maps name+city search 2026-10-23 returned other tree firms (Central Arbor Tree Care etc.) and no matching listing for (309) 648-6460 | owners David L Knaak and Felicia D Gunn, sole prop, started 2014 (12 yrs) per BBB | 2026-10-23 BUILT PRIMED: nothing real harvested; placeholders labelled with .swap-notice | DO NOT SAY: reviews, crew size, equipment | 2026-10-23 Facebook page search 'Central Illinois Tree Service East Peoria' returned no matching page (Warrensburg Tree Service and Central Illinois Power Washing are different businesses); Google Maps found no matching listing | 2026-12-10 screen: Maps search returned other companies only (Central Arbor Tree Care, A Cut Above, Triple Tree Care); no listing by this name. Still PRIMED.",
+  "note": "in HubSpot 2026-10-23 (company 355409984247, contact 575460081346 David Knaak) | from prospect pool (strong, BBB) | NO-WEBSITE: BBB profile shows no Visit Website button (control profiles showed it), plain WebSearch 2026-10-22 found no first-party domain; Google Maps name+city search 2026-10-23 returned other tree firms (Central Arbor Tree Care etc.) and no matching listing for (309) 648-6460 | owners David L Knaak and Felicia D Gunn, sole prop, started 2014 (12 yrs) per BBB | 2026-10-23 BUILT PRIMED: nothing real harvested; placeholders labelled with .swap-notice | DO NOT SAY: reviews, crew size, equipment | 2026-10-23 Facebook page search 'Central Illinois Tree Service East Peoria' returned no matching page (Warrensburg Tree Service and Central Illinois Power Washing are different businesses); Google Maps found no matching listing | 2026-12-10 screen: Maps search returned other companies only (Central Arbor Tree Care, A Cut Above, Triple Tree Care); no listing by this name. Still PRIMED. | FB-SEARCH 2026-12-29: none",
   "photos": "generated",
   "ready": true,
   "stage": "none"
@@ -2719,7 +2719,7 @@
  "ia-southern-iowa-painting-ottumwa": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-28 (company 357237192386, contact 579376801483 placeholder, owner name unknown) | No-website VERIFIED 2026-10-28 in Chrome: Google Maps listing (Southern Iowa Painting, Painter, (641) 799-4220, shows 'Add website', no reviews, no photos); BBB and Manta list 313 Lynwood Ave Ottumwa IA 52501 with the same phone; Blue Book lists an alt phone (641) 684-5660 so the main line is unconfirmed. Plain search found no first-party domain. Identity gate: name, city and phone match across BBB, Manta and Google. PHOTO HARVEST: Google listing checked, zero photos; Facebook page search by name+city returned no results. Page is PRIMED: logo = initials placeholder, reviews = placeholder, work row = generated drawings, all disclosed by swap-notice. DO NOT SAY: reviews (none), owner name (unknown), years in business (unknown). | NIGHTLY 2026-11-03 SCREEN: Facebook page search by name+city again, no matching page; stays PRIMED, not enriched. | 2026-12-10 screen (Claude in Chrome): Google Maps 'Southern Iowa Painting', painter, (641) 799-4220 = the page phone; no reviews, no Website button, one owner photo: a stock-style painter graphic lettered 'Josh Chance, Owner 641-799-4220'. OWNER NAME: Josh Chance (from his own listing graphic). The graphic is not a job photo and was not used. Still PRIMED.",
+  "note": "in HubSpot 2026-10-28 (company 357237192386, contact 579376801483 placeholder, owner name unknown) | No-website VERIFIED 2026-10-28 in Chrome: Google Maps listing (Southern Iowa Painting, Painter, (641) 799-4220, shows 'Add website', no reviews, no photos); BBB and Manta list 313 Lynwood Ave Ottumwa IA 52501 with the same phone; Blue Book lists an alt phone (641) 684-5660 so the main line is unconfirmed. Plain search found no first-party domain. Identity gate: name, city and phone match across BBB, Manta and Google. PHOTO HARVEST: Google listing checked, zero photos; Facebook page search by name+city returned no results. Page is PRIMED: logo = initials placeholder, reviews = placeholder, work row = generated drawings, all disclosed by swap-notice. DO NOT SAY: reviews (none), owner name (unknown), years in business (unknown). | NIGHTLY 2026-11-03 SCREEN: Facebook page search by name+city again, no matching page; stays PRIMED, not enriched. | 2026-12-10 screen (Claude in Chrome): Google Maps 'Southern Iowa Painting', painter, (641) 799-4220 = the page phone; no reviews, no Website button, one owner photo: a stock-style painter graphic lettered 'Josh Chance, Owner 641-799-4220'. OWNER NAME: Josh Chance (from his own listing graphic). The graphic is not a job photo and was not used. Still PRIMED. | FB-SEARCH 2026-12-29: none",
   "photos": "generated",
   "ready": true,
   "stage": "none"
@@ -3026,7 +3026,8 @@
    "staged": "2026-12-28",
    "variant": "C",
    "prev_staged": "2026-12-24",
-   "prev_skipped": "2026-12-25"
+   "prev_skipped": "2026-12-25",
+   "sent": "2026-12-29"
   }
  },
  "ia-lackeys-tree-service-davenport": {
@@ -4877,7 +4878,9 @@
    "sent": "2026-12-17",
    "t2_staged": "2026-12-22",
    "t2_style": "specific-fact",
-   "t2_sent": "2026-12-22"
+   "t2_sent": "2026-12-22",
+   "t3_staged": "2026-12-29",
+   "t3_style": "specific-fact"
   }
  },
  "wi-funks-tree-services-platteville": {
@@ -4923,7 +4926,8 @@
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-22",
    "t3_staged": "2026-12-28",
-   "t3_style": "specific-fact"
+   "t3_style": "specific-fact",
+   "t3_skipped": "2026-12-29"
   }
  },
  "il-southern-illinois-advanced-landscaping-metropolis": {
@@ -5069,7 +5073,9 @@
    "t2_staged": "2026-12-22",
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-22",
-   "auto_reply_t2": "2026-12-22"
+   "auto_reply_t2": "2026-12-22",
+   "t3_staged": "2026-12-29",
+   "t3_style": "specific-fact"
   }
  },
  "wi-neta-treeworks-spooner": {
@@ -5392,7 +5398,9 @@
    "variant": "C",
    "sent": "2026-12-22",
    "manual": true,
-   "auto_reply": "2026-12-22"
+   "auto_reply": "2026-12-22",
+   "t2_staged": "2026-12-29",
+   "t2_style": "specific-fact"
   }
  },
  "il-bretts-lawn-care-quincy": {
@@ -5401,7 +5409,12 @@
   "note": "in HubSpot (company 381853264584, contact 626907744957 'Brett', both created 2026-12-21) | SOURCE: Google Maps no-website scan 'landscaping near Quincy IL' 2026-12-21. Built 2026-12-21 spec mockup, BRONZE. IDENTITY: Google listing 'Brett's Lawn Care', (217) 440-0574, Quincy IL, 5.0 from 9, no Website button; brettslawncare.com and brettslawncarequincy.com do not answer. REAL: 6 photos from the Google listing; 3 verbatim Google reviews (Braylynn H, Sarah Kamphaus, Noah Federoff). No logo, name shown as a wordmark. Facebook page search not run for this one. DO NOT SAY: licensed, insured, years in business, prices. | FB-SEARCH 2026-12-28: matched, name, Quincy and (217) 440-0574.",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2026-12-29",
+   "variant": "C",
+   "sent": "2026-12-29"
+  }
  },
  "ia-bryant-tree-service-mason-city": {
   "channel": "facebook_dm",
@@ -5416,7 +5429,8 @@
    "sent": "2026-12-22",
    "manual": true,
    "t2_staged": "2026-12-28",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-29"
   }
  },
  "il-cavemans-tree-service-oakwood": {
@@ -5432,7 +5446,8 @@
    "sent": "2026-12-22",
    "manual": true,
    "t2_staged": "2026-12-28",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-29"
   }
  },
  "ia-green-tree-care-polk-city": {
@@ -6683,7 +6698,8 @@
    "staged": "2026-12-28",
    "variant": "A",
    "prev_staged": "2026-12-24",
-   "prev_skipped": "2026-12-25"
+   "prev_skipped": "2026-12-25",
+   "sent": "2026-12-29"
   }
  },
  "il-snyders-trees-quad-cities": {
@@ -8088,9 +8104,11 @@
   "ready": true,
   "stage": "none",
   "fb_dm": {
-   "staged": "2026-12-25",
-   "variant": "C",
-   "skipped": "2026-12-28"
+   "variant": "A",
+   "prev_staged": "2026-12-25",
+   "prev_skipped": "2026-12-28",
+   "staged": "2026-12-29",
+   "sent": "2026-12-29"
   }
  },
  "ia-winkyi-painting-remodeling-urbandale": {
@@ -11630,7 +11648,8 @@
   "stage": "none",
   "fb_dm": {
    "staged": "2026-12-28",
-   "variant": "B"
+   "variant": "B",
+   "sent": "2026-12-29"
   }
  },
  "il-ed-conlee-sons-concrete-elmwood": {
@@ -11676,7 +11695,7 @@
  "ia-cravattas-tree-service-clinton": {
   "channel": "phone",
   "fb": "https://www.facebook.com/profile.php?id=61595180763952",
-  "note": "NIGHTLY 2026-12-29 build, GOLD. SOURCE: unused no-website lead from the 12-23 Maps scan (Ad Library searched first tonight, nothing built from it). IDENTITY: Google listing and Facebook page both (563) 593-4559; listing has no street address, Clinton is the area it was found under, confirm the town. No Website button; two domain spellings do not answer. PHOTOS: 10 of 30 By owner Google photos plus their logo from the same gallery, all viewed. Facebook page checked for phone, photos not downloaded. REVIEWS: 3 Google, verbatim (5.0 from 11). Chris and Nicole are named in reviews. 'Licensed and insured' is from their Facebook page.",
+  "note": "NIGHTLY 2026-12-29 build, GOLD. SOURCE: unused no-website lead from the 12-23 Maps scan (Ad Library searched first tonight, nothing built from it). IDENTITY: Google listing and Facebook page both (563) 593-4559; listing has no street address, Clinton is the area it was found under, confirm the town. No Website button; two domain spellings do not answer. PHOTOS: 10 of 30 By owner Google photos plus their logo from the same gallery, all viewed. Facebook page checked for phone, photos not downloaded. REVIEWS: 3 Google, verbatim (5.0 from 11). Chris and Nicole are named in reviews. 'Licensed and insured' is from their Facebook page. | FB-DM 2026-12-29: not staged, identity mismatch on city. The Facebook logo reads Albany, Illinois; the mockup says Clinton, IA. Confirm the town and fix the page.",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -11687,12 +11706,18 @@
   "note": "NIGHTLY 2026-12-29 build, GOLD. SOURCE: unused no-website lead from the 12-23 Maps scan. IDENTITY: Google listing (21249 Co Rd F33, Long Grove) and Facebook page (106 E Ives St, McCausland) both (563) 549-9074; truck door says McCausland IA. Page uses McCausland. No Website button; two domain spellings do not answer. Owner Nicholas Hart is printed on their business card in the gallery. PHOTOS: 9 job photos and the truck-door logo from the Google gallery (38 viewed; uploader not separated, gallery includes the owner's card and truck shots). Left out: a child in the truck cab and a CityCarton container. Facebook checked for phone, photos not downloaded. REVIEWS: 3 Google, verbatim (4.4 from 13; there is one 1-star about no bid, do not open on rating).",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2026-12-29",
+   "variant": "B",
+   "sent": "2026-12-29",
+   "auto_reply": "2026-12-29"
+  }
  },
  "ia-rick-hernandez-painting-marshalltown": {
   "channel": "phone",
   "fb": "",
-  "note": "NIGHTLY 2026-12-29 build, GOLD. SOURCE: unopened no-website lead from the 12-25 Marshalltown painter scan. IDENTITY: Google listing and their own gallery card both 1504 W Main St, (641) 753-9011 (card also gives cell 641-485-4278, not used on the page). No Website button; two domain spellings do not answer; Facebook page search: no matching page. PHOTOS: 9 job photos from the Google gallery plus the logo cropped from their 2025 Times-Republican Best of the Best thank-you card (18 viewed; uploader not separated). Left out: two posed portraits, a video frame, customer thank-you notes. Sanctuary photos: confirm with them which job it was before naming it. REVIEWS: 3 Google, verbatim including one typo (5.0 from 4).",
+  "note": "NIGHTLY 2026-12-29 build, GOLD. SOURCE: unopened no-website lead from the 12-25 Marshalltown painter scan. IDENTITY: Google listing and their own gallery card both 1504 W Main St, (641) 753-9011 (card also gives cell 641-485-4278, not used on the page). No Website button; two domain spellings do not answer; Facebook page search: no matching page. PHOTOS: 9 job photos from the Google gallery plus the logo cropped from their 2025 Times-Republican Best of the Best thank-you card (18 viewed; uploader not separated). Left out: two posed portraits, a video frame, customer thank-you notes. Sanctuary photos: confirm with them which job it was before naming it. REVIEWS: 3 Google, verbatim including one typo (5.0 from 4). | FB-SEARCH 2026-12-29: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
