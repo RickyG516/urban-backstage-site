@@ -11648,5 +11648,29 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-bryce-murphy-and-associates-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-28 | insurance agency | no site: no website on Google listing, American Family agency office (4.9, 74 reviews) | IG none | email none | HubSpot 382432657087",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-grand-tap-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=100057843092209",
+  "note": "GET URBAN PROSPECT 2026-12-28 | bar | bad site: Google listing website link is a Facebook profile only, no hours posted (4.8, 49 reviews) | IG none | email none | HubSpot 382614852332",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-theisen-bookkeeping-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-28 | tax preparation | no site: no website and no photos on Google listing (3.8, 34 reviews) | IG none | email none | HubSpot 382432657088",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
