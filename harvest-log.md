@@ -1009,3 +1009,12 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Part 1: no never-screened BASE or PRIMED dial page left, nothing re-screened.
 - Screened and skipped: Stief's Tree Care (treeservicesstlouis.com, current), ArborWrx (Wix site, current), Ridgeline Land Management (ridgelinelm.com), Flannel Landworks (flannel-landworks.com, current; FB number differs from the listing), The Other Guys Construction (theotherguysconstructionil.com, new), Optimal Home Improvement (has site), Big Boys Landscape (bigboysllc.com, not opened), River Valley Floor Shield (rvifs.com), Concrete Creations of Wisconsin (has site), Old Cap Coatings (oldcapcoatings.com), Hyperion Construction (hyperionconstructionllc.com, not opened), JL Tree Service California MO (52% recommend, skipped), Lambright's Tree Service (listing has a Website button, not opened).
 - Chrome allowed one blob download, then silently blocked the rest. Google listing gallery URLs plus curl at =w1600-h1600-k-no worked from the desktop for every Maps photo.
+
+## 2026-12-28 mockup-enrichment: rebuilt 0, screened out 12
+- Nothing qualified. The 12 were the pages under 3 real photos, outside the ledger, with the oldest or no dated screen.
+- has-site (4): Loomis Plumbing and Heating (loomisplumbing.com went from a host default page to a live multi-page site: services, rebates, brands, service area, about), Grind It Up (grinditupcedarrapids.com), Sisson Lawn and Landscape (sissonlawnandlandscape.com), Lewis Electric (lewis-electric.net on a North Sioux City SD listing with a 605 number).
+- dormant (3): Vogel Irrigation, Blondell Plumbing, TLC Tree Service. All three listings read Permanently closed.
+- identity-unclear (5): Woody's Heating (namesakes in other states), Sanders Lawn Care (no Dubuque listing), Greenway Pest, Granite City Termite, Keeling Tree Service (listing carries no phone; the "may be closed" flag is gone).
+- Loomis also has a new Facebook page (2 followers, logo and cover only, bio says "fill out a request on our website"). No job photos on it or on Google.
+- Skipped on fb_dm dates inside 21 days or a warm reply: Dolan Concrete, Mann Construction, Cordes Heating, North Park Heating, Conner Cuts. R and B Painting is declined and was left alone.
+- 20 pages under 3 real photos remain outside the ledger, all screened on 12-10 or later. A navigate plus one javascript_tool read per listing inside a single browser_batch works; 8 listings went through in one call.

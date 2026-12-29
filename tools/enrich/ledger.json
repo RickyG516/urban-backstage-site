@@ -898,5 +898,65 @@
   "date": "2026-12-27",
   "result": "identity-unclear",
   "note": "no Dubuque listing; Maps returns namesakes with 306 and 402 numbers"
+ },
+ "ia-grind-it-up-cedar-rapids": {
+  "date": "2026-12-28",
+  "result": "has-site",
+  "note": "grinditupcedarrapids.com still linked on the listing; (319) 431-7033 matches, 5.0 from 117"
+ },
+ "ia-lewis-electric-sioux-city": {
+  "date": "2026-12-28",
+  "result": "has-site",
+  "note": "listing is North Sioux City SD, (605) 242-5015, links lewis-electric.net; page phone (712) 252-2785 differs"
+ },
+ "ia-vogel-irrigation-waterloo": {
+  "date": "2026-12-28",
+  "result": "dormant",
+  "note": "listing (319) 287-6182 matches and is marked Permanently closed"
+ },
+ "il-blondell-plumbing-moline": {
+  "date": "2026-12-28",
+  "result": "dormant",
+  "note": "listing is marked Permanently closed, no phone"
+ },
+ "ia-woodys-heating-air-west-branch": {
+  "date": "2026-12-28",
+  "result": "identity-unclear",
+  "note": "Maps returns namesakes in other states only, no West Branch listing"
+ },
+ "sanders-lawn-care-dubuque": {
+  "date": "2026-12-28",
+  "result": "identity-unclear",
+  "note": "no Dubuque listing by the name; Maps offers an Alabama namesake and other Dubuque lawn companies"
+ },
+ "il-sisson-lawn-landscaping-sterling": {
+  "date": "2026-12-28",
+  "result": "has-site",
+  "note": "sissonlawnandlandscape.com linked on the listing; (815) 626-7989 matches, 4.5 from 28"
+ },
+ "wi-greenway-pest-fredonia": {
+  "date": "2026-12-28",
+  "result": "identity-unclear",
+  "note": "no Fredonia listing; Maps offers Greenway namesakes in other states"
+ },
+ "il-granite-city-termite-pest": {
+  "date": "2026-12-28",
+  "result": "identity-unclear",
+  "note": "no listing by the name; Gateway, Madison County, Crist and Swat are different businesses"
+ },
+ "ia-loomis-plumbing-west-union": {
+  "date": "2026-12-28",
+  "result": "has-site",
+  "note": "loomisplumbing.com now serves a live multi-page site (was a host default page); listing (563) 422-5869 matches; new Facebook page has logo and cover only"
+ },
+ "ia-keeling-tree-service-mason-city": {
+  "date": "2026-12-28",
+  "result": "identity-unclear",
+  "note": "listing has no phone to match, unclaimed, 4.4 from 7, no By owner photos"
+ },
+ "ia-tlc-tree-service-fort-dodge": {
+  "date": "2026-12-28",
+  "result": "dormant",
+  "note": "Fort Dodge listing at 416 N 18th St is marked Permanently closed, no phone"
  }
 }
