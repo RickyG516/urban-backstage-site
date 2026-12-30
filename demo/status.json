@@ -12170,5 +12170,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mo-kens-fast-lube-mexico": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | oil change and auto service | no site: Google listing has no website (4.7, 133 reviews) | IG none | email none | HubSpot 383559414496",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-spoons-bakery-and-mini-golf-mexico": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/people/Oasis-Golf-Games/61557026451026/",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bakery | bad site: Facebook page only, listed as Oasis Golf and Games, no hours on Google (4.9, 18 reviews) | IG none | email none | HubSpot 383438549742",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-sugar-nails-fulton": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=61569132465398",
+  "note": "GET URBAN PROSPECT 2026-12-30 | nail salon | bad site: Facebook profile only, shares space with Florida Nails per reviews (5.0, 28 reviews) | IG none | email none | HubSpot 383560135365",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-horns-sudz-n-style-grooming-and-boarding-fulton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | pet groomer | no site: Google listing has no website (5.0, 16 reviews) | IG none | email none | HubSpot 383666357968",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-beautifully-grimm-tattoos-fulton": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | tattoo shop | bad site: free Square builder subdomain beautifully-grimm-tattoos.square.site (4.9, 47 reviews) | IG none | email none | HubSpot 383560135366",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

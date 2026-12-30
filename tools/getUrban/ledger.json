@@ -8182,5 +8182,45 @@
     "date": "2026-12-30",
     "site": "link-in-bio page only",
     "hubspot": 383667073783
+  },
+  "5735810005": {
+    "name": "Ken's Fast Lube LLC",
+    "slug": "mo-kens-fast-lube-mexico",
+    "vertical": "oil change and auto service",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383559414496
+  },
+  "5735911016": {
+    "name": "Spoons Bakery and Mini Golf",
+    "slug": "mo-spoons-bakery-and-mini-golf-mexico",
+    "vertical": "bakery",
+    "date": "2026-12-30",
+    "site": "facebook only",
+    "hubspot": 383438549742
+  },
+  "5736738091": {
+    "name": "Sugar Nails",
+    "slug": "mo-sugar-nails-fulton",
+    "vertical": "nail salon",
+    "date": "2026-12-30",
+    "site": "facebook only",
+    "hubspot": 383560135365
+  },
+  "5735445950": {
+    "name": "Horns Sudz n Style Grooming and Boarding",
+    "slug": "mo-horns-sudz-n-style-grooming-and-boarding-fulton",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383666357968
+  },
+  "5733105240": {
+    "name": "Beautifully Grimm Tattoos",
+    "slug": "mo-beautifully-grimm-tattoos-fulton",
+    "vertical": "tattoo shop",
+    "date": "2026-12-30",
+    "site": "free builder subdomain",
+    "hubspot": 383560135366
   }
 }
