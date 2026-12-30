@@ -12041,5 +12041,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mn-chuck-and-jims-barber-shop-austin": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | barber | no site: no website on Google listing (4.8, 51 reviews), animated no-photo page | IG none | email none | HubSpot 383353428685",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-mapleview-lounge-and-bottle-shop-austin": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar | no site: no website on Google listing (4.6, 210 reviews) | IG none | email none | HubSpot 383354148569",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-grinders-deli-austin": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | deli | no site: no website on Google listing (4.8, 206 reviews) | IG none | email none | HubSpot 383514900183",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-furever-friends-pet-salon-rochester": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | pet groomer | no site: no website on Google listing (5.0, 26 reviews), one listing photo plus animated strip | IG none | email none | HubSpot 383353428686",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-boujee-bagels-and-coffee-co-austin": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=61556498955169",
+  "note": "GET URBAN PROSPECT 2026-12-30 | cafe | bad site: Facebook profile plus SpotOn ordering page only (4.6, 123 reviews) | IG none | email none | HubSpot 383355587263",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

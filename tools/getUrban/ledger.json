@@ -8070,5 +8070,45 @@
     "date": "2026-12-30",
     "site": "no site",
     "hubspot": 383124137721
+  },
+  "5074339875": {
+    "name": "Chuck & Jim's Barber Shop",
+    "slug": "mn-chuck-and-jims-barber-shop-austin",
+    "vertical": "barber",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383353428685
+  },
+  "5074374024": {
+    "name": "Mapleview Lounge & Bottle Shop",
+    "slug": "mn-mapleview-lounge-and-bottle-shop-austin",
+    "vertical": "bar",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383354148569
+  },
+  "5075099098": {
+    "name": "Grinder's Deli",
+    "slug": "mn-grinders-deli-austin",
+    "vertical": "deli",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383514900183
+  },
+  "5078842086": {
+    "name": "FurEver Friends Pet Salon",
+    "slug": "mn-furever-friends-pet-salon-rochester",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383353428686
+  },
+  "5075720075": {
+    "name": "Boujee Bagels and Coffee Co",
+    "slug": "mn-boujee-bagels-and-coffee-co-austin",
+    "vertical": "cafe",
+    "date": "2026-12-30",
+    "site": "facebook only",
+    "hubspot": 383355587263
   }
 }
