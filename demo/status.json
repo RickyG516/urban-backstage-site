@@ -11961,5 +11961,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "wi-alternative-automotive-repair-oshkosh": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | auto repair | no site: no website on Google listing, offers towing (4.9, 25 reviews) | IG none | email none | HubSpot 383262685940",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-the-merry-groomer-pet-salon-janesville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | pet groomer | no site: no website on Google listing (4.8, 40 reviews) | IG none | email none | HubSpot 382613459687",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-hip-hop-stylez-beloit": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | barber | bad site: Booksy booking page only, hiphopstylez.booksy.com (4.5, 94 reviews) | IG none | email none | HubSpot 383331137227",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-naylors-automotive-oconomowoc": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | auto repair | no site: no website on Google listing, no listing photos (4.8, 21 reviews) | IG none | email none | HubSpot 383331133123",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-vip-barbershop-rockton": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1J9Lx2oEqu/",
+  "note": "GET URBAN PROSPECT 2026-12-30 | barber | bad site: Facebook page only (4.8, 59 reviews) | IG none | email none | HubSpot 383331137229",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

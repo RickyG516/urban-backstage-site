@@ -7990,5 +7990,45 @@
     "date": "2026-12-30",
     "site": "no site",
     "hubspot": 382615579330
+  },
+  "9203795102": {
+    "name": "Alternative Automotive Repair",
+    "slug": "wi-alternative-automotive-repair-oshkosh",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383262685940
+  },
+  "6083145556": {
+    "name": "The Merry Groomer Pet Salon",
+    "slug": "wi-the-merry-groomer-pet-salon-janesville",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 382613459687
+  },
+  "6083652365": {
+    "name": "Hip Hop Stylez",
+    "slug": "wi-hip-hop-stylez-beloit",
+    "vertical": "barber",
+    "date": "2026-12-30",
+    "site": "bad site: Booksy booking page only",
+    "hubspot": 383331137227
+  },
+  "2627195125": {
+    "name": "Naylor's Automotive",
+    "slug": "wi-naylors-automotive-oconomowoc",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383331133123
+  },
+  "7792389233": {
+    "name": "VIP Barbershop",
+    "slug": "il-vip-barbershop-rockton",
+    "vertical": "barber",
+    "date": "2026-12-30",
+    "site": "bad site: Facebook page only",
+    "hubspot": 383331137229
   }
 }
