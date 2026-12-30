@@ -7950,5 +7950,45 @@
     "date": "2026-12-30",
     "site": "no site",
     "hubspot": 382615564025
+  },
+  "5073843787": {
+    "name": "The Groomery LLC",
+    "slug": "mn-the-groomery-faribault",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 382615579327
+  },
+  "5078618835": {
+    "name": "EL Choco Panaderia Y Pasteleria La Estrella",
+    "slug": "mn-el-choco-panaderia-y-pasteleria-la-estrella-faribault",
+    "vertical": "bakery",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383262653134
+  },
+  "9205722223": {
+    "name": "Bark Avenue",
+    "slug": "wi-bark-avenue-appleton",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383124109031
+  },
+  "5074130124": {
+    "name": "Revive Salon Studio",
+    "slug": "mn-revive-salon-studio-owatonna",
+    "vertical": "hair salon",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 382615579329
+  },
+  "9207883773": {
+    "name": "Kimberly Service",
+    "slug": "wi-kimberly-service-kimberly",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 382615579330
   }
 }
