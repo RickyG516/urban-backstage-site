@@ -3347,7 +3347,7 @@
  "ia-head-shed-salon-dyersville": {
   "channel": "FB",
   "fb": "https://www.facebook.com/Amanda.Pudge.Verla.Jill.Doris.Kayla",
-  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376028025568",
+  "note": "GET URBAN PROSPECT 2026-12-02 | salons/barbers | no site: no website on Google listing | IG none | email none | HubSpot 376028025568 | NIGHTLY 2026-12-30 SCREEN: Google listing matches on phone; gallery did not yield any photos (Street View).",
   "stage": "none",
   "photos": "generated",
   "ready": false
@@ -3387,9 +3387,9 @@
  "ia-bluff-street-time-shop-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/BluffStreetTimeShop",
-  "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | no site: no website on Google listing | IG none | email none | HubSpot 376016815838",
+  "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | no site: no website on Google listing | IG none | email none | HubSpot 376016815838 | NIGHTLY 2026-12-30 ENRICH, GOLD. IDENTITY: Google listing 411 Bluff St, (563) 845-0786, same number on their Facebook page. PHOTOS: from the Google listing (bench, porch, two crops from 360 interior views; uploader not separated, confirm they are happy with them); logo cropped from their street sign. Funicular and street photos left out. REVIEWS: 3 Google, verbatim (4.7 from 31). Owner is Mark in reviews.",
   "stage": "none",
-  "photos": "generated",
+  "photos": "real",
   "ready": false
  },
  "ia-lux-nails-dubuque": {
@@ -3403,7 +3403,7 @@
  "ia-kobusch-chiropractic-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/kobusch.chiropractic",
-  "note": "GET URBAN PROSPECT 2026-12-02 | chiropractors/wellness | no site: no website, listing only links a Standard Process supplement storefront | IG none | email none | HubSpot 376028025561",
+  "note": "GET URBAN PROSPECT 2026-12-02 | chiropractors/wellness | no site: no website, listing only links a Standard Process supplement storefront | IG none | email none | HubSpot 376028025561 | NIGHTLY 2026-12-30 SCREEN: Google listing matches on phone; gallery is Street View only.",
   "stage": "none",
   "photos": "generated",
   "ready": false
@@ -3411,9 +3411,9 @@
  "ia-reality-check-piercings-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/realitycheckdbq",
-  "note": "GET URBAN PROSPECT 2026-12-02 | tattoo shops | no site: no website and no hours on Google listing | IG none | email none | HubSpot 376018245362",
+  "note": "GET URBAN PROSPECT 2026-12-02 | tattoo shops | no site: no website and no hours on Google listing | IG none | email none | HubSpot 376018245362 | NIGHTLY 2026-12-30 ENRICH, BRONZE. IDENTITY: Google listing 1076 University Ave, (563) 690-8323, same as the page. PHOTOS: 10 of 26 Google gallery images (ear close-ups and jewelry trays; faces and a child left out). No logo seen. REVIEWS: 3 Google, verbatim (4.8 from 56).",
   "stage": "none",
-  "photos": "generated",
+  "photos": "real",
   "ready": false
  },
  "ia-benson-tattoo-dubuque": {
@@ -4029,7 +4029,7 @@
  "ia-tonys-jewelry-loan-dubuque": {
   "channel": "FB",
   "fb": "https://www.facebook.com/profile.php?id=100057457569683",
-  "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | bad site: listing site tonysjewelryloan.yolasite.com (free Yola builder) shows a browser error page | IG none | email none | HubSpot 376516204225",
+  "note": "GET URBAN PROSPECT 2026-12-02 | jewelry stores | bad site: listing site tonysjewelryloan.yolasite.com (free Yola builder) shows a browser error page | IG none | email none | HubSpot 376516204225 | NIGHTLY 2026-12-30 SCREEN: Google listing matches on (563) 557-2320 but the gallery is Street View only; Facebook photos not harvested tonight.",
   "stage": "none",
   "photos": "generated",
   "ready": false
@@ -4069,7 +4069,7 @@
  "ia-down-home-decor-dyersville": {
   "channel": "email",
   "fb": "https://www.facebook.com/DownHomeDecorDyersville",
-  "note": "GET URBAN PROSPECT 2026-12-02 | home decor store | no site: no website on Google listing | IG none | email downhomedecor17@gmail.com | HubSpot 376515498691",
+  "note": "GET URBAN PROSPECT 2026-12-02 | home decor store | no site: no website on Google listing | IG none | email downhomedecor17@gmail.com | HubSpot 376515498691 | NIGHTLY 2026-12-30 SCREEN: Google listing (563) 875-6482, Street View only; Facebook page shows a different number, (563) 590-5664. Confirm the number before pitching.",
   "stage": "none",
   "photos": "generated",
   "ready": false
@@ -11774,6 +11774,30 @@
   "channel": "facebook",
   "fb": "https://www.facebook.com/profile.php?id=61563527134688",
   "note": "GET URBAN PROSPECT 2026-12-29 | liquor store | bad site: Facebook-only link on Google listing (4.6, 16 reviews) | IG none | email none | HubSpot 382613343961",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-family-roots-tree-douds": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/profile.php?id=100084778314871",
+  "note": "NIGHTLY 2026-12-30 build, GOLD. SOURCE: unused no-website lead from the 12-23 Maps scan. IDENTITY: Google listing (641) 919-7307; Facebook page and its logo carry the same number and 13044 Dewberry Ave, Douds; Yelp and ChamberofCommerce agree. No Website button. PHOTOS: 7 Google photos (all viewed) plus their Facebook profile logo (captured at screen size). REVIEWS: 3 Google, verbatim (5.0 from 12). Owner goes by DA Carter in reviews. Do not claim they are licensed or insured: not seen.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-hansons-tree-climbing-onalaska": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/hansonstree",
+  "note": "NIGHTLY 2026-12-30 build, BRONZE. SOURCE: unused no-website lead from the 12-25 scan. IDENTITY: Google listing (715) 586-4054; BestProsInTown shows that number at 3501 WI-35, Onalaska, the same address as their Facebook page. Facebook shows a DIFFERENT number, (715) 200-1962: confirm which one they answer. No Website button. PHOTOS: 13 of 40 Google photos, all viewed. Nothing taken from Facebook. REVIEWS: 3 Google, verbatim. LOGO is a labelled placeholder. 'Fully insured/free estimates' is from their Facebook intro. First name Brandon is from reviews.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-mr-gs-painting-marshalltown": {
+  "channel": "phone",
+  "fb": "",
+  "note": "NIGHTLY 2026-12-30 build, GOLD. SOURCE: unused no-website lead from the 12-25 Marshalltown painter scan. IDENTITY: Google listing 406 N 17th St, (641) 691-1192; their truck in the gallery carries the Mr. G's Painting decal. 'Mister G - The Painter' (857 number) is a different business. No Website button; Facebook page search: no matching page. PHOTOS: 7 of 10 Google photos, all viewed; logo cropped from the truck decal (low resolution, ask for the file). REVIEWS: 3 Google, verbatim (4.8 from 5). Owner name Mike is from a review.",
   "photos": "real",
   "ready": true,
   "stage": "none"

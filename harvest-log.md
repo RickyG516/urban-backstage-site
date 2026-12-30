@@ -1035,3 +1035,11 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **Facebook was signed out in Chrome on the desktop.** facebook.com showed the login form and every page search came back as a bare "Not Found". Six listings that match on phone but have no Google gallery were NOT written to the ledger, so the next run with Facebook signed in screens them properly: Badgerland Bat Removal, Knock Out Property Services, Perfect Paradise Landscaping (still one 480x300 photo), Nass Electric, Tobin Bros (unclaimed), A-1 Pest Control (unclaimed).
 - A bare "Not Found" on facebook.com/search/pages means signed out, not zero results. Check facebook.com for the login form before trusting an empty search.
 - Skipped on fb_dm dates inside 21 days or a warm reply: Cordes Heating, Mann Construction, North Park Heating, Conner Cuts.
+
+## 2026-12-30 nightly: enriched 2, built 3
+- Built ia-family-roots-tree-douds (GOLD), wi-hansons-tree-climbing-onalaska (BRONZE) and ia-mr-gs-painting-marshalltown (GOLD) from leads logged by the 12-23 and 12-25 scans. Enriched ia-bluff-street-time-shop-dubuque (GOLD) and ia-reality-check-piercings-dubuque (BRONZE).
+- Ad Library, the prospect pool, Source 2 and Source 3 were not worked (build target met from the lead list).
+- Screened, nothing usable: Tony's Jewelry, Down Home Decor, Head Shed, Kobusch (Street View only on Google).
+- Hanson's: Google (715) 586-4054, Facebook (715) 200-1962, same street address. Built from Google assets only.
+- Chrome allows one a[download] per page load on google.com/maps; a second download from facebook.com was silently blocked. A zoomed screenshot with save_to_disk recovered a profile logo.
+- Unopened leads still left from earlier scans: Lambright's aside, Absolute Stump (309) 643-2772, Gray's Lawn (309) 371-6087, Pro Tree Service (618) 927-5526, Stew's Lawn (319) 753-1985, McCabe Tree (319) 753-5905, Perez Tree (641) 980-0692, A-1 Bowers and Carlson Tree (Danville IL), Been Fencing (NE, not public prefix).
