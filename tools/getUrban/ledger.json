@@ -7910,5 +7910,45 @@
     "date": "2026-12-30",
     "site": "facebook only",
     "hubspot": 383124095690
+  },
+  "9202664715": {
+    "name": "Tidy Pups Dog Grooming",
+    "slug": "wi-tidy-pups-dog-grooming-appleton",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 382615559926
+  },
+  "9203787882": {
+    "name": "1st Choice Automotive LLC",
+    "slug": "wi-1st-choice-automotive-appleton",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 382615564023
+  },
+  "9209218636": {
+    "name": "Central Barber",
+    "slug": "wi-central-barber-fond-du-lac",
+    "vertical": "barber",
+    "date": "2026-12-30",
+    "site": "bad site",
+    "hubspot": 382615564024
+  },
+  "9209079503": {
+    "name": "C & R Automotive",
+    "slug": "wi-c-and-r-automotive-fond-du-lac",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383262647027
+  },
+  "9209335500": {
+    "name": "INKognito Tattoos",
+    "slug": "wi-inkognito-tattoos-fond-du-lac",
+    "vertical": "tattoo shop",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 382615564025
   }
 }
