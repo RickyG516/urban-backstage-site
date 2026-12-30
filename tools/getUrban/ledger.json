@@ -8142,5 +8142,45 @@
     "date": "2026-12-30",
     "site": "facebook only",
     "hubspot": 383437095610
+  },
+  "6608332886": {
+    "name": "Big R Automotive Repair",
+    "slug": "mo-big-r-automotive-repair-moberly",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383559410396
+  },
+  "6602632500": {
+    "name": "Paparazzi",
+    "slug": "mo-paparazzi-moberly",
+    "vertical": "hair salon",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383666352861
+  },
+  "6603725018": {
+    "name": "Knot as it Seems Flowers and Gifts",
+    "slug": "mo-knot-as-it-seems-flowers-and-gifts-moberly",
+    "vertical": "florist",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383666352862
+  },
+  "6602639610": {
+    "name": "Lula's Tavern",
+    "slug": "mo-lulas-tavern-moberly",
+    "vertical": "bar and grill",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383666352863
+  },
+  "6602771950": {
+    "name": "Sweet B's Sweet Shop",
+    "slug": "mo-sweet-bs-sweet-shop-moberly",
+    "vertical": "bakery",
+    "date": "2026-12-30",
+    "site": "link-in-bio page only",
+    "hubspot": 383667073783
   }
 }
