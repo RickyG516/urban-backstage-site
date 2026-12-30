@@ -1027,3 +1027,11 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **bigjimstreeservice.com is a parked lead-grab page** and Big Jim's Google listing still links it.
 - Pool: not worked (target met).
 - Gallery download: fetch each lh3 URL at =w1600-h1600-k-no in the Maps tab, join into one .bin with a JSON size header, one a[download] per page load. A helper stored in sessionStorage did not survive Maps navigation; define it in the same call.
+
+## 2026-12-29 mockup-enrichment: rebuilt 0, screened out 6 (6 more left open)
+- Nothing qualified. 12 pages under 3 real photos were looked at on Google Maps, the ones outside the ledger with the oldest screens.
+- no-photos (3): Southern Iowa Painting (one lettered graphic), Cristal Electric (unclaimed, Street View only), D and L Excavating (the same two building photos). Each had a Facebook search by the nightly task inside the last week that found no page.
+- identity-unclear (3): Central Illinois Tree Service (Maps offers Central Illinois tree llc in Petersburg, 217-381-3394), Precision Tree Service (namesakes, none with the page phone), Superior Flooring and Renovations (namesakes with their own sites).
+- **Facebook was signed out in Chrome on the desktop.** facebook.com showed the login form and every page search came back as a bare "Not Found". Six listings that match on phone but have no Google gallery were NOT written to the ledger, so the next run with Facebook signed in screens them properly: Badgerland Bat Removal, Knock Out Property Services, Perfect Paradise Landscaping (still one 480x300 photo), Nass Electric, Tobin Bros (unclaimed), A-1 Pest Control (unclaimed).
+- A bare "Not Found" on facebook.com/search/pages means signed out, not zero results. Check facebook.com for the login form before trusting an empty search.
+- Skipped on fb_dm dates inside 21 days or a warm reply: Cordes Heating, Mann Construction, North Park Heating, Conner Cuts.

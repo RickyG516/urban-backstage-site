@@ -958,5 +958,35 @@
   "date": "2026-12-28",
   "result": "dormant",
   "note": "Fort Dodge listing at 416 N 18th St is marked Permanently closed, no phone"
+ },
+ "ia-southern-iowa-painting-ottumwa": {
+  "date": "2026-12-29",
+  "result": "no-photos",
+  "note": "Google listing matches (641) 799-4220; still one owner image, the lettered graphic, no job photos. Facebook search by the nightly task on 12-29 found no page."
+ },
+ "il-cristal-electric-east-peoria": {
+  "date": "2026-12-29",
+  "result": "no-photos",
+  "note": "Google listing matches (309) 699-7821; unclaimed, Street View only. Facebook search 12-24 found no page."
+ },
+ "il-dl-excavating-liberty": {
+  "date": "2026-12-29",
+  "result": "no-photos",
+  "note": "Google listing matches (217) 645-3701; 5.0 from 4, still the same two building photos, no work shown. Facebook search 12-28 found no page."
+ },
+ "il-central-illinois-tree-service-east-peoria": {
+  "date": "2026-12-29",
+  "result": "identity-unclear",
+  "note": "No listing by the name in East Peoria. Maps offers Central Illinois tree llc, Petersburg, (217) 381-3394, a different company."
+ },
+ "il-precision-tree-peoria": {
+  "date": "2026-12-29",
+  "result": "identity-unclear",
+  "note": "Several Precision Tree namesakes around Peoria, none carrying (309) 208-1568."
+ },
+ "wi-superior-flooring-sheboygan": {
+  "date": "2026-12-29",
+  "result": "identity-unclear",
+  "note": "Only other Superior flooring companies in Sheboygan, each with its own website; none matched to (920) 791-1197."
  }
 }
