@@ -8110,5 +8110,37 @@
     "date": "2026-12-30",
     "site": "facebook only",
     "hubspot": 383355587263
+  },
+  "7122623959": {
+    "name": "SS Collision",
+    "slug": "ia-ss-collision-spencer",
+    "vertical": "auto body",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383437814498
+  },
+  "7122918041": {
+    "name": "Veso Coffee",
+    "slug": "ia-veso-coffee-storm-lake",
+    "vertical": "cafe",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383436375740
+  },
+  "7127322055": {
+    "name": "Malarky's Bar and Grill",
+    "slug": "ia-malarkys-bar-and-grill-storm-lake",
+    "vertical": "bar and grill",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383434934995
+  },
+  "7126600318": {
+    "name": "Collector's Cove",
+    "slug": "ia-collectors-cove-spencer",
+    "vertical": "antique store",
+    "date": "2026-12-30",
+    "site": "facebook only",
+    "hubspot": 383437095610
   }
 }

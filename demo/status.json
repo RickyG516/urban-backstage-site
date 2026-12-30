@@ -12081,5 +12081,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-ss-collision-spencer": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | auto body | no site: no website on Google listing (4.7, 69 reviews) | IG none | email none | HubSpot 383437814498",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-veso-coffee-storm-lake": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | cafe | no site: no website on Google listing (4.9, 73 reviews) | IG none | email none | HubSpot 383436375740",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-malarkys-bar-and-grill-storm-lake": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar and grill | no site: no website on Google listing (4.3, 251 reviews) | IG none | email none | HubSpot 383434934995",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-collectors-cove-spencer": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/15S16oZXir/",
+  "note": "GET URBAN PROSPECT 2026-12-30 | antique store | bad site: Facebook share link only (4.8, 52 reviews) | IG none | email none | HubSpot 383437095610",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
