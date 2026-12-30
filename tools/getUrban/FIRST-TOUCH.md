@@ -30,27 +30,55 @@ python3 tools/getUrban/select_t1.py --stats
 ```
 Load Chrome tools in ONE ToolSearch call (tabs_context_mcp, tabs_create_mcp, navigate,
 javascript_tool, browser_batch, computer, find, get_page_text, read_page, form_input).
-tabs_context_mcp createIfEmpty, then ONE new tab for Messenger and ONE for Gmail.
+If no Chrome tools exist (cloud run with no computer), stop: send the PushNotification
+saying the run could not execute and that "Require this computer" must be on for the task.
+
+**One fresh window per run (Ricky, 2026-12-30).** tabs_context_mcp createIfEmpty opens
+the run's own window/tab group. Every tab this run opens lives in that window and nowhere
+else. Never reuse or close Ricky's other tabs or windows, including tabs left by an earlier
+run (those may hold drafts he has not sent yet).
+Tab layout, left to right:
+1. Missed-reply tabs (step 1): one tab per person who said yes or asked a question and still
+   has no answer from Ricky, link reply typed and not sent.
+2. Today's DM tabs (step 4): one tab per business, opener typed and not sent.
+3. One working tab for Gmail (and research in step 5). Emails are NOT given their own tabs:
+   they are saved in Gmail Drafts.
+Ricky works the window left to right: click Send, close the tab.
 If Facebook or Gmail shows a login page, never type a password: skip that channel and
 report it.
 
-## 1. Reply sweep FIRST (people who answered yesterday's touches)
-Facebook: open https://www.facebook.com/messages/ . For every Get Urban slug with
-`gu_t1.channel` = dm and no `gu_t1.replied`, find the thread (search box, click the Page
-row). If the last message is FROM THEM:
-- A yes / "sure" / "send it" / a question: type a draft reply (do not send) with the link:
+## 1. Log the last run, then sweep replies FIRST
+Every run starts by closing the loop on earlier runs, so nothing Ricky missed gets lost.
+Facebook, in the Gmail/working tab: open https://www.facebook.com/messages/ . Check every
+Get Urban slug with `gu_t1.channel` = dm staged in the last 14 days that is not `declined`,
+plus any slug with `gu_t1.replied` but no `gu_t1.answered`. Find the thread (search box,
+click the Page row).
+Log the last run first: if Ricky's first touch shows as sent, stamp `gu_t1.sent` = the date
+shown. If the thread has no message from Ricky and the staged date is before today, the draft
+was closed unsent: clear `gu_t1` so the row goes back in the pool.
+Then, if the last message is FROM THEM:
+- A yes / "sure" / "send it" / a question: open a NEW tab at the front of the run's window
+  on that thread (https://www.facebook.com/messages/t/<thread id>) and type the reply there
+  (do not send) with the link:
   `Here it is: https://urbanbackstage.com/demo/<slug>/ Take a look and tell me what you'd change.`
-  Stamp `gu_t1.replied` = today, `gu_t1.reply` = short summary, `gu_t1.link_drafted` = today.
+  For a question, answer it in one short line before the link line, only from facts in the row.
+  Stamp `gu_t1.replied` = date of their message, `gu_t1.reply` = short summary,
+  `gu_t1.link_drafted` = today. This repeats every run until Ricky answers or 14 days
+  pass since their message; after 14 days list it in the report as gone stale, no tab.
+- If the last message is Ricky's answer to their reply, stamp `gu_t1.answered` = that date.
+  No tab.
 - A no / stop / not interested: stamp `gu_t1.replied`, `gu_t1.declined` = today. Nothing typed.
 - An auto-reply ("Thanks for messaging us"): stamp `gu_t1.auto_reply` = today, nothing else.
 If the last message is Ricky's own sent first touch, stamp `gu_t1.sent` = the date shown
 (this is how a draft turns into a confirmed send). If our draft is gone and nothing was
 sent, clear `gu_t1` entirely so the row goes back in the pool.
 
-Gmail (Chrome tab, https://mail.google.com/): search
+Gmail (the working tab, https://mail.google.com/): search
 `to:ricky@geturbanniche.com newer_than:14d` and `in:sent from:ricky@geturbanniche.com newer_than:14d`.
 Replies get the same treatment: a yes gets a reply drafted (or sent, from 2027-01-11)
-FROM ricky@geturbanniche.com with the link line above. "stop" or "unsubscribe" = stamp
+FROM ricky@geturbanniche.com with the link line above, saved in Drafts (no tab). Unanswered
+email yeses are re-checked every run for 14 days like DMs. A sent first-touch email stamps
+`gu_t1.sent`. "stop" or "unsubscribe" = stamp
 `gu_t1.declined`, add `DNC email` to the note, never email again.
 
 ## 2. Today's batch
@@ -94,12 +122,14 @@ The address and stop line are required (CAN-SPAM). Never put the mockup link, an
 attachment in a first email.
 
 ## 4. Stage it
-DM, in the Messenger tab (same mechanics as tools/hype-edit/T1-RUNBOOK.md step 3):
-click the Messenger search box, type the business name, click the matching PAGE row (name and
-town must fit; if none, try the Page's own URL from the row and its Message button; if still
-none, skip with note "page not found"). Click the composer, type the opener with `computer`
-type. Do NOT press Enter, do NOT click send. Move to the next business by clicking inside
-Messenger, never by navigating (a page load wipes typed drafts). Leave the tab open at the end.
+DM, one NEW tab per business in the run's window (tabs_create_mcp), opened after the
+missed-reply tabs: in that tab open https://www.facebook.com/messages/ , click the Messenger
+search box, type the business name, click the matching PAGE row (name and town must fit; if
+none, navigate that same tab to the Page's own URL from the row and use its Message button;
+if still none, close that tab and skip with note "page not found"). Click the composer, type
+the opener with `computer` type. Do NOT press Enter, do NOT click send. Once text is typed,
+never navigate or reload that tab again (a page load wipes the draft). Open the next
+business in a new tab. Leave every DM tab open at the end; Ricky sends and closes them.
 
 Email, in the Gmail tab: Compose, set From to ricky@geturbanniche.com, To = the email,
 subject and body as above. Week 1: close the compose window so it saves as a draft (check
@@ -116,6 +146,8 @@ record it too. Save to status.json: `fb` = page URL, add `| email <address>` or
 status.json, per touched slug (keep the 1-space indent):
 `"gu_t1": {"date": "<today>", "channel": "dm"|"email", "text": "<exact opener>", "staged": "<today>"}`
 plus `"sent"` when confirmed (step 1) or when the run itself sent the email.
+The next run's step 1 turns `staged` into `sent` (or back into the pool), so stamp
+`staged` only for tabs that really hold a typed draft.
 HubSpot: for each touched business, find the company by phone and create a NOTE associated
 to it: `Get Urban first touch <date> via <DM|email>, no link sent. Opener: <text>`.
 Never edit company properties, never create contacts or deals.
@@ -125,7 +157,8 @@ with git user "Urban Niche Co Automation" / ricky@urbannicheco.com, pull --rebas
 Only demo/status.json (and this folder) change. Never force-push, never add .nojekyll.
 
 ## 7. Report
-Final reply: counts, then one line per staged touch (Business, town, channel, opener), then
+Final reply: what step 1 logged from the last run (sent, returned to pool), counts, then
+the tab order in the window (missed replies first, then DMs), then one line per staged touch (Business, town, channel, opener), then
 replies that need Ricky (yes = link draft waiting, questions), then anything blocked (FB logged
 out, From alias missing). PushNotification only when someone replied yes or asked a question,
 or when the run could not execute.
