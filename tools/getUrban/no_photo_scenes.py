@@ -21,6 +21,7 @@ Pick the set by vertical with nps.kind_for('<vertical text>'). Unknown verticals
 functions to SETS; keep each scene under ~40 lines of SVG.
 """
 import math
+import re
 
 # ---------- helpers ----------
 
@@ -241,7 +242,7 @@ SETS = {
     'bakery':  [bakery_cupcake, bakery_cup, bakery_whisk],
     'cafe':    [bakery_cup, bakery_cupcake, bakery_whisk],
     'bar':     [bar_glass, bar_burger, bar_tv],
-    'pet':     [pet_paws, pet_bubbles, pet_bone],
+    'pet':     [pet_bubbles, pet_paws, pet_bone],
     'florist': [florist_bloom, florist_vase, florist_petals],
     'nail':    [nail_polish, nail_sparkle, nail_swatches],
     'tattoo':  [tattoo_line, tattoo_machine, tattoo_stars],
@@ -265,7 +266,7 @@ def kinds():
 def kind_for(vertical):
     v = (vertical or '').lower()
     for k, words in KEYWORDS:
-        if any(w in v for w in words.split()):
+        if any(re.search(r'\b' + w, v) for w in words.split()):
             return k
     return 'shop'
 
@@ -315,7 +316,7 @@ def css():
 .nps-foam{animation:nps-foam 3s ease-in-out infinite}@keyframes nps-foam{50%{transform:translateY(4px)}}
 .nps-stack{animation:nps-bob 3s ease-in-out infinite}
 .nps-kick{animation:nps-kick 2.6s ease-in-out infinite}@keyframes nps-kick{0%{transform:translate(110px,180px)}50%{transform:translate(200px,100px)}100%{transform:translate(290px,180px)}}
-.nps-pop{animation:nps-pop 3s ease-in-out infinite;transform:scale(0)}@keyframes nps-pop{0%{transform:scale(0);opacity:0}15%{transform:scale(1.1);opacity:1}25%,70%{transform:scale(1);opacity:1}100%{transform:scale(.6);opacity:0}}
+.nps-pop{animation:nps-pop 3s ease-in-out infinite}@keyframes nps-pop{0%{transform:scale(.55);opacity:.25}15%{transform:scale(1.12);opacity:1}25%,70%{transform:scale(1);opacity:1}100%{transform:scale(.55);opacity:.25}}
 .nps-drip{animation:nps-drip 1s ease-in infinite}@keyframes nps-drip{to{transform:translateY(60px);opacity:0}}
 .nps-wiggle{animation:nps-wiggle 1.6s ease-in-out infinite}@keyframes nps-wiggle{25%{transform:rotate(8deg)}75%{transform:rotate(-8deg)}}
 .nps-petal{animation:nps-petal 4s ease-in-out infinite}@keyframes nps-petal{50%{opacity:.55}}
