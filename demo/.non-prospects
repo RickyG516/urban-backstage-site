@@ -996,3 +996,8 @@ ia-beecher-beverage-dubuque   # Get Urban liquor store, not a trade contractor
 ia-superwash-laundry-dubuque   # Get Urban laundromat, not a trade contractor
 ia-computer-doctors-dubuque   # Get Urban computer repair, not a trade contractor
 ia-dubuque-fine-liquor-tobacco-dubuque   # Get Urban liquor store, not a trade contractor
+ia-juline-repair-knoxville   # Get Urban auto repair, not a trade contractor
+ia-kays-kupcakes-knoxville   # Get Urban bakery, not a trade contractor
+ia-mane-attractions-knoxville   # Get Urban hair salon, not a trade contractor
+ia-horizon-nails-indianola   # Get Urban nail salon, not a trade contractor
+ia-rettig-automotive-repair-indianola   # Get Urban auto repair, not a trade contractor

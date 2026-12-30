@@ -7830,5 +7830,45 @@
     "date": "2026-12-29",
     "site": "bad site",
     "hubspot": 382613343961
+  },
+  "6418422407": {
+    "name": "Juline Repair",
+    "slug": "ia-juline-repair-knoxville",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383262602958
+  },
+  "6418913545": {
+    "name": "Kay's Kupcakes",
+    "slug": "ia-kays-kupcakes-knoxville",
+    "vertical": "bakery",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383262597852
+  },
+  "6418287660": {
+    "name": "Mane Attractions",
+    "slug": "ia-mane-attractions-knoxville",
+    "vertical": "hair salon",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383262597853
+  },
+  "5159614822": {
+    "name": "Horizon Nails",
+    "slug": "ia-horizon-nails-indianola",
+    "vertical": "nail salon",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383124093645
+  },
+  "5152491552": {
+    "name": "Rettig Automotive Repair",
+    "slug": "ia-rettig-automotive-repair-indianola",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383262602960
   }
 }
