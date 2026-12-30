@@ -8030,5 +8030,45 @@
     "date": "2026-12-30",
     "site": "bad site: Facebook page only",
     "hubspot": 383331137229
+  },
+  "5153956800": {
+    "name": "The Perky Parrot",
+    "slug": "ia-the-perky-parrot-algona",
+    "vertical": "cocktail bar",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383331409648
+  },
+  "5153200782": {
+    "name": "Wiltgen's Salon & Giftique",
+    "slug": "ia-wiltgens-salon-and-giftique-algona",
+    "vertical": "hair salon",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383331409649
+  },
+  "6416482204": {
+    "name": "Iowa Falls Diesel Service",
+    "slug": "ia-iowa-falls-diesel-service-iowa-falls",
+    "vertical": "truck repair",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383124137720
+  },
+  "5152952734": {
+    "name": "Billie Jo's",
+    "slug": "ia-billie-jos-algona",
+    "vertical": "bar and grill",
+    "date": "2026-12-30",
+    "site": "bad site: free s4shops.com store subdomain",
+    "hubspot": 382615651041
+  },
+  "5153951978": {
+    "name": "The Men's Den",
+    "slug": "ia-the-mens-den-algona",
+    "vertical": "barber",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383124137721
   }
 }
