@@ -11841,5 +11841,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-by-the-scoop-ice-cream-mount-pleasant": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | ice cream shop | bad site: Google listing website is only a Google review link (5.0, 125 reviews) | IG none | email none | HubSpot 383262607037",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-press-box-grill-and-bar-mount-pleasant": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar and grill | bad site: free builder subdomain press-box-grill-bar.edan.io (4.3, 1046 reviews) | IG none | email none | HubSpot 382615535292",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-kamenick-automotive-wausau": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | auto repair | bad site: Google listing website is a wausauguide.com directory page, no photos on listing (5.0, 29 reviews) | IG none | email none | HubSpot 383262616305",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-auntie-tayas-wausau": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | cafe | no site: no website on Google listing (4.4, 118 reviews) | IG none | email none | HubSpot 383262607038",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "wi-muttley-crew-wausau": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/muttleycrew",
+  "note": "GET URBAN PROSPECT 2026-12-30 | pet groomer | bad site: Facebook page only (4.8, 59 reviews) | IG none | email none | HubSpot 383124095690",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

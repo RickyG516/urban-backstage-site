@@ -7870,5 +7870,45 @@
     "date": "2026-12-30",
     "site": "no site",
     "hubspot": 383262602960
+  },
+  "3195374020": {
+    "name": "By The Scoop Ice Cream",
+    "slug": "ia-by-the-scoop-ice-cream-mount-pleasant",
+    "vertical": "ice cream shop",
+    "date": "2026-12-30",
+    "site": "bad site",
+    "hubspot": 383262607037
+  },
+  "3193853636": {
+    "name": "Press Box Grill & Bar",
+    "slug": "ia-press-box-grill-and-bar-mount-pleasant",
+    "vertical": "bar and grill",
+    "date": "2026-12-30",
+    "site": "bad site",
+    "hubspot": 382615535292
+  },
+  "7158452434": {
+    "name": "Kamenick Automotive LLC",
+    "slug": "wi-kamenick-automotive-wausau",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "bad site",
+    "hubspot": 383262616305
+  },
+  "7153934755": {
+    "name": "Auntie Taya's",
+    "slug": "wi-auntie-tayas-wausau",
+    "vertical": "cafe",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383262607038
+  },
+  "7153704402": {
+    "name": "Muttley Crew",
+    "slug": "wi-muttley-crew-wausau",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "facebook only",
+    "hubspot": 383124095690
   }
 }
