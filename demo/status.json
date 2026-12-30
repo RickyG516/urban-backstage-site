@@ -11721,5 +11721,61 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-toms-taxidermy-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/taxidermytom",
+  "note": "GET URBAN PROSPECT 2026-12-29 | taxidermy | no site: no website on Google listing (4.7, 15 reviews) | IG none | email none | HubSpot 383124898508",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-eibens-taxidermy-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-29 | taxidermy | no site: no website on Google listing, no photos on Google listing (5.0, 7 reviews) | IG none | email none | HubSpot 383124898509",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-bike-shack-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-29 | bike shop | no site: no website on Google listing (4.3, 60 reviews) | IG none | email none | HubSpot 382615292642",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-beecher-beverage-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-29 | liquor store | no site: no website on Google listing (4.4, 226 reviews) | IG none | email none | HubSpot 383124898510",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-superwash-laundry-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-29 | laundromat | no site: no website on Google listing (4.1, 43 reviews) | IG none | email none | HubSpot 382615311078",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-computer-doctors-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-29 | computer repair | no site: no website on Google listing, no photos on Google listing (4.0, 8 reviews) | IG none | email none | HubSpot 383124898511",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-dubuque-fine-liquor-tobacco-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61563527134688",
+  "note": "GET URBAN PROSPECT 2026-12-29 | liquor store | bad site: Facebook-only link on Google listing (4.6, 16 reviews) | IG none | email none | HubSpot 382613343961",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -7774,5 +7774,61 @@
     "date": "2026-12-28",
     "site": "no website on Google listing",
     "hubspot": 382432657088
+  },
+  "5635833851": {
+    "name": "Tom's Taxidermy",
+    "slug": "ia-toms-taxidermy-dubuque",
+    "vertical": "taxidermy",
+    "date": "2026-12-29",
+    "site": "no site",
+    "hubspot": 383124898508
+  },
+  "5635840853": {
+    "name": "Eiben's Taxidermy",
+    "slug": "ia-eibens-taxidermy-dubuque",
+    "vertical": "taxidermy",
+    "date": "2026-12-29",
+    "site": "no site",
+    "hubspot": 383124898509
+  },
+  "5635824381": {
+    "name": "The Bike Shack",
+    "slug": "ia-the-bike-shack-dubuque",
+    "vertical": "bike shop",
+    "date": "2026-12-29",
+    "site": "no site",
+    "hubspot": 382615292642
+  },
+  "5635562623": {
+    "name": "Beecher Beverage Co",
+    "slug": "ia-beecher-beverage-dubuque",
+    "vertical": "liquor store",
+    "date": "2026-12-29",
+    "site": "no site",
+    "hubspot": 383124898510
+  },
+  "5634951976": {
+    "name": "Superwash Laundry",
+    "slug": "ia-superwash-laundry-dubuque",
+    "vertical": "laundromat",
+    "date": "2026-12-29",
+    "site": "no site",
+    "hubspot": 382615311078
+  },
+  "5635829331": {
+    "name": "Computer Doctors Inc",
+    "slug": "ia-computer-doctors-dubuque",
+    "vertical": "computer repair",
+    "date": "2026-12-29",
+    "site": "no site",
+    "hubspot": 383124898511
+  },
+  "5638450475": {
+    "name": "Dubuque Fine Liquor & Tobacco",
+    "slug": "ia-dubuque-fine-liquor-tobacco-dubuque",
+    "vertical": "liquor store",
+    "date": "2026-12-29",
+    "site": "bad site",
+    "hubspot": 382613343961
   }
 }
