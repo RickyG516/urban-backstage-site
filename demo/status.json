@@ -618,7 +618,7 @@
  "ia-kuehl-painting-decorating-5oy56m": {
   "channel": "phone",
   "fb": "",
-  "note": "Yelp, Manta, YellowPages, BuildZoom present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name.",
+  "note": "Yelp, Manta, YellowPages, BuildZoom present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name. | 2026-12-30 enrichment screen: identity-unclear: no Google listing by the name in Sioux City (Maps offers Kuehl Industrial Services and other painters); Maps cannot find (712) 253-9553",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -905,7 +905,7 @@
  "ia-pk-termite-control-yoilo8": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: Maps returns P & K Pest Control, Sheldon IA, (712) 324-4656, pkpest.com, 3.7/3 - fails city+phone gate; if it IS the same family business it has a website. Re-qualify. | 2026-12-23 enrichment screen (Maps): identity-unclear: only P and K Pest Control namesakes, not matched.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-10-12 - enrichment: Maps returns P & K Pest Control, Sheldon IA, (712) 324-4656, pkpest.com, 3.7/3 - fails city+phone gate; if it IS the same family business it has a website. Re-qualify. | 2026-12-23 enrichment screen (Maps): identity-unclear: only P and K Pest Control namesakes, not matched. | 2026-12-30 enrichment screen: identity-unclear: Maps returns only P and K Pest Control, 1134 10th St, Sheldon, with pkpest.com; no Rock Valley listing and Maps cannot find (712) 476-2792",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -950,7 +950,7 @@
  "ia-rabalais-electric-1nc4aj": {
   "channel": "phone",
   "fb": "",
-  "note": "whodoyou, OpenCorporates, BuildZoom, D&B present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name.",
+  "note": "whodoyou, OpenCorporates, BuildZoom, D&B present — no FB page exists | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name. | 2026-12-30 enrichment screen: identity-unclear: no Fairfield listing; Maps offers Rabalais I and E Constructors, a different company, and cannot find (641) 472-3379",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1209,7 +1209,7 @@
  "ia-winegar-plumbing-h4kq7m": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-05 (company 344298319580) | contact 546984198882 Craig Winegar | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: winegarplumbing.com and www both fail to resolve, BBB renders no 'Visit Website' button | owner Craig Winegar President (Matt VP, Wendy Sec/Treas) from BBB | revenue proof: 34 yrs (started 11/1/1991), Corporation inc 2012, ~4 staff, ~$288.9K est revenue, Craig holds 4 Iowa licences incl hydronics | phone (563) 652-4202 from BBB (pool row had 528-0552 which is a wrong digit; BBB alt is 528-0554) | PHONE ONLY | WARNING: winegarandsonplumbing.com is an unrelated MARYLAND namesake, verified in Chrome - never reference it | 2026-12-23 enrichment screen (Maps): no listing under the name (Maps offers Wells Heating).",
+  "note": "in HubSpot 2026-09-05 (company 344298319580) | contact 546984198882 Craig Winegar | NO-WEBSITE VERIFIED IN CHROME 2026-09-05: winegarplumbing.com and www both fail to resolve, BBB renders no 'Visit Website' button | owner Craig Winegar President (Matt VP, Wendy Sec/Treas) from BBB | revenue proof: 34 yrs (started 11/1/1991), Corporation inc 2012, ~4 staff, ~$288.9K est revenue, Craig holds 4 Iowa licences incl hydronics | phone (563) 652-4202 from BBB (pool row had 528-0552 which is a wrong digit; BBB alt is 528-0554) | PHONE ONLY | WARNING: winegarandsonplumbing.com is an unrelated MARYLAND namesake, verified in Chrome - never reference it | 2026-12-23 enrichment screen (Maps): no listing under the name (Maps offers Wells Heating). | 2026-12-30 enrichment screen: identity-unclear: no listing under the name in Maquoketa (Maps offers Wells Heating and Air Conditioning); Maps cannot find (563) 652-4202",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1259,7 +1259,7 @@
  "il-all-wall-coatings-armstrong": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-17 (company 347242723022) | contact 553902872264 (Robert Ellett, Owner) | NO-WEBSITE FINDING: verified 2026-09-17 without a browser (none available on this scheduled run): (1) the CIB AGC member profile has NO website line at all, where every other profile on that source that has a site prints a clickable URL under phone/fax; (2) the profile's contact email is a protonmail.com address rather than a company domain; (3) domain-scoped WebSearch on allwallcoatings.com, all-wallcoatings.com and allwallcoatingsllc.com each returned ZERO links - every result for this business is a third-party directory (Blue Book, D&B, Yahoo Local, NAPC, G2X GovCon). Confidence HIGH. | REVENUE: commercial and industrial contractor, not residential side work. Service-Disabled Veteran-Owned Small Business with a federal contracting registration (UEI UTMFLLEFJMV3). Owner Robert Ellett has been IUPAT since 1993. Member of Central Illinois Builders of AGC. Listed in The Blue Book network since 2021. 3343 Gifford Ave, Armstrong IL - ZIP not independently verified, left blank in HubSpot on purpose. | PHONE ONLY - no Facebook page found. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name (Maps offers Armor Shield, a different company).",
+  "note": "in HubSpot 2026-09-17 (company 347242723022) | contact 553902872264 (Robert Ellett, Owner) | NO-WEBSITE FINDING: verified 2026-09-17 without a browser (none available on this scheduled run): (1) the CIB AGC member profile has NO website line at all, where every other profile on that source that has a site prints a clickable URL under phone/fax; (2) the profile's contact email is a protonmail.com address rather than a company domain; (3) domain-scoped WebSearch on allwallcoatings.com, all-wallcoatings.com and allwallcoatingsllc.com each returned ZERO links - every result for this business is a third-party directory (Blue Book, D&B, Yahoo Local, NAPC, G2X GovCon). Confidence HIGH. | REVENUE: commercial and industrial contractor, not residential side work. Service-Disabled Veteran-Owned Small Business with a federal contracting registration (UEI UTMFLLEFJMV3). Owner Robert Ellett has been IUPAT since 1993. Member of Central Illinois Builders of AGC. Listed in The Blue Book network since 2021. 3343 Gifford Ave, Armstrong IL - ZIP not independently verified, left blank in HubSpot on purpose. | PHONE ONLY - no Facebook page found. | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name (Maps offers Armor Shield, a different company). | 2026-12-30 enrichment screen: identity-unclear: no listing by the name in Armstrong IL; Maps offers All Walls llc (480 number) and Armor Shield; a Maps search on (217) 722-7227 returns a Champaign counseling office",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1291,7 +1291,7 @@
  "il-b-and-sons-lawncare-peoria": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-04 | ZERO digital footprint - no site, no FB, no email | strong pitch angle | owner single-sourced to BBB | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name.",
+  "note": "in HubSpot 2026-08-04 | ZERO digital footprint - no site, no FB, no email | strong pitch angle | owner single-sourced to BBB | 2026-12-23 enrichment screen (Maps): identity-unclear: no listing by the name. | 2026-12-30 enrichment screen: identity-unclear: no Google listing by the name in Peoria; Maps cannot find (309) 370-2600",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1651,8 +1651,8 @@
  "il-kvi-electrical-eureka": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-21 (company 347814818497) | contact 555793485551 (Scott McKnight, President) | NO-WEBSITE VERIFIED 2026-09-21 by the TWO-TEST method, NO BROWSER on this unattended run: (1) plain WebSearch 'KVI Inc Eureka Illinois electrical contractor' returned zero first-party domains - only Dun & Bradstreet, an Illinois Commerce Commission docket PDF, betterbuiltci.com, the westcentralbtc.org IBEW directory PDF, buzzfile, ezlocal and cylex; (2) domain-scoped WebSearch across kviinc.com / kvi-inc.com / kvielectric.com / kviinc.net returned ZERO links. Original signal: no website line in the IBEW Local 34 Commercial & Industrial listing while neighbouring entries print one. Confidence HIGH. | REVENUE PROOF STRONG: D&B models ~$629,293 annual revenue at ~6 employees, ~14 yrs in electrical work; IBEW signatory listed in BOTH the Local 34 (Peoria) and Local 16 contractor directories, so manpower scales through the hall; on record in Illinois Commerce Commission docket P2023-0432, i.e. utility-side work. | CALL WARNING: this is an INDUSTRIAL buyer, not residential - the lead-gen pitch will not land; the value is bid-shortlist credibility and recruiting. NEVER quote the $629K D&B figure back to him, it is a modelled estimate not filed accounts. One aggregator (ezlocal) miscategorises KVI as a 'Manufacturer' - do not open with that frame. No Facebook page - phone only. | 2026-12-23 enrichment screen (Maps): no photos: listing phone matches, no By owner tab, no rating.",
-  "photos": "generated",
+  "note": "in HubSpot 2026-09-21 (company 347814818497) | contact 555793485551 (Scott McKnight, President) | NO-WEBSITE VERIFIED 2026-09-21 by the TWO-TEST method, NO BROWSER on this unattended run: (1) plain WebSearch 'KVI Inc Eureka Illinois electrical contractor' returned zero first-party domains - only Dun & Bradstreet, an Illinois Commerce Commission docket PDF, betterbuiltci.com, the westcentralbtc.org IBEW directory PDF, buzzfile, ezlocal and cylex; (2) domain-scoped WebSearch across kviinc.com / kvi-inc.com / kvielectric.com / kviinc.net returned ZERO links. Original signal: no website line in the IBEW Local 34 Commercial & Industrial listing while neighbouring entries print one. Confidence HIGH. | REVENUE PROOF STRONG: D&B models ~$629,293 annual revenue at ~6 employees, ~14 yrs in electrical work; IBEW signatory listed in BOTH the Local 34 (Peoria) and Local 16 contractor directories, so manpower scales through the hall; on record in Illinois Commerce Commission docket P2023-0432, i.e. utility-side work. | CALL WARNING: this is an INDUSTRIAL buyer, not residential - the lead-gen pitch will not land; the value is bid-shortlist credibility and recruiting. NEVER quote the $629K D&B figure back to him, it is a modelled estimate not filed accounts. One aggregator (ezlocal) miscategorises KVI as a 'Manufacturer' - do not open with that frame. No Facebook page - phone only. | 2026-12-23 enrichment screen (Maps): no photos: listing phone matches, no By owner tab, no rating. | phone-only, no gallery 2026-12-30",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -1817,7 +1817,7 @@
  "il-rjs-snowplowing-uv80je": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | NIGHTLY 2026-12-22 SCREEN: Google listing is marked Temporarily closed. Confirm before dialling.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | NIGHTLY 2026-12-22 SCREEN: Google listing is marked Temporarily closed. Confirm before dialling. | 2026-12-30 enrichment screen: dormant: listing RJS Snowplowing Services LLC, 4955 S Keeler Ave, still marked Temporarily closed; Street View only",
   "photos": "generated",
   "ready": false,
   "stage": "none"
@@ -1936,8 +1936,8 @@
  "il-tobin-bros-peoria": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-08-08 (company 338725414604) | no website: tobinbrothers.com loaded live in browser 2026-08-08 -> Chrome error page, domain owned but serves nothing; tobinbros.com no A record; CIB AGC website field = literal 'http://NULL' | no FB found, PHONE ONLY | revenue proof: 63 years, started 1963-01-01, BBB file since 1985, CIB AGC + MIMCA member, own fax line | phone from BBB, matched by CIB AGC + Blue Book | alt (309) 208-6124 | DO NOT RAISE: don't say 'no website' - they own the domain, lead with 'it's sitting empty'; zero reviews; entity/IDPH licence unverified (IL SOS + IDFPR are CAPTCHA-gated) | NIGHTLY 2026-12-22 SCREEN: Google listing \"Tobin Brothers Mechanical\", (309) 685-7641, is unclaimed with no photos. Stays BASE.",
-  "photos": "generated",
+  "note": "in HubSpot 2026-08-08 (company 338725414604) | no website: tobinbrothers.com loaded live in browser 2026-08-08 -> Chrome error page, domain owned but serves nothing; tobinbros.com no A record; CIB AGC website field = literal 'http://NULL' | no FB found, PHONE ONLY | revenue proof: 63 years, started 1963-01-01, BBB file since 1985, CIB AGC + MIMCA member, own fax line | phone from BBB, matched by CIB AGC + Blue Book | alt (309) 208-6124 | DO NOT RAISE: don't say 'no website' - they own the domain, lead with 'it's sitting empty'; zero reviews; entity/IDPH licence unverified (IL SOS + IDFPR are CAPTCHA-gated) | NIGHTLY 2026-12-22 SCREEN: Google listing \"Tobin Brothers Mechanical\", (309) 685-7641, is unclaimed with no photos. Stays BASE. | phone-only, no gallery 2026-12-30",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -2131,8 +2131,8 @@
  "wi-a1-pest-control-aslkvp": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | NIGHTLY 2026-12-22 SCREEN: Google listing matches (608) 781-1507; no reviews, Street View only. Stays BASE.",
-  "photos": "generated",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | NIGHTLY 2026-12-22 SCREEN: Google listing matches (608) 781-1507; no reviews, Street View only. Stays BASE. | phone-only, no gallery 2026-12-30",
+  "photos": "none",
   "ready": false,
   "stage": "none"
  },
@@ -2189,8 +2189,8 @@
  "wi-badgerland-bat-removal-madison": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-09-30 (company 349713427182) | No-website VERIFIED 2026-09-30, NO live browser on this unattended run, three tests: (1) LIVE web_fetch of the full BBB profile HTML shows a tel: link and a 'Write a Review' link and NO 'Visit Website' element; (2) domain-scoped WebSearch across badgerlandbatremoval.com, badgerlandbat.com and badgerlandbatremoval.net returned ZERO links on all three; (3) plain WebSearch returned only OpenCorporates, WI DFI CorpSearch, BBB, Nextdoor, YellowPages, Buzzfile, wisconsinbuyslocal and pestcontrolapproved. Corroborating tell: the published business email is a yahoo.com address. Confidence HIGH. | Owner Mara O. Eisch, from BBB Business Management, Principal Contacts and Customer Contacts. | Revenue proof: LLC formed and incorporated 11/12/2012 - 13 years. BBB A+ and BBB Accredited since 5/29/2014, so 12 consecutive years of PAID accreditation, which is a real spend signal on a niche operator. Active with WI DFI (entity B073714). Serves residential AND commercial markets. Open all seven days, 9-5. | Phone (608) 658-7813 from the BBB profile. Alt (608) 332-0090 per Buzzfile, unverified. Address 918 Pontiac Trail. | No Facebook page found - PHONE ONLY. | CALL WARNINGS: a public customer review says Badgerland succeeded after Orkin and others had failed over several years. Good background, but do NOT name a competitor at her - it is a third-party review, not her claim. | ENRICHMENT ATTEMPT 2026-10-09 - spare, not built: Google listing (608) 658-7813 matches, 5.0 from only 2 reviews (both name Matt) - below the 3-review floor; no photos. | 2026-12-10 screen: Google Maps 'Badgerland Bat Removal, LLC', (608) 658-7813 = the page phone, 5.0 from 2 reviews, no photos. Under the 3 reviews needed. Still PRIMED. | FB-SEARCH 2026-12-30: none",
-  "photos": "generated",
+  "note": "in HubSpot 2026-09-30 (company 349713427182) | No-website VERIFIED 2026-09-30, NO live browser on this unattended run, three tests: (1) LIVE web_fetch of the full BBB profile HTML shows a tel: link and a 'Write a Review' link and NO 'Visit Website' element; (2) domain-scoped WebSearch across badgerlandbatremoval.com, badgerlandbat.com and badgerlandbatremoval.net returned ZERO links on all three; (3) plain WebSearch returned only OpenCorporates, WI DFI CorpSearch, BBB, Nextdoor, YellowPages, Buzzfile, wisconsinbuyslocal and pestcontrolapproved. Corroborating tell: the published business email is a yahoo.com address. Confidence HIGH. | Owner Mara O. Eisch, from BBB Business Management, Principal Contacts and Customer Contacts. | Revenue proof: LLC formed and incorporated 11/12/2012 - 13 years. BBB A+ and BBB Accredited since 5/29/2014, so 12 consecutive years of PAID accreditation, which is a real spend signal on a niche operator. Active with WI DFI (entity B073714). Serves residential AND commercial markets. Open all seven days, 9-5. | Phone (608) 658-7813 from the BBB profile. Alt (608) 332-0090 per Buzzfile, unverified. Address 918 Pontiac Trail. | No Facebook page found - PHONE ONLY. | CALL WARNINGS: a public customer review says Badgerland succeeded after Orkin and others had failed over several years. Good background, but do NOT name a competitor at her - it is a third-party review, not her claim. | ENRICHMENT ATTEMPT 2026-10-09 - spare, not built: Google listing (608) 658-7813 matches, 5.0 from only 2 reviews (both name Matt) - below the 3-review floor; no photos. | 2026-12-10 screen: Google Maps 'Badgerland Bat Removal, LLC', (608) 658-7813 = the page phone, 5.0 from 2 reviews, no photos. Under the 3 reviews needed. Still PRIMED. | FB-SEARCH 2026-12-30: none | phone-only, no gallery 2026-12-30",
+  "photos": "none",
   "ready": true,
   "stage": "none"
  },
@@ -2417,8 +2417,8 @@
  "wi-knock-out-property-washburn": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-04 (company 350465403586) | No-website VERIFIED 2026-10-04, search-based only, NO browser on this unattended run. Three tests: (1) BBB profile fetched live has NO 'Visit Website' element and lists no social links; (2) domain-scoped WebSearch across knockoutpropertyservices.com / knockoutproperty.com / knockoutpropertyserviceswi.com returned ZERO links; (3) plain WebSearch on name + owner + county surfaced no first-party domain, only unrelated same-name businesses. No Facebook page found; PHONE ONLY. Confidence HIGH. Owner Dustin B. Roney per BBB Business Management (listed as both principal and customer contact). REVENUE PROOF: started 6/6/2012 (14 yrs), incorporated as an LLC 3/21/2023, BBB A+ accredited since 2/15/2024, six service categories on one profile (painting, siding, remodeling, flooring, lawn care, home repair), BBB lists hours as open 24 hours seven days. CALL WARNINGS: five unrelated same-name businesses exist (Vernon Rockville CT, Austin TX, Loveland CO, Rigby ID, plus an Australian one) — confirm Washburn WI and the (715) number. He ran unincorporated for a decade before the 2023 LLC — do not call him a new business. | ENRICHMENT ATTEMPT 2026-10-09 - nothing harvestable: Google listing 33105 Maki Rd Washburn, (715) 292-8891 matches but is unclaimed with 0 reviews and 0 photos; no FB page. | 2026-12-10 screen: Google Maps 'Knock Out Property Services', 33105 Maki Rd, (715) 292-8891 = the page phone, no reviews, no photos. Nothing harvestable. Still PRIMED. | FB-SEARCH 2026-12-30: none",
-  "photos": "generated",
+  "note": "in HubSpot 2026-10-04 (company 350465403586) | No-website VERIFIED 2026-10-04, search-based only, NO browser on this unattended run. Three tests: (1) BBB profile fetched live has NO 'Visit Website' element and lists no social links; (2) domain-scoped WebSearch across knockoutpropertyservices.com / knockoutproperty.com / knockoutpropertyserviceswi.com returned ZERO links; (3) plain WebSearch on name + owner + county surfaced no first-party domain, only unrelated same-name businesses. No Facebook page found; PHONE ONLY. Confidence HIGH. Owner Dustin B. Roney per BBB Business Management (listed as both principal and customer contact). REVENUE PROOF: started 6/6/2012 (14 yrs), incorporated as an LLC 3/21/2023, BBB A+ accredited since 2/15/2024, six service categories on one profile (painting, siding, remodeling, flooring, lawn care, home repair), BBB lists hours as open 24 hours seven days. CALL WARNINGS: five unrelated same-name businesses exist (Vernon Rockville CT, Austin TX, Loveland CO, Rigby ID, plus an Australian one) — confirm Washburn WI and the (715) number. He ran unincorporated for a decade before the 2023 LLC — do not call him a new business. | ENRICHMENT ATTEMPT 2026-10-09 - nothing harvestable: Google listing 33105 Maki Rd Washburn, (715) 292-8891 matches but is unclaimed with 0 reviews and 0 photos; no FB page. | 2026-12-10 screen: Google Maps 'Knock Out Property Services', 33105 Maki Rd, (715) 292-8891 = the page phone, no reviews, no photos. Nothing harvestable. Still PRIMED. | FB-SEARCH 2026-12-30: none | phone-only, no gallery 2026-12-30",
+  "photos": "none",
   "ready": true,
   "stage": "none"
  },

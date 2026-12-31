@@ -988,5 +988,65 @@
   "date": "2026-12-29",
   "result": "identity-unclear",
   "note": "Only other Superior flooring companies in Sheboygan, each with its own website; none matched to (920) 791-1197."
+ },
+ "ia-kuehl-painting-decorating-5oy56m": {
+  "date": "2026-12-30",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name in Sioux City (Maps offers Kuehl Industrial Services and other painters); Maps cannot find (712) 253-9553"
+ },
+ "ia-pk-termite-control-yoilo8": {
+  "date": "2026-12-30",
+  "result": "identity-unclear",
+  "note": "Maps returns only P and K Pest Control, 1134 10th St, Sheldon, with pkpest.com; no Rock Valley listing and Maps cannot find (712) 476-2792"
+ },
+ "ia-rabalais-electric-1nc4aj": {
+  "date": "2026-12-30",
+  "result": "identity-unclear",
+  "note": "no Fairfield listing; Maps offers Rabalais I and E Constructors, a different company, and cannot find (641) 472-3379"
+ },
+ "ia-winegar-plumbing-h4kq7m": {
+  "date": "2026-12-30",
+  "result": "identity-unclear",
+  "note": "no listing under the name in Maquoketa (Maps offers Wells Heating and Air Conditioning); Maps cannot find (563) 652-4202"
+ },
+ "il-all-wall-coatings-armstrong": {
+  "date": "2026-12-30",
+  "result": "identity-unclear",
+  "note": "no listing by the name in Armstrong IL; Maps offers All Walls llc (480 number) and Armor Shield; a Maps search on (217) 722-7227 returns a Champaign counseling office"
+ },
+ "il-b-and-sons-lawncare-peoria": {
+  "date": "2026-12-30",
+  "result": "identity-unclear",
+  "note": "no Google listing by the name in Peoria; Maps cannot find (309) 370-2600"
+ },
+ "il-kvi-electrical-eureka": {
+  "date": "2026-12-30",
+  "result": "no-photos",
+  "note": "listing KVI Inc is there with no photos, no rating and no website; no Facebook page (signed-in search returns unrelated pages); phone search found no site"
+ },
+ "il-rjs-snowplowing-uv80je": {
+  "date": "2026-12-30",
+  "result": "dormant",
+  "note": "listing RJS Snowplowing Services LLC, 4955 S Keeler Ave, still marked Temporarily closed; Street View only"
+ },
+ "il-tobin-bros-peoria": {
+  "date": "2026-12-30",
+  "result": "no-photos",
+  "note": "listing Tobin Brothers Mechanical, 2010 NE Perry Ave, unclaimed, 3.7 on 3, no owner photos; signed-in Facebook search found no Peoria page; phone search found no site"
+ },
+ "wi-a1-pest-control-aslkvp": {
+  "date": "2026-12-30",
+  "result": "no-photos",
+  "note": "listing A-1 Pest Control, 2548 Bainbridge St, unclaimed, no reviews, Street View only; signed-in Facebook search found no page; phone search found no site"
+ },
+ "wi-badgerland-bat-removal-madison": {
+  "date": "2026-12-30",
+  "result": "no-photos",
+  "note": "listing Badgerland Bat Removal, LLC, 5.0 on 2, no photos; signed-in Facebook search found no page; phone search found no site"
+ },
+ "wi-knock-out-property-washburn": {
+  "date": "2026-12-30",
+  "result": "no-photos",
+  "note": "listing at 33105 Maki Rd, unclaimed, no reviews, Street View only; Facebook has three Knockout Property Services pages, none in Washburn (Tulsa OK, Painted Post NY, a carpet cleaner); phone search found no site"
  }
 }

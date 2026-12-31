@@ -1043,3 +1043,11 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Hanson's: Google (715) 586-4054, Facebook (715) 200-1962, same street address. Built from Google assets only.
 - Chrome allows one a[download] per page load on google.com/maps; a second download from facebook.com was silently blocked. A zoomed screenshot with save_to_disk recovered a profile logo.
 - Unopened leads still left from earlier scans: Lambright's aside, Absolute Stump (309) 643-2772, Gray's Lawn (309) 371-6087, Pro Tree Service (618) 927-5526, Stew's Lawn (319) 753-1985, McCabe Tree (319) 753-5905, Perez Tree (641) 980-0692, A-1 Bowers and Carlson Tree (Danville IL), Been Fencing (NE, not public prefix).
+
+## 2026-12-30 mockup-enrichment: rebuilt 0, screened out 12
+- Nothing qualified. The 12 were the zero-photo pages outside the ledger, in order. Facebook was signed in tonight, so the listings left open on 12-29 were closed out.
+- identity-unclear (6): Kuehl Painting, P and K Termite (Maps only has P and K Pest Control in Sheldon with pkpest.com), Rabalais Electric, Winegar Plumbing, All-Wall Coatings, B and Sons Lawncare. None has a Google listing under the name.
+- no-photos (5): KVI Inc, Tobin Bros, A-1 Pest Control, Badgerland Bat Removal, Knock Out Property Services. Listings match, galleries are empty or Street View only, and a signed-in Facebook page search found no matching page. The three "Knockout Property Services" Facebook pages are Tulsa OK, Painted Post NY and a carpet cleaner.
+- dormant (1): RJS Snowplowing, still Temporarily closed.
+- Not screened (cap): Nass Electric, Perfect Paradise Landscaping. Skipped on fb_dm dates inside 21 days or a warm reply: Cordes Heating, Dolan Concrete, Mann Construction, North Park Heating, Conner Cuts.
+- Chrome on the desktop is resolving Maps from outside the US tonight: phones show as +1 608-781-1507, so a (xxx) xxx-xxxx regex reads blank, and a Maps search on a bare phone number returns "can't find" or an unrelated business. Match phones on the last 7 digits and do not treat a failed phone search as proof.
