@@ -1102,3 +1102,7 @@ mo-tellman-auto-repair-jefferson-city   # Get Urban auto repair, not a trade con
 mo-the-dirty-dog-grooming-salon-jefferson-city   # Get Urban pet groomer, not a trade contractor
 mo-daves-tavern-jefferson-city   # Get Urban bar and grill, not a trade contractor
 mo-chez-monet-patisserie-jefferson-city   # Get Urban cafe and bakery, not a trade contractor
+mo-mugs-up-drive-in-columbia   # Get Urban drive in restaurant, not a trade contractor
+mo-perche-creek-cafe-columbia   # Get Urban diner, not a trade contractor
+mo-schneider-auto-body-columbia   # Get Urban auto body, not a trade contractor
+mo-rhondas-sweet-creations-columbia   # Get Urban bakery, not a trade contractor

@@ -12690,5 +12690,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mo-mugs-up-drive-in-columbia": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/pages/Mugs-Up-Drive-In/111598732214213",
+  "note": "GET URBAN PROSPECT 2026-12-31 | drive in restaurant | bad site: Google website link is a Facebook page (4.5, 1251 reviews); cash or local checks only, closes for part of winter | IG none | email none | HubSpot 383903562487",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-perche-creek-cafe-columbia": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | diner | bad site: free WordPress.com blog perchecreekcafe.wordpress.com (4.6, 246 reviews) | IG none | email none | HubSpot 383900202722",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-schneider-auto-body-columbia": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto body | no site: no website on Google listing (4.7, 51 reviews); a listing photo shows building number 725, verify address | IG none | email none | HubSpot 384060058298",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-rhondas-sweet-creations-columbia": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | bakery | no site: no website on Google listing (4.9, 48 reviews); home based custom cake bakery | IG none | email none | HubSpot 384060058299",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

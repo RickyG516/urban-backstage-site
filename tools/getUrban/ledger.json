@@ -8678,5 +8678,37 @@
     "date": "2026-12-31",
     "site": "no website",
     "hubspot": 383904998126
+  },
+  "5734429833": {
+    "name": "Mugs-Up Drive In",
+    "slug": "mo-mugs-up-drive-in-columbia",
+    "vertical": "drive in restaurant",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 383903562487
+  },
+  "5737779473": {
+    "name": "Perche Creek Cafe",
+    "slug": "mo-perche-creek-cafe-columbia",
+    "vertical": "diner",
+    "date": "2026-12-31",
+    "site": "free wordpress.com blog",
+    "hubspot": 383900202722
+  },
+  "5738150198": {
+    "name": "Schneider Auto Body",
+    "slug": "mo-schneider-auto-body-columbia",
+    "vertical": "auto body",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 384060058298
+  },
+  "5738817750": {
+    "name": "Rhonda's Sweet Creations",
+    "slug": "mo-rhondas-sweet-creations-columbia",
+    "vertical": "bakery",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 384060058299
   }
 }
