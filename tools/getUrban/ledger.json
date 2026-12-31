@@ -8446,5 +8446,37 @@
     "date": "2026-12-30",
     "site": "none",
     "hubspot": 384060040924
+  },
+  "5073542610": {
+    "name": "B & L Bar",
+    "slug": "mn-b-and-l-bar-new-ulm",
+    "vertical": "bar",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383904983792
+  },
+  "5073543040": {
+    "name": "Rodney's Tavern",
+    "slug": "mn-rodneys-tavern-new-ulm",
+    "vertical": "bar and grill",
+    "date": "2026-12-30",
+    "site": "facebook",
+    "hubspot": 383903547113
+  },
+  "5073546721": {
+    "name": "Thimble Box",
+    "slug": "mn-thimble-box-new-ulm",
+    "vertical": "quilt and fabric shop",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383904983793
+  },
+  "5073549898": {
+    "name": "Sigel Repair LLC",
+    "slug": "mn-sigel-repair-llc-new-ulm",
+    "vertical": "auto and truck repair",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 384060041956
   }
 }

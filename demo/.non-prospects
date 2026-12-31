@@ -1073,3 +1073,7 @@ mn-edies-restaurant-fairmont   # Get Urban diner, not a trade contractor
 mn-groomingdales-pet-salon-fairmont   # Get Urban pet groomer, not a trade contractor
 mn-dion-auto-repair-fairmont   # Get Urban auto repair, not a trade contractor
 mn-hargans-exhaust-specialties-fairmont   # Get Urban exhaust shop, not a trade contractor
+mn-b-and-l-bar-new-ulm   # Get Urban bar, not a trade contractor
+mn-rodneys-tavern-new-ulm   # Get Urban bar and grill, not a trade contractor
+mn-thimble-box-new-ulm   # Get Urban quilt and fabric shop, not a trade contractor
+mn-sigel-repair-llc-new-ulm   # Get Urban auto and truck repair, not a trade contractor

@@ -12434,5 +12434,37 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mn-b-and-l-bar-new-ulm": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar | no site: no website on Google listing (4.7, 352 reviews) | IG none | email none | HubSpot 383904983792",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-rodneys-tavern-new-ulm": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/rodneys.newulm",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar and grill | bad site: Facebook page only (4.6, 347 reviews) | IG none | email none | HubSpot 383903547113",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-thimble-box-new-ulm": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | quilt and fabric shop | no site: no website on Google listing (4.7, 32 reviews) | IG none | email none | HubSpot 383904983793",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-sigel-repair-llc-new-ulm": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | auto and truck repair | no site: no website on Google listing (4.9, 46 reviews) | IG none | email none | HubSpot 384060041956",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
