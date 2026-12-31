@@ -12882,5 +12882,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "il-kcm-auto-care-urbana": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site: no website on Google listing (4.6, 225 reviews) | IG none | email none | HubSpot 383903590123",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-coffmans-truck-service-danville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | truck repair and towing | no site: no website on Google listing (4.5, 81 reviews) | IG none | email none | HubSpot 384060084936",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-hair-express-danville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | hair salon | no site: no website on Google listing (4.8, 102 reviews) | IG none | email none | HubSpot 384060084937",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-obsidian-coffee-danville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | coffee shop | dead domain: obsidiancoffee.com on their sign now forwards to a HugeDomains sale page, no site on Google listing (4.9, 59 reviews) | IG none | email none | HubSpot 383903590124",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-point-used-tire-shop-danville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | used tire shop | no site: no website on Google listing (4.4, 132 reviews) | IG none | email none | HubSpot 383905022704",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -8870,5 +8870,45 @@
     "date": "2026-12-31",
     "site": "none",
     "hubspot": 383905011424
+  },
+  "2173843055": {
+    "name": "KCM Auto Care",
+    "slug": "il-kcm-auto-care-urbana",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383903590123
+  },
+  "2174461555": {
+    "name": "Coffman's Truck Service",
+    "slug": "il-coffmans-truck-service-danville",
+    "vertical": "truck repair and towing",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384060084936
+  },
+  "2174461922": {
+    "name": "Hair Express",
+    "slug": "il-hair-express-danville",
+    "vertical": "hair salon",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384060084937
+  },
+  "2174971668": {
+    "name": "Obsidian Coffee",
+    "slug": "il-obsidian-coffee-danville",
+    "vertical": "coffee shop",
+    "date": "2026-12-31",
+    "site": "dead domain obsidiancoffee.com",
+    "hubspot": 383903590124
+  },
+  "2172136093": {
+    "name": "The Point Used Tire Shop",
+    "slug": "il-the-point-used-tire-shop-danville",
+    "vertical": "used tire shop",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383905022704
   }
 }
