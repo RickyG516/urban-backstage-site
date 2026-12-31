@@ -13002,5 +13002,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "in-bevs-restaurant-terre-haute": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/pages/Bevs-Restaurant/117663454921879",
+  "note": "GET URBAN PROSPECT 2026-12-31 | diner | bad site: Facebook page only on Google listing (4.6, 489 reviews) | IG none | email none | HubSpot 383902883569",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "in-hoosiers-doggone-grooming-terre-haute": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | pet groomer | no site: no website on Google listing (4.8, 37 reviews) | IG none | email none | HubSpot 383903601353",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "in-carmichael-exhaust-and-custom-terre-haute": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | muffler shop | no site: no website on Google listing (4.9, 166 reviews), cash or check only | IG none | email none | HubSpot 383905033921",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "in-conrads-auto-repair-terre-haute": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site: no website on Google listing (5.0, 134 reviews) | IG none | email none | HubSpot 383900240607",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "in-paws-itively-pampered-terre-haute": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | pet groomer | no site: no website on Google listing (4.8, 20 reviews), no hours listed | IG none | email none | HubSpot 383900240608",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

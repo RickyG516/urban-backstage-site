@@ -8990,5 +8990,45 @@
     "date": "2026-12-31",
     "site": "none",
     "hubspot": 384059384508
+  },
+  "8122325131": {
+    "name": "Bev's Restaurant",
+    "slug": "in-bevs-restaurant-terre-haute",
+    "vertical": "diner",
+    "date": "2026-12-31",
+    "site": "facebook page only",
+    "hubspot": 383902883569
+  },
+  "8122436922": {
+    "name": "Hoosier's Doggone Grooming",
+    "slug": "in-hoosiers-doggone-grooming-terre-haute",
+    "vertical": "pet groomer",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383903601353
+  },
+  "8122359292": {
+    "name": "Carmichael Exhaust & Custom",
+    "slug": "in-carmichael-exhaust-and-custom-terre-haute",
+    "vertical": "muffler shop",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383905033921
+  },
+  "8122416701": {
+    "name": "Conrads Auto Repair and Roadside Repair Services",
+    "slug": "in-conrads-auto-repair-terre-haute",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383900240607
+  },
+  "8122011067": {
+    "name": "Paws-Itively Pampered",
+    "slug": "in-paws-itively-pampered-terre-haute",
+    "vertical": "pet groomer",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383900240608
   }
 }
