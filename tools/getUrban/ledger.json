@@ -8910,5 +8910,45 @@
     "date": "2026-12-31",
     "site": "none",
     "hubspot": 383905022704
+  },
+  "2172136624": {
+    "name": "Drollinger's Collision & Custom",
+    "slug": "il-drollingers-collision-and-custom-danville",
+    "vertical": "auto body",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383905738471
+  },
+  "2175499499": {
+    "name": "Milk & Honey Coffee House",
+    "slug": "il-milk-and-honey-coffee-house-mattoon",
+    "vertical": "coffee shop",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 384059376350
+  },
+  "2172351387": {
+    "name": "Darrin's Tire & Auto Repair",
+    "slug": "il-darrins-tire-and-auto-repair-mattoon",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383905024740
+  },
+  "2173457832": {
+    "name": "Porter Auto Body, Inc.",
+    "slug": "il-porter-auto-body-charleston",
+    "vertical": "auto body",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383900231404
+  },
+  "2174601182": {
+    "name": "BMB Towing, Recovery & Transport LLC",
+    "slug": "il-bmb-towing-recovery-and-transport-mattoon",
+    "vertical": "towing",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383900231405
   }
 }
