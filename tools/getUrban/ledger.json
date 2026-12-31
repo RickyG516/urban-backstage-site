@@ -8558,5 +8558,45 @@
     "date": "2026-12-31",
     "site": "none",
     "hubspot": 384060049128
+  },
+  "6606720030": {
+    "name": "Coco Loco Cuban Cafe",
+    "slug": "mo-coco-loco-cuban-cafe-boonville",
+    "vertical": "cuban restaurant",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 384059347655
+  },
+  "6608882111": {
+    "name": "Gold Standard Barbershop",
+    "slug": "mo-gold-standard-barbershop-boonville",
+    "vertical": "barber shop",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384060055246
+  },
+  "6608827333": {
+    "name": "W J's",
+    "slug": "mo-wjs-boonville",
+    "vertical": "restaurant",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383904996057
+  },
+  "6608828814": {
+    "name": "Taylor's Bake Shop",
+    "slug": "mo-taylors-bake-shop-boonville",
+    "vertical": "bakery",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 383905707754
+  },
+  "6608886700": {
+    "name": "Tommie's Tires & Towing",
+    "slug": "mo-tommies-tires-and-towing-boonville",
+    "vertical": "tire shop and towing",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384057187065
   }
 }

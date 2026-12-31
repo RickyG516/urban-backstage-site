@@ -12570,5 +12570,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mo-coco-loco-cuban-cafe-boonville": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1BYLSEnBad/",
+  "note": "GET URBAN PROSPECT 2026-12-31 | cuban restaurant | bad site: Google website link is a Facebook share link (4.9, 438 reviews) | IG none | email none | HubSpot 384059347655",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-gold-standard-barbershop-boonville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | barber shop | no site: no website on Google listing (4.7, 47 reviews) | IG none | email none | HubSpot 384060055246",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-wjs-boonville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | restaurant | no site: no website on Google listing (4.7, 227 reviews) | IG none | email none | HubSpot 383904996057",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-taylors-bake-shop-boonville": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1CZMUJH3SR/",
+  "note": "GET URBAN PROSPECT 2026-12-31 | bakery | bad site: Google website link is a Facebook share link (4.8, 91 reviews) | IG none | email none | HubSpot 383905707754",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-tommies-tires-and-towing-boonville": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | tire shop and towing | no site: no website on Google listing (5.0, 165 reviews), animated no-photo page | IG none | email none | HubSpot 384057187065",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
