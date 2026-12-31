@@ -12394,5 +12394,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mn-channel-inn-fairmont": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar and grill | no site: no website on Google listing (4.6, 605 reviews), cash only per reviews | IG none | email none | HubSpot 383900186320",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-edies-restaurant-fairmont": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/ediesrestaurant",
+  "note": "GET URBAN PROSPECT 2026-12-30 | diner | bad site: Facebook page only (4.4, 219 reviews) | IG none | email none | HubSpot 383902829249",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-groomingdales-pet-salon-fairmont": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | pet groomer | no site: no website on Google listing (4.7, 31 reviews) | IG none | email none | HubSpot 383903546088",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-dion-auto-repair-fairmont": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | auto repair | no site: no website on Google listing (4.9, 51 reviews), animated no-photo page | IG none | email none | HubSpot 383904982769",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mn-hargans-exhaust-specialties-fairmont": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | exhaust shop | no site: no website on Google listing (4.8, 40 reviews) | IG none | email none | HubSpot 384060040924",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

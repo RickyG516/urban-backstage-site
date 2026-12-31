@@ -8406,5 +8406,45 @@
     "date": "2026-12-30",
     "site": "no site on Google listing (4.6, 505 reviews)",
     "hubspot": 383904258807
+  },
+  "5072389700": {
+    "name": "Channel Inn",
+    "slug": "mn-channel-inn-fairmont",
+    "vertical": "bar and grill",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383900186320
+  },
+  "5072355700": {
+    "name": "Edie's Restaurant",
+    "slug": "mn-edies-restaurant-fairmont",
+    "vertical": "diner",
+    "date": "2026-12-30",
+    "site": "facebook",
+    "hubspot": 383902829249
+  },
+  "5072381881": {
+    "name": "Groomingdales Pet Salon",
+    "slug": "mn-groomingdales-pet-salon-fairmont",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383903546088
+  },
+  "5072353010": {
+    "name": "Dion Auto Repair",
+    "slug": "mn-dion-auto-repair-fairmont",
+    "vertical": "auto repair",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383904982769
+  },
+  "5072381726": {
+    "name": "Hargan's Exhaust Specialties",
+    "slug": "mn-hargans-exhaust-specialties-fairmont",
+    "vertical": "exhaust shop",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 384060040924
   }
 }
