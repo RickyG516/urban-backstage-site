@@ -8790,5 +8790,45 @@
     "date": "2026-12-31",
     "site": "Facebook only",
     "hubspot": 383905714920
+  },
+  "2175069991": {
+    "name": "Elevations Barber Shop",
+    "slug": "il-elevations-barber-shop-decatur",
+    "vertical": "barber shop",
+    "date": "2026-12-31",
+    "site": "Facebook only",
+    "hubspot": 384060071631
+  },
+  "4472332959": {
+    "name": "Yummy's Donut Palace",
+    "slug": "il-yummys-donut-palace-decatur",
+    "vertical": "bakery",
+    "date": "2026-12-31",
+    "site": "Facebook only",
+    "hubspot": 383903576763
+  },
+  "2174224141": {
+    "name": "Ronnie's Auto Repair",
+    "slug": "il-ronnies-auto-repair-decatur",
+    "vertical": "auto body",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383905723083
+  },
+  "2178531883": {
+    "name": "Hollie's Pet Paradise",
+    "slug": "il-hollies-pet-paradise-decatur",
+    "vertical": "pet groomer",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384060071632
+  },
+  "2178754077": {
+    "name": "Fox & Hound Hair Styling",
+    "slug": "il-fox-and-hound-hair-styling-decatur",
+    "vertical": "hair salon",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384057202423
   }
 }

@@ -12802,5 +12802,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-elevations-barber-shop-decatur": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/Elevations217/",
+  "note": "GET URBAN PROSPECT 2026-12-31 | barber shop | bad site: Facebook page only (4.9, 150 reviews); est. 2007 per logo, cuts, fades, beard trims, kids cuts | IG none | email none | HubSpot 384060071631",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-yummys-donut-palace-decatur": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/share/1K9NWgVTow/",
+  "note": "GET URBAN PROSPECT 2026-12-31 | bakery | bad site: Facebook share link only (4.7, 129 reviews); donuts and long johns from 5 AM; menu board shows (217) 853-5330, listing (447) 233-2959 | IG none | email none | HubSpot 383903576763",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-ronnies-auto-repair-decatur": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto body | no site (4.9, 25 reviews); body repair and paint, classics | IG none | email none | HubSpot 383905723083",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-hollies-pet-paradise-decatur": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | pet groomer | no site (4.9, 56 reviews); dog and cat grooming; few listing photos, animated strip | IG none | email none | HubSpot 384060071632",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-fox-and-hound-hair-styling-decatur": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | hair salon | no site (4.9, 80 reviews); stylists plus barber chair | IG none | email none | HubSpot 384057202423",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
