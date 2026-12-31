@@ -429,7 +429,7 @@
  "ia-experienced-roofing-dbq03": {
   "channel": "unknown",
   "fb": "",
-  "note": "in HubSpot 2026-08-07 (company 338677790452) | 3 real GBP roof photos. 5.0 stars but only 1 review — thin proof, Tier C. Verified no website.",
+  "note": "in HubSpot 2026-08-07 (company 338677790452) | 3 real GBP roof photos. 5.0 stars but only 1 review — thin proof, Tier C. Verified no website. | FB-SEARCH 2026-12-31: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -1405,7 +1405,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-09-29",
   "fb": "",
-  "note": "in HubSpot 2026-09-19 (company 347251135172) | No-website VERIFIED 2026-09-19 by two-test method, no browser on this unattended run: (1) BBB profile fetched live - NO Visit Website button; Additional Websites lists only a share.google Maps link and a Yelp page, neither business-owned; (2) plain WebSearch returned zero first-party domains and a domain-scoped WebSearch across kellingtonplumbing.com / kellingtonandson.com / donkellington.com / kellingtonplumbingandheating.com returned zero links. Confidence HIGH. Owner Mr. Donald K. Kellington per BBB Business Management. Revenue proof: 35 yrs (started 2/1/1991), BBB Accredited since 10/1/1995 (31 straight years), A+, 4.9 stars across 35 reviews, family crew (owner + son Bill + wife Sandy), plumbing AND HVAC scope. Phone only, no Facebook page found. | ENRICHED 2026-09-29 - BRONZE: 3 verbatim Google reviews (Kristina J., Darren S., A. H.) + 5.0/36 badge; 2 real photos = before/after basement re-pipe from Wes Heuermann's 5-star review on this listing (identity gate: name + Peoria + (309) 685-3903 all match the GBP). A water-softener dealer sticker (another company's name) was cropped out of both photos. Logo = 'KS' monogram placeholder: no business FB page exists (only an auto-generated 'Unofficial Page'), GBP has no owner photos. Palette left on pool (no logo to sample). | 2026-12-25 mockup-enrichment screen: phone-only, no gallery 2026-12-25. Google listing matches (3554 W Queen Ann Ct, 309-685-3903, 5.0 from 36) and is still unclaimed, so there are no owner photos, only reviewers' photos. No Facebook page. Page left as is with its two review photos.",
+  "note": "in HubSpot 2026-09-19 (company 347251135172) | No-website VERIFIED 2026-09-19 by two-test method, no browser on this unattended run: (1) BBB profile fetched live - NO Visit Website button; Additional Websites lists only a share.google Maps link and a Yelp page, neither business-owned; (2) plain WebSearch returned zero first-party domains and a domain-scoped WebSearch across kellingtonplumbing.com / kellingtonandson.com / donkellington.com / kellingtonplumbingandheating.com returned zero links. Confidence HIGH. Owner Mr. Donald K. Kellington per BBB Business Management. Revenue proof: 35 yrs (started 2/1/1991), BBB Accredited since 10/1/1995 (31 straight years), A+, 4.9 stars across 35 reviews, family crew (owner + son Bill + wife Sandy), plumbing AND HVAC scope. Phone only, no Facebook page found. | ENRICHED 2026-09-29 - BRONZE: 3 verbatim Google reviews (Kristina J., Darren S., A. H.) + 5.0/36 badge; 2 real photos = before/after basement re-pipe from Wes Heuermann's 5-star review on this listing (identity gate: name + Peoria + (309) 685-3903 all match the GBP). A water-softener dealer sticker (another company's name) was cropped out of both photos. Logo = 'KS' monogram placeholder: no business FB page exists (only an auto-generated 'Unofficial Page'), GBP has no owner photos. Palette left on pool (no logo to sample). | 2026-12-25 mockup-enrichment screen: phone-only, no gallery 2026-12-25. Google listing matches (3554 W Queen Ann Ct, 309-685-3903, 5.0 from 36) and is still unclaimed, so there are no owner photos, only reviewers' photos. No Facebook page. Page left as is with its two review photos. | FB-SEARCH 2026-12-31: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -1468,8 +1468,8 @@
   "channel": "unknown",
   "enrich_level": "BRONZE",
   "enriched": "2026-10-05",
-  "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-05 BRONZE: identity gate PASSED on Google Maps (Gerard Tuck Pointing LLC, 109 N Center St, Oneida IL, (309) 483-2843 = page phone). GBP shows 'Add website' (no website field) and a WebSearch found no first-party domain - no-website now MEDIUM confidence. 92+ photos on the listing, 1 review (5.0, chimney repair, a year old) - too thin for a reviews section. REAL: 3 own-listing GBP photos - hero = crew on a lift at a 3-story historic building (job-courthouse-lift.jpg); tiles = storefront stone arches from the lift (job-arched-facade.jpg, cropped above a smoke-shop sign), interior brick wall relaid by hand (job-brick-rebuild.jpg, cropped off a soda box). REJECTED: a Sunbelt Rentals lift shot (rental company branding) and a storefront row with other businesses' awnings. PLACEHOLDER: logo (GT monogram), reviews section. No FB page found. FAQ rewritten from concrete-pour questions to masonry. Headline: 'Old Brick, Brought Back'.",
+  "fb": "https://www.facebook.com/profile.php?id=100057544813976",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-05 BRONZE: identity gate PASSED on Google Maps (Gerard Tuck Pointing LLC, 109 N Center St, Oneida IL, (309) 483-2843 = page phone). GBP shows 'Add website' (no website field) and a WebSearch found no first-party domain - no-website now MEDIUM confidence. 92+ photos on the listing, 1 review (5.0, chimney repair, a year old) - too thin for a reviews section. REAL: 3 own-listing GBP photos - hero = crew on a lift at a 3-story historic building (job-courthouse-lift.jpg); tiles = storefront stone arches from the lift (job-arched-facade.jpg, cropped above a smoke-shop sign), interior brick wall relaid by hand (job-brick-rebuild.jpg, cropped off a soda box). REJECTED: a Sunbelt Rentals lift shot (rental company branding) and a storefront row with other businesses' awnings. PLACEHOLDER: logo (GT monogram), reviews section. No FB page found. FAQ rewritten from concrete-pour questions to masonry. Headline: 'Old Brick, Brought Back'. | FB-SEARCH 2026-12-31: matched, name, Oneida and (309) 483-2843; Message button present.",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -1514,7 +1514,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-04",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-04 -> BRONZE. IDENTITY: Google listing 'Granite Style Design', 3111 N Rockwell St, Chicago IL 60618, (773) 704-0780 = page phone, 5.0 from 5, 'Kitchen remodeler'; BBB lists 'Granite Style Design Company' at the same address; City of Chicago home-repair licence list carries it too. granitestyledesign.com -> NXDOMAIN (checked live in Chrome 2026-10-04). REAL: 3 verbatim Google reviews (Savanna J. 2024, Erica P. 2020 - '12 countertop installs', Stephanie P. 2020), owner first name Jiri per two reviews. PLACEHOLDER: logo (GS monogram), first + last work tiles (motion.svg, texture.svg). No GBP photos, no FB business page found. | 2026-12-17 mockup-enrichment screen: phone-only, no gallery 2026-12-17. Listing still unclaimed with no By owner tab.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-04 -> BRONZE. IDENTITY: Google listing 'Granite Style Design', 3111 N Rockwell St, Chicago IL 60618, (773) 704-0780 = page phone, 5.0 from 5, 'Kitchen remodeler'; BBB lists 'Granite Style Design Company' at the same address; City of Chicago home-repair licence list carries it too. granitestyledesign.com -> NXDOMAIN (checked live in Chrome 2026-10-04). REAL: 3 verbatim Google reviews (Savanna J. 2024, Erica P. 2020 - '12 countertop installs', Stephanie P. 2020), owner first name Jiri per two reviews. PLACEHOLDER: logo (GS monogram), first + last work tiles (motion.svg, texture.svg). No GBP photos, no FB business page found. | 2026-12-17 mockup-enrichment screen: phone-only, no gallery 2026-12-17. Listing still unclaimed with no By owner tab. | FB-SEARCH 2026-12-31: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -1685,7 +1685,7 @@
  "il-medina-masonry-cqo67j": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-SEARCH 2026-12-31: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -1927,8 +1927,8 @@
  },
  "il-tjc-roofing-kqgnl7": {
   "channel": "unknown",
-  "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "fb": "https://www.facebook.com/profile.php?id=100057254179233",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-SEARCH 2026-12-31: matched, name, Homewood and (708) 772-1604; Message button present.",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -2080,7 +2080,7 @@
  "landscaping-prescott-racine": {
   "channel": "unknown",
   "fb": "",
-  "note": "REBUILT 2026-12-20 by mockup-enrichment: 7 real owner photos, logo wordmark, reviews paraphrased, style-pack P43. Google listing 'Prescott Landscape LLC', 3356 Charles St, Racine, (262) 672-5115 matches the page phone; claimed, 4.4 from 28, 149 By owner photos, no Website button, web search on name plus phone found no site. Listing name is Prescott Landscape LLC, not Prescott Landscaping; page now uses the listing name. Owner Kevin (reviews, and an owner photo is a Facebook screenshot posted by Kevin Prescott). CALL WARNING: three 1-star reviews (sod job, lawn repair that did not take, a regrade and drainage job that ran past its contract dates); do not open on reviews.",
+  "note": "REBUILT 2026-12-20 by mockup-enrichment: 7 real owner photos, logo wordmark, reviews paraphrased, style-pack P43. Google listing 'Prescott Landscape LLC', 3356 Charles St, Racine, (262) 672-5115 matches the page phone; claimed, 4.4 from 28, 149 By owner photos, no Website button, web search on name plus phone found no site. Listing name is Prescott Landscape LLC, not Prescott Landscaping; page now uses the listing name. Owner Kevin (reviews, and an owner photo is a Facebook screenshot posted by Kevin Prescott). CALL WARNING: three 1-star reviews (sod job, lawn repair that did not take, a regrade and drainage job that ran past its contract dates); do not open on reviews. | FB-SEARCH 2026-12-31: none",
   "photos": "real",
   "ready": true,
   "stage": "none",
@@ -2284,9 +2284,10 @@
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-17",
    "auto_reply_t2": "2026-12-17",
-   "t3_staged": "2026-12-23",
+   "t3_staged": "2026-12-31",
    "t3_style": "specific-fact",
-   "t3_skipped": "2026-12-25"
+   "t3_prev_staged": "2026-12-23",
+   "t3_prev_skipped": "2026-12-25"
   }
  },
  "wi-davenport-flooring-eau-claire": {
@@ -2425,7 +2426,7 @@
  "wi-lake-park-electric-oneftz": {
   "channel": "unknown",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-SEARCH 2026-12-31: not saved, Lake Park Electric Inc (facebook.com/profile.php?id=100088701264394) matches name and Sheboygan but shows (920) 207-9798, not 920-452-9798.",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -2435,7 +2436,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-05",
   "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-05 BRONZE: identity gate PASSED on Google Maps (Masterpiece Painting & Decorating Inc, 1211 5 Mile Rd, Racine WI, (262) 639-5585 = page phone). GBP shows 'Add website'; WebSearch found no first-party domain. REAL: 5.0 from 3 Google reviews, 2 quoted verbatim (Bill C. ~2020 house exterior, owner replied; Colleen B. ~2019 cabinets in a kitchen remodel). Third review is from a business account, not quoted. Reviews are 6-8 years old - nothing recent. No photos on the listing. PLACEHOLDER: logo (MP monogram), two work tiles (motion.svg, texture.svg marked stock). NB the FB page under this name is a New Jersey namesake - not used. Owner name unknown. | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (1211 5 Mile Rd, 262-639-5585, 5.0 from 3), Street View only; the Facebook pages by this name are in Australia and New Jersey)",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-05 BRONZE: identity gate PASSED on Google Maps (Masterpiece Painting & Decorating Inc, 1211 5 Mile Rd, Racine WI, (262) 639-5585 = page phone). GBP shows 'Add website'; WebSearch found no first-party domain. REAL: 5.0 from 3 Google reviews, 2 quoted verbatim (Bill C. ~2020 house exterior, owner replied; Colleen B. ~2019 cabinets in a kitchen remodel). Third review is from a business account, not quoted. Reviews are 6-8 years old - nothing recent. No photos on the listing. PLACEHOLDER: logo (MP monogram), two work tiles (motion.svg, texture.svg marked stock). NB the FB page under this name is a New Jersey namesake - not used. Owner name unknown. | phone-only, no gallery 2026-12-26 (mockup-enrichment: listing matches (1211 5 Mile Rd, 262-639-5585, 5.0 from 3), Street View only; the Facebook pages by this name are in Australia and New Jersey) | FB-SEARCH 2026-12-31: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -2519,7 +2520,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-10-09",
   "fb": "",
-  "note": "in HubSpot 2026-10-05 (company 350550591209) | No-website VERIFIED 2026-10-05, unattended run, no browser: (1) BBB profile carries no Visit Website button and no social links; (2) domain-scoped WebSearch on reliablehomeimprovementwi.com, reliablehomeimprovementllc.com and reliablehomeimprovementdepere.com returned ZERO links; (3) plain WebSearch on name + owner and on the phone number surfaced only HomeAdvisor/Angi/Houzz category pages and unrelated De Pere flooring firms. CONFIDENCE MEDIUM - generic name, and a Google Business Profile microsite could not be ruled out without a browser. Owner Brett J. Bernard (BBB). Revenue proof: BBB accredited A+, three trade lines (flooring/painting/drywall), Brown + Outagamie + Calumet counties, ~5 yrs. CALL WARNING: unrelated namesake 'Reliable Home Improvement Inc' (GuildQuality, 426 respondents) is NOT this company - do not quote its reviews. Phone source: bbb.org/us/wi/de-pere/profile/flooring-contractors/reliable-home-improvement-0694-1000073062. Generated assets only, 0 real photos. | ENRICHED 2026-10-09 BRONZE (Chrome): Google listing 'Reliable Home Improvement' (service-area, no street address), (920) 450-0342 = page phone, 'Identifies as veteran-owned'; DFL Holdings' review names Brett = BBB owner Brett J. Bernard, so gate passed on name + phone + owner. Real: 3 own GBP photos (header kitchen with island + subway tile -> hero; 'Inside' kitchen with grey LVP; 'By owner' kitchen with peninsula + pendants), 3 verbatim Google reviews, 5.0 from 8 (Rebecca G. flooring throughout, Sandra M. accessible walk-in shower bathroom remodel, DFL Holdings 'few different home remodeling projects'), the last two truncated by Maps limited view and cut with an ellipsis. Placeholder: logo (initials). Maps passiveassist payload carried Recents tiles from Solar Heating and Perfect Paradise - not used; only this listing's labelled tiles shipped. Reviews mention bathroom remodels - his work is broader than floors/drywall/paint.",
+  "note": "in HubSpot 2026-10-05 (company 350550591209) | No-website VERIFIED 2026-10-05, unattended run, no browser: (1) BBB profile carries no Visit Website button and no social links; (2) domain-scoped WebSearch on reliablehomeimprovementwi.com, reliablehomeimprovementllc.com and reliablehomeimprovementdepere.com returned ZERO links; (3) plain WebSearch on name + owner and on the phone number surfaced only HomeAdvisor/Angi/Houzz category pages and unrelated De Pere flooring firms. CONFIDENCE MEDIUM - generic name, and a Google Business Profile microsite could not be ruled out without a browser. Owner Brett J. Bernard (BBB). Revenue proof: BBB accredited A+, three trade lines (flooring/painting/drywall), Brown + Outagamie + Calumet counties, ~5 yrs. CALL WARNING: unrelated namesake 'Reliable Home Improvement Inc' (GuildQuality, 426 respondents) is NOT this company - do not quote its reviews. Phone source: bbb.org/us/wi/de-pere/profile/flooring-contractors/reliable-home-improvement-0694-1000073062. Generated assets only, 0 real photos. | ENRICHED 2026-10-09 BRONZE (Chrome): Google listing 'Reliable Home Improvement' (service-area, no street address), (920) 450-0342 = page phone, 'Identifies as veteran-owned'; DFL Holdings' review names Brett = BBB owner Brett J. Bernard, so gate passed on name + phone + owner. Real: 3 own GBP photos (header kitchen with island + subway tile -> hero; 'Inside' kitchen with grey LVP; 'By owner' kitchen with peninsula + pendants), 3 verbatim Google reviews, 5.0 from 8 (Rebecca G. flooring throughout, Sandra M. accessible walk-in shower bathroom remodel, DFL Holdings 'few different home remodeling projects'), the last two truncated by Maps limited view and cut with an ellipsis. Placeholder: logo (initials). Maps passiveassist payload carried Recents tiles from Solar Heating and Perfect Paradise - not used; only this listing's labelled tiles shipped. Reviews mention bathroom remodels - his work is broader than floors/drywall/paint. | FB-SEARCH 2026-12-31: none, the De Pere page found shows no phone.",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -4558,7 +4559,8 @@
    "sent": "2026-12-21",
    "manual": true,
    "t2_staged": "2026-12-30",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-30"
   }
  },
  "ia-custom-european-landscaping-iowa-city": {
@@ -4582,7 +4584,11 @@
    "sent": "2026-12-21",
    "manual": true,
    "t2_staged": "2026-12-30",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-30",
+   "replied": "2026-12-30",
+   "status": "declined",
+   "reply_gist": "Im good"
   }
  },
  "ia-triple-l-lawncare-marion": {
@@ -4729,7 +4735,8 @@
    "variant": "C",
    "prev_staged": "2026-12-23",
    "prev_skipped": "2026-12-24",
-   "staged": "2026-12-30"
+   "staged": "2026-12-30",
+   "sent": "2026-12-30"
   }
  },
  "ia-scrub-guys-bettendorf": {
@@ -4816,7 +4823,9 @@
    "staged": "2026-12-18",
    "variant": "C",
    "sent": "2026-12-21",
-   "manual": true
+   "manual": true,
+   "t2_staged": "2026-12-31",
+   "t2_style": "specific-fact"
   }
  },
  "il-morris-tree-service-creve-coeur": {
@@ -4828,9 +4837,10 @@
   "enrich_level": "GOLD",
   "note": "in HubSpot (company 380586492650, contact 625137933004 'Easton Morris', both created 2026-12-15; named in two Google reviews and on his own Facebook page) | SOURCE: Google Maps no-website scan 'tree service near Peoria, IL' (71 cards). Built 2026-12-15 as a spec mockup, GOLD. IDENTITY: Google listing 'Morris tree service LLC', 301 S Stewart St, Creve Coeur IL, (309) 213-4816, 4.9 from 15, no website; Facebook page, same name, address and phone, 100% recommend from 12, 1.3K followers; the logo prints 'Morris Tree Service, Fully insured!' and their truck door carries it. No website found. PHOTOS CHECKED: the 10 listing tiles visible logged out (34 on the listing, all uploaded by the business; several are stills from their own videos) and the 9 on the Facebook Photos tab; 7 used, 4 from Google and 3 from Facebook. REAL: logo (Facebook, 1254px), 7 photos, 3 verbatim Google reviews (Jamie Prim, Anita Jurick, Aimee Hood). Brand colours from the logo (hot pink and tan on black). The headline is from their own graphic: 'We go high. Your price stays low.' Generated asset: tree motion.svg in the gallery. Services, 24/7 and fully insured are from their Google description. Area chips beyond Creve Coeur and Peoria are an assumption: call to check. DO NOT SAY: licensed, certified arborist, years in business, prices.",
   "fb_dm": {
-   "staged": "2026-12-18",
-   "variant": "B",
-   "skipped": "2026-12-23"
+   "staged": "2026-12-31",
+   "variant": "C",
+   "prev_staged": "2026-12-18",
+   "prev_skipped": "2026-12-23"
   }
  },
  "wi-platinum-painting-green-bay": {
@@ -4931,9 +4941,10 @@
    "t2_staged": "2026-12-22",
    "t2_style": "specific-fact",
    "t2_sent": "2026-12-22",
-   "t3_staged": "2026-12-28",
+   "t3_staged": "2026-12-31",
    "t3_style": "specific-fact",
-   "t3_skipped": "2026-12-29"
+   "t3_prev_staged": "2026-12-28",
+   "t3_prev_skipped": "2026-12-29"
   }
  },
  "il-southern-illinois-advanced-landscaping-metropolis": {
@@ -5100,7 +5111,8 @@
    "sent": "2026-12-21",
    "manual": true,
    "t2_staged": "2026-12-30",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_sent": "2026-12-30"
   }
  },
  "il-js-remodeling-hauling-springfield": {
@@ -6725,7 +6737,8 @@
    "variant": "B",
    "prev_staged": "2026-12-24",
    "prev_skipped": "2026-12-25",
-   "staged": "2026-12-30"
+   "staged": "2026-12-30",
+   "sent": "2026-12-30"
   }
  },
  "il-sunshine-tree-service-hopewell": {
@@ -6736,9 +6749,10 @@
   "ready": true,
   "stage": "none",
   "fb_dm": {
-   "staged": "2026-12-25",
+   "staged": "2026-12-31",
    "variant": "B",
-   "skipped": "2026-12-28"
+   "prev_staged": "2026-12-25",
+   "prev_skipped": "2026-12-28"
   }
  },
  "wi-russo-automotive-specialties-lake-geneva": {
@@ -11800,7 +11814,8 @@
   "stage": "none",
   "fb_dm": {
    "staged": "2026-12-30",
-   "variant": "A"
+   "variant": "A",
+   "sent": "2026-12-30"
   }
  },
  "wi-hansons-tree-climbing-onalaska": {
@@ -12553,12 +12568,16 @@
   "note": "NIGHTLY 2026-12-31 build, GOLD. SOURCE: unused no-website lead from an earlier Maps scan. IDENTITY: Google listing 1904 IL-78, Virginia, (217) 461-2984, no Website button; Facebook page at the same address (1K followers). WEBSITE: Facebook links alphapainting1.com, which does not resolve (no DNS) on 2026-12-31; alphapaintingplus.com is a parked lander. PHOTOS: 13 Google listing photos, each viewed on a contact sheet. LOGO: their Facebook profile logo, captured at screen size (ask for the file). REVIEWS: 3 Google, verbatim (4.8 from 18). Owner Brandon is named in reviews. Do not claim licensed or insured: not seen.",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2026-12-31",
+   "variant": "A"
+  }
  },
  "il-cheffy-custom-concrete-springfield": {
   "channel": "phone",
   "fb": "https://www.facebook.com/profile.php?id=61563591614635",
-  "note": "NIGHTLY 2026-12-31 build, GOLD. SOURCE: unused no-website lead from an earlier Maps scan. IDENTITY: Google listing and Facebook page both (217) 685-2544; their own yard sign appears in a listing photo. Listing shows no street address (service area, Springfield). No Website button. PHOTOS: 12 Google listing photos, each viewed. LOGO: Facebook profile logo, captured at screen size. REVIEWS: 3 Google, verbatim (4.6 from 11). HEADS UP: one 1-star Google review alleges a failed patio and barn floor pour and unreturned calls; do not promise anything about their warranty. 'Est. 2016' is from their logo.",
+  "note": "NIGHTLY 2026-12-31 build, GOLD. SOURCE: unused no-website lead from an earlier Maps scan. IDENTITY: Google listing and Facebook page both (217) 685-2544; their own yard sign appears in a listing photo. Listing shows no street address (service area, Springfield). No Website button. PHOTOS: 12 Google listing photos, each viewed. LOGO: Facebook profile logo, captured at screen size. REVIEWS: 3 Google, verbatim (4.6 from 11). HEADS UP: one 1-star Google review alleges a failed patio and barn floor pour and unreturned calls; do not promise anything about their warranty. 'Est. 2016' is from their logo. | FB-DM 2026-12-31: not staged, the Facebook page has Call now only, no Message button.",
   "photos": "real",
   "ready": true,
   "stage": "none"
