@@ -12506,5 +12506,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mo-elite-auto-repair-llc-warrensburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site: no website on Google listing (4.5, 80 reviews) | IG none | email none | HubSpot 384057181893",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-faudis-barber-shop-warrensburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | barber shop | no site: no website on Google listing (4.7, 254 reviews) | IG none | email none | HubSpot 383904990910",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-yummys-donut-palace-warrensburg": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/Yummysdonutpalace",
+  "note": "GET URBAN PROSPECT 2026-12-31 | donut shop | bad site: Google website link is facebook.com/Yummysdonutpalace (4.7, 538 reviews) | IG none | email none | HubSpot 383900194519",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-bark-and-sparkle-dog-grooming-warrensburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | pet groomer | no site: no website on Google listing (4.5, 29 reviews) | IG none | email none | HubSpot 384057181894",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-pub-13-warrensburg": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | bar and grill | no site: no website on Google listing (4.7, 90 reviews) | IG none | email none | HubSpot 384060049128",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

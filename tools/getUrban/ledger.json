@@ -8518,5 +8518,45 @@
     "date": "2026-12-31",
     "site": "none",
     "hubspot": 383900194493
+  },
+  "6604292886": {
+    "name": "Elite Auto Repair LLC",
+    "slug": "mo-elite-auto-repair-llc-warrensburg",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384057181893
+  },
+  "6604290025": {
+    "name": "Faudi's Barber Shop",
+    "slug": "mo-faudis-barber-shop-warrensburg",
+    "vertical": "barber shop",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383904990910
+  },
+  "6604227777": {
+    "name": "Yummy's Donut Palace",
+    "slug": "mo-yummys-donut-palace-warrensburg",
+    "vertical": "donut shop",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 383900194519
+  },
+  "6603620346": {
+    "name": "Bark & Sparkle Dog Grooming and Boutique",
+    "slug": "mo-bark-and-sparkle-dog-grooming-warrensburg",
+    "vertical": "pet groomer",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384057181894
+  },
+  "6603620043": {
+    "name": "Pub 13",
+    "slug": "mo-pub-13-warrensburg",
+    "vertical": "bar and grill",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384060049128
   }
 }
