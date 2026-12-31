@@ -12274,5 +12274,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mo-hortons-import-repair-chillicothe": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | auto repair | no site on Google listing (4.8, 42 reviews), animated no-photo page | IG none | email none | HubSpot 383893580484",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-peerys-tow-and-repair-chillicothe": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | auto repair and towing | no site on Google listing (4.7, 119 reviews) | IG none | email none | HubSpot 383893580485",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-the-parlor-bakery-and-cafe-chillicothe": {
+  "channel": "fb",
+  "fb": "http://facebook.com/parlorbakery",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bakery | bad site: Google website link is a Facebook page (5.0, 44 reviews) | IG none | email none | HubSpot 383894300360",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-siemers-barber-shop-chillicothe": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | barber shop | bad site: Google website link is a spam directory page zincx.top (4.8, 55 reviews), 816 cell number | IG none | email none | HubSpot 383894300361",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-trends-hair-studio-chillicothe": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | hair salon | no site on Google listing (4.9, 29 reviews) | IG none | email none | HubSpot 383837946584",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
