@@ -12314,5 +12314,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-prime-times-lounge-and-food-court-denison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar and grill | no site on Google listing (4.5, 118 reviews) | IG none | email none | HubSpot 383904256756",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-the-old-fashioned-denison": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=61557487480978",
+  "note": "GET URBAN PROSPECT 2026-12-30 | cocktail bar | Facebook profile only (5.0, 22 reviews) | IG none | email none | HubSpot 384059322087",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-patino-towing-service-denison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | towing | no site on Google listing (4.7, 28 reviews) | IG none | email none | HubSpot 383903535827",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-touch-of-class-denison": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | beauty salon | Phorest booking page only (4.9, 70 reviews) | IG none | email none | HubSpot 383903535828",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-atlantic-tire-and-auto-atlantic": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | tire shop | no site on Google listing (4.9, 54 reviews) | IG none | email none | HubSpot 383902815975",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
