@@ -12650,5 +12650,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "mo-rods-automotive-jefferson-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site: no website on Google listing, only 2 usable photos so animated page (4.6, 106 reviews) | IG none | email none | HubSpot 383900202697",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-tellman-auto-repair-jefferson-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site: no website on Google listing (4.6, 89 reviews) | IG none | email none | HubSpot 383903562452",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-the-dirty-dog-grooming-salon-jefferson-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | pet groomer | no site: no website on Google listing (4.5, 36 reviews) | IG none | email none | HubSpot 383900202698",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-daves-tavern-jefferson-city": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/DavesTavernBarAndGrill",
+  "note": "GET URBAN PROSPECT 2026-12-31 | bar and grill | bad site: Google website link is a Facebook page (4.4, 138 reviews) | IG none | email none | HubSpot 384060057316",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-chez-monet-patisserie-jefferson-city": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | cafe and bakery | no site: no website on Google listing (4.4, 14 reviews); window decal shows 573-797-9500, listing 573-636-6885 | IG none | email none | HubSpot 383904998126",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -8638,5 +8638,45 @@
     "date": "2026-12-31",
     "site": "facebook only",
     "hubspot": 384059347680
+  },
+  "5736595040": {
+    "name": "Rods Automotive",
+    "slug": "mo-rods-automotive-jefferson-city",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 383900202697
+  },
+  "5736368489": {
+    "name": "Tellman Auto Repair LLC",
+    "slug": "mo-tellman-auto-repair-jefferson-city",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 383903562452
+  },
+  "5736343647": {
+    "name": "The Dirty Dog Grooming Salon & Doggie Daycare",
+    "slug": "mo-the-dirty-dog-grooming-salon-jefferson-city",
+    "vertical": "pet groomer",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 383900202698
+  },
+  "5733954414": {
+    "name": "Dave's Tavern",
+    "slug": "mo-daves-tavern-jefferson-city",
+    "vertical": "bar and grill",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 384060057316
+  },
+  "5736366885": {
+    "name": "Chez Monet Patisserie, Capital Cafe & Bakery",
+    "slug": "mo-chez-monet-patisserie-jefferson-city",
+    "vertical": "cafe and bakery",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 383904998126
   }
 }
