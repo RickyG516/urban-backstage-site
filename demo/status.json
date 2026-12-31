@@ -12762,5 +12762,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "il-chances-r-lincoln": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | bar and grill | bad site: Google website link points to an unrelated Facebook page (Zero Tolerance) (4.5, 294 reviews); burgers, tenderloins, horseshoes | IG none | email none | HubSpot 384059353844",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-biehls-tire-and-auto-lincoln": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | tire shop | no site: no website on Google listing (4.8, 72 reviews); new and used tires, brakes, shocks, struts | IG none | email none | HubSpot 383900207846",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-small-town-creations-lincoln": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | gift shop | no site: no website on Google listing (4.9, 28 reviews); decor, custom plaques, coffee beans | IG none | email none | HubSpot 383905714919",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-top-hat-creamery-lincoln": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/tophatcreamery/",
+  "note": "GET URBAN PROSPECT 2026-12-31 | ice cream shop | bad site: Facebook page only (4.8, 140 reviews); waffle cones made in house, ice cream flights | IG none | email none | HubSpot 383900207847",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-peggys-place-by-hilary-lincoln": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/profile.php?id=100090621104086",
+  "note": "GET URBAN PROSPECT 2026-12-31 | bakery | bad site: Facebook profile only (4.6, 39 reviews); baked goods, catering and sandwiches | IG none | email none | HubSpot 383905714920",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

@@ -8750,5 +8750,45 @@
     "date": "2026-12-31",
     "site": "no website",
     "hubspot": 383903566557
+  },
+  "2177351039": {
+    "name": "Chances R",
+    "slug": "il-chances-r-lincoln",
+    "vertical": "bar and grill",
+    "date": "2026-12-31",
+    "site": "wrong Facebook link",
+    "hubspot": 384059353844
+  },
+  "2177504168": {
+    "name": "Biehl's Tire and Auto",
+    "slug": "il-biehls-tire-and-auto-lincoln",
+    "vertical": "tire shop",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 383900207846
+  },
+  "2177371634": {
+    "name": "Small Town Creations",
+    "slug": "il-small-town-creations-lincoln",
+    "vertical": "gift shop",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 383905714919
+  },
+  "2176050026": {
+    "name": "Top Hat Creamery",
+    "slug": "il-top-hat-creamery-lincoln",
+    "vertical": "ice cream shop",
+    "date": "2026-12-31",
+    "site": "Facebook only",
+    "hubspot": 383900207847
+  },
+  "2177327100": {
+    "name": "Peggy's Place by Hilary",
+    "slug": "il-peggys-place-by-hilary-lincoln",
+    "vertical": "bakery",
+    "date": "2026-12-31",
+    "site": "Facebook only",
+    "hubspot": 383905714920
   }
 }
