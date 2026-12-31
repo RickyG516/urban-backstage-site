@@ -8222,5 +8222,45 @@
     "date": "2026-12-30",
     "site": "free builder subdomain",
     "hubspot": 383560135366
+  },
+  "6603856428": {
+    "name": "Wilcox Tire",
+    "slug": "mo-wilcox-tire-macon",
+    "vertical": "tire shop",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383837945584
+  },
+  "6603957246": {
+    "name": "Beauty & Pain Tattoo",
+    "slug": "mo-beauty-and-pain-tattoo-macon",
+    "vertical": "tattoo shop",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383892859631
+  },
+  "6603950235": {
+    "name": "Macon it 4U",
+    "slug": "mo-macon-it-4u-macon",
+    "vertical": "cafe",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383835785954
+  },
+  "6605915692": {
+    "name": "Cathy's Pet Parlor",
+    "slug": "mo-cathys-pet-parlor-macon",
+    "vertical": "pet groomer",
+    "date": "2026-12-30",
+    "site": "bad site: Facebook page only",
+    "hubspot": 383836505834
+  },
+  "6603855117": {
+    "name": "Shear Image",
+    "slug": "mo-shear-image-macon",
+    "vertical": "hair salon",
+    "date": "2026-12-30",
+    "site": "no site",
+    "hubspot": 383892139739
   }
 }

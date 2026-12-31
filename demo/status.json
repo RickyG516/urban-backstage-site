@@ -12210,5 +12210,45 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "mo-wilcox-tire-macon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | tire shop | no site on Google listing (4.4, 64 reviews) | IG none | email none | HubSpot 383837945584",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-beauty-and-pain-tattoo-macon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | tattoo shop | no site on Google listing (4.7, 49 reviews), Google hours look garbled | IG none | email none | HubSpot 383892859631",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-macon-it-4u-macon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | cafe | no site on Google listing (4.7, 25 reviews) | IG none | email none | HubSpot 383835785954",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-cathys-pet-parlor-macon": {
+  "channel": "fb",
+  "fb": "https://www.facebook.com/cathyspetparlor/",
+  "note": "GET URBAN PROSPECT 2026-12-30 | pet groomer | bad site: Google website link is a Facebook page (5.0, 15 reviews) | IG none | email none | HubSpot 383836505834",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "mo-shear-image-macon": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | hair salon | no site on Google listing (4.4, 68 reviews), animated no-photo page | IG none | email none | HubSpot 383892139739",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
