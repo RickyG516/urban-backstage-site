@@ -8710,5 +8710,45 @@
     "date": "2026-12-31",
     "site": "no website",
     "hubspot": 384060058299
+  },
+  "2172437651": {
+    "name": "Stewart's Auto Body & Sales",
+    "slug": "il-stewarts-auto-body-and-sales-jacksonville",
+    "vertical": "auto body",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 383900207808
+  },
+  "2172457990": {
+    "name": "Holly Cakes Bakery",
+    "slug": "il-holly-cakes-bakery-jacksonville",
+    "vertical": "bakery",
+    "date": "2026-12-31",
+    "site": "directory link only",
+    "hubspot": 383905002208
+  },
+  "2172459444": {
+    "name": "The Corner Deli",
+    "slug": "il-the-corner-deli-jacksonville",
+    "vertical": "deli",
+    "date": "2026-12-31",
+    "site": "directory link only",
+    "hubspot": 383905714894
+  },
+  "2172435353": {
+    "name": "Darrell's Barber & Styling Shop",
+    "slug": "il-darrells-barber-and-styling-shop-jacksonville",
+    "vertical": "barber",
+    "date": "2026-12-31",
+    "site": "Facebook only",
+    "hubspot": 384059353815
+  },
+  "2172431313": {
+    "name": "Hammer Down Diesel Performance",
+    "slug": "il-hammer-down-diesel-performance-jacksonville",
+    "vertical": "truck repair",
+    "date": "2026-12-31",
+    "site": "no website",
+    "hubspot": 383903566557
   }
 }
