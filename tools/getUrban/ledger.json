@@ -8598,5 +8598,45 @@
     "date": "2026-12-31",
     "site": "none",
     "hubspot": 384057187065
+  },
+  "6608866900": {
+    "name": "Farm Girl Flowers & More",
+    "slug": "mo-farm-girl-flowers-and-more-marshall",
+    "vertical": "florist",
+    "date": "2026-12-31",
+    "site": "farmgirlflowersandmore.square.site",
+    "hubspot": 383903560414
+  },
+  "6602020306": {
+    "name": "Monroy's Auto Repair",
+    "slug": "mo-monroy-auto-repair-marshall",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383900200634
+  },
+  "6606136016": {
+    "name": "The Gentleman's Ink",
+    "slug": "mo-gentlemans-ink-marshall",
+    "vertical": "tattoo shop",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 383904996086
+  },
+  "6608315323": {
+    "name": "Courthouse Salon",
+    "slug": "mo-courthouse-salon-marshall",
+    "vertical": "hair salon",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 383905708739
+  },
+  "6608315418": {
+    "name": "Break of Dawn Cafe",
+    "slug": "mo-break-of-dawn-cafe-marshall",
+    "vertical": "diner",
+    "date": "2026-12-31",
+    "site": "facebook only",
+    "hubspot": 384059347680
   }
 }

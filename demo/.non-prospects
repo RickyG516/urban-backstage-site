@@ -1092,3 +1092,8 @@ mo-gold-standard-barbershop-boonville   # Get Urban barber shop, not a trade con
 mo-wjs-boonville   # Get Urban restaurant, not a trade contractor
 mo-taylors-bake-shop-boonville   # Get Urban bakery, not a trade contractor
 mo-tommies-tires-and-towing-boonville   # Get Urban tire shop and towing, not a trade contractor
+mo-farm-girl-flowers-and-more-marshall   # Get Urban florist, not a trade contractor
+mo-monroy-auto-repair-marshall   # Get Urban auto repair, not a trade contractor
+mo-gentlemans-ink-marshall   # Get Urban tattoo shop, not a trade contractor
+mo-courthouse-salon-marshall   # Get Urban hair salon, not a trade contractor
+mo-break-of-dawn-cafe-marshall   # Get Urban diner, not a trade contractor
