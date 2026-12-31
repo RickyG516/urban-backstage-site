@@ -12250,5 +12250,29 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-graceland-tavern-dubuque": {
+  "channel": "facebook",
+  "fb": "https://www.facebook.com/profile.php?id=61576382167429",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar | no site: Google listing has no website (4.8, 53 reviews), Facebook page only | IG none | email none | HubSpot 383892139757",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-hilltop-at-menominee-east-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | sports bar | no site: Google listing has no website (4.3, 165 reviews), no Facebook page found | IG none | email none | HubSpot 383837226684",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-seldom-scene-east-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-30 | bar | no site: Google listing has no website (4.6, 31 reviews), unclaimed; storefront sign reads Lu Lu's, confirm name | IG none | email none | HubSpot 383835785975",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }

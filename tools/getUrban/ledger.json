@@ -8262,5 +8262,29 @@
     "date": "2026-12-30",
     "site": "no site",
     "hubspot": 383892139739
+  },
+  "5635566264": {
+    "name": "Graceland Tavern",
+    "slug": "ia-graceland-tavern-dubuque",
+    "vertical": "bar",
+    "date": "2026-12-30",
+    "site": "facebook only",
+    "hubspot": 383892139757
+  },
+  "5632582972": {
+    "name": "The Hilltop at Menominee",
+    "slug": "il-the-hilltop-at-menominee-east-dubuque",
+    "vertical": "sports bar",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383837226684
+  },
+  "8157478816": {
+    "name": "Seldom Scene",
+    "slug": "il-seldom-scene-east-dubuque",
+    "vertical": "bar",
+    "date": "2026-12-30",
+    "site": "none",
+    "hubspot": 383835785975
   }
 }
