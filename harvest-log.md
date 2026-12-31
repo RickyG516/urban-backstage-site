@@ -1051,3 +1051,12 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - dormant (1): RJS Snowplowing, still Temporarily closed.
 - Not screened (cap): Nass Electric, Perfect Paradise Landscaping. Skipped on fb_dm dates inside 21 days or a warm reply: Cordes Heating, Dolan Concrete, Mann Construction, North Park Heating, Conner Cuts.
 - Chrome on the desktop is resolving Maps from outside the US tonight: phones show as +1 608-781-1507, so a (xxx) xxx-xxxx regex reads blank, and a Maps search on a bare phone number returns "can't find" or an unrelated business. Match phones on the last 7 digits and do not treat a failed phone search as proof.
+
+## 2026-12-31 nightly: enriched 0, built 3 (2 spec GOLD, 1 spec BRONZE)
+- Built il-alpha-painting-plus-virginia (GOLD), il-cheffy-custom-concrete-springfield (GOLD) and il-grays-lawn-property-galesburg (BRONZE) from no-website leads logged by earlier Maps scans.
+- Part 1: no never-screened BASE or PRIMED dial page left; the 22 status notes without a date all have a harvest-log screen. Nothing re-screened.
+- Ad Library, the prospect pool, Source 2 and Source 3 were not worked (build target met from the lead list).
+- Screened, not built: A-1 Bowers Tree (Danville IL), McCabe Tree (Burlington IA), Robinson Excavating (Springfield IL), Oak Ridge Tree Solutions (Springbrook WI): Street View only or no gallery. Carlson Tree (Danville IL, (217) 446-9864): phone matches, gallery not opened.
+- **Next lead: Perez Tree Services** (Ottumwa IA, (641) 980-0692, 5.0/5, no website): 8 gallery photos viewed, bucket truck work, one selfie to leave out.
+- alphapainting1.com (linked from Alpha's Facebook page) does not resolve.
+- facebook.com allows no second blob download for a profile logo; a computer zoom with save_to_disk on the profile circle works.
