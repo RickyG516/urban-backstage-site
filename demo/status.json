@@ -12842,5 +12842,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "il-moment-bakery-champaign": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | bakery | no site (4.9, 55 reviews); custom cakes to order; review says no cards, cash Venmo PayPal WeChat | IG none | email none | HubSpot 383900218059",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-the-vintage-edge-barbershop-champaign": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | barber shop | bad site: Vagaro booking page only (4.9, 117 reviews); retro shop under the marquee downtown | IG none | email none | HubSpot 383905011423",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-average-joe-auto-repair-champaign": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site (4.8, 34 reviews); honest repair, pre purchase inspections | IG none | email none | HubSpot 383903578817",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-polished-nails-champaign": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | nail salon | bad site: free Square booking subdomain (4.9, 32 reviews); two chair studio, nail art | IG none | email none | HubSpot 383903578818",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "il-jaquies-brake-plus-champaign": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site and no listing photos (4.8, 48 reviews); brakes and repair; animated page | IG none | email none | HubSpot 383905011424",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }

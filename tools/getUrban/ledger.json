@@ -8830,5 +8830,45 @@
     "date": "2026-12-31",
     "site": "none",
     "hubspot": 384057202423
+  },
+  "2179540197": {
+    "name": "Moment Bakery",
+    "slug": "il-moment-bakery-champaign",
+    "vertical": "bakery",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383900218059
+  },
+  "2175309609": {
+    "name": "The Vintage Edge Barbershop",
+    "slug": "il-the-vintage-edge-barbershop-champaign",
+    "vertical": "barber shop",
+    "date": "2026-12-31",
+    "site": "Vagaro booking page only",
+    "hubspot": 383905011423
+  },
+  "2173565900": {
+    "name": "Average Joe Auto Repair",
+    "slug": "il-average-joe-auto-repair-champaign",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383903578817
+  },
+  "2175501024": {
+    "name": "Polished Nails",
+    "slug": "il-polished-nails-champaign",
+    "vertical": "nail salon",
+    "date": "2026-12-31",
+    "site": "Square booking subdomain only",
+    "hubspot": 383903578818
+  },
+  "2175520879": {
+    "name": "Jaquie's Brake Plus",
+    "slug": "il-jaquies-brake-plus-champaign",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383905011424
   }
 }
