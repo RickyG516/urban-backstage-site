@@ -8478,5 +8478,45 @@
     "date": "2026-12-30",
     "site": "none",
     "hubspot": 384060041956
+  },
+  "6608510707": {
+    "name": "Renegade Auto Repair",
+    "slug": "mo-renegade-auto-repair-sedalia",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384060049095
+  },
+  "6608271379": {
+    "name": "Arnold Auto Body",
+    "slug": "mo-arnold-auto-body-sedalia",
+    "vertical": "auto body",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383905700581
+  },
+  "6608266176": {
+    "name": "Papa Jake's Donut",
+    "slug": "mo-papa-jakes-donut-sedalia",
+    "vertical": "donut shop",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383903554234
+  },
+  "6602216370": {
+    "name": "Walter's Barber Shop",
+    "slug": "mo-walters-barber-shop-sedalia",
+    "vertical": "barber shop",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 384060049096
+  },
+  "6608262080": {
+    "name": "The Dogs House",
+    "slug": "mo-the-dogs-house-sedalia",
+    "vertical": "pet groomer",
+    "date": "2026-12-31",
+    "site": "none",
+    "hubspot": 383900194493
   }
 }
