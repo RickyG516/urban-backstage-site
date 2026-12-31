@@ -1,6 +1,6 @@
 # Weekly blog drafter: routine prompt (v2)
 
-Paste this into the scheduled routine. Repo: RickyG516/urban-backstage-site. Nothing is published by this task.
+Paste this into the scheduled routine. Repo: UrbanNicheCo/urban-backstage-site. Nothing is published by this task.
 
 ---
 

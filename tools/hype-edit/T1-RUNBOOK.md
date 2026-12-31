@@ -15,7 +15,7 @@ outbound messages are fine; the video goes in as a follow-up. Any message FROM t
 
 ## 0. Setup (fresh session)
 ```
-git clone --depth 1 https://github.com/RickyG516/urban-backstage-site ~/urban-backstage-site
+git clone --depth 1 https://github.com/UrbanNicheCo/urban-backstage-site ~/urban-backstage-site
 cd ~/urban-backstage-site
 pip install playwright scipy pillow numpy --break-system-packages -q   # usually already there
 which ffmpeg || apt-get install -y ffmpeg

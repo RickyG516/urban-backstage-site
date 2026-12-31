@@ -19,7 +19,7 @@ Reference builds to open and match for quality before the first build of a run:
 
 ## 0. Setup (once per run)
 
-1. Clone: `git clone --depth 1 https://github.com/RickyG516/urban-backstage-site` (push through `origin`,
+1. Clone: `git clone --depth 1 https://github.com/UrbanNicheCo/urban-backstage-site` (push through `origin`,
    never a token in the URL). NEVER add `.nojekyll`.
 2. Read `MOCKUP-BASELINE.md` top to bottom, then this file.
 3. Load the `spec-mockup-engine` skill for the style packs, layouts, palettes and the baseline gate.

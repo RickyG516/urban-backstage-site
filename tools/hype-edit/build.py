@@ -35,7 +35,7 @@ def ensure_proof():
     for key, repo, extra in PROOF:
         src = os.path.join(PROOF_SRC, repo)
         if not os.path.isfile(os.path.join(src, "index.html")):
-            run(["git", "clone", "--depth", "1", "-q", f"https://github.com/RickyG516/{repo}", src])
+            run(["git", "clone", "--depth", "1", "-q", f"https://github.com/UrbanNicheCo/{repo}", src])
         frames = os.path.join(WORK, "clips", key)
         if not os.path.isfile(os.path.join(frames, "meta.json")):
             run([PY, os.path.join(HERE, "record.py"), src, frames, "--seconds", "5", "--max-speed", "480"] + extra)
