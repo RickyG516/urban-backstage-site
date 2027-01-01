@@ -13101,5 +13101,29 @@
   "photos": "none",
   "ready": true,
   "stage": "none"
+ },
+ "ia-american-tree-service-holstein": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/AmericanTreeServiceLLCIA",
+  "note": "NIGHTLY 2027-01-01 build, GOLD. SOURCE: Facebook Ad Library, active ad seen 2027-01-01 (search 'tree service Iowa free estimates'). IDENTITY: Facebook page, Google listing (416 S Kiel St, Holstein) and their own logo card all carry (712) 730-8247. TRIAGE: the Google listing links americantreeserviceia.com, which timed out in Chrome and curl on 2027-01-01 (domain resolves, nothing loads); Facebook lists no website. Built as a spec; re-check the address before saying anything about it. PHOTOS: 6 Google listing photos plus 3 from their Facebook Photos tab (91 thumbnails viewed; saved at screen size, about 530x710). Rejected a photo of a customer building with TA/Hardee's signs and family photos. LOGO: their own, from the Google gallery. REVIEWS: 3 Google, verbatim (4.6 from 21). HEADS UP: a 1-star Google review alleges slow scheduling and yard ruts. 'Veteran-owned' and 'fully insured' are from their Facebook intro.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-perez-tree-services-ottumwa": {
+  "channel": "phone",
+  "fb": "",
+  "note": "NIGHTLY 2027-01-01 build, BRONZE. SOURCE: no-website lead logged on 12-31. IDENTITY: Google listing Ottumwa, (641) 980-0692, unclaimed, no Website button. Facebook page search for 'Perez Tree Services Ottumwa' found no matching page. PHOTOS: 5 of 8 Google listing photos, each viewed (selfie, a near duplicate and one more small overhead left out). LOGO is a labelled placeholder. REVIEWS: 3 Google, verbatim (5.0 from 5; one of the 5 is signed Emilio Perez and was not used). First name from the reviews. Do not claim licensed or insured: not seen.",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-schwebach-tree-service-sioux-center": {
+  "channel": "phone",
+  "fb": "https://www.facebook.com/100091587230024",
+  "note": "REBUILD PITCH (NIGHTLY 2027-01-01), GOLD. Current domain: schwebachtreeservice.com. SOURCE: Facebook Ad Library, active ad seen 2027-01-01. IDENTITY: own site, Google listing (3671 US-75, Sioux Center) and Facebook page; site and listing both (712) 227-1650. SEEN ON THEIR SITE: the request form at the top of the home page is headed 'Request Lorem Epsom' (template filler); Hibu builder template with stock photo files (RSshutterstock names). The rest of the site is current (blog dated December 2026), so lead with the filler, not with 'outdated'. IMPROVED: their own machine photos up front, real reviews on the page, cleaner mobile layout, no filler. PHOTOS: 11 from their own site, each viewed; their Google and Facebook galleries were not opened. LOGO: theirs, from the site. REVIEWS: 3 Google, verbatim (4.0 from 22, so do not lead with the score). Owner name not confirmed (a reviewer praises Brendan as operator). Machine decals show a second 712 number.",
+  "photos": "real",
+  "ready": true,
+  "stage": "rebuild-target"
  }
 }
