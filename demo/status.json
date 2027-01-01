@@ -239,7 +239,7 @@
  "ia-cordes-heating-cooling-bf6wwp": {
   "channel": "fb",
   "fb": "https://www.facebook.com/p/Cordes-Heating-Cooling-100063490332453/",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-DM 2026-10-27: FB page links cordesheatingandcooling.com (HTTP 200, live) and shows no phone; fails website and identity gates. | CORRECTED 2026-12-16: cordesheatingandcooling.com is a parked domain showing a generic HVAC ad page with an 877 number, not his site; his FB page still links to it. FB page now shows (319) 215-9607 and New Hartford, matching the mockup, so the 10-27 gate failures no longer apply.",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | FB-DM 2026-10-27: FB page links cordesheatingandcooling.com (HTTP 200, live) and shows no phone; fails website and identity gates. | CORRECTED 2026-12-16: cordesheatingandcooling.com is a parked domain showing a generic HVAC ad page with an 877 number, not his site; his FB page still links to it. FB page now shows (319) 215-9607 and New Hartford, matching the mockup, so the 10-27 gate failures no longer apply. | FB-DM 2027-01-01: no T3 staged, the page holds no new verified fact beyond the earlier messages.",
   "photos": "real",
   "ready": true,
   "stage": "none",
@@ -732,7 +732,7 @@
  "ia-may-masonry-ames": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-06 (company 350991615696) | No-website VERIFIED 2026-10-06, unattended run, no browser: (1) live BBB profile HTML carries NO 'Visit Website' element -- same-session CONTROL profile Primetime Painting Inc (Iowa City IA) DID render a 'Visit Website' button -> primetimepainters.com, so the absence is real not a fetch artifact; (2) domain-scoped WebSearch on maymasonry.com, maymasonryllc.com and maymasonryames.com returned ZERO links; (3) plain WebSearch on name+city+owner surfaced only angi, downtobid, thumbtack and HomeAdvisor. CONFIDENCE HIGH -- and this is a BBB-ACCREDITED A+ business with no site of its own. Owner Gary / Gary J May (BBB, and BBB's own About copy says 'founded in 2002 by Gary May'). Revenue proof: started 1/1/2002, BBB 'Years in Business: 24', BBB Accredited since 9/23/2025 (paid), A+, LLC incorporated 2/29/2024, carries BOTH Residential and Commercial General Contractor categories plus Prefabricated Masonry Panels, published service area nine towns Ames-to-Waterloo/Des Moines. PHONE ONLY, no social link of any kind. CALL WARNING: zero reviews and zero complaints on file, no review stat to quote. The 10-05 pool row recorded him as not-accredited; the live 10-06 read shows Accredited since 9/23/2025 -- the live read is correct, but do not open on the accreditation detail. | NIGHTLY 2026-12-09 SCREEN: Google Maps search 'May Masonry Ames IA' found no matching listing (Country Landscapes, Mayday Restoration only). Stays PRIMED.",
+  "note": "in HubSpot 2026-10-06 (company 350991615696) | No-website VERIFIED 2026-10-06, unattended run, no browser: (1) live BBB profile HTML carries NO 'Visit Website' element -- same-session CONTROL profile Primetime Painting Inc (Iowa City IA) DID render a 'Visit Website' button -> primetimepainters.com, so the absence is real not a fetch artifact; (2) domain-scoped WebSearch on maymasonry.com, maymasonryllc.com and maymasonryames.com returned ZERO links; (3) plain WebSearch on name+city+owner surfaced only angi, downtobid, thumbtack and HomeAdvisor. CONFIDENCE HIGH -- and this is a BBB-ACCREDITED A+ business with no site of its own. Owner Gary / Gary J May (BBB, and BBB's own About copy says 'founded in 2002 by Gary May'). Revenue proof: started 1/1/2002, BBB 'Years in Business: 24', BBB Accredited since 9/23/2025 (paid), A+, LLC incorporated 2/29/2024, carries BOTH Residential and Commercial General Contractor categories plus Prefabricated Masonry Panels, published service area nine towns Ames-to-Waterloo/Des Moines. PHONE ONLY, no social link of any kind. CALL WARNING: zero reviews and zero complaints on file, no review stat to quote. The 10-05 pool row recorded him as not-accredited; the live 10-06 read shows Accredited since 9/23/2025 -- the live read is correct, but do not open on the accreditation detail. | NIGHTLY 2026-12-09 SCREEN: Google Maps search 'May Masonry Ames IA' found no matching listing (Country Landscapes, Mayday Restoration only). Stays PRIMED. | FB-SEARCH 2027-01-01: none",
   "photos": 0,
   "ready": true,
   "stage": "none"
@@ -1323,7 +1323,7 @@
  "il-boehm-electrical-mackinaw": {
   "channel": "phone",
   "fb": null,
-  "note": "in HubSpot 2026-10-02 (company 350150102743) | No-website VERIFIED 2026-10-02, NO live browser on this unattended run, two independent tests: (1) domain-scoped WebSearch(allowed_domains:[boehmelectrical.com, boehmelectric.com]) returned ZERO links; (2) plain WebSearch on name+city+owner returned only BBB, the mackinawil.gov municipal business directory, YellowPages x3, BuildZoom and Buzzfile -- no first-party domain. Confidence HIGH. Owner Pat A Boehm per BBB. REVENUE PROOF: 39 permitted projects on public building-permit record, BuildZoom score 91 = top 37% of 65,686 IL contractors; permit log includes $1,508,700 and $1,121,000 multi-family new construction at Hunters Pond Run Champaign and an Applebee's remodel in Springfield. Started 7/1/2006, 20 years. ADDRESS CONFLICT, do not read one back: BBB 45 Roxbury Rd / pool 46 Roxbury Rd / BuildZoom 107 S Main St / one listing 34675 State Route 9, all Mackinaw IL 61755. No Facebook page found -- phone only. Note the LinkedIn 'Patrick Boehm' result is a Kimberly-Clark employee, a namesake, not this owner. | ENRICHMENT ATTEMPT 2026-10-09 - DROPPED: Google listing 'Boehm Electrical Contractors' 34675 IL-9 Mackinaw shows (309) 963-4803 (not the page's 231-8364), 3.0/4, top review is a $10,000 garage-bill complaint.",
+  "note": "in HubSpot 2026-10-02 (company 350150102743) | No-website VERIFIED 2026-10-02, NO live browser on this unattended run, two independent tests: (1) domain-scoped WebSearch(allowed_domains:[boehmelectrical.com, boehmelectric.com]) returned ZERO links; (2) plain WebSearch on name+city+owner returned only BBB, the mackinawil.gov municipal business directory, YellowPages x3, BuildZoom and Buzzfile -- no first-party domain. Confidence HIGH. Owner Pat A Boehm per BBB. REVENUE PROOF: 39 permitted projects on public building-permit record, BuildZoom score 91 = top 37% of 65,686 IL contractors; permit log includes $1,508,700 and $1,121,000 multi-family new construction at Hunters Pond Run Champaign and an Applebee's remodel in Springfield. Started 7/1/2006, 20 years. ADDRESS CONFLICT, do not read one back: BBB 45 Roxbury Rd / pool 46 Roxbury Rd / BuildZoom 107 S Main St / one listing 34675 State Route 9, all Mackinaw IL 61755. No Facebook page found -- phone only. Note the LinkedIn 'Patrick Boehm' result is a Kimberly-Clark employee, a namesake, not this owner. | ENRICHMENT ATTEMPT 2026-10-09 - DROPPED: Google listing 'Boehm Electrical Contractors' 34675 IL-9 Mackinaw shows (309) 963-4803 (not the page's 231-8364), 3.0/4, top review is a $10,000 garage-bill complaint. | FB-SEARCH 2027-01-01: none",
   "photos": 0,
   "ready": true,
   "stage": "none"
@@ -1429,7 +1429,7 @@
  "il-eric-sebree-construction-lewistown": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-03 (company 350204636862) | No-website VERIFIED 2026-10-03, search-based only - unattended run, NO BROWSER. (1) BBB profile HTML fetched live: a Visit Website button EXISTS but points at share.google/uYQHRYJ8pClMvhDdn, a Google Business Profile share link rather than a domain - same qualifying pattern as Facebook-as-website. (2) Domain-scoped WebSearch across sebreeconstruction.com / ericsebreeconstruction.com / sebreeconst.com returned ZERO links. (3) Extended WebSearch surfaced only BBB, BuildZoom, YellowPages, Birdeye, Buzzfile, DexKnows and Manta. (4) Buzzfile's own Website field is BLANK. Confidence HIGH. OWNER: Eric Sebree, Owner, per BBB Business Management / Principal Contacts / Customer Contacts, corroborated on Buzzfile. REVENUE PROOF: started 1/1/1995 (31 yrs per BBB); BBB ACCREDITED since 6/1/2008 with an A+ rating - 18 straight years; Buzzfile reports ~4 employees at this single location and an estimated $165,172 annual revenue; scope includes ground-up custom homes. CALL WARNINGS: DO NOT MENTION LICENSING - an IL roofer licence #104010887 expired 12-31-2017 (verified expired 04-10-2023) and IDFPR lookups are CAPTCHA-gated so current status is unknown; ZERO public reviews so no review-gap opener; founding-year conflict (BBB 1995 vs Buzzfile 1997) - say 'over thirty years' and let him correct it; ALTERNATE PHONE (309) 547-7412 on Buzzfile/YellowPages/DexKnows if the BBB number does not connect; Buzzfile misclassifies him as a plumbing contractor - ignore. | phone-only, no gallery 2026-12-15 (mockup-enrichment: Google listing 'Eric Sebree Construction', 11369 N Waterford Rd, Lewistown, shows the alternate number (309) 547-7412; unclaimed, no reviews, Street View only)",
+  "note": "in HubSpot 2026-10-03 (company 350204636862) | No-website VERIFIED 2026-10-03, search-based only - unattended run, NO BROWSER. (1) BBB profile HTML fetched live: a Visit Website button EXISTS but points at share.google/uYQHRYJ8pClMvhDdn, a Google Business Profile share link rather than a domain - same qualifying pattern as Facebook-as-website. (2) Domain-scoped WebSearch across sebreeconstruction.com / ericsebreeconstruction.com / sebreeconst.com returned ZERO links. (3) Extended WebSearch surfaced only BBB, BuildZoom, YellowPages, Birdeye, Buzzfile, DexKnows and Manta. (4) Buzzfile's own Website field is BLANK. Confidence HIGH. OWNER: Eric Sebree, Owner, per BBB Business Management / Principal Contacts / Customer Contacts, corroborated on Buzzfile. REVENUE PROOF: started 1/1/1995 (31 yrs per BBB); BBB ACCREDITED since 6/1/2008 with an A+ rating - 18 straight years; Buzzfile reports ~4 employees at this single location and an estimated $165,172 annual revenue; scope includes ground-up custom homes. CALL WARNINGS: DO NOT MENTION LICENSING - an IL roofer licence #104010887 expired 12-31-2017 (verified expired 04-10-2023) and IDFPR lookups are CAPTCHA-gated so current status is unknown; ZERO public reviews so no review-gap opener; founding-year conflict (BBB 1995 vs Buzzfile 1997) - say 'over thirty years' and let him correct it; ALTERNATE PHONE (309) 547-7412 on Buzzfile/YellowPages/DexKnows if the BBB number does not connect; Buzzfile misclassifies him as a plumbing contractor - ignore. | phone-only, no gallery 2026-12-15 (mockup-enrichment: Google listing 'Eric Sebree Construction', 11369 N Waterford Rd, Lewistown, shows the alternate number (309) 547-7412; unclaimed, no reviews, Street View only) | FB-SEARCH 2027-01-01: none",
   "photos": "none",
   "ready": true,
   "stage": "none"
@@ -1437,7 +1437,7 @@
  "il-forest-city-masonry-rockford": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-18 (company 353514603211) | No-website VERIFIED 2026-10-18, unattended run, no browser: (1) live BBB individual profile carries NO 'Visit Website' element and no website URL -- same-session CONTROL profile TCB Masonry (Rockford IL, same mason-contractors category, same BBB of Chicago & Northern Illinois office) DID render a 'Visit Website' button to https://tcb-masonry.com/, so the absence is real and not a fetch artifact; (2) domain-scoped WebSearch on forestcitymasonry.com and forestcitymasonryinc.com returned ZERO links; (3) the chamberofcommerce.com listing for this business explicitly shows 'Website: none listed', and open search surfaced only aggregators (D&B, ZoomInfo, Manta, YellowPages). CONFIDENCE HIGH. Owner David Reed, President (BBB principal contact). Revenue proof -- STRONGEST IN THIS BATCH: started 1/1/1997 both nationally and locally, 29 years from the same Grant Avenue address, incorporated, and a published CREW SIZE of approximately 20+ people per chamberofcommerce.com. That is an actual headcount, not longevity-as-proxy. Revenue confidence HIGH. CALL WARNINGS: (a) ONE public Google review exists, 1.0 out of 5, Dawn Phillips, 2 Dec 2020, alleging a fireplace mantel cut wrong plus brick not cleaned or sealed and mortar falling from stone trim joints -- DO NOT raise it, do not use it as the hook, do not imply you have been reading their reviews; it is a reputation-management opening for later, not a cold-call opener; (b) BBB is 'Not Rated' and not accredited -- do not frame either as a problem; (c) Illinois SOS corporate-status and IDFPR licence lookups are CAPTCHA-gated and were NOT run this session, so corporate good standing is UNVERIFIED -- do not assert it. | NIGHTLY 2026-11-25 SCREEN: Google listing 'Forest City Masonry', 2314 Grant Ave, Rockford, (815) 968-0583 matches; unclaimed, 3.0 from 2 reviews (one is a complaint), no photos, no website. Nothing harvestable; stays PRIMED. Do not open on reviews. | NIGHTLY 2026-12-21 SCREEN: no owner photos; only 2 reviews, one a 1-star workmanship complaint. Stays PRIMED.",
+  "note": "in HubSpot 2026-10-18 (company 353514603211) | No-website VERIFIED 2026-10-18, unattended run, no browser: (1) live BBB individual profile carries NO 'Visit Website' element and no website URL -- same-session CONTROL profile TCB Masonry (Rockford IL, same mason-contractors category, same BBB of Chicago & Northern Illinois office) DID render a 'Visit Website' button to https://tcb-masonry.com/, so the absence is real and not a fetch artifact; (2) domain-scoped WebSearch on forestcitymasonry.com and forestcitymasonryinc.com returned ZERO links; (3) the chamberofcommerce.com listing for this business explicitly shows 'Website: none listed', and open search surfaced only aggregators (D&B, ZoomInfo, Manta, YellowPages). CONFIDENCE HIGH. Owner David Reed, President (BBB principal contact). Revenue proof -- STRONGEST IN THIS BATCH: started 1/1/1997 both nationally and locally, 29 years from the same Grant Avenue address, incorporated, and a published CREW SIZE of approximately 20+ people per chamberofcommerce.com. That is an actual headcount, not longevity-as-proxy. Revenue confidence HIGH. CALL WARNINGS: (a) ONE public Google review exists, 1.0 out of 5, Dawn Phillips, 2 Dec 2020, alleging a fireplace mantel cut wrong plus brick not cleaned or sealed and mortar falling from stone trim joints -- DO NOT raise it, do not use it as the hook, do not imply you have been reading their reviews; it is a reputation-management opening for later, not a cold-call opener; (b) BBB is 'Not Rated' and not accredited -- do not frame either as a problem; (c) Illinois SOS corporate-status and IDFPR licence lookups are CAPTCHA-gated and were NOT run this session, so corporate good standing is UNVERIFIED -- do not assert it. | NIGHTLY 2026-11-25 SCREEN: Google listing 'Forest City Masonry', 2314 Grant Ave, Rockford, (815) 968-0583 matches; unclaimed, 3.0 from 2 reviews (one is a complaint), no photos, no website. Nothing harvestable; stays PRIMED. Do not open on reviews. | NIGHTLY 2026-12-21 SCREEN: no owner photos; only 2 reviews, one a 1-star workmanship complaint. Stays PRIMED. | FB-SEARCH 2027-01-01: none",
   "photos": "generated",
   "ready": true,
   "stage": "none"
@@ -1472,7 +1472,11 @@
   "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-05 BRONZE: identity gate PASSED on Google Maps (Gerard Tuck Pointing LLC, 109 N Center St, Oneida IL, (309) 483-2843 = page phone). GBP shows 'Add website' (no website field) and a WebSearch found no first-party domain - no-website now MEDIUM confidence. 92+ photos on the listing, 1 review (5.0, chimney repair, a year old) - too thin for a reviews section. REAL: 3 own-listing GBP photos - hero = crew on a lift at a 3-story historic building (job-courthouse-lift.jpg); tiles = storefront stone arches from the lift (job-arched-facade.jpg, cropped above a smoke-shop sign), interior brick wall relaid by hand (job-brick-rebuild.jpg, cropped off a soda box). REJECTED: a Sunbelt Rentals lift shot (rental company branding) and a storefront row with other businesses' awnings. PLACEHOLDER: logo (GT monogram), reviews section. No FB page found. FAQ rewritten from concrete-pour questions to masonry. Headline: 'Old Brick, Brought Back'. | FB-SEARCH 2026-12-31: matched, name, Oneida and (309) 483-2843; Message button present.",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2027-01-01",
+   "variant": "B"
+  }
  },
  "il-gibbons-masonry-concrete-lgcnhf": {
   "channel": "phone",
@@ -1574,8 +1578,8 @@
   "channel": "unknown",
   "enrich_level": "BRONZE",
   "enriched": "2026-10-05",
-  "fb": "",
-  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-05 BRONZE: identity gate PASSED on Google Maps (II BULLS MECHANICAL SERVICES, (312) 877-9102 = page phone; service-area listing with no street address - Chicago confirmed by its only review, a City of Chicago Dept of Housing furnace replacement). GBP shows 'Add website'; WebSearch found no first-party domain. 21 photos, 1 review (5.0, 3 weeks old, long and specific: free furnace replacement through the Chicago program, crew 'building the ductwork from the ground up' in the house) - too thin for a reviews section but the best hook on the record. REAL: 3 photos off the listing from that job - furnace install (hero), burner compartment, sheet metal cut by hand. Faces avoided on purpose: the review credits a joint crew of II Bulls AND MIKK Construction, so the people in the photos are not claimed as his. PLACEHOLDER: logo (IIB monogram), reviews section. Copy fixes: 'day or night' emergency claim and 'South Side' removed (unverified); financing FAQ replaced with the City program FAQ.",
+  "fb": "https://www.facebook.com/IIBULLSINC",
+  "note": "QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-10-05 BRONZE: identity gate PASSED on Google Maps (II BULLS MECHANICAL SERVICES, (312) 877-9102 = page phone; service-area listing with no street address - Chicago confirmed by its only review, a City of Chicago Dept of Housing furnace replacement). GBP shows 'Add website'; WebSearch found no first-party domain. 21 photos, 1 review (5.0, 3 weeks old, long and specific: free furnace replacement through the Chicago program, crew 'building the ductwork from the ground up' in the house) - too thin for a reviews section but the best hook on the record. REAL: 3 photos off the listing from that job - furnace install (hero), burner compartment, sheet metal cut by hand. Faces avoided on purpose: the review credits a joint crew of II Bulls AND MIKK Construction, so the people in the photos are not claimed as his. PLACEHOLDER: logo (IIB monogram), reviews section. Copy fixes: 'day or night' emergency claim and 'South Side' removed (unverified); financing FAQ replaced with the City program FAQ. | FB-SEARCH 2027-01-01: matched, name, Chicago and (312) 877-9102. Page links twobullsinc.com, which loads (HTTP 200): has a website, not DM-eligible.",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -1677,7 +1681,7 @@
   "enrich_level": "PRIMED",
   "enriched": "2026-09-29",
   "fb": "",
-  "note": "in HubSpot 2026-09-29 (company 349366217426) | No-website VERIFIED, NO live browser on this unattended run, method was three tests: (1) BBB profile website field checked from live profile HTML fetched at pool add time 2026-09-27 - no 'Visit Website' element and no 'Additional Websites' field; (2) plain WebSearch 'McCoy Concrete Contractors Streator Illinois Justin McCoy driveway' returned only aggregators - BBB, Dun & Bradstreet, YellowPages, Yelp, Nextdoor, Procore - zero first-party domain; (3) domain-scoped WebSearch on mccoyconcrete.com and mccoyconcretecontractors.com returned no links for either. THREE NAMESAKES POSITIVELY IDENTIFIED rather than rejected on sight: facebook.com/MCCOYCONCRETE.LLC is McCoy Concrete LLC of Clearwater MINNESOTA, mccoyconcretemn.com is a St Cloud / Minneapolis MINNESOTA contractor, and realmccoyconcrete.com is Real McCoy Concrete & Construction of North Little Rock ARKANSAS. Confidence HIGH. | Owner Justin McCoy, from the BBB principal field (printed 'Justin Mc Coy') and corroborated by a Dun & Bradstreet directory entry under 'Justin A McCoy - Streator IL'. | Revenue proof: 17 years trading, D&B summary ~$180,000 revenue on 3 employees (a real crew with payroll, modest but not one-man), fixed address on Holcomb Street. | Phone (815) 822-1298 from the BBB profile, matched on D&B and YellowPages. | No Facebook page of his own - PHONE ONLY (the McCoyConcrete.LLC page is the Minnesota namesake, do not message it). | CALL WARNINGS: founding-year conflict, BBB says started 1/1/2009 while a search summary says founded 2010, unresolved - do not assert a year; a separate McCoy & Sons Excavating also operates in Streator and may or may not be family, ask as a question and never assert the connection; do not confuse with McCoy Construction Co of Pontiac IL. | NIGHTLY 2026-11-25 SCREEN: Google Maps shows no matching listing (McCoy Truck Repair, Mc Coy Construction Co of Pontiac and a Minnesota Mccoy Concrete are different businesses). Stays PRIMED.",
+  "note": "in HubSpot 2026-09-29 (company 349366217426) | No-website VERIFIED, NO live browser on this unattended run, method was three tests: (1) BBB profile website field checked from live profile HTML fetched at pool add time 2026-09-27 - no 'Visit Website' element and no 'Additional Websites' field; (2) plain WebSearch 'McCoy Concrete Contractors Streator Illinois Justin McCoy driveway' returned only aggregators - BBB, Dun & Bradstreet, YellowPages, Yelp, Nextdoor, Procore - zero first-party domain; (3) domain-scoped WebSearch on mccoyconcrete.com and mccoyconcretecontractors.com returned no links for either. THREE NAMESAKES POSITIVELY IDENTIFIED rather than rejected on sight: facebook.com/MCCOYCONCRETE.LLC is McCoy Concrete LLC of Clearwater MINNESOTA, mccoyconcretemn.com is a St Cloud / Minneapolis MINNESOTA contractor, and realmccoyconcrete.com is Real McCoy Concrete & Construction of North Little Rock ARKANSAS. Confidence HIGH. | Owner Justin McCoy, from the BBB principal field (printed 'Justin Mc Coy') and corroborated by a Dun & Bradstreet directory entry under 'Justin A McCoy - Streator IL'. | Revenue proof: 17 years trading, D&B summary ~$180,000 revenue on 3 employees (a real crew with payroll, modest but not one-man), fixed address on Holcomb Street. | Phone (815) 822-1298 from the BBB profile, matched on D&B and YellowPages. | No Facebook page of his own - PHONE ONLY (the McCoyConcrete.LLC page is the Minnesota namesake, do not message it). | CALL WARNINGS: founding-year conflict, BBB says started 1/1/2009 while a search summary says founded 2010, unresolved - do not assert a year; a separate McCoy & Sons Excavating also operates in Streator and may or may not be family, ask as a question and never assert the connection; do not confuse with McCoy Construction Co of Pontiac IL. | NIGHTLY 2026-11-25 SCREEN: Google Maps shows no matching listing (McCoy Truck Repair, Mc Coy Construction Co of Pontiac and a Minnesota Mccoy Concrete are different businesses). Stays PRIMED. | FB-SEARCH 2027-01-01: none",
   "photos": "generated",
   "ready": true,
   "stage": "none"
@@ -1772,7 +1776,7 @@
  "il-precision-tree-peoria": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-08 (company 351464412906) | No-website VERIFIED 2026-10-08, unattended run, no browser, method = directory signal + same-region control + 12-domain domain-scoped sweep + extended blocked-domain brand search: (1) BBB profile carries NO 'Visit Website' element (direct fetch this session) -- same-session CONTROL Bennett & Sons Tree Service (Peoria Heights IL, SAME 0724 region and SAME tree-service category) DID render one -> bennetttree.com; (2) twelve domains tested across two passes (precisiontreeservicepeoria.com, precisiontreeserviceinc.com, precisiontreeil.com, precisiontreepeoria.com, pretree.com, pretreeservice.com, precisiontree.com, precisiontreeservice.net, precisiontreeinc.com and others) -- all either zero links or a DIFFERENT company; (3) extended search on name + Peoria + the verified phone 208-1568 with the namesake domain blocked returned only Claims Pages, a city directory and one PAID promotional listing -- no owned domain; (4) supporting signal: published business email is pretree@comcast.net, an ISP address not a domain address. CONFIDENCE HIGH. Owner Mr. Michael Wilkins, President (BBB principal contact). Revenue proof: BBB started 5/1/1998 (28 yrs), INCORPORATED, BBB A+, BBB file open since 5/13/1999, and a book that includes LOT CLEARING, hazardous/storm-damage clean-up and EMERALD ASH BORER PREVENTATIVE TREATMENT -- a plant-health-care line most cut-and-chip outfits do not offer. No Facebook for the Peoria company -- PHONE ONLY. CALL WARNINGS: (a) ***WORST NAMESAKE RISK IN THE LIBRARY*** -- a DIFFERENT company in Ryland Heights KY uses the IDENTICAL legal name 'Precision Tree Service, Inc.' and runs a full site at precisiontreeinc.com, phone (859) 484-8887 (verified by direct fetch this session); at least ten more namesakes exist (Mazon IL, Wisconsin, North Carolina, Charles City IA, Eatonton GA, plus five out-of-state USDOT carriers). NEVER cite reviews, photos or 'work I saw online' -- it is someone else's. Confirm you have Michael Wilkins in Peoria first. (b) founding-year conflict (BBB 5/1/1998 vs a promo page claiming 1996) -- do not state a year; (c) UNVERIFIED CLAIMS on a paid 'Spotlight' page at countyadvisoryboard.com (ISA Certified Arborist 18 yrs, tree risk assessment certified, 21 yrs Army engineer, Peoria Academy of Science) -- self-described, treat as questions not facts; (d) 0 BBB reviews, no review count anywhere; (e) no USDOT, so no fleet proof; (f) address is residential in character, may be home-based -- do not comment on premises; (g) IL SOS/IDFPR NOT checked. PAGE NOT LIVE YET: this batch could not be pushed (proxy refuses push for this repo from the scheduled cloud task) -- flip ready to true once the push lands and the URL loads. | NIGHTLY 2026-11-25 SCREEN: Maps returns 'Precision tree services', 306 Muller Rd, (309) 657-7069 with a website: phone differs from the page's (309) 208-1568, identity not established. Nothing used; stays PRIMED. | NIGHTLY 2026-12-21 SCREEN: no listing opened by name. Stays PRIMED.",
+  "note": "in HubSpot 2026-10-08 (company 351464412906) | No-website VERIFIED 2026-10-08, unattended run, no browser, method = directory signal + same-region control + 12-domain domain-scoped sweep + extended blocked-domain brand search: (1) BBB profile carries NO 'Visit Website' element (direct fetch this session) -- same-session CONTROL Bennett & Sons Tree Service (Peoria Heights IL, SAME 0724 region and SAME tree-service category) DID render one -> bennetttree.com; (2) twelve domains tested across two passes (precisiontreeservicepeoria.com, precisiontreeserviceinc.com, precisiontreeil.com, precisiontreepeoria.com, pretree.com, pretreeservice.com, precisiontree.com, precisiontreeservice.net, precisiontreeinc.com and others) -- all either zero links or a DIFFERENT company; (3) extended search on name + Peoria + the verified phone 208-1568 with the namesake domain blocked returned only Claims Pages, a city directory and one PAID promotional listing -- no owned domain; (4) supporting signal: published business email is pretree@comcast.net, an ISP address not a domain address. CONFIDENCE HIGH. Owner Mr. Michael Wilkins, President (BBB principal contact). Revenue proof: BBB started 5/1/1998 (28 yrs), INCORPORATED, BBB A+, BBB file open since 5/13/1999, and a book that includes LOT CLEARING, hazardous/storm-damage clean-up and EMERALD ASH BORER PREVENTATIVE TREATMENT -- a plant-health-care line most cut-and-chip outfits do not offer. No Facebook for the Peoria company -- PHONE ONLY. CALL WARNINGS: (a) ***WORST NAMESAKE RISK IN THE LIBRARY*** -- a DIFFERENT company in Ryland Heights KY uses the IDENTICAL legal name 'Precision Tree Service, Inc.' and runs a full site at precisiontreeinc.com, phone (859) 484-8887 (verified by direct fetch this session); at least ten more namesakes exist (Mazon IL, Wisconsin, North Carolina, Charles City IA, Eatonton GA, plus five out-of-state USDOT carriers). NEVER cite reviews, photos or 'work I saw online' -- it is someone else's. Confirm you have Michael Wilkins in Peoria first. (b) founding-year conflict (BBB 5/1/1998 vs a promo page claiming 1996) -- do not state a year; (c) UNVERIFIED CLAIMS on a paid 'Spotlight' page at countyadvisoryboard.com (ISA Certified Arborist 18 yrs, tree risk assessment certified, 21 yrs Army engineer, Peoria Academy of Science) -- self-described, treat as questions not facts; (d) 0 BBB reviews, no review count anywhere; (e) no USDOT, so no fleet proof; (f) address is residential in character, may be home-based -- do not comment on premises; (g) IL SOS/IDFPR NOT checked. PAGE NOT LIVE YET: this batch could not be pushed (proxy refuses push for this repo from the scheduled cloud task) -- flip ready to true once the push lands and the URL loads. | NIGHTLY 2026-11-25 SCREEN: Maps returns 'Precision tree services', 306 Muller Rd, (309) 657-7069 with a website: phone differs from the page's (309) 208-1568, identity not established. Nothing used; stays PRIMED. | NIGHTLY 2026-12-21 SCREEN: no listing opened by name. Stays PRIMED. | FB-SEARCH 2027-01-01: none; the two Precision Tree Services pages are in Winona MN and Washington IL, neither has (309) 208-1568.",
   "photos": 0,
   "ready": true,
   "stage": "none"
@@ -1884,7 +1888,7 @@
  "il-sisson-lawn-landscaping-sterling": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-13 (company 351912878798) | No-website VERIFIED 2026-10-13, search-based only - unattended scheduled run, NO BROWSER. METHOD: (1) live BBB profile fetched, no 'Visit Website' element and no website URL anywhere; proved against same-session CONTROL profiles that DID render a 'Visit Website' button - Landworks Lawncare Inc -> landworkslawncare.com and Guentner Lawn Care -> guentnerlawncare.com, BOTH from the same BBB landscape-contractor category in the same session. (2) domain-scoped WebSearch on sissonlawn.com, sissonlawnandlandscaping.com, sissoninc.com and sissonlandscaping.com returned ZERO links on all four. CONFIDENCE HIGH. OWNER: Mark Sisson, Treasurer (BBB principal AND customer contact); Brenda Jo Sisson, President. REVENUE PROOF: 30 yrs, started 1996; incorporated as Sisson Inc. 9 Aug 2005; BBB A+; two corporate officers; dedicated fax (815) 626-4897; 7 trade categories including paving contractor and irrigation install (both need real plant). NOT BBB-accredited - A+ rated only. Illinois SOS lookup is CAPTCHA-gated and was NOT run. NOT visually verified - no browser on this run. | NIGHTLY 2026-11-25 SCREEN: Google listing 'Sisson Lawn & Landscape', 17508 Freeport Rd, Sterling, (815) 626-7989 matches, 4.5 from 28 reviews, and links sissonlawnandlandscape.com: a live, current WordPress site (customer login, services, employment, privacy and accessibility pages). NOT a no-website prospect and not a weak-site qualifier; not enriched, no rebuild pitch. Candidate to pull from the dial queue (Ricky's call). | 2026-12-28 enrichment screen (Maps): has-site: sissonlawnandlandscape.com linked on the listing; (815) 626-7989 matches, 4.5 from 28.",
+  "note": "in HubSpot 2026-10-13 (company 351912878798) | No-website VERIFIED 2026-10-13, search-based only - unattended scheduled run, NO BROWSER. METHOD: (1) live BBB profile fetched, no 'Visit Website' element and no website URL anywhere; proved against same-session CONTROL profiles that DID render a 'Visit Website' button - Landworks Lawncare Inc -> landworkslawncare.com and Guentner Lawn Care -> guentnerlawncare.com, BOTH from the same BBB landscape-contractor category in the same session. (2) domain-scoped WebSearch on sissonlawn.com, sissonlawnandlandscaping.com, sissoninc.com and sissonlandscaping.com returned ZERO links on all four. CONFIDENCE HIGH. OWNER: Mark Sisson, Treasurer (BBB principal AND customer contact); Brenda Jo Sisson, President. REVENUE PROOF: 30 yrs, started 1996; incorporated as Sisson Inc. 9 Aug 2005; BBB A+; two corporate officers; dedicated fax (815) 626-4897; 7 trade categories including paving contractor and irrigation install (both need real plant). NOT BBB-accredited - A+ rated only. Illinois SOS lookup is CAPTCHA-gated and was NOT run. NOT visually verified - no browser on this run. | NIGHTLY 2026-11-25 SCREEN: Google listing 'Sisson Lawn & Landscape', 17508 Freeport Rd, Sterling, (815) 626-7989 matches, 4.5 from 28 reviews, and links sissonlawnandlandscape.com: a live, current WordPress site (customer login, services, employment, privacy and accessibility pages). NOT a no-website prospect and not a weak-site qualifier; not enriched, no rebuild pitch. Candidate to pull from the dial queue (Ricky's call). | 2026-12-28 enrichment screen (Maps): has-site: sissonlawnandlandscape.com linked on the listing; (815) 626-7989 matches, 4.5 from 28. | FB-SEARCH 2027-01-01: none",
   "photos": 0,
   "ready": true,
   "stage": "none"
@@ -1920,7 +1924,7 @@
  "il-til-masonry-des-plaines": {
   "channel": "phone",
   "fb": "",
-  "note": "in HubSpot 2026-10-12 (company 351865403069) | No-website VERIFIED 2026-10-12, search-based only - unattended scheduled run, NO BROWSER. METHOD: (1) live BBB profile HTML fetched, no 'Visit Website' element and no website URL anywhere; proved meaningful against a same-session CONTROL - the BBB profile for AAA-1 Masonry & Tuckpointing Inc DID render a 'Visit Website' button -> https://www.aaa1masonry.com, so the absence is real not a fetch artifact. (2) domain-scoped WebSearch on tilmasonry.com, tilmasonryinc.com and tilmasonrytuckpointing.com returned ZERO links. (3) BuildZoom contractor profile fetched live: states no contractor website is listed. (4) Manta: no website URL. Four independent sources agree. CONFIDENCE HIGH. OWNER: Roman Balsevic, President (BBB). REVENUE PROOF: 150 permitted projects; active City of Chicago Mason Contractor licence Class B #MC5994, BuildZoom-verified active as of Aug 2026; six-figure commercial permits incl. $600,000 endoscopy-centre remodel 135 Green Bay Rd Wilmette (2017), $126,700 lintel replacement 925 N Leavitt (2020), $120,000 restaurant interior 1335 W Wrightwood (2018), $100,000 dental office 6857 S Pulaski (2019); 21 years, start 1/1/2005; primary fax on file. PHONE ONLY, no social of any kind. CALL WARNINGS: BBB 'Not Rated' and NOT accredited - do not open on BBB. Founding-year conflict (BBB 2005 vs Manta 2010) - say 'two decades'. Manta estimates ~2 employees/$156,340 which contradicts the permit record; Manta is unclaimed - qualify crew size, quote neither figure. Two INACTIVE Chicago mason licences, one noted 'at one point cancelled' - do not raise licensing. IL SOS and IDFPR are CAPTCHA-gated and were NOT run, so corporate standing is UNVERIFIED. | NIGHTLY 2026-11-26 SCREEN: Google Maps shows no matching listing (other masonry contractors only). Stays PRIMED.",
+  "note": "in HubSpot 2026-10-12 (company 351865403069) | No-website VERIFIED 2026-10-12, search-based only - unattended scheduled run, NO BROWSER. METHOD: (1) live BBB profile HTML fetched, no 'Visit Website' element and no website URL anywhere; proved meaningful against a same-session CONTROL - the BBB profile for AAA-1 Masonry & Tuckpointing Inc DID render a 'Visit Website' button -> https://www.aaa1masonry.com, so the absence is real not a fetch artifact. (2) domain-scoped WebSearch on tilmasonry.com, tilmasonryinc.com and tilmasonrytuckpointing.com returned ZERO links. (3) BuildZoom contractor profile fetched live: states no contractor website is listed. (4) Manta: no website URL. Four independent sources agree. CONFIDENCE HIGH. OWNER: Roman Balsevic, President (BBB). REVENUE PROOF: 150 permitted projects; active City of Chicago Mason Contractor licence Class B #MC5994, BuildZoom-verified active as of Aug 2026; six-figure commercial permits incl. $600,000 endoscopy-centre remodel 135 Green Bay Rd Wilmette (2017), $126,700 lintel replacement 925 N Leavitt (2020), $120,000 restaurant interior 1335 W Wrightwood (2018), $100,000 dental office 6857 S Pulaski (2019); 21 years, start 1/1/2005; primary fax on file. PHONE ONLY, no social of any kind. CALL WARNINGS: BBB 'Not Rated' and NOT accredited - do not open on BBB. Founding-year conflict (BBB 2005 vs Manta 2010) - say 'two decades'. Manta estimates ~2 employees/$156,340 which contradicts the permit record; Manta is unclaimed - qualify crew size, quote neither figure. Two INACTIVE Chicago mason licences, one noted 'at one point cancelled' - do not raise licensing. IL SOS and IDFPR are CAPTCHA-gated and were NOT run, so corporate standing is UNVERIFIED. | NIGHTLY 2026-11-26 SCREEN: Google Maps shows no matching listing (other masonry contractors only). Stays PRIMED. | FB-SEARCH 2027-01-01: none",
   "photos": 0,
   "ready": true,
   "stage": "none"
@@ -2287,7 +2291,8 @@
    "t3_staged": "2026-12-31",
    "t3_style": "specific-fact",
    "t3_prev_staged": "2026-12-23",
-   "t3_prev_skipped": "2026-12-25"
+   "t3_prev_skipped": "2026-12-25",
+   "t3_skipped": "2027-01-01"
   }
  },
  "wi-davenport-flooring-eau-claire": {
@@ -2362,7 +2367,7 @@
   "enrich_level": "BRONZE",
   "enriched": "2026-09-28",
   "fb": "",
-  "note": "FB: exact name, only match | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-09-28 BRONZE. FB page facebook.com/guttusoyardservice now 'This content isn't available' - fb field cleared. Identity gate passed on GBP 'Guttuso Outdoor Services LLC', 1123 Drake Ct, Mukwonago WI 53149, (414) 339-9072, 4.9 from 11; a review names 'Guttuso's Yard Service, LLC' and the owner Dominic. GBP has NO website field ('Add website'). REAL: 3 photos from the listing (header striped lawn -> hero; owner-posted PIC-COLLAGE split into its two panels, sod install by a patio + sod along a curved walk with the red 'GUTTUSO'S YARD SERVICE (414) 339-9072' trailer behind - verified at zoom), 3 verbatim Google reviews (Kate H., Jorja M., Kelly R., all ~3 yrs old). REJECTED: a Cherry Tree Services photo and the Konfrst lift photo (Maps Recents-rail leftovers), 'People also search' tiles (Eden Landscaping, Fickau). PLACEHOLDERS: logo (GY monogram, data-placeholder=logo, swap-notice asks for the logo file or a photo of the trailer-door mark). Palette left on pool accent #bb322d - happens to match the trailer red; not sampled, so no brand-colors tag.",
+  "note": "FB: exact name, only match | QC 2026-08-25: HubSpot record has no description - unenriched 2026-07-29 bulk batch. No-website claim NOT verified. | ENRICHED 2026-09-28 BRONZE. FB page facebook.com/guttusoyardservice now 'This content isn't available' - fb field cleared. Identity gate passed on GBP 'Guttuso Outdoor Services LLC', 1123 Drake Ct, Mukwonago WI 53149, (414) 339-9072, 4.9 from 11; a review names 'Guttuso's Yard Service, LLC' and the owner Dominic. GBP has NO website field ('Add website'). REAL: 3 photos from the listing (header striped lawn -> hero; owner-posted PIC-COLLAGE split into its two panels, sod install by a patio + sod along a curved walk with the red 'GUTTUSO'S YARD SERVICE (414) 339-9072' trailer behind - verified at zoom), 3 verbatim Google reviews (Kate H., Jorja M., Kelly R., all ~3 yrs old). REJECTED: a Cherry Tree Services photo and the Konfrst lift photo (Maps Recents-rail leftovers), 'People also search' tiles (Eden Landscaping, Fickau). PLACEHOLDERS: logo (GY monogram, data-placeholder=logo, swap-notice asks for the logo file or a photo of the trailer-door mark). Palette left on pool accent #bb322d - happens to match the trailer red; not sampled, so no brand-colors tag. | FB-SEARCH 2027-01-01: none",
   "photos": "real",
   "ready": true,
   "stage": "none"
@@ -2556,7 +2561,11 @@
   "photos": "real",
   "ready": true,
   "stage": "none",
-  "enriched": "2026-12-24"
+  "enriched": "2026-12-24",
+  "fb_dm": {
+   "staged": "2027-01-01",
+   "variant": "C"
+  }
  },
  "wi-strongs-plumbing-heating-fonddulac": {
   "channel": "fb",
@@ -2966,7 +2975,9 @@
    "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
    "t2_staged": "2026-12-16",
    "t2_style": "specific-fact",
-   "t2_sent": "2026-12-16"
+   "t2_sent": "2026-12-16",
+   "t3_staged": "2027-01-01",
+   "t3_style": "specific-fact"
   }
  },
  "wi-la-crosse-tree-stump": {
@@ -4396,7 +4407,9 @@
    "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
    "t2_staged": "2026-12-16",
    "t2_style": "specific-fact",
-   "t2_sent": "2026-12-16"
+   "t2_sent": "2026-12-16",
+   "t3_staged": "2027-01-01",
+   "t3_style": "specific-fact"
   }
  },
  "ia-locals-bar-epworth": {
@@ -4668,7 +4681,9 @@
    "t1_note": "sent by Ricky by hand 2026-12-10, draft typed by Claude; logged in HubSpot",
    "t2_staged": "2026-12-16",
    "t2_style": "specific-fact",
-   "t2_sent": "2026-12-16"
+   "t2_sent": "2026-12-16",
+   "t3_staged": "2027-01-01",
+   "t3_style": "specific-fact"
   }
  },
  "ia-holmes-improvement-burlington": {
@@ -4825,7 +4840,8 @@
    "sent": "2026-12-21",
    "manual": true,
    "t2_staged": "2026-12-31",
-   "t2_style": "specific-fact"
+   "t2_style": "specific-fact",
+   "t2_skipped": "2027-01-01"
   }
  },
  "il-morris-tree-service-creve-coeur": {
@@ -4840,7 +4856,9 @@
    "staged": "2026-12-31",
    "variant": "C",
    "prev_staged": "2026-12-18",
-   "prev_skipped": "2026-12-23"
+   "prev_skipped": "2026-12-23",
+   "skipped": "2027-01-01",
+   "status": "dropped-unsent"
   }
  },
  "wi-platinum-painting-green-bay": {
@@ -4944,7 +4962,8 @@
    "t3_staged": "2026-12-31",
    "t3_style": "specific-fact",
    "t3_prev_staged": "2026-12-28",
-   "t3_prev_skipped": "2026-12-29"
+   "t3_prev_skipped": "2026-12-29",
+   "t3_skipped": "2027-01-01"
   }
  },
  "il-southern-illinois-advanced-landscaping-metropolis": {
@@ -6752,7 +6771,9 @@
    "staged": "2026-12-31",
    "variant": "B",
    "prev_staged": "2026-12-25",
-   "prev_skipped": "2026-12-28"
+   "prev_skipped": "2026-12-28",
+   "skipped": "2027-01-01",
+   "status": "dropped-unsent"
   }
  },
  "wi-russo-automotive-specialties-lake-geneva": {
@@ -12571,7 +12592,8 @@
   "stage": "none",
   "fb_dm": {
    "staged": "2026-12-31",
-   "variant": "A"
+   "variant": "A",
+   "skipped": "2027-01-01"
   }
  },
  "il-cheffy-custom-concrete-springfield": {
@@ -13108,7 +13130,11 @@
   "note": "NIGHTLY 2027-01-01 build, GOLD. SOURCE: Facebook Ad Library, active ad seen 2027-01-01 (search 'tree service Iowa free estimates'). IDENTITY: Facebook page, Google listing (416 S Kiel St, Holstein) and their own logo card all carry (712) 730-8247. TRIAGE: the Google listing links americantreeserviceia.com, which timed out in Chrome and curl on 2027-01-01 (domain resolves, nothing loads); Facebook lists no website. Built as a spec; re-check the address before saying anything about it. PHOTOS: 6 Google listing photos plus 3 from their Facebook Photos tab (91 thumbnails viewed; saved at screen size, about 530x710). Rejected a photo of a customer building with TA/Hardee's signs and family photos. LOGO: their own, from the Google gallery. REVIEWS: 3 Google, verbatim (4.6 from 21). HEADS UP: a 1-star Google review alleges slow scheduling and yard ruts. 'Veteran-owned' and 'fully insured' are from their Facebook intro.",
   "photos": "real",
   "ready": true,
-  "stage": "none"
+  "stage": "none",
+  "fb_dm": {
+   "staged": "2027-01-01",
+   "variant": "A"
+  }
  },
  "ia-perez-tree-services-ottumwa": {
   "channel": "phone",
