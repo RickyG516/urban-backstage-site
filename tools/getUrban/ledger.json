@@ -9030,5 +9030,45 @@
     "date": "2026-12-31",
     "site": "none",
     "hubspot": 383900240608
+  },
+  "5635381551": {
+    "name": "Ritual Beauty",
+    "slug": "ia-ritual-beauty-dubuque",
+    "vertical": "hair salon",
+    "date": "2026-12-31",
+    "site": "no site",
+    "hubspot": 384284811987
+  },
+  "5637443913": {
+    "name": "Fangmann's Service",
+    "slug": "ia-fangmanns-service-farley",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "no site",
+    "hubspot": 384135769797
+  },
+  "5635640938": {
+    "name": "Sparkle Salon & Princess Party Palace",
+    "slug": "ia-sparkle-salon-dubuque",
+    "vertical": "hair salon",
+    "date": "2026-12-31",
+    "site": "no site",
+    "hubspot": 383906468545
+  },
+  "5632354295": {
+    "name": "Studio Vi",
+    "slug": "ia-studio-vi-dubuque",
+    "vertical": "hair salon",
+    "date": "2026-12-31",
+    "site": "no site",
+    "hubspot": 383900292832
+  },
+  "5635839679": {
+    "name": "Tri-State Auto Diagnostics",
+    "slug": "ia-tri-state-auto-diagnostics-durango",
+    "vertical": "auto repair",
+    "date": "2026-12-31",
+    "site": "no site",
+    "hubspot": 383903655657
   }
 }

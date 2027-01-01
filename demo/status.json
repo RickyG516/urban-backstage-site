@@ -13061,5 +13061,45 @@
   "photos": "real",
   "ready": true,
   "stage": "none"
+ },
+ "ia-ritual-beauty-dubuque": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/RitualBeautydbq",
+  "note": "GET URBAN PROSPECT 2026-12-31 | hair salon | no site: no website on Google listing (booking link only) | IG none | email none | HubSpot 384284811987",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-fangmanns-service-farley": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/fangmannservice",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 384135769797",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-sparkle-salon-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | hair salon | no site: no website on Google listing | IG none | email none | HubSpot 383906468545",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-studio-vi-dubuque": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | hair salon | no site: no website on Google listing | IG none | email none | HubSpot 383900292832",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-tri-state-auto-diagnostics-durango": {
+  "channel": "phone",
+  "fb": "",
+  "note": "GET URBAN PROSPECT 2026-12-31 | auto repair | no site: no website on Google listing | IG none | email none | HubSpot 383903655657",
+  "photos": "none",
+  "ready": true,
+  "stage": "none"
  }
 }
