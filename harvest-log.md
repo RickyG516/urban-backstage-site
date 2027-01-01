@@ -1060,3 +1060,9 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - **Next lead: Perez Tree Services** (Ottumwa IA, (641) 980-0692, 5.0/5, no website): 8 gallery photos viewed, bucket truck work, one selfie to leave out.
 - alphapainting1.com (linked from Alpha's Facebook page) does not resolve.
 - facebook.com allows no second blob download for a profile logo; a computer zoom with save_to_disk on the profile circle works.
+
+## 2026-12-31 mockup-enrichment: rebuilt 0, screened out 2
+- Nothing qualified. Only 2 pages under 3 real photos were left outside the 60-day ledger and outside outreach.
+- no-photos (2): Nass Electric (listing matches, 4.7 on 3, zero photos), Perfect Paradise Landscaping (listing matches, 5.0 on 1, the one owner photo is still a dented SUV). Facebook was signed in; neither has a page. Phone searches returned only BBB and directory listings.
+- Skipped on fb_dm dates inside 21 days or a warm reply: Cordes Heating, Dolan Concrete, Mann Construction, North Park Heating, Conner Cuts. Dolan and Mann were last touched 12-10, so both clear the 21-day window on 2027-01-01. R and B Painting is declined and was left alone.
+- The enrichment backlog is now fully screened: 199 contractor pages sit under 3 real photos and every one is in the ledger, in outreach or declined. The first ledger entries (12-10) come back into rotation on 2027-02-08.
