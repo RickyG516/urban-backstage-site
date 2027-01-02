@@ -9070,5 +9070,37 @@
     "date": "2026-12-31",
     "site": "no site",
     "hubspot": 383903655657
+  },
+  "5635009871": {
+    "name": "Crossroads Nutrition",
+    "slug": "ia-crossroads-nutrition-peosta",
+    "vertical": "nutrition club",
+    "date": "2027-01-01",
+    "site": "no site",
+    "hubspot": 384137165505
+  },
+  "5637443333": {
+    "name": "Greenwood's Grocery",
+    "slug": "ia-greenwoods-grocery-farley",
+    "vertical": "grocery store",
+    "date": "2027-01-01",
+    "site": "no site",
+    "hubspot": 383900359408
+  },
+  "5635804372": {
+    "name": "Peace Nutrition",
+    "slug": "ia-peace-nutrition-dubuque",
+    "vertical": "nutrition club",
+    "date": "2027-01-01",
+    "site": "no site",
+    "hubspot": 384136495850
+  },
+  "5634510414": {
+    "name": "West End Nutrition",
+    "slug": "ia-west-end-nutrition-dubuque",
+    "vertical": "nutrition club",
+    "date": "2027-01-01",
+    "site": "no site",
+    "hubspot": 383900359409
   }
 }

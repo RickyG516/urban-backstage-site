@@ -13151,5 +13151,37 @@
   "photos": "real",
   "ready": true,
   "stage": "rebuild-target"
+ },
+ "ia-crossroads-nutrition-peosta": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/profile.php?id=100057167356482",
+  "note": "GET URBAN PROSPECT 2027-01-01 | nutrition club | no site: no website on Google listing (5.0, 5 reviews); FB page only | IG none | email none | HubSpot 384137165505",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-greenwoods-grocery-farley": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/profile.php?id=100064429220069",
+  "note": "GET URBAN PROSPECT 2027-01-01 | grocery store | no site: no website on Google listing (4.7, 54 reviews); FB page only | IG none | email none | HubSpot 383900359408",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-peace-nutrition-dubuque": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/profile.php?id=100085386257100",
+  "note": "GET URBAN PROSPECT 2027-01-01 | nutrition club | no site: no website on Google listing (5.0, 14 reviews); FB page only | IG none | email none | HubSpot 384136495850",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
+ },
+ "ia-west-end-nutrition-dubuque": {
+  "channel": "facebook_dm",
+  "fb": "https://www.facebook.com/westendnutrition",
+  "note": "GET URBAN PROSPECT 2027-01-01 | nutrition club | no site: no website on Google listing (4.6, 37 reviews); FB page only | IG none | email none | HubSpot 383900359409",
+  "photos": "real",
+  "ready": true,
+  "stage": "none"
  }
 }
