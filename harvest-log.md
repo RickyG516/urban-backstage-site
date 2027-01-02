@@ -1073,3 +1073,11 @@ tie-breaking on the lowest middle-third share: y0 435 (135/252, mid 0.44), 345 (
 - Pool: High Quality Construction Services (Weston WI) is Permanently closed on Google. JB Flooring (no matching listing), RAP Roofing (no matching listing), Rod's Landscape (Reedsburg, no website, no gallery seen), KCT Services (kctserviceswi.com), McLaughlin Concrete (phone matches "McLaughlin Unlimited, LLC", 5.0/1, gallery not opened: next lead).
 - Part 1: not worked (backlog fully screened on 12-31).
 - Facebook: a second blob download from facebook.com was blocked again. A full-viewport image overlay on magenta plus zoom save_to_disk, then cropping the magenta, works (about 530x710).
+
+## 2027-01-01 mockup-enrichment: rebuilt 1, screened out 1
+- Only Dolan Concrete and Mann Construction were open: both cleared the 21-day fb_dm window today. Everything else under 3 real photos is in the ledger, in outreach or declined.
+- Rebuilt ia-mann-construction-eldora (P52, light). His Facebook Photos tab holds 71 photos: the whole Waukee deck job from old deck to furnished, and a bathroom. The 09-24 pass used two of them. The Google listing also carries his real logo file and a trailer shot under By owner. Still no roofing photos, so the page leads with the deck and lists roofing from his own Facebook description (shingling and tinning).
+- no-photos (1): Dolan Concrete. Listing unclaimed, Street View only. Facebook has 5 photos of one 2020 job, 4 with no caption and crew or another company's truck in view.
+- **Dolan's live page has two dead images.** Both lh3 gps-cs-s URLs it hotlinks fail to load now (hero and job tile). Hotlinked Google photo URLs die when the listing loses the photo; save files locally.
+- Facebook full-size capture: click each grid thumbnail with JS, read `img[data-visualcompletion="media-vc-image"]`, history.back(), 6 to 8 photos per javascript_tool call. Then a fixed overlay at natural size / 1.25 and zoom with save_to_disk. Album photos from 2017 top out at 960x720, so a framed split hero suits them better than a full-bleed one.
+- Skipped on fb_dm dates inside 21 days or a warm reply: Cordes Heating, North Park Heating, Conner Cuts. R and B Painting is declined and was left alone.

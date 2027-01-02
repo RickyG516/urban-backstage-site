@@ -1,5 +1,5 @@
-<!-- style-pack: P19 | layout: L-C | trade: roofing | accent: #e34858 -->
-<!-- brand-colors: sampled -->
+<!-- style-pack: P52 | layout: L-U | trade: roofing | accent: #d0201f -->
+<!-- brand-colors: sampled (red and black from the logo on his Google listing and trailer) -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,249 +7,362 @@
 <meta name="unc-added" content="2026-09-20">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>Mann Construction | Roofing, siding and remodels in Eldora since 2009 | Eldora, Iowa</title>
-<meta name="description" content="Mann Construction — roofing, siding, windows, decks and bathroom remodels in Eldora, Iowa. Seventeen years, one owner. Call (641) 751-9969.">
-<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600;700&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+<title>Mann Construction | Roofs, decks and remodels | Eldora, Iowa</title>
+<meta name="description" content="Mann Construction, Eldora IA. Shingle and tin roofs, siding, windows, decks, bathrooms and interior remodels. Luke Mann, sole proprietor since 2009. Call (641) 751-9969.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--dark:#151210;--accent:#e34858;--off:#f7f4f3;--muted:#9aa3a0}
+:root{--ink:#1b1c1f;--red:#d0201f;--red-dk:#a81817;--paper:#faf8f4;--pine:#efe3c6;--pine-dk:#d9c79c;--line:#e2ddd2;--muted:#5d5f66}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Mulish',system-ui,sans-serif;background:var(--off);color:var(--dark);line-height:1.65;overflow-x:hidden}
-h1,h2,h3{font-family:'Titillium Web',system-ui,sans-serif;font-weight:700;letter-spacing:.02em;line-height:1.1}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-nav.top{position:sticky;top:0;z-index:900;display:flex;align-items:center;justify-content:space-between;
-  gap:16px;padding:14px 24px;background:#151210;border-bottom:3px solid #e34858}
-nav.top .mark{font-family:'Titillium Web';font-weight:800;color:#fff;font-size:1.12rem;letter-spacing:.03em}
-nav.top .mark em{color:#e34858;font-style:normal}
-nav.top .links{display:flex;gap:20px;align-items:center;font-size:.92rem;color:#dfe3e1}
-nav.top .call{background:#e34858;color:#151210;font-weight:700;padding:9px 18px;border-radius:4px;white-space:nowrap}
-@media(max-width:820px){nav.top .links a:not(.call){display:none}}
-/* ---- HERO (P19) ---- */
-.hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;overflow:hidden;background:#151210}
-.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;
-  animation:kb 26s ease-in-out infinite alternate}
-@keyframes kb{0%{transform:scale(1)}100%{transform:scale(1.14)}}
-@media (prefers-reduced-motion: reduce){.hero-photo{animation:none}}
-.hero::after{content:"";position:absolute;inset:0;z-index:1;background:
-  radial-gradient(ellipse at 28% 72%,rgba(0,0,0,.72),rgba(0,0,0,.34) 55%,transparent 80%),
-  linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.20) 45%,rgba(0,0,0,.80) 100%)}
-.hero-in{position:relative;z-index:2;color:#fff;padding:0 clamp(24px,6vw,80px) clamp(52px,9vh,96px);max-width:760px}
-.kick{display:inline-block;color:#e34858;border:1px solid #e34858;border-radius:3px;padding:6px 15px;
-  font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px}
-.hero h1{font-size:clamp(2.1rem,5.6vw,3.7rem);margin-bottom:16px;text-shadow:0 3px 20px rgba(0,0,0,.45)}
-.hero h1 span{color:#e34858}
-.hero p{font-size:1.12rem;color:#e6eae8;max-width:560px;margin-bottom:30px}
-.btn{display:inline-block;background:#e34858;color:#151210;font-weight:700;padding:15px 34px;border-radius:4px;
-  border:2px solid #e34858;transition:.2s}
-.btn:hover{background:transparent;color:#e34858}
-/* ---- sections ---- */
-section{padding:82px 0}
-.lab{display:block;text-align:center;color:#e34858;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;margin-bottom:10px}
-.st{text-align:center;font-size:clamp(1.6rem,3.6vw,2.4rem);margin-bottom:14px}
-.ss{text-align:center;max-width:620px;margin:0 auto 50px;color:#5d6663}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-@media(max-width:820px){.grid3{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid #e3e6e3;border-top:4px solid #e34858;border-radius:6px;padding:30px 24px}
-.card h3{font-size:1.06rem;margin-bottom:10px}
-.card p{font-size:.95rem;color:#5d6663}
-.reveal{opacity:0;transform:translateY(28px);transition:.7s}
-.reveal.on{opacity:1;transform:none}
-/* gallery */
-.gal{background:#eef0ed}
-.gg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.gg figure{margin:0}
-.gg img{aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#151210;width:100%}
-.gg figcaption{margin-top:.7rem;font-size:.86rem;line-height:1.45;color:#4d534f}
-.gg figcaption strong{display:block;color:#151210;margin-bottom:.15rem}
-.ask{max-width:640px;margin:2rem auto 0;padding:1.1rem 1.3rem;border:1px dashed #e34858;border-radius:8px;
-  font-size:.92rem;color:#40463f;background:rgba(255,255,255,.5)}
-.ask strong{color:#e34858}
-/* trust + area */
-.trust{background:#151210;color:#e8ebe9}
-.trust .st,.trust .ss{color:#fff}
-.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-@media(max-width:820px){.tgrid{grid-template-columns:1fr}}
-.tcard{border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:26px 22px;text-align:center}
-.tcard strong{display:block;font-family:'Titillium Web';font-size:1.5rem;color:#e34858;margin-bottom:6px}
-.tcard span{font-size:.92rem;color:#c2c9c6}
-.chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:820px;margin:0 auto}
-.chip{border:1px solid #e3485855;color:#e34858;padding:10px 20px;border-radius:26px;font-size:.9rem;background:#e348580f}
-/* faq */
-.q{border-bottom:1px solid #dfe2df;padding:16px 0}
-.q summary{cursor:pointer;font-weight:600;font-family:'Titillium Web';font-size:1.02rem}
-.q p{margin-top:10px;color:#5d6663;font-size:.95rem}
-/* contact */
-.cwrap{display:grid;grid-template-columns:1fr 1fr;gap:34px}
-@media(max-width:820px){.cwrap{grid-template-columns:1fr}}
-.form{background:#fff;border:1px solid #e3e6e3;border-radius:8px;padding:28px}
-.form label{display:block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin:14px 0 6px;color:#5d6663}
-.form input,.form textarea,.form select{width:100%;padding:12px;border:1px solid #d8dcd8;border-radius:4px;font:inherit}
-.form button{margin-top:20px;width:100%;background:#e34858;color:#151210;border:none;padding:15px;border-radius:4px;
-  font-weight:700;font-size:1rem;cursor:pointer}
-.callbox{background:#151210;color:#fff;border-radius:8px;padding:30px}
-.callbox a.big{display:inline-block;background:#e34858;color:#151210;font-weight:700;padding:14px 26px;border-radius:4px;margin-top:12px}
-footer{background:#151210;color:#9aa3a0;text-align:center;padding:30px 24px;font-size:.86rem}
-/* sticky mobile call bar */
-.sticky{display:none}
-@media(max-width:768px){.sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:950;background:#e34858;
-  color:#151210;text-align:center;padding:15px;font-weight:700}body{padding-bottom:58px}}
-/* kobe */
-#kobe{position:fixed;right:18px;bottom:18px;z-index:940}
-#kobe-btn{background:#e34858;color:#151210;border:none;border-radius:26px;padding:13px 22px;font-weight:700;cursor:pointer}
-#kobe-panel{position:absolute;right:0;bottom:54px;width:290px;background:#fff;border:1px solid #dcdfdc;
-  border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.2);overflow:hidden}
-#kobe-head{background:#151210;color:#fff;padding:11px 14px;font-weight:600;font-size:.9rem}
-#kobe-body{padding:12px;max-height:210px;overflow:auto;font-size:.88rem}
-#kobe-form{display:flex;border-top:1px solid #e3e6e3}
-#kobe-form input{flex:1;border:none;padding:11px;font:inherit}
-#kobe-form button{border:none;background:#e34858;color:#151210;padding:0 15px;font-weight:700;cursor:pointer}
-@media(max-width:768px){#kobe{bottom:70px}}
-@media print{
-  nav.top{position:static} .sticky,#kobe{display:none!important}
-  .hero-photo{animation:none} .reveal{opacity:1;transform:none}
-  .card,.gg figure,.tcard{break-inside:avoid} .hero{min-height:auto}
-}
+body{font-family:'Barlow',system-ui,sans-serif;font-size:17.5px;line-height:1.6;color:var(--ink);background:var(--paper)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:.2px}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
+.kick{font-weight:700;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.lede{color:var(--muted);max-width:640px}
 
-.mark{display:flex;align-items:center;gap:10px}
-.mark img{display:block;object-fit:contain}
-.swap-notice{max-width:820px;margin:0 auto 40px;padding:1.1rem 1.4rem;border:1px dashed #e34858;border-radius:8px;
-  font-size:.92rem;color:#3d3d3d;background:#e3485814}
-.swap-notice strong{color:#151210}
-#reviews{background:#f7f4f3;color:#151210;padding:74px 0}
-#reviews .rwrap{max-width:1140px;margin:0 auto;padding:0 24px}
-#reviews .rhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:.9rem;margin-bottom:8px}
-#reviews h2{margin:0;font-family:'Titillium Web',system-ui,sans-serif;font-weight:700;font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:.01em}
-#reviews .score{display:inline-flex;align-items:center;gap:.5rem;background:#e34858;color:#151210;font-weight:700;border-radius:999px;padding:.34rem .85rem;font-size:.95rem}
-#reviews .rsub{color:#5d6663;margin:0 0 30px;font-size:1.02rem}
-#reviews .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-#reviews .rcard{background:#fff;border:1px solid #dfe3e5;border-left:4px solid #e34858;border-radius:10px;padding:22px 22px 18px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
-#reviews .rcard .s{color:#b91c2c;letter-spacing:.14em;font-size:.95rem}
-#reviews .rcard blockquote{margin:.6rem 0 1rem;font-size:1.02rem;line-height:1.55;color:#20272b}
-#reviews .rcard cite{font-style:normal;font-weight:700;font-size:.95rem;color:#151210}
-#reviews .rcard .when{display:block;font-weight:400;color:#7d8890;font-size:.85rem;margin-top:2px}
-#reviews .rnote{margin:26px auto 0;font-size:.88rem;color:#7d8890;text-align:center;max-width:640px}
-@media(max-width:640px){#reviews{padding:54px 0}}
+nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:3px solid var(--red)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:10px;padding-bottom:10px}
+nav .logo img{width:150px}
+nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:16px}
+nav ul a{text-decoration:none}
+nav ul a:hover{color:var(--red)}
+.navtel{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:3px;white-space:nowrap}
+
+.hero{padding:64px 0 72px;background:linear-gradient(180deg,#fff 0,var(--paper) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:54px;align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,56px);margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{font-size:19px;color:#3a3c42;max-width:520px;margin-bottom:28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 26px;border-radius:3px}
+.btn:hover{background:var(--red-dk)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);padding:13px 24px}
+.frame{position:relative;background:#fff;padding:12px 12px 0;border:1px solid var(--line);box-shadow:14px 14px 0 var(--pine)}
+.frame img{width:100%}
+.frame figcaption{font-size:14.5px;color:var(--muted);padding:10px 4px 12px}
+.frame::before{content:"";position:absolute;left:-14px;top:26px;width:14px;height:64px;background:var(--red)}
+
+.strip{background:var(--ink);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip .wrap>div{padding:24px 18px;border-left:1px solid rgba(255,255,255,.14)}
+.strip .wrap>div:first-child{border-left:0;padding-left:0}
+.strip b{display:block;font-family:'Alfa Slab One',serif;font-weight:400;font-size:23px;line-height:1.2}
+.strip span{font-size:15px;color:#c9cbd1}
+
+section.blk{padding:78px 0}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:2px solid var(--ink)}
+.svc>div{padding:26px 24px 28px 0;border-bottom:1px solid var(--line)}
+.svc>div:not(:nth-child(3n)){margin-right:24px}
+.svc h3{font-size:21px;margin-bottom:8px}
+.svc h3::before{content:"";display:inline-block;width:16px;height:6px;background:var(--red);margin-right:10px;vertical-align:middle}
+.svc p{color:var(--muted);font-size:16.5px}
+
+.job{background:var(--pine)}
+.job-top{display:grid;grid-template-columns:1fr 360px;gap:44px;align-items:end;margin-bottom:38px}
+.deck-svg{width:100%;height:auto;display:block}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.steps figure{background:#fff;border:1px solid var(--pine-dk);padding:10px 10px 16px;counter-increment:s}
+.steps img{width:100%}
+.steps figcaption{padding:12px 6px 0;font-size:16px}
+.steps figcaption b{display:block;font-family:'Alfa Slab One',serif;font-weight:400;font-size:18px;margin-bottom:3px}
+.steps figcaption b::before{content:counter(s) ". ";color:var(--red)}
+
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:34px}
+.gal figure{background:#fff;border:1px solid var(--line);padding:8px 8px 12px}
+.gal figure.w{grid-column:span 3}
+.gal figure.t{grid-column:span 2}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal figure.t img{aspect-ratio:3/4}
+.gal figcaption{font-size:15px;color:var(--muted);padding:9px 4px 0}
+
+.record{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.record .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.record ul{list-style:none}
+.record li{padding:14px 0 14px 34px;border-bottom:1px solid var(--line);position:relative}
+.record li::before{content:"";position:absolute;left:0;top:23px;width:18px;height:6px;background:var(--red)}
+.record li b{font-weight:700}
+
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.towns{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.towns li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);padding:8px 14px;font-weight:600;font-size:16px}
+
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{font-weight:700;font-size:18.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--red);font-weight:700;font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin-top:10px;color:#3a3c42}
+
+.contact{background:var(--ink);color:#fff}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:start}
+.contact h2{color:#fff}
+.contact .lede{color:#c9cbd1}
+.bigtel{display:inline-block;font-family:'Alfa Slab One',serif;font-size:clamp(30px,4vw,42px);color:#fff;text-decoration:none;margin:18px 0 22px;border-bottom:4px solid var(--red)}
+.contact figure img{width:100%;border:6px solid #fff}
+.contact figcaption{font-size:14.5px;color:#c9cbd1;margin-top:8px}
+.form{background:#fff;color:var(--ink);padding:28px;border-top:6px solid var(--red)}
+.form label{display:block;font-size:15px;font-weight:600;margin-bottom:14px}
+.form input,.form select,.form textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #bdb8ac;border-radius:2px;font:inherit;font-size:16px;background:#fff}
+.form textarea{min-height:96px}
+.form button{background:var(--red);color:#fff;border:0;padding:15px;font:inherit;font-weight:700;font-size:17px;border-radius:3px;cursor:pointer;width:100%}
+
+footer{background:#fff;border-top:1px solid var(--line);color:var(--muted);font-size:15px;padding:26px 0 84px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer b{color:var(--ink)}
+.sticky{display:none}
+.spec-flag{position:fixed;left:12px;bottom:12px;z-index:60;background:rgba(27,28,31,.9);color:#eee;font-size:11.5px;padding:6px 10px;border-radius:3px}
+#kobe{position:fixed;right:16px;bottom:16px;z-index:70}
+#kobe-btn{background:var(--ink);color:#fff;border:0;border-radius:40px;padding:13px 22px;font:inherit;font-weight:600;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+#kobe-panel{position:absolute;right:0;bottom:58px;width:300px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 14px 40px rgba(0,0,0,.28);overflow:hidden}
+#kobe-head{background:var(--ink);color:#fff;padding:12px 14px;font-weight:600}
+#kobe-body{padding:14px;max-height:220px;overflow:auto;font-size:15px}
+#kobe-body p{margin-bottom:8px}
+#kobe-form{display:flex;border-top:1px solid var(--line)}
+#kobe-form input{flex:1;border:0;padding:12px;font:inherit;font-size:15px;min-width:0}
+#kobe-form button{border:0;background:var(--red);color:#fff;padding:0 16px;font:inherit;font-weight:600;cursor:pointer}
+
+/* deck drawing: rests finished, builds once on load */
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes draw{from{stroke-dashoffset:var(--len)}}
+.deck-svg .p{animation:rise .5s ease-out both}
+.deck-svg .ln{stroke-dasharray:var(--len);animation:draw .9s ease-out both}
+.deck-svg .d1{animation-delay:.2s}.deck-svg .d2{animation-delay:.6s}.deck-svg .d3{animation-delay:1s}
+.deck-svg .d4{animation-delay:1.4s}.deck-svg .d5{animation-delay:1.8s}.deck-svg .d6{animation-delay:2.2s}
+@media (prefers-reduced-motion:reduce){.deck-svg .p,.deck-svg .ln{animation:none}html{scroll-behavior:auto}}
+
+@media (max-width:900px){
+ nav ul{display:none}
+ nav .logo img{width:118px}
+ .navtel{padding:10px 14px;font-size:15.5px}
+ .hero{padding:36px 0 52px}
+ .hero .wrap,.job-top,.record .wrap,.area-grid,.c-grid{grid-template-columns:1fr;gap:30px}
+ .frame{box-shadow:8px 8px 0 var(--pine);margin-right:8px}
+ .frame::before{display:none}
+ .strip .wrap{grid-template-columns:1fr 1fr}
+ .strip .wrap>div{padding:16px 12px}
+ .strip .wrap>div:nth-child(odd){border-left:0;padding-left:0}
+ section.blk{padding:54px 0}
+ .svc{grid-template-columns:1fr}
+ .svc>div{margin-right:0!important;padding-right:0}
+ .steps{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr;gap:10px}
+ .gal figure.w{grid-column:span 2}
+ .gal figure.t{grid-column:span 1}
+ .gal figure.t:last-child{grid-column:span 2}
+ .gal figure.t:last-child img{aspect-ratio:4/3}
+ .job-top .deck-svg{max-width:340px}
+ .btn.ghost{display:none}
+ .hero h1{margin-bottom:14px}
+ .hero p{margin-bottom:20px}
+ .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:65;background:var(--red);color:#fff;text-align:center;font-weight:700;font-size:18px;padding:15px;text-decoration:none}
+ #kobe{bottom:66px}
+ .spec-flag{bottom:60px}
+ footer{padding-bottom:120px}
+}
+@media print{
+ nav{position:static;border-bottom:1px solid #000}
+ .sticky,#kobe,.spec-flag,.form,.cta-row,nav ul{display:none!important}
+ body,.hero,.job,.record{background:#fff}
+ .strip,.contact{background:#fff;color:#000}
+ .strip span,.contact .lede,.contact figcaption,.contact h2,.bigtel{color:#000}
+ .frame{box-shadow:none}
+ section.blk{padding:24px 0}
+ .deck-svg .p,.deck-svg .ln{animation:none}
+ figure{break-inside:avoid}
+}
 </style>
 </head>
 <body>
-<nav class="top">
-  <a href="#" class="mark"><img src="logo.png" alt="Mann Construction logo" width="106" height="48" data-role="logo" style="background:#fff;border-radius:4px;padding:3px 6px;height:48px;width:auto" decoding="async"></a>
-  <div class="links">
-    <a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#area">Service Area</a><a href="#faq">FAQ</a>
-    <a class="call" href="tel:+16417519969">(641) 751-9969</a>
-  </div>
-</nav>
 
-<section class="hero">
-  <img class="hero-photo" src="motion-hero.svg" alt="Animated roof build-up graphic for Mann Construction">
-  <div class="hero-in">
-    <span class="kick">Eldora, Iowa</span>
-    <h1>Luke Mann Has Roofed Hardin County Since 2009</h1>
-    <p>Seventeen years out of Eldora — roofing, siding, windows, decks and bathroom remodels. One owner, one crew, and a phone that gets answered.</p>
-    <a class="btn" href="#contact">Get your roof looked at</a>
-  </div>
-</section>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><img src="logo.png" alt="Mann Construction logo" width="938" height="353"></a>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#deck">The deck job</a></li>
+    <li><a href="#gallery">Photos</a></li>
+    <li><a href="#area">Area</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a class="navtel" href="tel:+16417519969">(641) 751-9969</a>
+</div></nav>
 
-<section id="services">
-  <div class="wrap">
-    <span class="lab">What we do</span>
-    <h2 class="st">What Mann does</h2>
-    <p class="ss">Roofs first, and everything that touches the outside of the house after that.</p>
-    <div class="grid3"><div class="card reveal"><h3>Roofing</h3><p>Tear-off and re-roof, storm damage and repairs. Deck, underlayment, courses up, ridge cap last.</p></div><div class="card reveal"><h3>Siding</h3><p>Full re-side or a wall that needs replacing. Matched to what is already there.</p></div><div class="card reveal"><h3>Windows</h3><p>Replacement units set, trimmed and sealed so the wall does not leak around the new glass.</p></div><div class="card reveal"><h3>Decks</h3><p>Built new or rebuilt on the existing footings if they are still sound.</p></div><div class="card reveal"><h3>Bathroom remodels</h3><p>Down to the studs and back, tile, fixtures and the plumbing that has to land first.</p></div><div class="card reveal"><h3>Interior remodeling</h3><p>Kitchens, basements and the rooms in between.</p></div></div>
-  </div>
-</section>
-
-<section class="trust">
-  <div class="wrap">
-    <span class="lab">Why people call us back</span>
-    <h2 class="st">Seventeen years on Hardin County roofs</h2>
-    <p class="ss">Sole proprietor. The name on the paperwork is the name on the ladder.</p>
-    <div class="tgrid"><div class="tcard"><strong>17 yrs</strong><span>Roofing since August 2009</span></div><div class="tcard"><strong>A+</strong><span>BBB accredited since 2017</span></div><div class="tcard"><strong>One name</strong><span>Luke Mann, sole proprietor</span></div><div class="tcard"><strong>Hardin County</strong><span>Eldora and the towns around it</span></div></div>
-  </div>
-</section>
-
-<section id="work" class="gal">
-  <div class="wrap">
-    <span class="lab">The work</span>
-    <h2 class="st">Every roof, same order</h2>
-    <div class="gg">
-      <figure><img src="motion.svg" loading="lazy" alt="Roof build-up animation"><figcaption><strong>Every roof, same order</strong>Deck, underlayment, courses up, ridge cap last. No shortcuts in the middle.</figcaption></figure><figure><img src="photo-deck-stairs.jpg" loading="lazy" alt="Raised treated-lumber deck with privacy wall and cable-rail stairs built by Mann Construction"><figcaption><strong>Deck build</strong>Raised deck off the back of the house &mdash; privacy wall, cable-rail stairs down to the yard.</figcaption></figure><figure><img src="photo-deck-lounge.jpg" loading="lazy" alt="Finished deck with built-in privacy wall and horizontal rail, Mann Construction"><figcaption><strong>Same deck, finished</strong>Screen wall and rail built in, so the deck is a room and not a platform.</figcaption></figure>
-    </div>
-    <p class="ask"><strong>Two of your own jobs are already up there.</strong> A few roofs &mdash; a tear-off, a finished ridge &mdash; and this row carries the whole page.</p>
-  </div>
-</section>
-
-<section id="reviews" data-reviews="placeholder"><div class="rwrap"><div class="rhead"><h2>What Hardin County says</h2><span class="score">&#9733; Reviews go here</span></div><p class="rsub">Placeholder layout &mdash; this is where real reviews from your customers will sit, word for word:</p><div class="rgrid"><figure class="rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;&#10022; A real review from a roof customer goes here &mdash; storm job or a straight re-roof.&rdquo;</blockquote><cite>Customer name<span class="when">&#10022; placeholder</span></cite></figure><figure class="rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;&#10022; A second one lands here &mdash; siding, windows or a deck.&rdquo;</blockquote><cite>Customer name<span class="when">&#10022; placeholder</span></cite></figure><figure class="rcard"><div class="s">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;&#10022; A third rounds it out &mdash; three is enough to make the point.&rdquo;</blockquote><cite>Customer name<span class="when">&#10022; placeholder</span></cite></figure></div><p class="rnote">&#10022; Placeholder reviews &mdash; not real quotes.</p></div></section>
-<div class="swap-notice"><p><strong>Luke &mdash; the reviews section above is a placeholder</strong>, and the first work tile is still a drawing. The logo and the red on this page are already yours, taken off the trailer on your Facebook page, and the two deck photos are from your own album. Send the original logo file and it sharpens up. Send a handful of roof photos and three or four customers happy to say a word, and those go on the page too, usually the same week.</p></div>
-<section id="area">
-  <div class="wrap">
-    <span class="lab">Where we work</span>
-    <h2 class="st">Where Mann works</h2>
-    <p class="ss">Eldora and the Hardin County towns nearby.</p>
-    <div class="chips"><span class="chip">Eldora</span><span class="chip">Iowa Falls</span><span class="chip">Ackley</span><span class="chip">Hubbard</span><span class="chip">Union</span><span class="chip">Steamboat Rock</span><span class="chip">Grundy Center</span><span class="chip">Conrad</span><span class="chip">Gladbrook</span><span class="chip">Marshalltown</span></div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap" style="max-width:820px">
-    <span class="lab">Straight answers</span>
-    <h2 class="st">Questions we get a lot</h2>
-    <div style="margin-top:30px"><details class="q"><summary>Do you handle storm damage?</summary><p>Yes. Call as soon as you can — getting it looked at early is what keeps a wet ceiling from becoming a wet ceiling and a wet floor.</p></details><details class="q"><summary>How long have you been roofing?</summary><p>Since August 2009. Seventeen years out of Eldora.</p></details><details class="q"><summary>Do you do more than roofs?</summary><p>Siding, windows, decks, bathrooms and interior remodels. The roof is just where most people start.</p></details><details class="q"><summary>Do you charge to come look?</summary><p>No. Luke looks at it and tells you what it needs.</p></details></div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <span class="lab">Get in touch</span>
-    <h2 class="st">Get Luke up there</h2>
-    <p class="ss">A call is quicker than a form, and he answers it.</p>
-    <div class="cwrap">
-      <div class="callbox">
-        <h3 style="color:#fff;font-size:1.3rem;margin-bottom:10px">Quickest way is a call</h3>
-        <p style="color:#c2c9c6;font-size:.95rem">Luke takes the calls himself, most of the day.</p>
-        <a class="big" href="tel:+16417519969">(641) 751-9969</a>
-        <p style="color:#8d9793;font-size:.85rem;margin-top:18px">Mann Construction &middot; Eldora, Iowa</p>
-      </div>
-      <form class="form" onsubmit="event.preventDefault();this.innerHTML='<p style=\'padding:30px 0;text-align:center\'>Thanks &mdash; we&rsquo;ll be in touch shortly.</p>'">
-        <label for="n">Name</label><input id="n" name="name" placeholder="Your name">
-        <label for="p">Phone</label><input id="p" name="phone" type="tel" placeholder="(563) 555-0100">
-        <label for="s">What do you need?</label>
-        <select id="s" name="service"><option>Roofing</option><option>Siding</option><option>Windows</option><option>Decks</option><option>Bathroom remodels</option><option>Interior remodeling</option><option>Something else</option></select>
-        <label for="m">Details</label><textarea id="m" name="message" rows="4" placeholder="Tell us about the job"></textarea>
-        <button type="submit">Send it over</button>
-      </form>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="kick">Mann Construction &middot; Eldora, Iowa</p>
+    <h1>Luke Mann tore the old deck off and built this one in <em>pine and tin.</em></h1>
+    <p>Same man does the roof over it. Shingles or tin, siding, windows, bathrooms and kitchens, out of Hardin County since 2009. Sole proprietor, so you deal with Luke.</p>
+    <div class="cta-row">
+      <a class="btn" href="tel:+16417519969">Call (641) 751-9969</a>
+      <a class="btn ghost" href="#deck">See the whole job</a>
     </div>
   </div>
-</section>
+  <figure class="frame">
+    <img src="img/hero-deck-lounge-privacy-wall.jpg" alt="Finished pine deck with a horizontal board privacy wall and cable rail, furnished with an outdoor sectional" width="960" height="720">
+    <figcaption>The Waukee deck, finished and moved into. Photo from Luke's own album.</figcaption>
+  </figure>
+</div></section>
 
-<footer>Mann Construction &middot; Eldora, Iowa &middot; <a href="tel:+16417519969">(641) 751-9969</a></footer>
+<div class="strip"><div class="wrap">
+  <div><b>Since 2009</b><span>In business since August 2009</span></div>
+  <div><b>A+ with the BBB</b><span>Accredited since 2017</span></div>
+  <div><b>One name</b><span>Luke Mann, sole proprietor</span></div>
+  <div><b>Shingles or tin</b><span>Both are on his list</span></div>
+</div></div>
+
+<section class="blk" id="services"><div class="wrap">
+  <p class="kick">What Mann does</p>
+  <h2>From the ridge cap down to the bathroom floor</h2>
+  <p class="lede">His own words on Facebook: he "does it all, from remodeling kitchens and bathrooms to shingling, tinning your roof." Here is the list.</p>
+  <div class="svc">
+    <div><h3>Roofing</h3><p>Shingles or tin. Luke's own page says he does both.</p></div>
+    <div><h3>Siding</h3><p>A full re-side or the one wall that took the weather.</p></div>
+    <div><h3>Windows</h3><p>Replacement windows set and trimmed out, like the bathroom casing in the photos below.</p></div>
+    <div><h3>Decks</h3><p>New decks and full rebuilds. Stairs, rail, privacy walls and skirting built in.</p></div>
+    <div><h3>Bathrooms</h3><p>Tub and shower surrounds, fixtures and trim. Down to the subfloor when it needs it.</p></div>
+    <div><h3>Kitchens and interiors</h3><p>Kitchen remodels and the rest of the inside of the house.</p></div>
+  </div>
+</div></section>
+
+<section class="blk job" id="deck"><div class="wrap">
+  <div class="job-top">
+    <div>
+      <p class="kick">One job, start to finish</p>
+      <h2>The Waukee deck, in the order it happened</h2>
+      <p class="lede" style="color:#4a4334">Luke photographed this one the whole way through in 2017. Weathered fence boards came off, new joists went over the old footprint, and the boards went down with a picture-frame border.</p>
+    </div>
+    <svg class="deck-svg" viewBox="0 0 360 210" role="img" aria-label="Line drawing of a raised deck going together: posts, beam, deck boards, privacy wall and stairs">
+      <line class="ln" style="--len:340" x1="10" y1="196" x2="350" y2="196" stroke="#1b1c1f" stroke-width="3" stroke-linecap="round"/>
+      <g class="p d1" fill="#1b1c1f">
+        <rect x="150" y="116" width="9" height="80"/><rect x="232" y="116" width="9" height="80"/><rect x="316" y="116" width="9" height="80"/>
+      </g>
+      <rect class="p d2" x="140" y="104" width="196" height="12" fill="#b98f4e"/>
+      <g class="p d3" fill="#d9c79c" stroke="#1b1c1f" stroke-width="1.5">
+        <rect x="134" y="94" width="208" height="10"/>
+      </g>
+      <g class="p d4" fill="#e9dcb8" stroke="#1b1c1f" stroke-width="1.5">
+        <rect x="212" y="28" width="130" height="11"/><rect x="212" y="41" width="130" height="11"/><rect x="212" y="54" width="130" height="11"/><rect x="212" y="67" width="130" height="11"/><rect x="212" y="80" width="130" height="11"/>
+        <rect x="206" y="24" width="8" height="70" fill="#b98f4e"/><rect x="338" y="24" width="8" height="70" fill="#b98f4e"/>
+      </g>
+      <g class="p d5">
+        <path d="M134 104 L134 94 L116 94 L116 117 L98 117 L98 140 L80 140 L80 163 L62 163 L62 186 L44 186 L44 196 L134 196 Z" fill="#d9c79c" stroke="#1b1c1f" stroke-width="1.5" stroke-linejoin="round"/>
+        <g stroke="#9aa0a8" stroke-width="2"><line x1="100" y1="196" x2="100" y2="142"/><line x1="108" y1="196" x2="108" y2="119"/><line x1="116" y1="196" x2="116" y2="119"/><line x1="124" y1="196" x2="124" y2="106"/><line x1="132" y1="196" x2="132" y2="106"/><line x1="84" y1="196" x2="84" y2="165"/><line x1="92" y1="196" x2="92" y2="142"/><line x1="68" y1="196" x2="68" y2="188"/><line x1="76" y1="196" x2="76" y2="165"/></g>
+      </g>
+      <g class="p d6" stroke="#d0201f" stroke-width="2.5" stroke-linecap="round" fill="none">
+        <line x1="44" y1="152" x2="134" y2="60"/><line x1="44" y1="186" x2="44" y2="152"/><line x1="134" y1="94" x2="134" y2="60"/><line x1="134" y1="60" x2="206" y2="60"/>
+        <line x1="134" y1="70" x2="206" y2="70"/><line x1="134" y1="80" x2="206" y2="80"/>
+      </g>
+    </svg>
+  </div>
+  <div class="steps">
+    <figure><img src="img/deck-before-old-fence-boards.jpg" alt="The original raised deck, wrapped in tall weathered gray fence boards" width="900" height="675" loading="lazy"><figcaption><b>What was there</b>A raised deck boxed in with tall gray fence boards, lattice underneath.</figcaption></figure>
+    <figure><img src="img/deck-new-joists-over-teardown.jpg" alt="New treated joists framed out over the torn-up old decking" width="900" height="675" loading="lazy"><figcaption><b>New frame</b>Fresh treated joists going across while the old boards are still stacked below.</figcaption></figure>
+    <figure><img src="img/deck-boards-down-picture-frame.jpg" alt="New deck boards laid with a picture-frame border and a center divider board" width="900" height="675" loading="lazy"><figcaption><b>Boards down</b>Decking laid with a picture-frame border and a divider board through the middle.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="blk" id="gallery"><div class="wrap">
+  <p class="kick">Photos</p>
+  <h2>Luke's own pictures of Luke's own work</h2>
+  <p class="lede">Nothing here is a stock photo. Every shot came off the Mann Construction Facebook page.</p>
+  <div class="gal">
+    <figure class="w"><img src="img/deck-raised-stairs-privacy-wall.jpg" alt="Raised deck from the yard with a horizontal board privacy wall, cable rail stairs and corrugated metal under the landing" width="900" height="704" loading="lazy"><figcaption>From the yard: horizontal privacy wall up top, cable rail down the stairs.</figcaption></figure>
+    <figure class="w"><img src="img/deck-dining-side-horizontal-fence.jpg" alt="Dining side of the deck with a horizontal board wall running the full back edge" width="900" height="675" loading="lazy"><figcaption>The dining side. The board wall runs the whole back edge.</figcaption></figure>
+    <figure class="t"><img src="img/deck-stairs-corrugated-skirt.jpg" alt="New deck stairs with a corrugated metal panel skirting the side" width="646" height="863" loading="lazy"><figcaption>Stairs with corrugated tin closing in the side.</figcaption></figure>
+    <figure class="t"><img src="img/bath-shower-surround-niches.jpg" alt="Gray speckled solid shower surround with two recessed shelves and brushed nickel fixtures" width="646" height="863" loading="lazy"><figcaption>Bathroom: solid surround with two recessed shelves.</figcaption></figure>
+    <figure class="t"><img src="img/bath-window-trim.jpg" alt="Bathroom window with new white casing and a flat head cap" width="646" height="863" loading="lazy"><figcaption>Same bathroom: window cased out in white.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="blk record"><div class="wrap">
+  <div>
+    <p class="kick">On the record</p>
+    <h2>What you can check before you call</h2>
+    <p class="lede">Mann Construction does not have Google reviews yet. So instead of quotes, here is what anyone can look up.</p>
+  </div>
+  <ul>
+    <li><b>BBB accredited, A+ rating.</b> Accredited since March 2017.</li>
+    <li><b>In business since August 2009.</b> That is the start date on the BBB file.</li>
+    <li><b>Sole proprietor.</b> Luke Mann owns it and runs it.</li>
+    <li><b>The phone number is on the equipment.</b> (641) 751-9969, lettered on the trailers.</li>
+  </ul>
+</div></section>
+
+<section class="blk" id="area"><div class="wrap area-grid">
+  <div>
+    <p class="kick">Where Mann works</p>
+    <h2>Hardin County, Marshall County, and farther for the right job</h2>
+    <p class="lede">The BBB lists the business in Eldora and the Facebook page lists Albion. The deck on this page was built in Waukee, so a drive does not rule a job out. Call and ask.</p>
+  </div>
+  <ul class="towns">
+    <li>Eldora</li><li>Albion</li><li>Iowa Falls</li><li>Ackley</li><li>Hubbard</li><li>Union</li><li>Steamboat Rock</li><li>Grundy Center</li><li>Conrad</li><li>Marshalltown</li>
+  </ul>
+</div></section>
+
+<section class="blk" id="faq" style="padding-top:0"><div class="wrap faq">
+  <p class="kick">Straight answers</p>
+  <h2>Questions worth asking</h2>
+  <details open><summary>Do you put on metal roofs or just shingles?</summary><p>Both. Luke's own description of the business says shingling and tinning roofs.</p></details>
+  <details><summary>Will you rebuild a deck, or only build new?</summary><p>Rebuilds are on the table. The Waukee deck on this page was an old deck torn off and framed back new, and the photos above show each stage.</p></details>
+  <details><summary>Do you only do outside work?</summary><p>No. Bathrooms, kitchens and interior remodeling are on the list next to roofing, siding, windows and decks.</p></details>
+  <details><summary>How long has Mann Construction been around?</summary><p>Since August 2009. BBB accredited since 2017 with an A+ rating.</p></details>
+  <details><summary>Who will I be dealing with?</summary><p>Luke Mann. It is a sole proprietorship, so there is no salesman between you and the person doing the work.</p></details>
+</div></section>
+
+<section class="blk contact" id="contact"><div class="wrap c-grid">
+  <div>
+    <p class="kick" style="color:#ff8a86">Get in touch</p>
+    <h2>Tell Luke what the house needs</h2>
+    <p class="lede">A call is the quick way. If you would rather write it down, the form works too.</p>
+    <a class="bigtel" href="tel:+16417519969">(641) 751-9969</a>
+    <figure>
+      <img src="img/trailer-mann-construction.jpg" alt="Red Mann Construction dump trailer with the logo and phone number on the side" width="900" height="356" loading="lazy">
+      <figcaption>If this trailer is in the driveway, the job has started.</figcaption>
+    </figure>
+  </div>
+  <form class="form" onsubmit="event.preventDefault();this.innerHTML='&lt;p style=&quot;padding:30px 0;text-align:center&quot;&gt;This is a preview, so the form is not connected yet. Once the site is live, this goes straight to Luke.&lt;/p&gt;'">
+    <label>Name<input type="text" name="name" autocomplete="name" required></label>
+    <label>Phone<input type="tel" name="phone" autocomplete="tel" required></label>
+    <label>What do you need?
+      <select name="service"><option>Roof, shingles</option><option>Roof, tin</option><option>Siding</option><option>Windows</option><option>Deck</option><option>Bathroom</option><option>Kitchen or interior</option><option>Something else</option></select>
+    </label>
+    <label>Details<textarea name="details" placeholder="Town, what is going on, and when you would like it done"></textarea></label>
+    <button type="submit">Send it to Luke</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <span><b>Mann Construction</b> &middot; Eldora, Iowa &middot; <a href="tel:+16417519969">(641) 751-9969</a></span>
+  <span>Photos from the business's public Facebook page and Google listing.</span>
+</div></footer>
+
 <a class="sticky" href="tel:+16417519969">Call (641) 751-9969</a>
 
 <div id="kobe">
   <button id="kobe-btn" aria-label="Chat with us">Chat</button>
   <div id="kobe-panel" hidden>
-    <div id="kobe-head">Chat with Mann</div>
-    <div id="kobe-body"><p>Thanks for stopping by. Tell us what is going on with the roof and we will get right back to you — or call the number up top and talk to Luke.</p></div>
+    <div id="kobe-head">Mann Construction</div>
+    <div id="kobe-body"><p>Roof, deck, bathroom or something else? Tell me what it is and what town you are in, and Luke will call you back.</p></div>
     <form id="kobe-form"><input placeholder="Type a message" aria-label="Message"><button>Send</button></form>
   </div>
 </div>
-<div class="spec-flag" style="position:fixed;left:14px;bottom:14px;z-index:930;background:rgba(0,0,0,.72);
-  color:#e34858;font-size:.72rem;padding:6px 12px;border-radius:4px;border:1px solid #e3485855">Speculative preview build &mdash; Urban Niche Co.</div>
+
+<div class="spec-flag">Speculative preview build &middot; Urban Niche Co.</div>
+
 <script>
 (function(){
- var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on')})},{threshold:.12});
- document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)});
- setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('on')})},2500);
  var b=document.getElementById('kobe-btn'),p=document.getElementById('kobe-panel');
  b.onclick=function(){p.hidden=!p.hidden};
  document.getElementById('kobe-form').onsubmit=function(e){e.preventDefault();
   var i=this.querySelector('input'),d=document.getElementById('kobe-body');
   if(!i.value.trim())return;
-  var u=document.createElement('p');u.style.cssText='margin:8px 0;font-weight:600';u.textContent=i.value;d.appendChild(u);i.value='';
-  var r=document.createElement('p');r.style.cssText='margin:8px 0';r.textContent="Thanks \u2014 we'll get right back to you. For anything urgent, give us a call.";
-  setTimeout(function(){d.appendChild(r);d.scrollTop=d.scrollHeight},600)};
+  var m=document.createElement('p');m.style.textAlign='right';m.textContent=i.value;d.appendChild(m);
+  var r=document.createElement('p');r.textContent='Got it. For the fastest answer call (641) 751-9969.';d.appendChild(r);
+  i.value='';d.scrollTop=d.scrollHeight;};
 })();
 </script>
 </body>
